@@ -19,7 +19,22 @@ def client():
         client_secret=secret("YT_CLIENT_SECRET", required=True),
         scopes=SCOPES,
     )
-    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    _guard_channel(yt)
+    return yt
+
+
+def _guard_channel(yt) -> None:
+    """Refuse to work if the token belongs to a different channel than the configured one."""
+    from .config import settings
+    want = settings()["channel"].get("youtube_channel_id")
+    if not want:
+        return
+    items = yt.channels().list(part="id", mine=True).execute().get("items", [])
+    got = [it["id"] for it in items]
+    if want not in got:
+        raise RuntimeError(f"YouTube token is for channel {got or 'none'}, expected {want}. "
+                           "Redo the OAuth step and pick the right channel.")
 
 
 def upload(yt, path: Path, title: str, description: str, tags: list[str], publish_at_iso: str, cfg: dict,

@@ -2,6 +2,7 @@
 channel:
   name: "Median World"        # channel display name, shown on every frame
   language: en
+  youtube_channel_id: "UCIqQLcBMVUyG5voqMZGAT-A"   # uploads refuse to run on any other channel
   default_category_id: "27"   # 27 = Education
   # Shown in every description. Keep it: it states the rules the channel follows.
   disclaimer: >-

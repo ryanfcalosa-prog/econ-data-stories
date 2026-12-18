@@ -1,6 +1,6 @@
 # Channel-wide settings. Nothing here is secret: keys live in GitHub Secrets.
 channel:
-  name: "CHANGE_ME"            # channel display name, used in intro/outro cards
+  name: "Median World"        # channel display name, shown on every frame
   language: en
   default_category_id: "27"   # 27 = Education
   # Shown in every description. Keep it: it states the rules the channel follows.

@@ -38,6 +38,11 @@ schedule:
   publish_hour_utc: 14          # 14:00 UTC = morning in the US east coast
   shorts_spacing_hours: 24      # Shorts go out one a day after the long video
 
+topics:
+  # How many candidates of each format go to the Gemini ranking (more = more often picked).
+  format_quota: {divergence: 4, relationship: 3, country_profile: 2, then_vs_now: 1}
+  min_surprise: 6               # Gemini 1-10 "would viewers guess wrong?" score; prefer stories at or above this
+
 upload:
   enabled: true               # on since 19 Dec 2026: Google confirmed Public API uploads need no audit (tested)
   # YouTube only needs this flag for realistic altered footage of real people or

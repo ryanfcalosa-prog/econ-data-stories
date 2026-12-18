@@ -34,8 +34,13 @@ def _wrap(task: str, payload: dict, instructions: str) -> str:
 def rank_topics_prompt(cands: list[dict], recent_titles: list[str]) -> str:
     return _wrap("rank_topics", {"candidates": cands, "recent_titles": recent_titles},
                  "Rank the candidate stories by how interesting and clear they would be for a general, global "
-                 "English-speaking audience curious about how the world is changing. Penalise candidates close to "
-                 "recent_titles. Reply as {\"ranking\":[{\"index\":int,\"reason\":str}]} best first.")
+                 "English-speaking audience curious about how the world is changing. The most important test is "
+                 "SURPRISE: would a typical viewer guess the answer before watching? Stories whose outcome everyone "
+                 "can predict (e.g. 'internet use went up everywhere') rank low; stories with an unexpected winner, a "
+                 "reversal, two countries that started equal and ended far apart, or a pattern that breaks a common "
+                 "assumption rank high. Give each a surprise score from 1 (obvious) to 10 (most viewers would guess "
+                 "wrong). Penalise candidates close to recent_titles. Reply as "
+                 "{\"ranking\":[{\"index\":int,\"surprise\":int,\"reason\":str}]} best first.")
 
 
 def script_prompt(story: dict, target_words: int, avoid_openers: list[str]) -> str:
@@ -51,10 +56,14 @@ def script_prompt(story: dict, target_words: int, avoid_openers: list[str]) -> s
     return _wrap("write_script", payload,
                  f"Write the full narration. Total about {target_words} words. Each scene about {per} words and must "
                  "talk about what its chart shows, using its listed facts (you may also reuse earlier facts). "
-                 "The intro (40-70 words) is a curiosity hook built from a real fact; do not start it with any phrase in "
+                 "The intro (40-70 words) opens with a question or a contrast the viewer cannot answer yet (for example "
+                 "two countries that started level, or a surprising leader), built only from the facts, and promises "
+                 "the answer later in the video; do not start it with any phrase in "
                  "avoid_openers. The outro (40-70 words) recaps, reminds viewers the sources are on screen and in the "
                  "description, and invites comments on what dataset to explore next. Title: max 70 characters, honest, "
-                 "no clickbait claims the data does not support. Reply as {\"title\":str,\"intro\":str,"
+                 "and framed as a question or a contrast that creates curiosity (e.g. 'Same Start, Different Paths: "
+                 "A vs B', 'Which Region Gained the Most Years of Life?'). Never 'Why...' (the data shows what happened, "
+                 "not why) and no clickbait claims the data does not support. Reply as {\"title\":str,\"intro\":str,"
                  "\"scenes\":[{\"id\":str,\"narration\":str}],\"outro\":str}.")
 
 

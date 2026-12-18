@@ -55,19 +55,27 @@ def choose_story(llm, datasets, pop, regions, cfg, history, seed) -> Story:
             log(f"[topic] reject '{c.working_title}': {why if not allowed else 'too few scenes'}")
     if not ok:
         raise Abort("No story candidate passed the anti-repetition rules")
-    # Diversity before ranking: at most 3 per format, shuffled by seed
+    # Diversity before ranking, weighted toward the formats with built-in tension
+    # (two countries diverging, two indicators compared); shuffled by seed.
     rng = random.Random(seed)
     rng.shuffle(ok)
+    quota = cfg.get("topics", {}).get("format_quota", {})
+    ok.sort(key=lambda c: -quota.get(c.format, 2))
     pool, per_fmt = [], {}
     for c in ok:
-        if per_fmt.get(c.format, 0) < 3:
+        if per_fmt.get(c.format, 0) < quota.get(c.format, 2):
             pool.append(c)
             per_fmt[c.format] = per_fmt.get(c.format, 0) + 1
     pool = pool[:10]
     summary = [{"index": i, "format": c.format, "working_title": c.working_title,
                 "facts_preview": [f["text"] for f in c.facts[:3]]} for i, c in enumerate(pool)]
     ranking = llm.json(writer.rank_topics_prompt(summary, [h["title"] for h in history[-30:]]), writer.SYSTEM, temperature=0.3)
-    for r in ranking.get("ranking", []):
+    min_surprise = cfg.get("topics", {}).get("min_surprise", 0)
+    ranked = [r for r in ranking.get("ranking", []) if isinstance(r.get("index"), int) and 0 <= r["index"] < len(pool)]
+    for r in ranked:
+        log(f"[topic] surprise {r.get('surprise')}: '{pool[r['index']].working_title}'")
+    good = [r for r in ranked if (r.get("surprise") or 0) >= min_surprise]
+    for r in good or ranked:
         idx = r.get("index")
         if isinstance(idx, int) and 0 <= idx < len(pool):
             log(f"[topic] picked '{pool[idx].working_title}' ({r.get('reason', '')[:120]})")

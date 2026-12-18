@@ -29,7 +29,7 @@ video:
   max_minutes: 12
   fps: 30
   reveal_seconds: 4.0          # how long a chart takes to draw itself
-  shorts_per_video: 3
+  shorts_per_video: 4
   shorts_max_seconds: 58
 
 schedule:

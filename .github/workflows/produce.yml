@@ -2,7 +2,7 @@ name: produce
 
 on:
   schedule:
-    - cron: "0 2 * * 2,4,6"   # Tue/Thu/Sat 02:00 UTC (09:00 WIB)
+    - cron: "0 2 * * 0,2,4,6"   # Sun/Tue/Thu/Sat 02:00 UTC (09:00 WIB); ~64 min x 17 runs = ~1,100 of 2,000 free min
   workflow_dispatch:
     inputs:
       mode:

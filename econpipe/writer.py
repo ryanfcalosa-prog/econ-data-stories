@@ -39,7 +39,11 @@ def rank_topics_prompt(cands: list[dict], recent_titles: list[str]) -> str:
                  "can predict (e.g. 'internet use went up everywhere') rank low; stories with an unexpected winner, a "
                  "reversal, two countries that started equal and ended far apart, or a pattern that breaks a common "
                  "assumption rank high. Give each a surprise score from 1 (obvious) to 10 (most viewers would guess "
-                 "wrong). Penalise candidates close to recent_titles. Reply as "
+                 "wrong). Second test, AUDIENCE VALUE: the channel needs watch time from viewers in the US, UK, Canada, "
+                 "Australia and Western Europe, so prefer stories about money and living standards (income, wages, "
+                 "prices, debt, jobs, life expectancy) and stories that include countries those viewers care about "
+                 "(United States, United Kingdom, Canada, Australia, Germany, Japan, China, India, South Korea). "
+                 "Penalise candidates close to recent_titles. Reply as "
                  "{\"ranking\":[{\"index\":int,\"surprise\":int,\"reason\":str}]} best first.")
 
 

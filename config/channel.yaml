@@ -42,7 +42,7 @@ upload:
   enabled: false              # set true only after the YouTube API audit passes and a dry run looks right
   # YouTube only needs this flag for realistic altered footage of real people or
   # events. Data charts with a synthetic narrator do not qualify, so it stays off.
-  contains_synthetic_media: false
+  contains_synthetic_media: true
   made_for_kids: false
   upload_captions: true
 

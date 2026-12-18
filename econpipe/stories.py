@@ -250,8 +250,10 @@ def then_vs_now(ds: Dataset, pop, min_pop, regions: pd.Series, rng: random.Rando
     st = Story("then_vs_now", f"How the world changed: {ds.title}, {y0} vs {y1}",
                [f"{ds.source}:{ds.id}"], [], credits=[ds.credit], urls=[ds.url])
     m0, m1 = float(sub[y0].median()), float(sub[y1].median())
-    fm = st.add_fact(f"Median across {len(sub)} countries (5M+ people): {fmt_value(m0, f)} in {y0}, {fmt_value(m1, f)} in {y1}",
-                     [display_number(m0, f), display_number(m1, f), len(sub)], [y0, y1])
+    dm = m1 - m0
+    fm = st.add_fact(f"Median across {len(sub)} countries (5M+ people): {fmt_value(m0, f)} in {y0}, {fmt_value(m1, f)} in {y1} "
+                     f"(change {dm:+.1f}{' points' if f == 'pct' else ''})",
+                     [display_number(m0, f), display_number(m1, f), len(sub), round(dm, 1)], [y0, y1])
     st.add_scene({"type": "stat", "title": f"The median country: {ds.title}", "source": ds.credit,
                   "items": [{"label": str(y0), "value": fmt_value(m0, f)}, {"label": str(y1), "value": fmt_value(m1, f)}]},
                  [fm], "Hook: the typical country then and now")

@@ -13,6 +13,8 @@ House rules, never break them:
 3. NO POLITICAL POSITION. Do not praise or blame governments, parties, leaders, or ideologies. Do not name politicians.
 4. NUMBERS: use ONLY numbers that appear in the provided facts, written the same way (you may round to fewer
    decimals or say "about"). Years must come from the facts. Never invent a number, percentage, rank or date.
+   Do NOT calculate new numbers yourself (no differences, sums, ratios or averages). If a change is not
+   already given as a number in the facts, describe it in words ("roughly doubled", "rose sharply") instead.
 5. Respectful, neutral wording about every country. No national stereotypes.
 6. Plain spoken English for the ear: short sentences, no lists, no markdown, no emojis, no stage directions.
 7. Original phrasing each time. Avoid stock YouTube phrases such as "smash that like button", "in today's video",

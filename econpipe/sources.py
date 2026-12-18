@@ -12,8 +12,8 @@ import requests
 
 from .config import CACHE_DIR, catalog
 
-UA = {"User-Agent": "econ-data-stories-pipeline/1.0 (+public statistics)"}
-TIMEOUT = 60
+UA = {"User-Agent": "Mozilla/5.0 (compatible; econ-data-stories/1.0)", "Accept": "application/json, text/csv, */*"}
+TIMEOUT = 90
 
 
 @dataclass
@@ -39,7 +39,7 @@ class Dataset:
 
 def _get(url: str, **kw) -> requests.Response:
     last = None
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
             if r.status_code == 200:

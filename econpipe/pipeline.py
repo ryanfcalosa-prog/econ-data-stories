@@ -87,6 +87,7 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
     prompt = writer.script_prompt(sd, target, openers)
     feedback = ""
     for attempt in range(3):
+        log(f"[script] attempt {attempt + 1}: asking Gemini for ~{target} words")
         script = llm.json(prompt + feedback, writer.SYSTEM)
         ids = {s["id"] for s in story.scenes}
         got = {s.get("id") for s in script.get("scenes", [])}
@@ -110,6 +111,7 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
         if ov > cfg["anti_repetition"]["script_overlap_max"]:
             problems.append(f"script reuses {ov:.0%} of recent phrasing")
         if not problems:
+            log(f"[script] {words} words passed code checks; running Gemini review")
             review = llm.json(writer.review_prompt(text, story.facts), writer.SYSTEM, temperature=0.0)
             if review.get("investment_advice"):
                 problems.append("reviewer: investment advice")

@@ -28,11 +28,12 @@ class GeminiLLM:
         self.client = genai.Client(api_key=secret("GEMINI_API_KEY", required=True))
         self.models = [m for m in (model, fallback) if m]
         self.temperature = temperature
+        self.exhausted: set[str] = set()
 
     def json(self, prompt: str, system: str, temperature: float | None = None, retries: int = 4):
         from google.genai import types
         last = None
-        for model in self.models:
+        for model in [m for m in self.models if m not in self.exhausted] or self.models[-1:]:
             for attempt in range(retries):
                 try:
                     resp = self.client.models.generate_content(
@@ -49,6 +50,11 @@ class GeminiLLM:
                     last = exc
                     msg = str(exc)
                     print(f"[llm] {model} attempt {attempt + 1} failed: {msg[:160]}")
+                    if ("429" in msg or "RESOURCE_EXHAUSTED" in msg) and model != self.models[-1]:
+                        # Quota used up: waiting minutes rarely helps, so use the fallback model for the rest of the run.
+                        print(f"[llm] {model} quota exhausted; switching to {self.models[-1]} for this run")
+                        self.exhausted.add(model)
+                        break
                     busy = any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED"))
                     # Busy servers recover in minutes, not seconds: back off hard.
                     time.sleep((30, 60, 120, 180)[attempt] if busy else 5 * (attempt + 1))

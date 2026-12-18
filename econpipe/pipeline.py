@@ -42,7 +42,8 @@ def load_data(offline: bool):
 
 
 # ------------------------------------------------------------------ choose
-def choose_story(llm, datasets, pop, regions, cfg, history, seed) -> Story:
+def choose_stories(llm, datasets, pop, regions, cfg, history, seed) -> list[Story]:
+    """Candidate stories, best first."""
     from .stories import all_candidates
     recent_countries = {c for h in history[-6:] for c in h.get("countries", [])}
     cands = all_candidates(datasets, pop, regions, cfg, seed, recent_countries)
@@ -75,12 +76,15 @@ def choose_story(llm, datasets, pop, regions, cfg, history, seed) -> Story:
     for r in ranked:
         log(f"[topic] surprise {r.get('surprise')}: '{pool[r['index']].working_title}'")
     good = [r for r in ranked if (r.get("surprise") or 0) >= min_surprise]
-    for r in good or ranked:
-        idx = r.get("index")
-        if isinstance(idx, int) and 0 <= idx < len(pool):
-            log(f"[topic] picked '{pool[idx].working_title}' ({r.get('reason', '')[:120]})")
-            return pool[idx]
-    return pool[0]
+    order, seen = [], set()
+    for r in good + ranked:
+        if r["index"] not in seen:
+            seen.add(r["index"])
+            order.append(pool[r["index"]])
+            if len(order) == 1:
+                log(f"[topic] first choice '{pool[r['index']].working_title}' ({r.get('reason', '')[:120]})")
+    order += [c for i, c in enumerate(pool) if i not in seen]
+    return order
 
 
 # ------------------------------------------------------------------ script + checks
@@ -184,11 +188,19 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     work.mkdir(parents=True, exist_ok=True)
 
     datasets, pop, regions = load_data(offline)
-    story = choose_story(llm, datasets, pop, regions, cfg, state["history"], seed)
+    stories = choose_stories(llm, datasets, pop, regions, cfg, state["history"], seed)
+    script = None
+    for story in stories[:3]:  # if the script for one story keeps failing checks, try the next story
+        log(f"[topic] writing '{story.working_title}'")
+        try:
+            script = write_checked_script(llm, story, cfg, state["history"], offline)
+            break
+        except Abort as exc:
+            log(f"[topic] gave up on '{story.working_title}': {exc}")
+    if script is None:
+        raise Abort("Scripts for the top 3 stories all failed checks; nothing rendered")
     story.synthetic = offline or any("SYNTHETIC" in c for c in story.credits)
     (run_dir / "story.json").write_text(json.dumps(story.to_dict(), indent=1, default=str))
-
-    script = write_checked_script(llm, story, cfg, state["history"], offline)
     meta = llm.json(writer.metadata_prompt(script["title"], full_text(script), story.credits), writer.SYSTEM, temperature=0.4)
     if checks.policy_check(meta.get("title", "") + " " + meta.get("description", "")):
         meta["description"] = ""

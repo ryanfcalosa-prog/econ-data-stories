@@ -15,6 +15,8 @@ House rules, never break them:
    decimals or say "about"). Years must come from the facts. Never invent a number, percentage, rank or date.
    Do NOT calculate new numbers yourself (no differences, sums, ratios or averages). If a change is not
    already given as a number in the facts, describe it in words ("roughly doubled", "rose sharply") instead.
+   One exception: you may say how many years lie between two years that both appear in the facts
+   ("over those thirty-five years"), written in words.
 5. ONLY THE FACTS GIVEN. Do not add outside knowledge: no explanations of why a measure behaves as it does
    (for example why a rate can exceed 100 percent), no geography, no history, no claims about what the
    data "includes" or "counts", and no statements about years or values that are not in the facts
@@ -88,7 +90,10 @@ def review_prompt(narration: str, facts: list[dict]) -> str:
                  "You are a strict fact checker and policy reviewer. Compare the narration with the facts. List every "
                  "claim that is not supported by the facts (numbers, years, rankings, comparisons, causes). Flag "
                  "investment or financial advice, any political position (praise/blame of governments, parties, "
-                 "leaders, ideologies), and causal claims stated as fact. Reply as {\"unsupported_claims\":[str],"
+                 "leaders, ideologies), and causal claims stated as fact. Do NOT flag: the number of years between two "
+                 "years that both appear in the facts; rounding of a fact's number; or plain words that match the "
+                 "direction the facts show (rose, fell, pulled ahead, the gap widened between the first and last year). "
+                 "Do flag any other number, difference, rank change or ratio not written in the facts. Reply as {\"unsupported_claims\":[str],"
                  "\"investment_advice\":bool,\"political_stance\":bool,\"causal_claims\":[str],\"notes\":str}.")
 
 

@@ -255,8 +255,11 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     if can_upload:
         from . import youtube
         yt = youtube.client()
+        now_mode = cfg["upload"].get("publish_now", False)
+        privacy = "public" if now_mode else "private"
         vid = youtube.upload(yt, long_path, meta["title"], desc, meta.get("tags", []),
-                             publish_at.isoformat().replace("+00:00", "Z"), cfg["upload"], cfg["channel"]["default_category_id"])
+                             "" if now_mode else publish_at.isoformat().replace("+00:00", "Z"), cfg["upload"],
+                             cfg["channel"]["default_category_id"], privacy=privacy)
         log(f"[upload] long video {vid} scheduled {publish_at.isoformat()}")
         if cfg["upload"]["upload_captions"]:
             try:
@@ -274,7 +277,8 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
             sdesc = (f"{sh['title']}\nFull video: https://youtu.be/{vid}\n\n"
                      f"{segments[0]['chart']['source']}\n{cfg['channel']['disclaimer'].strip()}\n#Shorts")
             sid = youtube.upload(yt, Path(sh["path"]), f"{sh['title'][:90]} #Shorts", sdesc, meta.get("tags", []),
-                                 when.isoformat().replace("+00:00", "Z"), cfg["upload"], cfg["channel"]["default_category_id"])
+                                 "" if now_mode else when.isoformat().replace("+00:00", "Z"), cfg["upload"],
+                                 cfg["channel"]["default_category_id"], privacy=privacy)
             state["pending"].append({"video_id": sid, "kind": "short", "title": sh["title"], "publish_at": when.isoformat(),
                                      "parent": vid})
             log(f"[upload] short {sid} scheduled {when.isoformat()}")

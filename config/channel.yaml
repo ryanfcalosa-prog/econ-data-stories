@@ -51,6 +51,8 @@ upload:
   contains_synthetic_media: true
   made_for_kids: false
   upload_captions: true
+  # Gemini-translated subtitle tracks + localized title/description (one Gemini call per language)
+  translate_languages: [es, pt, hi, de, id]
 
 anti_repetition:
   indicator_cooldown_days: 28

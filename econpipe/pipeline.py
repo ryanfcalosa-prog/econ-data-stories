@@ -242,6 +242,13 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
               "shorts": [s["path"] for s in shorts], "synthetic": story.synthetic}
     (run_dir / "description.txt").write_text(desc, encoding="utf-8")
 
+    translations = {}
+    langs = cfg["upload"].get("translate_languages", [])
+    if langs and not offline:
+        from .translate import translate_all
+        translations = translate_all(llm, langs, meta["title"], desc, Path(info["srt"]), run_dir)
+        result["translations"] = sorted(translations)
+
     vmin, vmax = cfg["video"]["min_minutes"], cfg["video"]["max_minutes"]
     length_ok = vmin - 0.5 <= minutes <= vmax + 0.5
     can_upload = cfg["upload"]["enabled"] and not dry_run and not story.synthetic and length_ok
@@ -266,6 +273,18 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
                 youtube.add_captions(yt, vid, Path(info["srt"]))
             except Exception as exc:
                 log(f"[upload] captions failed: {exc}")
+            from .translate import LANG_NAMES
+            for lang, tr in translations.items():
+                try:
+                    youtube.add_captions(yt, vid, tr["srt"], lang, LANG_NAMES[lang])
+                except Exception as exc:
+                    log(f"[upload] {lang} captions failed: {exc}")
+        if translations:
+            try:
+                youtube.set_localizations(yt, vid, meta["title"], desc, meta.get("tags", []),
+                                          cfg["channel"]["default_category_id"], translations)
+            except Exception as exc:
+                log(f"[upload] localized titles failed: {exc}")
         try:
             youtube.set_thumbnail(yt, vid, run_dir / "thumb.png")
         except Exception as exc:  # needs a phone-verified channel

@@ -55,9 +55,9 @@ def upload(yt, path: Path, title: str, description: str, tags: list[str], publis
     return resp["id"]
 
 
-def add_captions(yt, video_id: str, srt: Path) -> None:
+def add_captions(yt, video_id: str, srt: Path, language: str = "en", name: str = "English") -> None:
     from googleapiclient.http import MediaFileUpload
-    yt.captions().insert(part="snippet", body={"snippet": {"videoId": video_id, "language": "en", "name": "English",
+    yt.captions().insert(part="snippet", body={"snippet": {"videoId": video_id, "language": language, "name": name,
                                                            "isDraft": False}},
                          media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
 
@@ -71,3 +71,14 @@ def cancel_schedule(yt, video_id: str, made_for_kids: bool = False) -> None:
     """Veto: keep the video private and drop publishAt, so it never goes live."""
     yt.videos().update(part="status", body={"id": video_id, "status": {"privacyStatus": "private",
                                                                        "selfDeclaredMadeForKids": made_for_kids}}).execute()
+
+
+def set_localizations(yt, video_id: str, title: str, description: str, tags: list[str], category: str,
+                      loc: dict[str, dict]) -> None:
+    """Translated title + description per language (shown to viewers whose YouTube language matches)."""
+    yt.videos().update(part="snippet,localizations", body={
+        "id": video_id,
+        "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15], "categoryId": category,
+                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "localizations": {k: {"title": v["title"][:100], "description": v["description"][:4900]} for k, v in loc.items()},
+    }).execute()

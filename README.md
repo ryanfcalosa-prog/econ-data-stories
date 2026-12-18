@@ -48,7 +48,7 @@ Kalau naskah gagal cek 3 kali, run berhenti tanpa render dan Telegram memberi ta
    chat id dari `https://api.telegram.org/bot<TOKEN>/getUpdates` → `TELEGRAM_CHAT_ID`.
 5. Isi `channel.name` di `config/channel.yaml`.
 6. Actions → *produce* → Run workflow → mode `dry-run`. Unduh artifact, tonton, cek.
-7. Setelah audit lolos dan hasil dry-run memuaskan, jadwal cron (Selasa/Kamis/Sabtu 09:00 WIB) berjalan `live`.
+7. Setelah audit lolos dan hasil dry-run memuaskan, ubah `upload.enabled` jadi `true` di `config/channel.yaml`. Sebelum itu, jadwal cron (Selasa/Kamis/Sabtu 09:00 WIB) hanya merender tanpa upload.
 
 ## Perintah Telegram
 

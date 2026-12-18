@@ -32,6 +32,13 @@ def main() -> int:
         from .sources import probe
         print("\n".join(probe(a.source)))
     elif a.cmd == "yt-check":
+        import os
+        cid, sec, tok = (os.environ.get(k, "") for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+        print("shape check (no secrets shown):")
+        print(" client_id ends .apps.googleusercontent.com:", cid.strip().endswith(".apps.googleusercontent.com"),
+              "| prefix is digits:", cid.strip()[:6].isdigit(), "| has whitespace:", cid != cid.strip() or " " in cid)
+        print(" client_secret starts GOCSPX-:", sec.strip().startswith("GOCSPX-"), "| len", len(sec), "| whitespace:", sec != sec.strip() or " " in sec)
+        print(" refresh_token starts 1//:", tok.strip().startswith("1//"), "| len", len(tok), "| whitespace:", tok != tok.strip() or " " in tok or "\n" in tok)
         from .youtube import client
         r = client().channels().list(part="snippet,status", mine=True).execute()
         for it in r.get("items", []):

@@ -24,7 +24,7 @@ voice:
   lang: "en-us"
 
 video:
-  target_words: 1450           # ~9–10 minutes of narration at Kokoro's pace
+  target_words: 1150           # ~9-10 min incl. chart pauses (1450 rendered 14 min)
   min_minutes: 8
   max_minutes: 12
   fps: 30

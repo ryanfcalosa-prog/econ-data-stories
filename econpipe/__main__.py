@@ -16,6 +16,7 @@ def main() -> int:
     sub.add_parser("veto-poll", help="read Telegram commands (/veto, /pause, /resume, /status)")
     p = sub.add_parser("probe", help="check every catalog indicator still returns data")
     p.add_argument("--source")
+    sub.add_parser("yt-check", help="verify YouTube credentials (read-only)")
     a = ap.parse_args()
 
     if a.cmd == "run":
@@ -30,6 +31,14 @@ def main() -> int:
     elif a.cmd == "probe":
         from .sources import probe
         print("\n".join(probe(a.source)))
+    elif a.cmd == "yt-check":
+        from .youtube import client
+        r = client().channels().list(part="snippet,status", mine=True).execute()
+        for it in r.get("items", []):
+            print(f"OK channel: {it['snippet']['title']} ({it['id']})")
+        if not r.get("items"):
+            print("No channel found for these credentials")
+            return 1
     return 0
 
 

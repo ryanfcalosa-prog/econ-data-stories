@@ -15,7 +15,12 @@ House rules, never break them:
    decimals or say "about"). Years must come from the facts. Never invent a number, percentage, rank or date.
    Do NOT calculate new numbers yourself (no differences, sums, ratios or averages). If a change is not
    already given as a number in the facts, describe it in words ("roughly doubled", "rose sharply") instead.
-5. Respectful, neutral wording about every country. No national stereotypes.
+5. ONLY THE FACTS GIVEN. Do not add outside knowledge: no explanations of why a measure behaves as it does
+   (for example why a rate can exceed 100 percent), no geography, no history, no claims about what the
+   data "includes" or "counts", and no statements about years or values that are not in the facts
+   (no "steadily", "throughout", "highest ever" unless the facts say so). When unsure, leave the sentence out.
+   A short, plain script that stays inside the facts is better than a rich one that adds context.
+5b. Respectful, neutral wording about every country. No national stereotypes.
 6. Plain spoken English for the ear: short sentences, no lists, no markdown, no emojis, no stage directions.
 7. Original phrasing each time. Avoid stock YouTube phrases such as "smash that like button", "in today's video",
    "let's dive in", "buckle up", "you won't believe".

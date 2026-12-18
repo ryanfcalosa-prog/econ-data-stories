@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.cache/
+out/
+models/
+client_secret*.json
+.env
+.venv/

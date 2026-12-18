@@ -1,0 +1,59 @@
+# Channel-wide settings. Nothing here is secret: keys live in GitHub Secrets.
+channel:
+  name: "CHANGE_ME"            # channel display name, used in intro/outro cards
+  language: en
+  default_category_id: "27"   # 27 = Education
+  # Shown in every description. Keep it: it states the rules the channel follows.
+  disclaimer: >-
+    This channel describes public statistics. It is not financial or investment
+    advice and takes no political position. Narration is AI-generated; every
+    figure comes from the public sources listed below.
+
+llm:
+  # Check https://ai.google.dev/gemini-api/docs/models when a model is retired.
+  model: "gemini-3.8-flash"
+  fallback_model: "gemini-3.5-flash-lite"
+  temperature: 0.7
+
+voice:
+  kokoro_model: "models/kokoro-v1.0.int8.onnx"
+  kokoro_voices: "models/voices-v1.0.bin"
+  voice: "am_michael"          # keep one voice: it becomes the channel's identity
+  speed: 1.0
+  lang: "en-us"
+
+video:
+  target_words: 1450           # ~9–10 minutes of narration at Kokoro's pace
+  min_minutes: 8
+  max_minutes: 12
+  fps: 30
+  reveal_seconds: 4.0          # how long a chart takes to draw itself
+  shorts_per_video: 3
+  shorts_max_seconds: 58
+
+schedule:
+  # Long video goes up as private + publishAt; this is the Telegram veto window.
+  veto_window_hours: 20
+  publish_hour_utc: 14          # 14:00 UTC = morning in the US east coast
+  shorts_spacing_hours: 24      # Shorts go out one a day after the long video
+
+upload:
+  enabled: true
+  # YouTube only needs this flag for realistic altered footage of real people or
+  # events. Data charts with a synthetic narrator do not qualify, so it stays off.
+  contains_synthetic_media: false
+  made_for_kids: false
+  upload_captions: true
+
+anti_repetition:
+  indicator_cooldown_days: 28
+  country_cooldown_days: 14
+  format_no_repeat_last: 1      # never the same story format twice in a row
+  title_similarity_max: 0.62    # difflib ratio against the last 80 titles
+  script_ngram: 8
+  script_overlap_max: 0.04      # share of 8-grams seen in the last 12 scripts
+  max_long_videos_per_week: 3
+
+data:
+  min_population: 5000000       # keeps micro-states from dominating rankings
+  start_year_preference: 1990

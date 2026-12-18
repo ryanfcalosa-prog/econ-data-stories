@@ -1,0 +1,57 @@
+# Curated indicator catalog. Only descriptive, widely cited series.
+# fmt: usd | pct | years | num | ratio | per1000 | tonnes
+# higher_is: good | bad | neutral  (used only to phrase rankings neutrally; never for judgement)
+# Every entry is fetched live in GitHub Actions. Add entries here, not in code.
+
+worldbank:
+  license: "CC BY 4.0"
+  source_label: "World Bank, World Development Indicators"
+  indicators:
+    - {id: NY.GDP.PCAP.KD,        title: "GDP per person",                 unit: "constant 2015 US$", fmt: usd,   higher_is: neutral}
+    - {id: NY.GDP.PCAP.PP.KD,     title: "GDP per person (PPP)",           unit: "constant 2021 international $", fmt: usd, higher_is: neutral}
+    - {id: SP.DYN.LE00.IN,        title: "Life expectancy at birth",       unit: "years", fmt: years, higher_is: neutral}
+    - {id: SP.DYN.TFRT.IN,        title: "Fertility rate",                 unit: "births per woman", fmt: num, higher_is: neutral}
+    - {id: SP.URB.TOTL.IN.ZS,     title: "Urban population share",         unit: "% of population", fmt: pct, higher_is: neutral}
+    - {id: NE.EXP.GNFS.ZS,        title: "Exports",                        unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: NV.IND.MANF.ZS,        title: "Manufacturing",                  unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: NV.AGR.TOTL.ZS,        title: "Agriculture",                    unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: BX.TRF.PWKR.DT.GD.ZS,  title: "Remittances received",           unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: EG.ELC.ACCS.ZS,        title: "Access to electricity",          unit: "% of population", fmt: pct, higher_is: neutral}
+    - {id: IT.NET.USER.ZS,        title: "Internet users",                 unit: "% of population", fmt: pct, higher_is: neutral}
+    - {id: SL.TLF.CACT.FE.ZS,     title: "Female labor force participation", unit: "% of women 15+", fmt: pct, higher_is: neutral}
+    - {id: SE.TER.ENRR,           title: "Tertiary school enrollment",     unit: "% gross", fmt: pct, higher_is: neutral}
+    - {id: SP.POP.65UP.TO.ZS,     title: "Population aged 65+",            unit: "% of population", fmt: pct, higher_is: neutral}
+    - {id: AG.LND.FRST.ZS,        title: "Forest area",                    unit: "% of land area", fmt: pct, higher_is: neutral}
+    - {id: SH.DYN.MORT,           title: "Under-5 mortality",              unit: "per 1,000 live births", fmt: per1000, higher_is: neutral}
+
+imf:
+  license: "IMF terms of use (attribution)"
+  source_label: "IMF, World Economic Outlook (DataMapper)"
+  indicators:
+    - {id: NGDP_RPCH,    title: "Real GDP growth",            unit: "annual %", fmt: pct, higher_is: neutral}
+    - {id: PCPIPCH,      title: "Inflation (consumer prices)", unit: "annual %", fmt: pct, higher_is: neutral}
+    - {id: GGXWDG_NGDP,  title: "Government gross debt",      unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: BCA_NGDPD,    title: "Current account balance",    unit: "% of GDP", fmt: pct, higher_is: neutral}
+    - {id: LUR,          title: "Unemployment rate",          unit: "% of labor force", fmt: pct, higher_is: neutral}
+
+owid:
+  license: "CC BY 4.0"
+  source_label: "Our World in Data"
+  indicators:
+    - {id: share-of-population-in-extreme-poverty, title: "Share living in extreme poverty", unit: "% of population", fmt: pct, higher_is: neutral}
+    - {id: co-emissions-per-capita,               title: "CO2 emissions per person",        unit: "tonnes", fmt: tonnes, higher_is: neutral}
+    - {id: share-electricity-renewables,          title: "Electricity from renewables",     unit: "% of electricity", fmt: pct, higher_is: neutral}
+    - {id: daily-per-capita-caloric-supply,       title: "Daily calorie supply per person", unit: "kcal", fmt: num, higher_is: neutral}
+
+oecd:
+  # OECD SDMX dataflow keys change often. Entries stay disabled until a dry run
+  # confirms the key still returns data (python -m econpipe probe --source oecd).
+  license: "OECD terms (attribution)"
+  source_label: "OECD Data Explorer"
+  indicators:
+    - id: "OECD.ELS.SAE,DSD_EARNINGS@AV_AN_WAGE,1.0/.USD_PPP_PRICES_2023.._Z.."
+      title: "Average annual wage"
+      unit: "2023 US$ PPP"
+      fmt: usd
+      higher_is: neutral
+      enabled: false

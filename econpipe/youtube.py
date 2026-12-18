@@ -1,0 +1,58 @@
+"""YouTube Data API v3: scheduled upload (private + publishAt), captions, thumbnail, cancel."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from .config import secret
+
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+
+
+def client():
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    creds = Credentials(
+        None,
+        refresh_token=secret("YT_REFRESH_TOKEN", required=True),
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=secret("YT_CLIENT_ID", required=True),
+        client_secret=secret("YT_CLIENT_SECRET", required=True),
+        scopes=SCOPES,
+    )
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def upload(yt, path: Path, title: str, description: str, tags: list[str], publish_at_iso: str, cfg: dict,
+           category: str = "27") -> str:
+    from googleapiclient.http import MediaFileUpload
+    body = {
+        "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15],
+                    "categoryId": category, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": {"privacyStatus": "private", "publishAt": publish_at_iso,
+                   "selfDeclaredMadeForKids": cfg["made_for_kids"],
+                   "containsSyntheticMedia": cfg["contains_synthetic_media"]},
+    }
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(path), chunksize=8 * 1024 * 1024, resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return resp["id"]
+
+
+def add_captions(yt, video_id: str, srt: Path) -> None:
+    from googleapiclient.http import MediaFileUpload
+    yt.captions().insert(part="snippet", body={"snippet": {"videoId": video_id, "language": "en", "name": "English",
+                                                           "isDraft": False}},
+                         media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
+
+
+def set_thumbnail(yt, video_id: str, png: Path) -> None:
+    from googleapiclient.http import MediaFileUpload
+    yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(png), mimetype="image/png")).execute()
+
+
+def cancel_schedule(yt, video_id: str, made_for_kids: bool = False) -> None:
+    """Veto: keep the video private and drop publishAt, so it never goes live."""
+    yt.videos().update(part="status", body={"id": video_id, "status": {"privacyStatus": "private",
+                                                                       "selfDeclaredMadeForKids": made_for_kids}}).execute()

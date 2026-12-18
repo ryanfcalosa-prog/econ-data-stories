@@ -1,0 +1,323 @@
+"""End-to-end run: data -> story -> script -> checks -> voice -> video -> Shorts -> upload -> notify."""
+from __future__ import annotations
+
+import json
+import random
+from datetime import timedelta
+from pathlib import Path
+
+from . import checks, state as st_mod, telegram, writer
+from .config import OUT_DIR, ROOT, settings
+from .llm import make_llm
+from .stories import Story
+
+
+class Abort(RuntimeError):
+    pass
+
+
+def log(msg: str) -> None:
+    print(msg, flush=True)
+
+
+# ------------------------------------------------------------------ data
+def load_data(offline: bool):
+    if offline:
+        from . import fixtures
+        return fixtures.build()
+    from . import sources
+    datasets = {}
+    for src, spec, meta in sources.indicator_specs():
+        key = f"{src}:{spec['id']}"
+        try:
+            datasets[key] = sources.FETCHERS[src](spec, meta)
+            log(f"[data] {key}: {len(datasets[key].df)} rows")
+        except Exception as exc:
+            log(f"[data] skip {key}: {exc}")
+    if len(datasets) < 5:
+        raise Abort(f"Only {len(datasets)} datasets loaded; refusing to build a story from too little data")
+    pop = sources.population()
+    regions = sources.wb_countries().set_index("iso3")["region"]
+    return datasets, pop, regions
+
+
+# ------------------------------------------------------------------ choose
+def choose_story(llm, datasets, pop, regions, cfg, history, seed) -> Story:
+    from .stories import all_candidates
+    recent_countries = {c for h in history[-6:] for c in h.get("countries", [])}
+    cands = all_candidates(datasets, pop, regions, cfg, seed, recent_countries)
+    ok = []
+    for c in cands:
+        allowed, why = checks.story_allowed(c.to_dict(), history, cfg["anti_repetition"])
+        if allowed and len(c.scenes) >= 7:
+            ok.append(c)
+        else:
+            log(f"[topic] reject '{c.working_title}': {why if not allowed else 'too few scenes'}")
+    if not ok:
+        raise Abort("No story candidate passed the anti-repetition rules")
+    # Diversity before ranking: at most 3 per format, shuffled by seed
+    rng = random.Random(seed)
+    rng.shuffle(ok)
+    pool, per_fmt = [], {}
+    for c in ok:
+        if per_fmt.get(c.format, 0) < 3:
+            pool.append(c)
+            per_fmt[c.format] = per_fmt.get(c.format, 0) + 1
+    pool = pool[:10]
+    summary = [{"index": i, "format": c.format, "working_title": c.working_title,
+                "facts_preview": [f["text"] for f in c.facts[:3]]} for i, c in enumerate(pool)]
+    ranking = llm.json(writer.rank_topics_prompt(summary, [h["title"] for h in history[-30:]]), writer.SYSTEM, temperature=0.3)
+    for r in ranking.get("ranking", []):
+        idx = r.get("index")
+        if isinstance(idx, int) and 0 <= idx < len(pool):
+            log(f"[topic] picked '{pool[idx].working_title}' ({r.get('reason', '')[:120]})")
+            return pool[idx]
+    return pool[0]
+
+
+# ------------------------------------------------------------------ script + checks
+def full_text(script: dict) -> str:
+    return " ".join([script.get("intro", "")] + [s["narration"] for s in script["scenes"]] + [script.get("outro", "")])
+
+
+def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offline: bool) -> dict:
+    target = cfg["video"]["target_words"]
+    openers = [h.get("opener", "") for h in history[-12:] if h.get("opener")]
+    sd = story.to_dict()
+    prompt = writer.script_prompt(sd, target, openers)
+    feedback = ""
+    for attempt in range(3):
+        script = llm.json(prompt + feedback, writer.SYSTEM)
+        ids = {s["id"] for s in story.scenes}
+        got = {s.get("id") for s in script.get("scenes", [])}
+        problems = []
+        if ids - got:
+            problems.append(f"missing scenes {sorted(ids - got)}")
+        text = full_text(script)
+        words = len(text.split())
+        if not offline and not (0.75 * target <= words <= 1.3 * target):
+            problems.append(f"length {words} words, target {target}")
+        bad_nums = checks.numbers_check(text, story.facts)
+        if bad_nums:
+            problems.append(f"numbers not in facts: {bad_nums[:12]}")
+        pol = checks.policy_check(text + " " + script.get("title", ""))
+        if pol:
+            problems.append(f"policy: {pol}")
+        sim = checks.title_too_similar(script.get("title", ""), history, cfg["anti_repetition"])
+        if sim:
+            problems.append(f"title too similar to past title '{sim}'")
+        ov = checks.script_overlap(text, history, cfg["anti_repetition"])
+        if ov > cfg["anti_repetition"]["script_overlap_max"]:
+            problems.append(f"script reuses {ov:.0%} of recent phrasing")
+        if not problems:
+            review = llm.json(writer.review_prompt(text, story.facts), writer.SYSTEM, temperature=0.0)
+            if review.get("investment_advice"):
+                problems.append("reviewer: investment advice")
+            if review.get("political_stance"):
+                problems.append("reviewer: political stance")
+            problems += [f"unsupported: {c}" for c in review.get("unsupported_claims", [])[:8]]
+            problems += [f"causal: {c}" for c in review.get("causal_claims", [])[:5]]
+        if not problems:
+            script["_words"] = words
+            return script
+        log(f"[script] attempt {attempt + 1} rejected: {problems}")
+        feedback = ("\n\nYOUR PREVIOUS DRAFT WAS REJECTED. Fix these problems and rewrite everything:\n- "
+                    + "\n- ".join(problems))
+    raise Abort("Script failed checks 3 times; nothing rendered")
+
+
+def checked_shorts(llm, story: Story, count: int, history) -> list[dict]:
+    res = llm.json(writer.shorts_prompt(story.to_dict(), count, 125), writer.SYSTEM)
+    scenes = {s["id"]: s for s in story.scenes}
+    out = []
+    for sh in res.get("shorts", []):
+        sc = scenes.get(sh.get("scene_id"))
+        if not sc:
+            continue
+        txt = sh.get("narration", "")
+        if checks.numbers_check(txt, story.facts) or checks.policy_check(txt) or len(txt.split()) > 150:
+            log(f"[shorts] dropped {sh.get('scene_id')}: failed checks")
+            continue
+        out.append({**sh, "chart": sc["chart"]})
+    return out[:count]
+
+
+# ------------------------------------------------------------------ description
+def chapters(segments: list[dict], starts: list[float]) -> str:
+    lines = []
+    for seg, t in zip(segments, starts):
+        m, s = divmod(int(t), 60)
+        lines.append(f"{m}:{s:02} {seg['chapter']}")
+    return "\n".join(lines)
+
+
+def description(meta: dict, story: Story, cfg: dict, chap: str) -> str:
+    srcs = "\n".join(f"- {c.replace('Source: ', '')}\n  {u}" for c, u in dict(zip(story.credits, story.urls)).items())
+    return (f"{meta['description'].strip()}\n\nChapters\n{chap}\n\nData sources\n{srcs}\n\n"
+            f"{cfg['channel']['disclaimer'].strip()}")
+
+
+# ------------------------------------------------------------------ main run
+def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -> dict:
+    cfg = settings()
+    state = st_mod.load()
+    if state.get("paused"):
+        log("[run] paused via Telegram (/resume to continue)")
+        return {"status": "paused"}
+    if checks.too_many_weekly(state["history"], cfg["anti_repetition"]):
+        log("[run] weekly cap reached")
+        return {"status": "weekly_cap"}
+    seed = seed if seed is not None else state.get("runs", 0) * 7919 + 17
+    llm = make_llm(cfg, offline)
+    run_dir = OUT_DIR / f"run_{checks.utcnow():%Y%m%d_%H%M%S}"
+    work = run_dir / "work"
+    work.mkdir(parents=True, exist_ok=True)
+
+    datasets, pop, regions = load_data(offline)
+    story = choose_story(llm, datasets, pop, regions, cfg, state["history"], seed)
+    story.synthetic = offline or any("SYNTHETIC" in c for c in story.credits)
+    (run_dir / "story.json").write_text(json.dumps(story.to_dict(), indent=1, default=str))
+
+    script = write_checked_script(llm, story, cfg, state["history"], offline)
+    meta = llm.json(writer.metadata_prompt(script["title"], full_text(script), story.credits), writer.SYSTEM, temperature=0.4)
+    if checks.policy_check(meta.get("title", "") + " " + meta.get("description", "")):
+        meta["description"] = ""
+    meta["title"] = script["title"] if len(meta.get("title", "")) > 70 or not meta.get("title") else meta["title"]
+    (run_dir / "script.json").write_text(json.dumps({"script": script, "meta": meta}, indent=1))
+
+    brand = cfg["channel"]["name"]
+    palette = state.get("runs", 0) % 3
+    data_line = "Data: " + " · ".join(dict.fromkeys(c.split("(")[0].replace("Source: ", "").strip() for c in story.credits))
+    narr = {s["id"]: s["narration"] for s in script["scenes"]}
+    segments = [{"chart": {"type": "title", "title": "", "headline": script["title"], "source": data_line},
+                 "narration": script["intro"], "chapter": "Intro"}]
+    for sc in story.scenes:
+        segments.append({"chart": sc["chart"], "narration": narr.get(sc["id"], ""), "chapter": sc["chart"].get("title", "")[:60]})
+    credit_lines = ["Sources"] + [c.replace("Source: ", "") for c in dict.fromkeys(story.credits)] + \
+                   ["Narration: AI voice (Kokoro). Figures: computed from the sources above."]
+    segments.append({"chart": {"type": "credits", "title": "Sources", "lines": credit_lines, "source": data_line},
+                     "narration": script["outro"], "chapter": "Sources and recap"})
+
+    from .tts import Narrator, SilentNarrator
+    model_ok = (ROOT / cfg["voice"]["kokoro_model"]).exists()
+    narrator = Narrator(cfg["voice"]) if model_ok else SilentNarrator()
+    if not model_ok:
+        if not offline:
+            raise Abort("Kokoro model files missing (run tools/fetch_models.sh)")
+        log("[tts] model files missing: offline run uses silence")
+
+    from . import video
+    long_path = run_dir / "long.mp4"
+    info = video.build_long(segments, narrator, brand, palette, cfg["video"], work, long_path, log)
+    minutes = info["duration"] / 60
+    log(f"[video] long video {minutes:.1f} min")
+    starts, t = [], 0.0
+    # rebuild starts from rendered scene files for exact chapter times
+    for i in range(len(segments)):
+        starts.append(t)
+        t += video.ffprobe_duration(work / f"scene_{i:02}.mp4")
+    chap = chapters(segments, starts)
+    desc = description(meta, story, cfg, chap)
+    thumb_scene = next((s for s in story.scenes if s["chart"]["type"] == "line"), story.scenes[0])
+    video.thumbnail(thumb_scene["chart"], meta.get("thumbnail_text", "")[:28], brand, palette, run_dir / "thumb.png")
+
+    shorts = []
+    for i, sh in enumerate(checked_shorts(llm, story, cfg["video"]["shorts_per_video"], state["history"])):
+        p = run_dir / f"short_{i + 1}.mp4"
+        d = video.build_short(sh["chart"], sh["narration"], narrator, brand, palette, cfg["video"], work, p)
+        shorts.append({**sh, "path": str(p), "duration": d})
+        log(f"[shorts] {p.name} {d:.1f}s")
+
+    result = {"status": "rendered", "title": meta["title"], "minutes": round(minutes, 2), "run_dir": str(run_dir),
+              "shorts": [s["path"] for s in shorts], "synthetic": story.synthetic}
+    (run_dir / "description.txt").write_text(desc, encoding="utf-8")
+
+    vmin, vmax = cfg["video"]["min_minutes"], cfg["video"]["max_minutes"]
+    length_ok = vmin - 0.5 <= minutes <= vmax + 0.5
+    can_upload = cfg["upload"]["enabled"] and not dry_run and not story.synthetic and length_ok
+    if not length_ok:
+        log(f"[upload] skipped: {minutes:.1f} min is outside {vmin}-{vmax} min")
+    publish_at = checks.next_publish_time(cfg["schedule"]["veto_window_hours"], cfg["schedule"]["publish_hour_utc"])
+    entry = {"created_at": checks.utcnow().isoformat(), "title": meta["title"], "format": story.format,
+             "indicators": story.indicators, "countries": story.countries,
+             "opener": " ".join(script["intro"].split()[:6]),
+             "ngram_hashes": sorted(checks.gram_hashes(full_text(script), cfg["anti_repetition"]["script_ngram"]))}
+    if can_upload:
+        from . import youtube
+        yt = youtube.client()
+        vid = youtube.upload(yt, long_path, meta["title"], desc, meta.get("tags", []),
+                             publish_at.isoformat().replace("+00:00", "Z"), cfg["upload"], cfg["channel"]["default_category_id"])
+        log(f"[upload] long video {vid} scheduled {publish_at.isoformat()}")
+        if cfg["upload"]["upload_captions"]:
+            try:
+                youtube.add_captions(yt, vid, Path(info["srt"]))
+            except Exception as exc:
+                log(f"[upload] captions failed: {exc}")
+        try:
+            youtube.set_thumbnail(yt, vid, run_dir / "thumb.png")
+        except Exception as exc:  # needs a phone-verified channel
+            log(f"[upload] thumbnail failed: {exc}")
+        state["pending"].append({"video_id": vid, "kind": "long", "title": meta["title"], "publish_at": publish_at.isoformat()})
+        entry["video_id"] = vid
+        for i, sh in enumerate(shorts):
+            when = publish_at + timedelta(hours=cfg["schedule"]["shorts_spacing_hours"] * (i + 1))
+            sdesc = (f"{sh['title']}\nFull video: https://youtu.be/{vid}\n\n"
+                     f"{segments[0]['chart']['source']}\n{cfg['channel']['disclaimer'].strip()}\n#Shorts")
+            sid = youtube.upload(yt, Path(sh["path"]), f"{sh['title'][:90]} #Shorts", sdesc, meta.get("tags", []),
+                                 when.isoformat().replace("+00:00", "Z"), cfg["upload"], cfg["channel"]["default_category_id"])
+            state["pending"].append({"video_id": sid, "kind": "short", "title": sh["title"], "publish_at": when.isoformat(),
+                                     "parent": vid})
+            log(f"[upload] short {sid} scheduled {when.isoformat()}")
+        result["status"] = "scheduled"
+        result["video_id"] = vid
+        telegram.send_photo(run_dir / "thumb.png",
+                            f"Scheduled: {meta['title']}\nGoes live {publish_at:%Y-%m-%d %H:%M} UTC ({len(shorts)} Shorts after)\n"
+                            f"Preview (signed in): https://youtu.be/{vid}\nVeto: /veto {vid}   (all: /veto all)")
+    else:
+        telegram.send(f"Rendered but NOT uploaded ({'dry run' if dry_run else 'synthetic' if story.synthetic else 'length/upload off'}): "
+                      f"{meta['title']} ({minutes:.1f} min). Files are in the workflow artifacts.")
+    if not dry_run and not story.synthetic:
+        state["history"].append(entry)
+        state["runs"] = state.get("runs", 0) + 1
+        st_mod.save(state)
+    (run_dir / "result.json").write_text(json.dumps(result, indent=1))
+    return result
+
+
+# ------------------------------------------------------------------ veto loop
+def veto_poll() -> dict:
+    cfg = settings()
+    state = st_mod.load()
+    cmds, state["tg_offset"] = telegram.poll(state.get("tg_offset", 0))
+    now = checks.utcnow()
+    from datetime import datetime
+    state["pending"] = [p for p in state["pending"] if datetime.fromisoformat(p["publish_at"]) > now]
+    done = []
+    yt = None
+    for c in cmds:
+        parts = c.split()
+        cmd = parts[0].split("@")[0].lower()
+        if cmd == "/pause":
+            state["paused"] = True
+            telegram.send("Paused. No new videos until /resume.")
+        elif cmd == "/resume":
+            state["paused"] = False
+            telegram.send("Resumed.")
+        elif cmd == "/status":
+            lines = [f"{p['kind']} {p['video_id']} -> {p['publish_at'][:16]} UTC: {p['title'][:60]}" for p in state["pending"]]
+            telegram.send(("Paused. " if state["paused"] else "") + ("Pending:\n" + "\n".join(lines) if lines else "Nothing pending."))
+        elif cmd == "/veto" and len(parts) > 1:
+            from . import youtube
+            yt = yt or youtube.client()
+            target = parts[1]
+            hits = [p for p in state["pending"] if target == "all" or p["video_id"] == target or p.get("parent") == target]
+            for p in hits:
+                try:
+                    youtube.cancel_schedule(yt, p["video_id"], cfg["upload"]["made_for_kids"])
+                    done.append(p["video_id"])
+                except Exception as exc:
+                    telegram.send(f"Veto failed for {p['video_id']}: {exc}")
+            state["pending"] = [p for p in state["pending"] if p["video_id"] not in done]
+            telegram.send(f"Vetoed {len(done)} video(s); they stay private." if done else f"No pending video matches {target}.")
+    st_mod.save(state)
+    return {"commands": cmds, "vetoed": done}

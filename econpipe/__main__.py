@@ -1,0 +1,37 @@
+import argparse
+import json
+import sys
+
+from .pipeline import Abort, run, veto_poll
+from . import telegram
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(prog="econpipe")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="produce (and schedule) one long video + Shorts")
+    r.add_argument("--offline", action="store_true", help="synthetic data + mock LLM; never uploads")
+    r.add_argument("--dry-run", action="store_true", help="real data and Gemini, render only, no upload")
+    r.add_argument("--seed", type=int)
+    sub.add_parser("veto-poll", help="read Telegram commands (/veto, /pause, /resume, /status)")
+    p = sub.add_parser("probe", help="check every catalog indicator still returns data")
+    p.add_argument("--source")
+    a = ap.parse_args()
+
+    if a.cmd == "run":
+        try:
+            print(json.dumps(run(offline=a.offline, dry_run=a.dry_run, seed=a.seed), indent=1))
+        except Abort as exc:
+            print(f"ABORT: {exc}")
+            telegram.send(f"Pipeline stopped safely: {exc}")
+            return 2
+    elif a.cmd == "veto-poll":
+        print(json.dumps(veto_poll()))
+    elif a.cmd == "probe":
+        from .sources import probe
+        print("\n".join(probe(a.source)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

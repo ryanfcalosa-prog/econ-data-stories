@@ -1,10 +1,9 @@
 name: telegram-veto
 
 on:
-  schedule:
-    # Scheduled veto polling is off: uploads go Public immediately (publish_now) and
-    # each run would cost ~1 billed minute x 8 a day. Run it by hand if Telegram is set up.
-    # - cron: "23 */3 * * *"
+  # Scheduled veto polling is off: uploads go Public immediately (publish_now) and
+  # each run would cost ~1 billed minute x 8 a day. Run it by hand if Telegram is set up.
+  # schedule: [{cron: "23 */3 * * *"}]
   workflow_dispatch:
 
 permissions:

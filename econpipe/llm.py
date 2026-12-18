@@ -29,7 +29,7 @@ class GeminiLLM:
         self.models = [m for m in (model, fallback) if m]
         self.temperature = temperature
 
-    def json(self, prompt: str, system: str, temperature: float | None = None, retries: int = 3):
+    def json(self, prompt: str, system: str, temperature: float | None = None, retries: int = 4):
         from google.genai import types
         last = None
         for model in self.models:
@@ -47,8 +47,11 @@ class GeminiLLM:
                     return _parse_json(resp.text)
                 except Exception as exc:  # rate limit, bad JSON, model retired
                     last = exc
-                    print(f"[llm] {model} attempt {attempt + 1} failed: {str(exc)[:200]}")
-                    time.sleep(5 * (attempt + 1))
+                    msg = str(exc)
+                    print(f"[llm] {model} attempt {attempt + 1} failed: {msg[:160]}")
+                    busy = any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED"))
+                    # Busy servers recover in minutes, not seconds: back off hard.
+                    time.sleep((30, 60, 120, 180)[attempt] if busy else 5 * (attempt + 1))
         raise LLMError(f"All Gemini attempts failed: {last}")
 
 

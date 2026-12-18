@@ -12,7 +12,7 @@ channel:
 llm:
   # Check https://ai.google.dev/gemini-api/docs/models when a model is retired.
   model: "gemini-3.8-flash"
-  fallback_model: "gemini-3.5-flash-lite"
+  fallback_model: "gemini-3.6-flash"   # previous-generation Flash; different capacity pool
   temperature: 0.7
 
 voice:

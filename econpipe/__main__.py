@@ -17,6 +17,11 @@ def main() -> int:
     p = sub.add_parser("probe", help="check every catalog indicator still returns data")
     p.add_argument("--source")
     sub.add_parser("yt-check", help="verify YouTube credentials (read-only)")
+    t = sub.add_parser("yt-test-upload", help="upload one file as Public to test API visibility")
+    t.add_argument("file")
+    t.add_argument("--title", required=True)
+    t.add_argument("--description", default="")
+    t.add_argument("--tags", default="")
     a = ap.parse_args()
 
     if a.cmd == "run":
@@ -46,6 +51,21 @@ def main() -> int:
         if not r.get("items"):
             print("No channel found for these credentials")
             return 1
+    elif a.cmd == "yt-test-upload":
+        import time
+        from pathlib import Path
+        from .config import settings
+        from .youtube import client, upload
+        cfg = settings()
+        yt = client()
+        vid = upload(yt, Path(a.file), a.title, a.description, [x.strip() for x in a.tags.split(",") if x.strip()],
+                     "", cfg["upload"], cfg["channel"]["default_category_id"], privacy="public")
+        print(f"uploaded https://youtu.be/{vid}")
+        for _ in range(6):
+            time.sleep(20)
+            st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+            print("status:", json.dumps(st))
+        return 0 if st.get("privacyStatus") == "public" else 3
     return 0
 
 

@@ -38,12 +38,12 @@ def _guard_channel(yt) -> None:
 
 
 def upload(yt, path: Path, title: str, description: str, tags: list[str], publish_at_iso: str, cfg: dict,
-           category: str = "27") -> str:
+           category: str = "27", privacy: str = "private") -> str:
     from googleapiclient.http import MediaFileUpload
     body = {
         "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15],
                     "categoryId": category, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": "private", "publishAt": publish_at_iso,
+        "status": {"privacyStatus": privacy, **({"publishAt": publish_at_iso} if publish_at_iso else {}),
                    "selfDeclaredMadeForKids": cfg["made_for_kids"],
                    "containsSyntheticMedia": cfg["contains_synthetic_media"]},
     }

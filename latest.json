@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T18:03:13Z",
+ "at": "2026-12-19T18:34:30Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
@@ -60,7 +60,7 @@
    "type": "short",
    "duration_s": 39,
    "privacy": "public",
-   "views": 12,
+   "views": 10,
    "likes": 0,
    "comments": 0
   },
@@ -222,5 +222,10 @@
    "status": "failure",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50270251282"
   }
+ ],
+ "daily": [],
+ "notes": [
+  "analytics skipped: HTTP 403 (token lacks yt-analytics.readonly?)",
+  "drive skipped: HTTP 403 (token lacks drive.file?)"
  ]
 }

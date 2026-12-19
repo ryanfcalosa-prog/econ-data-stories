@@ -1,0 +1,620 @@
+1
+00:00:00,000 --> 00:00:04,775
+Can a nation keep its urban population share low while providing electricity
+
+2
+00:00:04,775 --> 00:00:06,409
+access to almost everyone?
+
+3
+00:00:06,409 --> 00:00:10,933
+Or do countries with larger shares of city dwellers sometimes record far
+
+4
+00:00:10,933 --> 00:00:12,315
+lower access to power?
+
+5
+00:00:12,315 --> 00:00:17,845
+Global records tracking urban population share and access to electricity reveal striking
+
+6
+00:00:17,845 --> 00:00:19,981
+patterns across different decades.
+
+7
+00:00:19,981 --> 00:00:24,756
+We will look at how these relationships evolved and where individual nations
+
+8
+00:00:24,756 --> 00:00:25,133
+stand.
+
+9
+00:00:25,533 --> 00:00:30,426
+The dataset for 2024 plots urban population share on one axis against
+
+10
+00:00:30,426 --> 00:00:34,397
+access to electricity on the other across 126 countries.
+
+11
+00:00:34,397 --> 00:00:40,495
+Looking at the complete distribution reveals a positive relationship between these two
+
+12
+00:00:40,495 --> 00:00:41,133
+measures.
+
+13
+00:00:41,133 --> 00:00:42,055
+Specifically,
+
+14
+00:00:42,055 --> 00:00:48,011
+the rank correlation between urban population share and access to electricity across
+
+15
+00:00:48,011 --> 00:00:50,919
+those 126 countries reaches 0.63 in 2024.
+
+16
+00:00:50,919 --> 00:00:56,095
+This measurement describes association only and does not establish cause.
+
+17
+00:00:56,095 --> 00:01:02,335
+Higher urban population shares frequently coincide with broader coverage of power across
+
+18
+00:01:02,335 --> 00:01:03,824
+national populations.
+
+19
+00:01:03,824 --> 00:01:07,086
+Yet the points on the plot do not line up in a
+
+20
+00:01:07,086 --> 00:01:08,007
+perfect line.
+
+21
+00:01:08,007 --> 00:01:08,575
+Instead,
+
+22
+00:01:08,575 --> 00:01:12,475
+several nations sit well away from the general pattern,
+
+23
+00:01:12,475 --> 00:01:16,233
+displaying combinations that stand out from the rest.
+
+24
+00:01:16,233 --> 00:01:16,587
+Next,
+
+25
+00:01:16,587 --> 00:01:20,700
+we turn to the countries positioned above this trend line.
+
+26
+00:01:21,100 --> 00:01:23,413
+Above the trend line in 2024,
+
+27
+00:01:23,413 --> 00:01:31,148
+several nations demonstrate high access to electricity despite maintaining lower urban population
+
+28
+00:01:31,148 --> 00:01:31,706
+shares.
+
+29
+00:01:31,706 --> 00:01:34,497
+Sri Lanka stands out in this group.
+
+30
+00:01:34,497 --> 00:01:35,135
+In 2024,
+
+31
+00:01:35,135 --> 00:01:40,876
+Sri Lanka records an urban population share of 20.3% alongside an access
+
+32
+00:01:40,876 --> 00:01:43,269
+to electricity rate of 100.0%.
+
+33
+00:01:43,269 --> 00:01:46,618
+A similar position appears for Tajikistan.
+
+34
+00:01:46,618 --> 00:01:47,256
+In 2024,
+
+35
+00:01:47,256 --> 00:01:52,917
+Tajikistan shows an urban population share of 26.2% while its access to
+
+36
+00:01:52,917 --> 00:01:54,991
+electricity sits at 99.9%.
+
+37
+00:01:54,991 --> 00:02:00,413
+Bangladesh also sits above the general trend line in that same year.
+
+38
+00:02:00,413 --> 00:02:02,247
+For Bangladesh in 2024,
+
+39
+00:02:02,247 --> 00:02:08,308
+the urban population share reaches 32.7% and access to electricity stands at
+
+40
+00:02:08,308 --> 00:02:08,786
+99.5%.
+
+41
+00:02:08,786 --> 00:02:15,644
+These three cases show high electricity coverage alongside modest urbanization levels.
+
+42
+00:02:15,644 --> 00:02:20,189
+But what happens when we look at the opposite side of the
+
+43
+00:02:20,189 --> 00:02:21,067
+trend line?
+
+44
+00:02:21,467 --> 00:02:23,889
+Below the trend line in 2024,
+
+45
+00:02:23,889 --> 00:02:27,313
+a different set of relationships appears.
+
+46
+00:02:27,313 --> 00:02:28,566
+In these cases,
+
+47
+00:02:28,566 --> 00:02:34,747
+urban population shares do not coincide with high rates of power coverage.
+
+48
+00:02:34,747 --> 00:02:40,760
+The Central African Republic shows an urban population share of 44.1% in
+
+49
+00:02:40,760 --> 00:02:41,178
+2024,
+
+50
+00:02:41,178 --> 00:02:44,435
+but its access to electricity is 18.2%.
+
+51
+00:02:44,435 --> 00:02:49,697
+South Sudan records an urban population share of 21.4% in 2024,
+
+52
+00:02:49,697 --> 00:02:53,456
+while its access to electricity sits at 5.4%.
+
+53
+00:02:53,456 --> 00:02:54,291
+Meanwhile,
+
+54
+00:02:54,291 --> 00:02:59,469
+DR Congo registers an urban population share of 44.7% in 2024,
+
+55
+00:02:59,469 --> 00:03:03,896
+paired with an access to electricity figure of 22.5%.
+
+56
+00:03:03,896 --> 00:03:10,244
+These data points sit visibly lower than the overall relationship across the
+
+57
+00:03:10,244 --> 00:03:11,413
+126 countries.
+
+58
+00:03:11,413 --> 00:03:16,090
+To understand how long this overall pattern has existed,
+
+59
+00:03:16,090 --> 00:03:20,433
+we need to turn back the clock to an earlier decade.
+
+60
+00:03:20,833 --> 00:03:25,871
+Rewinding thirty-four years brings us to the data collected in 1990.
+
+61
+00:03:25,871 --> 00:03:26,463
+In 1990,
+
+62
+00:03:26,463 --> 00:03:31,649
+the dataset covered 46 countries with measurements for both variables.
+
+63
+00:03:31,649 --> 00:03:36,242
+The statistical picture looked noticeably different back then.
+
+64
+00:03:36,242 --> 00:03:42,316
+The same rank correlation between urban population share and access to electricity
+
+65
+00:03:42,316 --> 00:03:45,502
+across those 46 countries was 0.15 in 1990.
+
+66
+00:03:45,502 --> 00:03:51,057
+That value of 0.15 indicates a much weaker association between urban living
+
+67
+00:03:51,057 --> 00:03:54,910
+and electrical power than the 0.63 measured in 2024.
+
+68
+00:03:54,910 --> 00:03:57,058
+Over those thirty-four years,
+
+69
+00:03:57,058 --> 00:04:03,947
+the relationship between urbanization and power access shifted as national datasets expanded.
+
+70
+00:04:03,947 --> 00:04:06,910
+The broad global numbers tell one story,
+
+71
+00:04:06,910 --> 00:04:13,059
+but examining how individual countries moved across time reveals another dimension.
+
+72
+00:04:13,059 --> 00:04:17,874
+Let us look first at how Sri Lanka progressed across these recent
+
+73
+00:04:17,874 --> 00:04:18,467
+decades.
+
+74
+00:04:18,867 --> 00:04:24,636
+Focusing on Sri Lanka allows us to trace its specific trajectory over
+
+75
+00:04:24,636 --> 00:04:25,054
+time.
+
+76
+00:04:25,054 --> 00:04:25,722
+In 2000,
+
+77
+00:04:25,722 --> 00:04:30,655
+Sri Lanka recorded an access to electricity level of 70.3%.
+
+78
+00:04:30,655 --> 00:04:33,331
+Over the next twenty-four years,
+
+79
+00:04:33,331 --> 00:04:39,685
+that figure moved upward until access to electricity reached 100.0% in 2024.
+
+80
+00:04:39,685 --> 00:04:42,360
+During this same period in 2024,
+
+81
+00:04:42,360 --> 00:04:47,042
+Sri Lanka maintained an urban population share of 20.3%.
+
+82
+00:04:47,042 --> 00:04:52,560
+The increase from 70.3% in 2000 to 100.0% in 2024 means electrical
+
+83
+00:04:52,560 --> 00:04:56,072
+power became universal across the country,
+
+84
+00:04:56,072 --> 00:05:02,593
+even while its urban population share remained relatively low compared to many
+
+85
+00:05:02,593 --> 00:05:03,764
+other nations.
+
+86
+00:05:03,764 --> 00:05:09,365
+Sri Lanka sits above the overall 2024 trend line of 0.63 calculated
+
+87
+00:05:09,365 --> 00:05:11,121
+across 126 countries.
+
+88
+00:05:11,121 --> 00:05:16,639
+Now let us see how another country positioned above the trend line
+
+89
+00:05:16,639 --> 00:05:19,900
+changed over its own multi-year period.
+
+90
+00:05:20,300 --> 00:05:28,522
+Tajikistan offers another example of a nation maintaining high electricity coverage alongside
+
+91
+00:05:28,522 --> 00:05:31,351
+a modest urban population share.
+
+92
+00:05:31,351 --> 00:05:32,058
+In 1999,
+
+93
+00:05:32,058 --> 00:05:36,567
+Tajikistan recorded access to electricity at 97.0%.
+
+94
+00:05:36,567 --> 00:05:39,838
+Over the following twenty-five years,
+
+95
+00:05:39,838 --> 00:05:44,612
+that figure increased slightly to reach 99.9% in 2024.
+
+96
+00:05:44,612 --> 00:05:45,319
+In 2024,
+
+97
+00:05:45,319 --> 00:05:50,624
+Tajikistan also recorded an urban population share of 26.2%.
+
+98
+00:05:50,624 --> 00:05:55,928
+The shift from 97.0% in 1999 to 99.9% in 2024 demonstrates a
+
+99
+00:05:55,928 --> 00:06:02,913
+high starting point that rose close to complete coverage over those twenty-five
+
+100
+00:06:02,913 --> 00:06:03,443
+years.
+
+101
+00:06:03,443 --> 00:06:08,394
+Tajikistan remained firmly above the trend line in 2024,
+
+102
+00:06:08,394 --> 00:06:13,875
+where the rank correlation stood at 0.63 across 126 countries.
+
+103
+00:06:13,875 --> 00:06:20,152
+That brings us to the historical trajectory of countries sitting on the
+
+104
+00:06:20,152 --> 00:06:23,600
+opposite side of the 2024 distribution.
+
+105
+00:06:24,000 --> 00:06:27,837
+Moving to countries below the 2024 trend line,
+
+106
+00:06:27,837 --> 00:06:33,425
+we look at the historical numbers for the Central African Republic.
+
+107
+00:06:33,425 --> 00:06:34,093
+In 1995,
+
+108
+00:06:34,093 --> 00:06:39,765
+access to electricity in the Central African Republic stood at 3.0%.
+
+109
+00:06:39,765 --> 00:06:42,434
+Over the next twenty-nine years,
+
+110
+00:06:42,434 --> 00:06:44,269
+that figure increased,
+
+111
+00:06:44,269 --> 00:06:46,187
+reaching 18.2% in 2024.
+
+112
+00:06:46,187 --> 00:06:47,021
+Meanwhile,
+
+113
+00:06:47,021 --> 00:06:52,360
+the country recorded an urban population share of 44.1% in 2024.
+
+114
+00:06:52,360 --> 00:06:57,781
+Even with an urban population share higher than that of Sri Lanka
+
+115
+00:06:57,781 --> 00:06:58,949
+or Tajikistan,
+
+116
+00:06:58,949 --> 00:07:04,120
+access to electricity rose from 3.0% in 1995 to 18.2% in 2024.
+
+117
+00:07:04,120 --> 00:07:09,792
+This keeps the Central African Republic well below the trend line in
+
+118
+00:07:09,792 --> 00:07:10,209
+2024.
+
+119
+00:07:10,209 --> 00:07:10,626
+Next,
+
+120
+00:07:10,626 --> 00:07:16,465
+we examine another country located at the lower end of the electricity
+
+121
+00:07:16,465 --> 00:07:18,133
+access measurements.
+
+122
+00:07:18,533 --> 00:07:25,359
+South Sudan presents another pattern among nations below the main trend line.
+
+123
+00:07:25,359 --> 00:07:26,068
+In 2007,
+
+124
+00:07:26,068 --> 00:07:31,209
+access to electricity in South Sudan was measured at 0.8%.
+
+125
+00:07:31,209 --> 00:07:34,843
+Over the seventeen years leading to 2024,
+
+126
+00:07:34,843 --> 00:07:37,945
+access to electricity rose to 5.4%.
+
+127
+00:07:37,945 --> 00:07:38,654
+By 2024,
+
+128
+00:07:38,654 --> 00:07:44,061
+South Sudan also reported an urban population share of 21.4%.
+
+129
+00:07:44,061 --> 00:07:50,266
+That combination of a 21.4% urban share and 5.4% electricity access in
+
+130
+00:07:50,266 --> 00:07:54,255
+2024 places South Sudan below the main trend.
+
+131
+00:07:54,255 --> 00:07:57,712
+Looking back across the entire dataset,
+
+132
+00:07:57,712 --> 00:08:03,119
+from 1990 when 46 countries had a rank correlation of 0.15 to
+
+133
+00:08:03,119 --> 00:08:07,551
+2024 when 126 countries had a correlation of 0.63,
+
+134
+00:08:07,551 --> 00:08:11,805
+individual country paths show notable variation.
+
+135
+00:08:11,805 --> 00:08:17,567
+What broad conclusions can we draw from these figures as a whole?
+
+136
+00:08:17,967 --> 00:08:20,529
+Across 126 countries in 2024,
+
+137
+00:08:20,529 --> 00:08:28,041
+the rank correlation between urban population share and access to electricity reached
+
+138
+00:08:28,041 --> 00:08:28,483
+0.63.
+
+139
+00:08:28,483 --> 00:08:35,110
+This measurement describes association only and does not demonstrate cause.
+
+140
+00:08:35,110 --> 00:08:42,268
+Higher urban population shares often coincide with broader access to electricity,
+
+141
+00:08:42,268 --> 00:08:47,040
+but the global pattern contains substantial variation.
+
+142
+00:08:47,040 --> 00:08:54,375
+Some nations maintain access rates near 100.0% alongside urban population shares of
+
+143
+00:08:54,375 --> 00:08:55,700
+20.3% or 26.2%.
+
+144
+00:08:55,700 --> 00:09:02,593
+Other nations record access rates like 18.2% or 22.5% despite urban population
+
+145
+00:09:02,593 --> 00:09:04,802
+shares of 44.1% or 44.7%.
+
+146
+00:09:04,802 --> 00:09:11,342
+The overall correlation increased from 0.15 across 46 countries in 1990 to
+
+147
+00:09:11,342 --> 00:09:14,346
+0.63 across 126 countries in 2024.
+
+148
+00:09:14,346 --> 00:09:23,095
+These public statistics illustrate how urbanization and electrical coverage move together globally,
+
+149
+00:09:23,095 --> 00:09:27,867
+while individual country trajectories remain distinct.
+
+150
+00:09:28,267 --> 00:09:33,619
+That completes our examination of urban population shares and electricity access across
+
+151
+00:09:33,619 --> 00:09:34,972
+these public datasets.
+
+152
+00:09:34,972 --> 00:09:38,540
+All sources used in this video are listed on screen and in
+
+153
+00:09:38,540 --> 00:09:41,062
+the description below for your reference.
+
+154
+00:09:41,062 --> 00:09:45,307
+What social or economic dataset should we explore in our next script?
+
+155
+00:09:45,307 --> 00:09:49,367
+Share your thoughts and suggestions in the comments section below.
+

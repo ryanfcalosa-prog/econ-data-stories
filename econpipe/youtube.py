@@ -82,3 +82,22 @@ def set_localizations(yt, video_id: str, title: str, description: str, tags: lis
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "localizations": {k: {"title": v["title"][:100], "description": v["description"][:4900]} for k, v in loc.items()},
     }).execute()
+
+
+def add_comment(yt, video_id: str, text: str) -> None:
+    yt.commentThreads().insert(part="snippet", body={"snippet": {
+        "videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text[:500]}}}}).execute()
+
+
+def replace_captions(yt, video_id: str, srt: Path, language: str, name: str) -> None:
+    """Delete any existing track in this language, then upload the new one."""
+    items = yt.captions().list(part="snippet", videoId=video_id).execute().get("items", [])
+    for it in items:
+        if it["snippet"]["language"] == language:
+            yt.captions().delete(id=it["id"]).execute()
+    add_captions(yt, video_id, srt, language, name)
+
+
+def get_snippet(yt, video_id: str) -> dict:
+    items = yt.videos().list(part="snippet,localizations", id=video_id).execute().get("items", [])
+    return items[0] if items else {}

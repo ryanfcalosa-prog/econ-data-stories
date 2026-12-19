@@ -1,0 +1,46 @@
+# Weekly Claude session (Sunday 08:00 WIB)
+
+GitHub Actions renders and uploads. The Sunday Claude session does the thinking and writing.
+Work in priority order; stop cleanly if the session runs out.
+
+## 0. Health check
+- List last week's workflow runs (`gh api repos/<owner>/econ-data-stories/actions/runs?per_page=30`).
+- For any failed `produce` run, read the job log, fix the cause, push a fix.
+
+## 1. Scripts for the week (queue/ready/)
+- Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
+  Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
+- Pick 4 stories (one per run: Sun, Tue, Thu, Sat). Prefer surprise + audience value
+  (money/living standards; countries US/UK/CA/AU/EU viewers care about). Never two of the same
+  `format` in a row; no country or first indicator reused across the 4 (cooldowns).
+- Write `queue/ready/<YYYYMMDD>_<n>_<slug>.json`, numbered in publish order:
+
+```json
+{
+  "author": "claude",
+  "story": { ...the candidate object, unchanged... },
+  "script": {"title": "<=70 chars, question or contrast, never 'Why'",
+             "intro": "40-70 words", "scenes": [{"id": "s1", "narration": "..."}],
+             "outro": "40-70 words"},
+  "meta": {"description": "2 short paragraphs, <=3 hashtags", "tags": ["8-12 lowercase"],
+           "thumbnail_text": "2-4 WORDS", "comment": "one neutral question for the first comment"},
+  "shorts": [{"scene_id": "s3", "title": "...", "narration": "<=125 words"}]
+}
+```
+- House rules = `SYSTEM` in `econpipe/writer.py` (descriptive only, no advice, no politics,
+  numbers only from facts, no computed differences/ratios, year spans allowed in words).
+- Total script length must fit `video.target_words` (see `config/channel.yaml`), 4 shorts per story.
+- Run `python tools/validate_queue.py` until every item is OK, then commit + push to main.
+  The produce run still re-checks; if an item fails it falls back to Gemini.
+
+## 2. Translations (published/<video_id>/)
+- Every upload saves `meta.json` and `long.en.srt` there.
+- For each video without `loc/UPLOADED`, write for each language in
+  `upload.translate_languages` + fr, ja, ar:
+  - `loc/<lang>.srt`: same cue numbers and timings as `long.en.srt`, text translated.
+  - `loc/<lang>.json`: `{"title": "...", "description": "..."}` (keep timestamps, URLs, hashtags).
+- Pushing `published/*/loc/*.json` triggers the `localize` workflow, which uploads them.
+
+## Later stages (planned)
+3. Weekly stats review + report. 4. Alternate titles for weak videos. 5. Topic backlog.
+7. One pipeline improvement per week (dry-run before merge).

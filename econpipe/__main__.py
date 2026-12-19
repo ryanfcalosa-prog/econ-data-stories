@@ -17,6 +17,9 @@ def main() -> int:
     p = sub.add_parser("probe", help="check every catalog indicator still returns data")
     p.add_argument("--source")
     sub.add_parser("yt-check", help="verify YouTube credentials (read-only)")
+    c = sub.add_parser("candidates", help="real data -> stories with facts in queue/candidates (for Claude)")
+    c.add_argument("--n", type=int, default=24)
+    sub.add_parser("localize", help="upload translations found in published/<id>/loc/")
     t = sub.add_parser("yt-test-upload", help="upload one file as Public to test API visibility")
     t.add_argument("file")
     t.add_argument("--title", required=True)
@@ -51,6 +54,12 @@ def main() -> int:
         if not r.get("items"):
             print("No channel found for these credentials")
             return 1
+    elif a.cmd == "candidates":
+        from .pipeline import make_candidates
+        print(make_candidates(a.n))
+    elif a.cmd == "localize":
+        from .pipeline import localize
+        print("\n".join(localize()))
     elif a.cmd == "yt-test-upload":
         import time
         from pathlib import Path

@@ -42,8 +42,8 @@ def load_data(offline: bool):
 
 
 # ------------------------------------------------------------------ choose
-def choose_stories(llm, datasets, pop, regions, cfg, history, seed) -> list[Story]:
-    """Candidate stories, best first."""
+def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, quota_scale: int = 1) -> list[Story]:
+    """Stories that pass anti-repetition, spread across formats (no LLM involved)."""
     from .stories import all_candidates
     recent_countries = {c for h in history[-6:] for c in h.get("countries", [])}
     cands = all_candidates(datasets, pop, regions, cfg, seed, recent_countries)
@@ -64,10 +64,15 @@ def choose_stories(llm, datasets, pop, regions, cfg, history, seed) -> list[Stor
     ok.sort(key=lambda c: -quota.get(c.format, 2))
     pool, per_fmt = [], {}
     for c in ok:
-        if per_fmt.get(c.format, 0) < quota.get(c.format, 2):
+        if per_fmt.get(c.format, 0) < quota.get(c.format, 2) * quota_scale:
             pool.append(c)
             per_fmt[c.format] = per_fmt.get(c.format, 0) + 1
-    pool = pool[:10]
+    return pool[:limit]
+
+
+def choose_stories(llm, datasets, pop, regions, cfg, history, seed) -> list[Story]:
+    """Candidate stories, best first."""
+    pool = candidate_pool(datasets, pop, regions, cfg, history, seed)
     summary = [{"index": i, "format": c.format, "working_title": c.working_title,
                 "facts_preview": [f["text"] for f in c.facts[:3]]} for i, c in enumerate(pool)]
     ranking = llm.json(writer.rank_topics_prompt(summary, [h["title"] for h in history[-30:]]), writer.SYSTEM, temperature=0.3)
@@ -92,15 +97,20 @@ def full_text(script: dict) -> str:
     return " ".join([script.get("intro", "")] + [s["narration"] for s in script["scenes"]] + [script.get("outro", "")])
 
 
-def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offline: bool) -> dict:
+def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offline: bool,
+                         first_draft: dict | None = None) -> dict:
     target = cfg["video"]["target_words"]
     openers = [h.get("opener", "") for h in history[-12:] if h.get("opener")]
     sd = story.to_dict()
     prompt = writer.script_prompt(sd, target, openers)
     feedback = ""
     for attempt in range(3):
-        log(f"[script] attempt {attempt + 1}: asking Gemini for ~{target} words")
-        script = llm.json(prompt + feedback, writer.SYSTEM)
+        if attempt == 0 and first_draft:
+            log("[script] attempt 1: using the queued Claude script")
+            script = {k: v for k, v in first_draft.items() if k in ("title", "intro", "scenes", "outro")}
+        else:
+            log(f"[script] attempt {attempt + 1}: asking Gemini for ~{target} words")
+            script = llm.json(prompt + feedback, writer.SYSTEM)
         ids = {s["id"] for s in story.scenes}
         got = {s.get("id") for s in script.get("scenes", [])}
         problems = []
@@ -140,8 +150,8 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
     raise Abort("Script failed checks 3 times; nothing rendered")
 
 
-def checked_shorts(llm, story: Story, count: int, history) -> list[dict]:
-    res = llm.json(writer.shorts_prompt(story.to_dict(), count, 125), writer.SYSTEM)
+def checked_shorts(llm, story: Story, count: int, history, queued: list[dict] | None = None) -> list[dict]:
+    res = {"shorts": queued} if queued else llm.json(writer.shorts_prompt(story.to_dict(), count, 125), writer.SYSTEM)
     scenes = {s["id"]: s for s in story.scenes}
     out = []
     for sh in res.get("shorts", []):
@@ -188,8 +198,22 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     work.mkdir(parents=True, exist_ok=True)
 
     datasets, pop, regions = load_data(offline)
-    stories = choose_stories(llm, datasets, pop, regions, cfg, state["history"], seed)
-    script = None
+    from . import queue as q
+    item = None if offline else q.next_ready(state["history"], cfg)
+    script, story, queued_shorts, queued_meta = None, None, None, {}
+    if item:
+        story = Story(**item["story"])
+        log(f"[queue] using queued story '{story.working_title}' ({item['_path'].name})")
+        try:
+            script = write_checked_script(llm, story, cfg, state["history"], offline, first_draft=item["script"])
+            queued_shorts, queued_meta = item.get("shorts"), item.get("meta", {})
+        except Abort as exc:
+            log(f"[queue] queued story failed checks, falling back to Gemini topics: {exc}")
+            if not dry_run:
+                q.mark_used(item, failed=True)
+            item["_failed"] = True
+            script = None
+    stories = [] if script else choose_stories(llm, datasets, pop, regions, cfg, state["history"], seed)
     for story in stories[:3]:  # if the script for one story keeps failing checks, try the next story
         log(f"[topic] writing '{story.working_title}'")
         try:
@@ -201,7 +225,10 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         raise Abort("Scripts for the top 3 stories all failed checks; nothing rendered")
     story.synthetic = offline or any("SYNTHETIC" in c for c in story.credits)
     (run_dir / "story.json").write_text(json.dumps(story.to_dict(), indent=1, default=str))
-    meta = llm.json(writer.metadata_prompt(script["title"], full_text(script), story.credits), writer.SYSTEM, temperature=0.4)
+    if queued_meta.get("description") and queued_meta.get("tags"):
+        meta = {**queued_meta, "title": script["title"]}
+    else:
+        meta = llm.json(writer.metadata_prompt(script["title"], full_text(script), story.credits), writer.SYSTEM, temperature=0.4)
     if checks.policy_check(meta.get("title", "") + " " + meta.get("description", "")):
         meta["description"] = ""
     meta["title"] = script["title"] if len(meta.get("title", "")) > 70 or not meta.get("title") else meta["title"]
@@ -244,7 +271,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     video.thumbnail(thumb_scene["chart"], meta.get("thumbnail_text", "")[:28], brand, palette, run_dir / "thumb.png")
 
     shorts = []
-    for i, sh in enumerate(checked_shorts(llm, story, cfg["video"]["shorts_per_video"], state["history"])):
+    for i, sh in enumerate(checked_shorts(llm, story, cfg["video"]["shorts_per_video"], state["history"], queued_shorts)):
         p = run_dir / f"short_{i + 1}.mp4"
         d = video.build_short(sh["chart"], sh["narration"], narrator, brand, palette, cfg["video"], work, p)
         shorts.append({**sh, "path": str(p), "duration": d})
@@ -297,6 +324,12 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
                                           cfg["channel"]["default_category_id"], translations)
             except Exception as exc:
                 log(f"[upload] localized titles failed: {exc}")
+        if meta.get("comment"):
+            try:
+                youtube.add_comment(yt, vid, meta["comment"])
+            except Exception as exc:
+                log(f"[upload] comment failed: {exc}")
+        q.record_published(vid, meta["title"], desc, meta.get("tags", []), Path(info["srt"]))
         try:
             youtube.set_thumbnail(yt, vid, run_dir / "thumb.png")
         except Exception as exc:  # needs a phone-verified channel
@@ -321,6 +354,8 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     else:
         telegram.send(f"Rendered but NOT uploaded ({'dry run' if dry_run else 'synthetic' if story.synthetic else 'length/upload off'}): "
                       f"{meta['title']} ({minutes:.1f} min). Files are in the workflow artifacts.")
+    if item and script is not None and not item.get("_failed") and not dry_run and can_upload:
+        q.mark_used(item)
     if not dry_run and not story.synthetic:
         state["history"].append(entry)
         state["runs"] = state.get("runs", 0) + 1
@@ -366,3 +401,56 @@ def veto_poll() -> dict:
             telegram.send(f"Vetoed {len(done)} video(s); they stay private." if done else f"No pending video matches {target}.")
     st_mod.save(state)
     return {"commands": cmds, "vetoed": done}
+
+
+def make_candidates(n: int = 24) -> str:
+    """For the weekly Claude session: real data -> stories with computed facts, saved to queue/candidates."""
+    from . import queue as q
+    cfg = settings()
+    state = st_mod.load()
+    datasets, pop, regions = load_data(False)
+    seed = int(checks.utcnow().strftime("%Y%m%d"))
+    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=3)
+    path = q.write_candidates(pool)
+    return f"{len(pool)} candidates -> {path.relative_to(ROOT)}"
+
+
+def localize() -> list[str]:
+    """Upload Claude's translations in published/<id>/loc/ (subtitles + titles), once each."""
+    from . import queue as q, youtube
+    from .translate import LANG_NAMES
+    cfg = settings()
+    done = []
+    todo = [d for d in sorted(q.PUBLISHED.glob("*/loc")) if any(d.glob("*.json")) and not (d / "UPLOADED").exists()]
+    if not todo:
+        return ["nothing to upload"]
+    yt = youtube.client()
+    for loc_dir in todo:
+        vid = loc_dir.parent.name
+        loc = {}
+        for jf in sorted(loc_dir.glob("*.json")):
+            lang = jf.stem
+            tr = json.loads(jf.read_text(encoding="utf-8"))
+            srt = loc_dir / f"{lang}.srt"
+            if srt.exists():
+                try:
+                    youtube.replace_captions(yt, vid, srt, lang, LANG_NAMES.get(lang, lang))
+                    done.append(f"{vid} {lang} subtitles")
+                except Exception as exc:
+                    done.append(f"{vid} {lang} subtitles FAILED: {exc}")
+            if tr.get("title") and tr.get("description"):
+                loc[lang] = tr
+        if loc:
+            cur = youtube.get_snippet(yt, vid)
+            sn = cur.get("snippet", {})
+            merged = {**cur.get("localizations", {}), **{k: {"title": v["title"][:100], "description": v["description"][:4900]}
+                                                          for k, v in loc.items()}}
+            yt.videos().update(part="snippet,localizations", body={
+                "id": vid,
+                "snippet": {"title": sn.get("title", ""), "description": sn.get("description", ""),
+                            "tags": sn.get("tags", []), "categoryId": sn.get("categoryId", cfg["channel"]["default_category_id"]),
+                            "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                "localizations": merged}).execute()
+            done.append(f"{vid} titles: {', '.join(sorted(loc))}")
+        (loc_dir / "UPLOADED").write_text(checks.utcnow().isoformat())
+    return done

@@ -102,4 +102,6 @@ def metadata_prompt(title: str, narration: str, credits: list[str]) -> str:
                  "Write YouTube metadata. description: 2 short paragraphs summarising what the video shows (no "
                  "advice, no politics, no hashtags spam; at most 3 hashtags at the end). tags: 8-12 lowercase "
                  "tags. thumbnail_text: 2-4 words, uppercase, factual. Keep the given title unless it exceeds 70 "
-                 "characters. Reply as {\"title\":str,\"description\":str,\"tags\":[str],\"thumbnail_text\":str}.")
+                 "characters. comment: one short, friendly, neutral question to post as the first comment that invites "
+                 "viewers to share which country or dataset surprised them or what to explore next (no politics). "
+                 "Reply as {\"title\":str,\"description\":str,\"tags\":[str],\"thumbnail_text\":str,\"comment\":str}.")

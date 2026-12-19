@@ -41,6 +41,14 @@ Work in priority order; stop cleanly if the session runs out.
   - `loc/<lang>.json`: `{"title": "...", "description": "..."}` (keep timestamps, URLs, hashtags).
 - Pushing `published/*/loc/*.json` triggers the `localize` workflow, which uploads them.
 
+## 2b. Refresh the growth dashboard
+- The `stats` workflow snapshots the channel every 3 h to the `stats-data` branch
+  (`channel_history.csv`, `videos.csv`, `runs.csv`, `video_history.csv`, `latest.json`).
+- Dashboard artifact: https://claude.ai/artifact/83FsWbSu1eiJ3Qe9JVF4t2 (Dashboard type, slug
+  39009f66-7055-448e-b225-247c704abc0b). Download the three CSVs from `stats-data`, `upload_asset`
+  them, then point `datasets/history`, `datasets/videos`, `datasets/runs` at the new `/_blob/` urls
+  with a fresh `updated: {at, by}`.
+
 ## Later stages (planned)
 3. Weekly stats review + report. 4. Alternate titles for weak videos. 5. Topic backlog.
 7. One pipeline improvement per week (dry-run before merge).

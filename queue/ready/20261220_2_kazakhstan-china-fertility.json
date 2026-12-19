@@ -1,0 +1,1725 @@
+{
+ "author": "claude",
+ "story": {
+  "format": "divergence",
+  "working_title": "Kazakhstan and China: same start, different paths (Fertility rate)",
+  "indicators": [
+   "worldbank:SP.DYN.TFRT.IN"
+  ],
+  "countries": [
+   "KAZ",
+   "CHN"
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "chart": {
+     "type": "stat",
+     "title": "Fertility rate, 1990",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Kazakhstan",
+       "value": "2.75"
+      },
+      {
+       "label": "China",
+       "value": "2.51"
+      }
+     ]
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Hook: the two countries started almost level"
+   },
+   {
+    "id": "s2",
+    "chart": {
+     "type": "map",
+     "title": "Kazakhstan and China",
+     "subtitle": "Same starting point in 1990",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "highlight": [
+      "KAZ",
+      "CHN"
+     ],
+     "labels": {
+      "KAZ": "Kazakhstan",
+      "CHN": "China"
+     }
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Where the two countries are on the map (geography only, no other claims)"
+   },
+   {
+    "id": "s3",
+    "chart": {
+     "type": "line",
+     "title": "The first half: 1990–2007",
+     "subtitle": "Fertility rate, births per woman",
+     "fmt": "num",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Kazakhstan",
+       "points": [
+        [
+         1990,
+         2.745
+        ],
+        [
+         1991,
+         2.677
+        ],
+        [
+         1992,
+         2.584
+        ],
+        [
+         1993,
+         2.483
+        ],
+        [
+         1994,
+         2.378
+        ],
+        [
+         1995,
+         2.253
+        ],
+        [
+         1996,
+         2.084
+        ],
+        [
+         1997,
+         1.97
+        ],
+        [
+         1998,
+         1.938
+        ],
+        [
+         1999,
+         1.902
+        ],
+        [
+         2000,
+         1.898
+        ],
+        [
+         2001,
+         1.906
+        ],
+        [
+         2002,
+         1.956
+        ],
+        [
+         2003,
+         2.075
+        ],
+        [
+         2004,
+         2.201
+        ],
+        [
+         2005,
+         2.274
+        ],
+        [
+         2006,
+         2.38
+        ],
+        [
+         2007,
+         2.49
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         2.514
+        ],
+        [
+         1991,
+         1.934
+        ],
+        [
+         1992,
+         1.776
+        ],
+        [
+         1993,
+         1.691
+        ],
+        [
+         1994,
+         1.628
+        ],
+        [
+         1995,
+         1.588
+        ],
+        [
+         1996,
+         1.554
+        ],
+        [
+         1997,
+         1.527
+        ],
+        [
+         1998,
+         1.522
+        ],
+        [
+         1999,
+         1.53
+        ],
+        [
+         2000,
+         1.628
+        ],
+        [
+         2001,
+         1.563
+        ],
+        [
+         2002,
+         1.566
+        ],
+        [
+         2003,
+         1.57
+        ],
+        [
+         2004,
+         1.605
+        ],
+        [
+         2005,
+         1.624
+        ],
+        [
+         2006,
+         1.644
+        ],
+        [
+         2007,
+         1.666
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F4"
+    ],
+    "brief": "Zoom on 1990–2007: when the gap opened"
+   },
+   {
+    "id": "s4",
+    "chart": {
+     "type": "line",
+     "title": "The second half: 2007–2024",
+     "subtitle": "Fertility rate, births per woman",
+     "fmt": "num",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Kazakhstan",
+       "points": [
+        [
+         2007,
+         2.49
+        ],
+        [
+         2008,
+         2.616
+        ],
+        [
+         2009,
+         2.58
+        ],
+        [
+         2010,
+         2.61
+        ],
+        [
+         2011,
+         2.605
+        ],
+        [
+         2012,
+         2.64
+        ],
+        [
+         2013,
+         2.67
+        ],
+        [
+         2014,
+         2.76
+        ],
+        [
+         2015,
+         2.755
+        ],
+        [
+         2016,
+         2.795
+        ],
+        [
+         2017,
+         2.745
+        ],
+        [
+         2018,
+         2.845
+        ],
+        [
+         2019,
+         2.89
+        ],
+        [
+         2020,
+         3.13
+        ],
+        [
+         2021,
+         3.32
+        ],
+        [
+         2022,
+         3.05
+        ],
+        [
+         2023,
+         3.012
+        ],
+        [
+         2024,
+         2.984
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "China",
+       "points": [
+        [
+         2007,
+         1.666
+        ],
+        [
+         2008,
+         1.701
+        ],
+        [
+         2009,
+         1.714
+        ],
+        [
+         2010,
+         1.687
+        ],
+        [
+         2011,
+         1.668
+        ],
+        [
+         2012,
+         1.798
+        ],
+        [
+         2013,
+         1.714
+        ],
+        [
+         2014,
+         1.769
+        ],
+        [
+         2015,
+         1.67
+        ],
+        [
+         2016,
+         1.772
+        ],
+        [
+         2017,
+         1.795
+        ],
+        [
+         2018,
+         1.539
+        ],
+        [
+         2019,
+         1.496
+        ],
+        [
+         2020,
+         1.236
+        ],
+        [
+         2021,
+         1.117
+        ],
+        [
+         2022,
+         1.034
+        ],
+        [
+         2023,
+         0.999
+        ],
+        [
+         2024,
+         1.013
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F5"
+    ],
+    "brief": "Zoom on 2007–2024: when the gap opened"
+   },
+   {
+    "id": "s5",
+    "chart": {
+     "type": "line",
+     "title": "Kazakhstan vs China, 1990–2024",
+     "subtitle": "Fertility rate, births per woman",
+     "fmt": "num",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Kazakhstan",
+       "points": [
+        [
+         1990,
+         2.745
+        ],
+        [
+         1991,
+         2.677
+        ],
+        [
+         1992,
+         2.584
+        ],
+        [
+         1993,
+         2.483
+        ],
+        [
+         1994,
+         2.378
+        ],
+        [
+         1995,
+         2.253
+        ],
+        [
+         1996,
+         2.084
+        ],
+        [
+         1997,
+         1.97
+        ],
+        [
+         1998,
+         1.938
+        ],
+        [
+         1999,
+         1.902
+        ],
+        [
+         2000,
+         1.898
+        ],
+        [
+         2001,
+         1.906
+        ],
+        [
+         2002,
+         1.956
+        ],
+        [
+         2003,
+         2.075
+        ],
+        [
+         2004,
+         2.201
+        ],
+        [
+         2005,
+         2.274
+        ],
+        [
+         2006,
+         2.38
+        ],
+        [
+         2007,
+         2.49
+        ],
+        [
+         2008,
+         2.616
+        ],
+        [
+         2009,
+         2.58
+        ],
+        [
+         2010,
+         2.61
+        ],
+        [
+         2011,
+         2.605
+        ],
+        [
+         2012,
+         2.64
+        ],
+        [
+         2013,
+         2.67
+        ],
+        [
+         2014,
+         2.76
+        ],
+        [
+         2015,
+         2.755
+        ],
+        [
+         2016,
+         2.795
+        ],
+        [
+         2017,
+         2.745
+        ],
+        [
+         2018,
+         2.845
+        ],
+        [
+         2019,
+         2.89
+        ],
+        [
+         2020,
+         3.13
+        ],
+        [
+         2021,
+         3.32
+        ],
+        [
+         2022,
+         3.05
+        ],
+        [
+         2023,
+         3.012
+        ],
+        [
+         2024,
+         2.984
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         2.514
+        ],
+        [
+         1991,
+         1.934
+        ],
+        [
+         1992,
+         1.776
+        ],
+        [
+         1993,
+         1.691
+        ],
+        [
+         1994,
+         1.628
+        ],
+        [
+         1995,
+         1.588
+        ],
+        [
+         1996,
+         1.554
+        ],
+        [
+         1997,
+         1.527
+        ],
+        [
+         1998,
+         1.522
+        ],
+        [
+         1999,
+         1.53
+        ],
+        [
+         2000,
+         1.628
+        ],
+        [
+         2001,
+         1.563
+        ],
+        [
+         2002,
+         1.566
+        ],
+        [
+         2003,
+         1.57
+        ],
+        [
+         2004,
+         1.605
+        ],
+        [
+         2005,
+         1.624
+        ],
+        [
+         2006,
+         1.644
+        ],
+        [
+         2007,
+         1.666
+        ],
+        [
+         2008,
+         1.701
+        ],
+        [
+         2009,
+         1.714
+        ],
+        [
+         2010,
+         1.687
+        ],
+        [
+         2011,
+         1.668
+        ],
+        [
+         2012,
+         1.798
+        ],
+        [
+         2013,
+         1.714
+        ],
+        [
+         2014,
+         1.769
+        ],
+        [
+         2015,
+         1.67
+        ],
+        [
+         2016,
+         1.772
+        ],
+        [
+         2017,
+         1.795
+        ],
+        [
+         2018,
+         1.539
+        ],
+        [
+         2019,
+         1.496
+        ],
+        [
+         2020,
+         1.236
+        ],
+        [
+         2021,
+         1.117
+        ],
+        [
+         2022,
+         1.034
+        ],
+        [
+         2023,
+         0.999
+        ],
+        [
+         2024,
+         1.013
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "brief": "The full paths side by side"
+   },
+   {
+    "id": "s6",
+    "chart": {
+     "type": "line",
+     "title": "Against the global middle",
+     "subtitle": "Fertility rate, births per woman",
+     "fmt": "num",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Kazakhstan",
+       "points": [
+        [
+         1990,
+         2.745
+        ],
+        [
+         1991,
+         2.677
+        ],
+        [
+         1992,
+         2.584
+        ],
+        [
+         1993,
+         2.483
+        ],
+        [
+         1994,
+         2.378
+        ],
+        [
+         1995,
+         2.253
+        ],
+        [
+         1996,
+         2.084
+        ],
+        [
+         1997,
+         1.97
+        ],
+        [
+         1998,
+         1.938
+        ],
+        [
+         1999,
+         1.902
+        ],
+        [
+         2000,
+         1.898
+        ],
+        [
+         2001,
+         1.906
+        ],
+        [
+         2002,
+         1.956
+        ],
+        [
+         2003,
+         2.075
+        ],
+        [
+         2004,
+         2.201
+        ],
+        [
+         2005,
+         2.274
+        ],
+        [
+         2006,
+         2.38
+        ],
+        [
+         2007,
+         2.49
+        ],
+        [
+         2008,
+         2.616
+        ],
+        [
+         2009,
+         2.58
+        ],
+        [
+         2010,
+         2.61
+        ],
+        [
+         2011,
+         2.605
+        ],
+        [
+         2012,
+         2.64
+        ],
+        [
+         2013,
+         2.67
+        ],
+        [
+         2014,
+         2.76
+        ],
+        [
+         2015,
+         2.755
+        ],
+        [
+         2016,
+         2.795
+        ],
+        [
+         2017,
+         2.745
+        ],
+        [
+         2018,
+         2.845
+        ],
+        [
+         2019,
+         2.89
+        ],
+        [
+         2020,
+         3.13
+        ],
+        [
+         2021,
+         3.32
+        ],
+        [
+         2022,
+         3.05
+        ],
+        [
+         2023,
+         3.012
+        ],
+        [
+         2024,
+         2.984
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         2.514
+        ],
+        [
+         1991,
+         1.934
+        ],
+        [
+         1992,
+         1.776
+        ],
+        [
+         1993,
+         1.691
+        ],
+        [
+         1994,
+         1.628
+        ],
+        [
+         1995,
+         1.588
+        ],
+        [
+         1996,
+         1.554
+        ],
+        [
+         1997,
+         1.527
+        ],
+        [
+         1998,
+         1.522
+        ],
+        [
+         1999,
+         1.53
+        ],
+        [
+         2000,
+         1.628
+        ],
+        [
+         2001,
+         1.563
+        ],
+        [
+         2002,
+         1.566
+        ],
+        [
+         2003,
+         1.57
+        ],
+        [
+         2004,
+         1.605
+        ],
+        [
+         2005,
+         1.624
+        ],
+        [
+         2006,
+         1.644
+        ],
+        [
+         2007,
+         1.666
+        ],
+        [
+         2008,
+         1.701
+        ],
+        [
+         2009,
+         1.714
+        ],
+        [
+         2010,
+         1.687
+        ],
+        [
+         2011,
+         1.668
+        ],
+        [
+         2012,
+         1.798
+        ],
+        [
+         2013,
+         1.714
+        ],
+        [
+         2014,
+         1.769
+        ],
+        [
+         2015,
+         1.67
+        ],
+        [
+         2016,
+         1.772
+        ],
+        [
+         2017,
+         1.795
+        ],
+        [
+         2018,
+         1.539
+        ],
+        [
+         2019,
+         1.496
+        ],
+        [
+         2020,
+         1.236
+        ],
+        [
+         2021,
+         1.117
+        ],
+        [
+         2022,
+         1.034
+        ],
+        [
+         2023,
+         0.999
+        ],
+        [
+         2024,
+         1.013
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1990,
+         4.0525
+        ],
+        [
+         1991,
+         3.9530000000000003
+        ],
+        [
+         1992,
+         3.8395
+        ],
+        [
+         1993,
+         3.6825
+        ],
+        [
+         1994,
+         3.5225
+        ],
+        [
+         1995,
+         3.349
+        ],
+        [
+         1996,
+         3.2424999999999997
+        ],
+        [
+         1997,
+         3.1395
+        ],
+        [
+         1998,
+         3.0195
+        ],
+        [
+         1999,
+         2.941
+        ],
+        [
+         2000,
+         2.8845
+        ],
+        [
+         2001,
+         2.8105
+        ],
+        [
+         2002,
+         2.7515
+        ],
+        [
+         2003,
+         2.6734999999999998
+        ],
+        [
+         2004,
+         2.6399999999999997
+        ],
+        [
+         2005,
+         2.621
+        ],
+        [
+         2006,
+         2.6235
+        ],
+        [
+         2007,
+         2.633
+        ],
+        [
+         2008,
+         2.6254999999999997
+        ],
+        [
+         2009,
+         2.577
+        ],
+        [
+         2010,
+         2.576
+        ],
+        [
+         2011,
+         2.5295
+        ],
+        [
+         2012,
+         2.503
+        ],
+        [
+         2013,
+         2.4429999999999996
+        ],
+        [
+         2014,
+         2.4245
+        ],
+        [
+         2015,
+         2.394
+        ],
+        [
+         2016,
+         2.393
+        ],
+        [
+         2017,
+         2.3735
+        ],
+        [
+         2018,
+         2.347
+        ],
+        [
+         2019,
+         2.2925
+        ],
+        [
+         2020,
+         2.2635
+        ],
+        [
+         2021,
+         2.2105
+        ],
+        [
+         2022,
+         2.203
+        ],
+        [
+         2023,
+         2.217
+        ],
+        [
+         2024,
+         2.2055
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F6"
+    ],
+    "brief": "Context: how both compare with the median country"
+   },
+   {
+    "id": "s7",
+    "chart": {
+     "type": "line",
+     "title": "Rank among countries with 5M+ people",
+     "subtitle": "1 = highest value",
+     "fmt": "rank",
+     "invert_y": true,
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Kazakhstan",
+       "points": [
+        [
+         1990,
+         85.0
+        ],
+        [
+         1991,
+         86.0
+        ],
+        [
+         1992,
+         86.0
+        ],
+        [
+         1993,
+         86.0
+        ],
+        [
+         1994,
+         87.0
+        ],
+        [
+         1995,
+         88.0
+        ],
+        [
+         1996,
+         88.0
+        ],
+        [
+         1997,
+         90.0
+        ],
+        [
+         1998,
+         91.0
+        ],
+        [
+         1999,
+         91.0
+        ],
+        [
+         2000,
+         91.0
+        ],
+        [
+         2001,
+         91.0
+        ],
+        [
+         2002,
+         86.0
+        ],
+        [
+         2003,
+         82.0
+        ],
+        [
+         2004,
+         80.0
+        ],
+        [
+         2005,
+         78.0
+        ],
+        [
+         2006,
+         75.0
+        ],
+        [
+         2007,
+         70.0
+        ],
+        [
+         2008,
+         64.0
+        ],
+        [
+         2009,
+         63.0
+        ],
+        [
+         2010,
+         60.0
+        ],
+        [
+         2011,
+         59.5
+        ],
+        [
+         2012,
+         59.0
+        ],
+        [
+         2013,
+         57.5
+        ],
+        [
+         2014,
+         55.0
+        ],
+        [
+         2015,
+         54.0
+        ],
+        [
+         2016,
+         52.0
+        ],
+        [
+         2017,
+         52.0
+        ],
+        [
+         2018,
+         49.0
+        ],
+        [
+         2019,
+         44.0
+        ],
+        [
+         2020,
+         41.0
+        ],
+        [
+         2021,
+         38.0
+        ],
+        [
+         2022,
+         42.0
+        ],
+        [
+         2023,
+         42.0
+        ],
+        [
+         2024,
+         42.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         89.0
+        ],
+        [
+         1991,
+         97.0
+        ],
+        [
+         1992,
+         101.0
+        ],
+        [
+         1993,
+         104.0
+        ],
+        [
+         1994,
+         107.0
+        ],
+        [
+         1995,
+         105.0
+        ],
+        [
+         1996,
+         106.0
+        ],
+        [
+         1997,
+         106.0
+        ],
+        [
+         1998,
+         104.0
+        ],
+        [
+         1999,
+         104.0
+        ],
+        [
+         2000,
+         102.0
+        ],
+        [
+         2001,
+         105.0
+        ],
+        [
+         2002,
+         105.0
+        ],
+        [
+         2003,
+         105.0
+        ],
+        [
+         2004,
+         103.0
+        ],
+        [
+         2005,
+         103.0
+        ],
+        [
+         2006,
+         102.0
+        ],
+        [
+         2007,
+         103.0
+        ],
+        [
+         2008,
+         101.0
+        ],
+        [
+         2009,
+         101.0
+        ],
+        [
+         2010,
+         101.0
+        ],
+        [
+         2011,
+         102.0
+        ],
+        [
+         2012,
+         97.5
+        ],
+        [
+         2013,
+         99.0
+        ],
+        [
+         2014,
+         96.0
+        ],
+        [
+         2015,
+         102.0
+        ],
+        [
+         2016,
+         92.0
+        ],
+        [
+         2017,
+         86.0
+        ],
+        [
+         2018,
+         108.0
+        ],
+        [
+         2019,
+         108.0
+        ],
+        [
+         2020,
+         121.0
+        ],
+        [
+         2021,
+         124.0
+        ],
+        [
+         2022,
+         123.0
+        ],
+        [
+         2023,
+         122.0
+        ],
+        [
+         2024,
+         122.0
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F7"
+    ],
+    "brief": "Their position in the global ranking over time"
+   },
+   {
+    "id": "s9",
+    "chart": {
+     "type": "stat",
+     "title": "Fertility rate, 2024",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Kazakhstan",
+       "value": "2.98"
+      },
+      {
+       "label": "China",
+       "value": "1.01"
+      },
+      {
+       "label": "Ratio",
+       "value": "2.9x"
+      }
+     ]
+    },
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "brief": "The verdict: where they are now"
+   },
+   {
+    "id": "s10",
+    "chart": {
+     "type": "stat",
+     "title": "Average yearly change, 1990–2024",
+     "source": "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Kazakhstan",
+       "value": "+0.2%"
+      },
+      {
+       "label": "China",
+       "value": "-2.6%"
+      }
+     ]
+    },
+    "facts": [
+     "F9",
+     "F3"
+    ],
+    "brief": "Recap: small yearly differences compound"
+   }
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Fertility rate in 1990: Kazakhstan 2.75, China 2.51",
+    "numbers": [
+     2.75,
+     2.51
+    ],
+    "years": [
+     1990
+    ]
+   },
+   {
+    "id": "F2",
+    "text": "Fertility rate in 2024: Kazakhstan 2.98, China 1.01",
+    "numbers": [
+     2.98,
+     1.01
+    ],
+    "years": [
+     2024
+    ]
+   },
+   {
+    "id": "F3",
+    "text": "In 2024, Kazakhstan's value is 2.9 times China's",
+    "numbers": [
+     2.9
+    ],
+    "years": [
+     2024
+    ]
+   },
+   {
+    "id": "F4",
+    "text": "1990–2007: Kazakhstan went from 2.75 to 2.49 (avg -0.6%/yr); China from 2.51 to 1.67 (avg -2.4%/yr)",
+    "numbers": [
+     2.75,
+     2.49,
+     -0.6,
+     2.51,
+     1.67,
+     -2.4
+    ],
+    "years": [
+     1990,
+     2007
+    ]
+   },
+   {
+    "id": "F5",
+    "text": "2007–2024: Kazakhstan went from 2.49 to 2.98 (avg +1.1%/yr); China from 1.67 to 1.01 (avg -2.9%/yr)",
+    "numbers": [
+     2.49,
+     2.98,
+     1.1,
+     1.67,
+     1.01,
+     -2.9
+    ],
+    "years": [
+     2007,
+     2024
+    ]
+   },
+   {
+    "id": "F6",
+    "text": "Median of 126 countries with 5M+ people: 4.05 in 1990, 2.21 in 2024",
+    "numbers": [
+     4.05,
+     2.21,
+     126.0
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F7",
+    "text": "Rank among large countries (1 = highest): Kazakhstan #85 in 1990 -> #42 in 2024; China #89 -> #122",
+    "numbers": [
+     85.0,
+     42.0,
+     89.0,
+     122.0
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F9",
+    "text": "Average yearly change 1990–2024: Kazakhstan +0.2%, China -2.6%",
+    "numbers": [
+     0.2,
+     -2.6
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   }
+  ],
+  "credits": [
+   "Source: World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0"
+  ],
+  "urls": [
+   "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN"
+  ],
+  "score": 1.0803484570749682,
+  "synthetic": false
+ },
+ "script": {
+  "title": "Kazakhstan vs China: Same Start, Opposite Directions",
+  "intro": "In 1990, women in Kazakhstan and women in China had almost the same number of children on average. The two neighbours were close enough that you could barely tell their lines apart. Over the next thirty-four years, one of them moved one way and the other moved the opposite way. By the end, the gap between them was one of the widest you will find in this data.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "Here is the starting line. The measure is the fertility rate, the average number of births per woman. In 1990, Kazakhstan's rate was 2.75. China's was 2.51. That is a small difference. In a chart covering many decades, two values this close look almost like a single line. Two large countries, side by side on the map, starting almost level. If you had to guess which one would be higher thirty-four years later, the numbers on this screen would not give you much of a clue. Keep your guess in mind, because we will come back to it at the very end. And as always on this channel, every number you will hear comes straight from the World Bank data, with no estimates of our own added on top."
+   },
+   {
+    "id": "s2",
+    "narration": "On the map, the two countries share a long border in the heart of Asia. Kazakhstan is the large country to the north west, and China stretches to the east. That is all the map tells us, and it is enough to make the point. These are neighbours, and in 1990 they were close in this measure too. What happened next is where the paths split, and the story comes in two halves. We will cut the period at 2007, almost exactly in the middle, and look at each half on its own before putting the full picture together."
+   },
+   {
+    "id": "s3",
+    "narration": "The first half runs from 1990 to 2007. Both lines fall. Kazakhstan went from 2.75 to 2.49, an average change of minus 0.6 percent a year. China went from 2.51 to 1.67, an average of minus 2.4 percent a year. So in this first stretch they moved in the same direction, just at different speeds. Kazakhstan dipped and then started to climb again toward the end of the period, while China kept sliding. By 2007, the gap had already opened. Kazakhstan sat at 2.49 and China at 1.67. Still, at this point, both lines had fallen. Nothing yet suggested that they would soon head in opposite directions."
+   },
+   {
+    "id": "s4",
+    "narration": "Now the second half, from 2007 to 2024. This is where the two lines turn their backs on each other. Kazakhstan rose from 2.49 to 2.98, an average of plus 1.1 percent a year. China fell from 1.67 to 1.01, an average of minus 2.9 percent a year. One line goes up, the other goes down, and both keep their direction for most of these years. A small gap in 2007 becomes a very large one by the end. Notice also how steady both lines are. There are a few bumps along the way, but no sudden reversal. Each country simply kept going in its own direction, year after year, for seventeen years."
+   },
+   {
+    "id": "s5",
+    "narration": "Put the full paths side by side, from 1990 to 2024. On the left, the two lines start almost together, at 2.75 and 2.51. Watch them drift apart through the first half, and then split completely in the second. By 2024, Kazakhstan's fertility rate was 2.98, slightly higher than where it started. China's was 1.01, far lower than where it started. Same starting line, opposite directions. If you only looked at the first and the last year for Kazakhstan, you might think almost nothing had changed. The full line shows a dip and a recovery. For China, the first and last years tell the story of a long, steady fall."
+   },
+   {
+    "id": "s6",
+    "narration": "To see what normal looks like, here is the median among 126 countries with more than five million people. In 1990, the median rate was 4.05, well above both Kazakhstan and China. By 2024, the median had dropped to 2.21. So the typical country fell a long way too. Against that falling median, Kazakhstan ended up above the middle, while China ended up far below it. Both started under the median. Only one of them is still there. In other words, Kazakhstan did not just hold its ground. It moved from below the global middle to above it, while the middle itself was falling."
+   },
+   {
+    "id": "s7",
+    "narration": "Rankings make the split even clearer. In this ranking, number one means the highest fertility rate among large countries. In 1990, Kazakhstan ranked number 85 and China number 89, right next to each other. By 2024, Kazakhstan had climbed to number 42. China had dropped to number 122, near the very bottom of the list. Two neighbours that once sat four places apart now sit at opposite ends of the table. Ranks only show position, not size, but here the position alone tells the story. Kazakhstan climbed past dozens of countries. China was passed by dozens."
+   },
+   {
+    "id": "s9",
+    "narration": "So here is the verdict. In 2024, Kazakhstan's fertility rate was 2.98 and China's was 1.01. Put another way, Kazakhstan's value is 2.9 times China's. Remember where they started, at 2.75 and 2.51, almost level. Thirty-four years later, one figure is close to three, and the other is close to one. That is how far two similar starting points can travel. And this is not a comparison of a tiny country with a giant one by size alone. It is a comparison of averages, births per woman, which already adjusts for the size of each population."
+   },
+   {
+    "id": "s10",
+    "narration": "One last view, the average yearly change across the whole period, from 1990 to 2024. Kazakhstan's rate changed by plus 0.2 percent a year on average. China's changed by minus 2.6 percent a year. Those look like small numbers, and each year on its own barely moves the line. But repeated over thirty-four years, they add up. That is the quiet lesson in so much of this data. Small yearly differences, held for long enough, end up as a gap you cannot miss."
+   }
+  ],
+  "outro": "This video only describes what the numbers show. The reasons behind these paths are a much bigger story, and the data alone does not settle them. If you enjoy seeing two countries start level and end up worlds apart, subscribe to Median World for more. And tell us in the comments: did your guess at the start turn out right?"
+ },
+ "meta": {
+  "description": "In 1990, Kazakhstan and China had almost the same fertility rate: 2.75 and 2.51 births per woman. By 2024, Kazakhstan was at 2.98 and China at 1.01.\n\nWe follow both paths, compare them with the median of 126 large countries, and look at how their global ranks moved. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #demographics #fertility",
+  "tags": [
+   "fertility rate",
+   "birth rate",
+   "kazakhstan",
+   "china",
+   "demographics",
+   "world bank data",
+   "population",
+   "data story",
+   "same start different paths",
+   "economics explained"
+  ],
+  "thumbnail_text": "SAME START. OPPOSITE ENDS.",
+  "comment": "In 1990 these two neighbours were almost level. Which one did you guess would end up higher?"
+ },
+ "shorts": [
+  {
+   "scene_id": "s5",
+   "hook": "Same start. Opposite directions.",
+   "title": "Kazakhstan vs China: births per woman",
+   "narration": "In 1990, Kazakhstan had 2.75 births per woman and China had 2.51. Almost level. By 2024, Kazakhstan was at 2.98 and China at 1.01. One line went up, the other went down. Full story on Median World."
+  },
+  {
+   "scene_id": "s7",
+   "hook": "From neighbours to opposite ends",
+   "title": "How the rankings split",
+   "narration": "In 1990, Kazakhstan ranked number 85 and China number 89 for fertility among large countries. By 2024, Kazakhstan had climbed to number 42, while China had dropped to number 122, near the bottom. Watch the full story on Median World."
+  },
+  {
+   "scene_id": "s4",
+   "hook": "The moment the lines turned",
+   "title": "2007 to 2024: the split",
+   "narration": "From 2007 to 2024, Kazakhstan's fertility rate rose from 2.49 to 2.98. China's fell from 1.67 to 1.01. In those years, the two neighbours moved in opposite directions almost the whole time. More on Median World."
+  },
+  {
+   "scene_id": "s6",
+   "hook": "Where is the global middle?",
+   "title": "Fertility: the median country",
+   "narration": "The median fertility rate among 126 large countries fell from 4.05 in 1990 to 2.21 in 2024. Kazakhstan ended above that middle at 2.98. China ended far below it at 1.01. Full story on Median World."
+  }
+ ]
+}

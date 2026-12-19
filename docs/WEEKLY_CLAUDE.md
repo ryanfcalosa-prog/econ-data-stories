@@ -8,6 +8,8 @@ Work in priority order; stop cleanly if the session runs out.
 - For any failed `produce` run, read the job log, fix the cause, push a fix.
 
 ## 1. Scripts for the week (queue/ready/)
+- First count `queue/ready/*.json`. If 4 or more items are already waiting, skip this step
+  (only add new items that pass `tools/validate_queue.py` after the existing ones) and go to step 2.
 - Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
   Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
 - Pick 4 stories (one per run: Sun, Tue, Thu, Sat). Prefer surprise + audience value

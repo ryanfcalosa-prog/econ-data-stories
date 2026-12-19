@@ -21,6 +21,7 @@ from pathlib import Path
 
 API = "https://www.googleapis.com/youtube/v3/"
 SHORT_MAX_S = 180  # YouTube counts vertical videos up to 3 minutes as Shorts
+SINCE = "2026-12-18"  # Median World started here; older uploads are from the channel's previous life
 
 
 def _get(url: str, token: str | None = None, data: dict | None = None) -> dict:
@@ -75,6 +76,8 @@ def snapshot(want_channel: str | None) -> dict:
     for i in range(0, len(ids), 50):
         r = _yt("videos", tok, part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50]))
         for v in r.get("items", []):
+            if v["snippet"]["publishedAt"] < SINCE:
+                continue
             st, sec = v.get("statistics", {}), _seconds(v["contentDetails"].get("duration", ""))
             videos.append({
                 "id": v["id"], "title": v["snippet"]["title"],

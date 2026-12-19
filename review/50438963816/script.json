@@ -1,0 +1,71 @@
+{
+ "script": {
+  "title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+  "intro": "What happens when two economies start at nearly the exact same level of output per person? In 1990, Turkmenistan recorded 3,498 dollars while Venezuela stood at 3,762 dollars. By 2025, their positions looked completely different. Which one pulled ahead, and how far apart did they finish thirty-five years later? We will look directly at the figures to find out.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "Let us begin with the opening numbers shown on this chart. In 1990, both nations began from remarkably close positions. Turkmenistan recorded a gross domestic product per person of 3,498 dollars. At the exact same time, Venezuela recorded 3,762 dollars. These two figures placed both nations right beside one another on the international chart. Anyone observing these two economies in 1990 would have seen two countries sharing an almost identical starting level of income per person. Yet this near parity did not last into the future. The separate paths they followed across the coming decades ended up looking entirely different as time moved forward."
+   },
+   {
+    "id": "s2",
+    "narration": "This chart lays out the full thirty-five year path from 1990 to 2025. In 1990, Turkmenistan started at 3,498 dollars, while Venezuela stood at 3,762 dollars. By the time we reach 2025, the lines have crossed and separated completely. Turkmenistan climbed up to 8,605 dollars per person. Meanwhile, Venezuela dropped to 1,519 dollars per person. Over these thirty-five years, one line moved upward while the other line moved downward. The two economies began together in 1990, but by 2025 they sat at opposite ends of the comparison, showing two completely diverging trajectories on the exact same chart across this time period."
+   },
+   {
+    "id": "s3",
+    "narration": "Here is where both nations stand at the end of the timeline in 2025. Turkmenistan reached 8,605 dollars per person. Venezuela, on the other hand, stands at 1,519 dollars per person. When we compare these two outcomes directly in 2025, Turkmenistan's value is 5.7 times Venezuela's value. The difference between them is massive compared to where they began. A comparison that once showed both economies nearly matched now shows a multiple of 5.7 times. The final 2025 figures highlight just how dramatically the balance shifted between these two countries over the thirty-five years recorded in the data set."
+   },
+   {
+    "id": "s4",
+    "narration": "To understand these figures in perspective, this chart adds the median of 118 countries with at least five million people. In 1990, the median value across those 118 nations was 2,742 dollars. Back then, both Turkmenistan at 3,498 dollars and Venezuela at 3,762 dollars sat above that middle benchmark. Fast forward to 2025, and the median of those 118 countries rose to 4,809 dollars. By 2025, Turkmenistan at 8,605 dollars remained well above this middle mark. Venezuela, however, at 1,519 dollars in 2025, fell well below the global median benchmark for large countries shown on screen here."
+   },
+   {
+    "id": "s5",
+    "narration": "Now let us focus on the first period, running from 1990 to 2007. During these seventeen years, the movement went against the ultimate outcome. Turkmenistan went from 3,498 dollars down to 3,116 dollars, recording an average yearly change of negative 0.7 percent. Venezuela moved in the opposite direction during this stretch. Venezuela went from 3,762 dollars in 1990 up to 4,491 dollars in 2007, averaging an increase of 1.0 percent per year. At the end of 2007, Venezuela remained ahead, while Turkmenistan had seen its value decline slightly over that seventeen year span between the two points."
+   },
+   {
+    "id": "s6",
+    "narration": "The second period, from 2007 to 2025, reversed the story completely. Between 2007 and 2025, Turkmenistan went from 3,116 dollars up to 8,605 dollars. That represented an average increase of 5.8 percent per year. During that same window of eighteen years, Venezuela experienced a sharp downward turn. Venezuela went from 4,491 dollars in 2007 down to 1,519 dollars in 2025. That was an average yearly drop of negative 5.8 percent. The contrast between positive 5.8 percent per year for Turkmenistan and negative 5.8 percent per year for Venezuela defined this second era on the chart."
+   },
+   {
+    "id": "s7",
+    "narration": "This chart tracks where both nations placed in the global ranking among large countries, where rank one represents the highest. In 1990, the two were neighbours on the leaderboard. Turkmenistan held rank 52, while Venezuela held rank 49. By 2025, their positions in the table had diverged substantially. Turkmenistan climbed slightly up the table, moving from rank 52 to rank 48. In contrast, Venezuela fell down the rankings, shifting from rank 49 all the way to rank 95 in 2025. The ranking reflects the shift seen in their dollar figures across the thirty-five years covered here."
+   },
+   {
+    "id": "s8",
+    "narration": "Demographics provide another view over the same timeframe. This chart displays the population aged 65 and older as a percentage of the total population. In 1990, both nations had similar shares. Turkmenistan recorded 3.6 percent, and Venezuela recorded 3.8 percent. By 2025, the proportion in Turkmenistan grew modestly to 4.8 percent. In Venezuela, the change was much larger, rising from 3.8 percent in 1990 to 10.0 percent in 2025. While both populations saw an increase in the percentage aged 65 and older, Venezuela reached 10.0 percent by 2025, compared to 4.8 percent in Turkmenistan over time."
+   },
+   {
+    "id": "s9",
+    "narration": "Infrastructure metrics show a different pattern where both countries converged at the top. This chart tracks the share of the population with access to electricity. In 1993, Venezuela recorded 98.2 percent access. Turkmenistan recorded 99.6 percent access in the year 2000. Over the years that followed, both lines gradually reached the ceiling. By 2024, access to electricity in Turkmenistan reached 100.0 percent. In Venezuela, access to electricity also reached 100.0 percent in 2024. Despite the divergence in output per person, both nations recorded full electricity access for their populations by 2024 on this measure."
+   },
+   {
+    "id": "s10",
+    "narration": "Another indicator captured in the data is female labor force participation, measuring the percentage of women aged 15 and older in the labor force. In 1990, Venezuela had a higher rate at 48.6 percent, while Turkmenistan stood at 43.6 percent. By 2025, both countries saw this measure decline. Turkmenistan went from 43.6 percent down to 38.2 percent. Venezuela went from 48.6 percent down to 37.1 percent in 2025. Over those thirty-five years, female labor force participation fell in both nations, leaving both countries with lower shares at the conclusion of the timeline shown on screen."
+   },
+   {
+    "id": "s11",
+    "narration": "Looking back across the entire period from 1990 to 2025, the summary numbers show how consistent yearly movements shape the long-term outcome. Over those thirty-five years, the average yearly change for Turkmenistan was positive 2.6 percent. For Venezuela, the average yearly change over the same period was negative 2.6 percent. These mirrored annual rates of positive 2.6 percent and negative 2.6 percent produced a massive gap by 2025. By that final year, Turkmenistan's gross domestic product per person stood at 5.7 times Venezuela's value, showing how sustained yearly differences add up over three and a half decades."
+   }
+  ],
+  "outro": "That is the thirty-five year story told by the numbers. All data sources appear on screen and in the description below for your reference. What countries or datasets would you like to see compared next? Share your suggestions in the comments, and subscribe to follow along with more public statistics.",
+  "_words": 1179
+ },
+ "meta": {
+  "title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+  "description": "In 1990, Turkmenistan recorded a gross domestic product per person of 3,498 dollars, while Venezuela stood at 3,762 dollars. By 2025, Turkmenistan reached 8,605 dollars, while Venezuela recorded 1,519 dollars per person. This video presents public data comparing both nations on output per person, global rankings, and demographic trends over thirty-five years.\n\nThe figures also track changing age distributions from 1990 to 2025, a middle benchmark of 118 nations, and electricity access reaching 100.0 percent in both countries by 2024.\n\n#Economics #Data #Statistics",
+  "tags": [
+   "turkmenistan",
+   "venezuela",
+   "economics",
+   "gdp per capita",
+   "world bank data",
+   "economic statistics",
+   "demographics",
+   "data visualization",
+   "global economy"
+  ],
+  "thumbnail_text": "TURKMENISTAN VS VENEZUELA",
+  "comment": "Which of these statistical trends surprised you the most, and what datasets or countries should we compare next?"
+ }
+}

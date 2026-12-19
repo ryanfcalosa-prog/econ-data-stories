@@ -50,3 +50,8 @@ Work in priority order; stop cleanly if the session runs out.
 - Momentum: no repeated numbers back to back, varied openings, a pull line into the next scene.
 - Use everyday country names (the stories already clean them: "Venezuela", "South Korea").
 - thumbnail_text: 2-4 punchy words, contrast or question, no numbers (numbers are drawn separately).
+
+## Topic and script guardrails (added 19 Dec 2026)
+- Never pick a candidate that involves a country in `topics.avoid_countries` (config/channel.yaml): wars and occupations pull the comments into politics.
+- Prefer divergence and relationship candidates; use country_profile only when no other candidate is strong.
+- No filler sentences ("every record tells part of a larger story", "public numbers give us an objective picture"). Every sentence either sets up a question or delivers a number.

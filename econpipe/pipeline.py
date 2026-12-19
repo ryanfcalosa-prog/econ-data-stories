@@ -42,8 +42,14 @@ def load_data(offline: bool):
 
 
 # ------------------------------------------------------------------ choose
-def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, quota_scale: int = 1) -> list[Story]:
-    """Stories that pass anti-repetition, spread across formats (no LLM involved)."""
+def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, quota_scale: int = 1,
+                   weekly_pool: bool = False) -> list[Story]:
+    """Stories that pass anti-repetition, spread across formats (no LLM involved).
+
+    weekly_pool: stories are scripted now but published over the coming week, so the
+    rules about the *next* video (format of the last video, weekly cap) do not apply;
+    tools/validate_queue.py re-checks each item in publish order.
+    """
     from .stories import all_candidates
     recent_countries = {c for h in history[-6:] for c in h.get("countries", [])}
     cands = all_candidates(datasets, pop, regions, cfg, seed, recent_countries)
@@ -54,7 +60,9 @@ def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, 
         if hit:
             log(f"[topic] skip '{c.working_title}': sensitive country {sorted(hit)}")
             continue
-        allowed, why = checks.story_allowed(c.to_dict(), history, cfg["anti_repetition"])
+        rules = dict(cfg["anti_repetition"], format_no_repeat_last=0, max_long_videos_per_week=99) if weekly_pool \
+            else cfg["anti_repetition"]
+        allowed, why = checks.story_allowed(c.to_dict(), history, rules)
         if allowed and len(c.scenes) >= 7:
             ok.append(c)
         else:
@@ -433,7 +441,7 @@ def make_candidates(n: int = 24) -> str:
     state = st_mod.load()
     datasets, pop, regions = load_data(False)
     seed = int(checks.utcnow().strftime("%Y%m%d"))
-    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=3)
+    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=3, weekly_pool=True)
     path = q.write_candidates(pool)
     return f"{len(pool)} candidates -> {path.relative_to(ROOT)}"
 

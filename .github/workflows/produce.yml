@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest state, not the commit the run was queued on
 
       - uses: actions/setup-python@v5
         with:

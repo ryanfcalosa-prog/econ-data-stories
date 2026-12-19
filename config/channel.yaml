@@ -63,7 +63,7 @@ anti_repetition:
   title_similarity_max: 0.62    # difflib ratio against the last 80 titles
   script_ngram: 8
   script_overlap_max: 0.04      # share of 8-grams seen in the last 12 scripts
-  max_long_videos_per_week: 4   # matches the Sun/Tue/Thu/Sat schedule
+  max_long_videos_per_week: 6   # Sun/Tue/Thu/Sat schedule + room for manual extra runs (Ryan 19 Dec)
 
 data:
   min_population: 5000000       # keeps micro-states from dominating rankings

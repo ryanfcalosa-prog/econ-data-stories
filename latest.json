@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T18:02:04Z",
+ "at": "2026-12-19T18:03:13Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
@@ -60,7 +60,7 @@
    "type": "short",
    "duration_s": 39,
    "privacy": "public",
-   "views": 10,
+   "views": 12,
    "likes": 0,
    "comments": 0
   },
@@ -106,61 +106,6 @@
    "privacy": "public",
    "views": 2,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "CeWMKYTQBk4",
-   "title": "Streaming Mobile Legends",
-   "published": "2017-05-22T13:15:26Z",
-   "type": "long",
-   "duration_s": 0,
-   "privacy": "public",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "N7I_RcuiF4g",
-   "title": "shes gone cover micky valentino",
-   "published": "2014-10-13T16:24:38Z",
-   "type": "short",
-   "duration_s": 169,
-   "privacy": "private",
-   "views": 181,
-   "likes": 4,
-   "comments": 0
-  },
-  {
-   "id": "EPYScheoo_A",
-   "title": "cara menghidupkan kucing mati",
-   "published": "2013-12-15T08:56:15Z",
-   "type": "short",
-   "duration_s": 21,
-   "privacy": "private",
-   "views": 951,
-   "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "qzs2m-YefHc",
-   "title": "Harlem Shake Smekindo part 2",
-   "published": "2013-03-13T11:34:42Z",
-   "type": "short",
-   "duration_s": 77,
-   "privacy": "private",
-   "views": 234,
-   "likes": 7,
-   "comments": 0
-  },
-  {
-   "id": "0QnpDTnr62E",
-   "title": "Harlem Shake Smekindo part 1",
-   "published": "2013-03-06T06:29:51Z",
-   "type": "short",
-   "duration_s": 45,
-   "privacy": "private",
-   "views": 209,
-   "likes": 5,
    "comments": 0
   }
  ],

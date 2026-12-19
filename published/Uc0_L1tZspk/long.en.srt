@@ -1,0 +1,684 @@
+1
+00:00:00,000 --> 00:00:00,765
+In 1990,
+
+2
+00:00:00,765 --> 00:00:07,264
+the median rate of internet users across 116 countries with at least
+
+3
+00:00:07,264 --> 00:00:10,035
+five million people was 0.0%.
+
+4
+00:00:10,035 --> 00:00:10,800
+By 2024,
+
+5
+00:00:10,800 --> 00:00:13,285
+that median reached 81.5%,
+
+6
+00:00:13,285 --> 00:00:16,630
+marking an increase of 81.5 points.
+
+7
+00:00:16,630 --> 00:00:24,849
+Public records show a profound transformation in how connected populations became over
+
+8
+00:00:24,849 --> 00:00:25,996
+this period.
+
+9
+00:00:25,996 --> 00:00:32,973
+Here is how the numbers shifted across countries and regions between 1990
+
+10
+00:00:32,973 --> 00:00:33,833
+and 2024.
+
+11
+00:00:34,433 --> 00:00:39,567
+The chart tracks the median value across 116 countries,
+
+12
+00:00:39,567 --> 00:00:43,860
+each with populations of five million or more.
+
+13
+00:00:43,860 --> 00:00:44,607
+In 1990,
+
+14
+00:00:44,607 --> 00:00:48,993
+the median level of internet users sat at 0.0%.
+
+15
+00:00:48,993 --> 00:00:51,140
+At that starting point,
+
+16
+00:00:51,140 --> 00:00:58,047
+the typical country in this group recorded no measurable share of internet
+
+17
+00:00:58,047 --> 00:01:00,567
+users in public statistics.
+
+18
+00:01:00,567 --> 00:01:03,553
+Over the period leading to 2024,
+
+19
+00:01:03,553 --> 00:01:06,633
+that median figure rose to 81.5%.
+
+20
+00:01:06,633 --> 00:01:12,980
+That represents an overall change of plus 81.5 points for the median
+
+21
+00:01:12,980 --> 00:01:13,727
+country.
+
+22
+00:01:13,727 --> 00:01:18,580
+The line moves from 0.0% in 1990 up to 81.5% in 2024
+
+23
+00:01:18,580 --> 00:01:21,100
+across these 116 countries.
+
+24
+00:01:21,100 --> 00:01:27,820
+This single measure captures how the middle point of the dataset shifted
+
+25
+00:01:27,820 --> 00:01:28,473
+upward.
+
+26
+00:01:28,473 --> 00:01:33,607
+The baseline of 0.0% in 1990 gave way to 81.5% in 2024,
+
+27
+00:01:33,607 --> 00:01:40,233
+showing a substantial upward shift for the typical nation in the group.
+
+28
+00:01:40,833 --> 00:01:48,296
+Looking beyond the median line reveals how countries clustered together.
+
+29
+00:01:48,296 --> 00:01:55,241
+The shaded band on this chart displays the middle 80% of countries.
+
+30
+00:01:55,241 --> 00:01:56,070
+In 1990,
+
+31
+00:01:56,070 --> 00:02:02,704
+the middle 80% of countries spanned a very tight range from 0.0%
+
+32
+00:02:02,704 --> 00:02:03,533
+to 0.1%.
+
+33
+00:02:03,533 --> 00:02:09,026
+Almost every nation sat near the bottom of the scale.
+
+34
+00:02:09,026 --> 00:02:09,855
+By 2024,
+
+35
+00:02:09,855 --> 00:02:15,556
+the middle 80% of countries ranged from 23.8% to 95.8%.
+
+36
+00:02:15,556 --> 00:02:20,117
+While the median climbed from 0.0% to 81.5%,
+
+37
+00:02:20,117 --> 00:02:25,507
+an increase of 81.5 points across the 116 countries,
+
+38
+00:02:25,507 --> 00:02:29,445
+the distribution widened considerably.
+
+39
+00:02:29,445 --> 00:02:35,872
+The lower boundary of this middle group reached 23.8% in 2024,
+
+40
+00:02:35,872 --> 00:02:39,914
+while the upper boundary reached 95.8%.
+
+41
+00:02:39,914 --> 00:02:40,743
+In 1990,
+
+42
+00:02:40,743 --> 00:02:45,304
+the spread between 0.0% and 0.1% was narrow,
+
+43
+00:02:45,304 --> 00:02:46,548
+but by 2024,
+
+44
+00:02:46,548 --> 00:02:52,767
+the middle 80% occupied a wide span between 23.8% and 95.8%.
+
+45
+00:02:53,367 --> 00:02:54,712
+On this chart,
+
+46
+00:02:54,712 --> 00:03:00,382
+each dot represents an individual country in 1990 and 2024.
+
+47
+00:03:00,382 --> 00:03:01,151
+In 1990,
+
+48
+00:03:01,151 --> 00:03:07,110
+the dots were concentrated almost entirely at the very bottom.
+
+49
+00:03:07,110 --> 00:03:14,222
+The middle 80% of countries were positioned tightly between 0.0% and 0.1%.
+
+50
+00:03:14,222 --> 00:03:19,411
+Very few countries showed any measurable internet use.
+
+51
+00:03:19,411 --> 00:03:20,180
+By 2024,
+
+52
+00:03:20,180 --> 00:03:24,409
+the distribution looks completely different.
+
+53
+00:03:24,409 --> 00:03:30,944
+The dots have shifted upward and spread out along the vertical axis.
+
+54
+00:03:30,944 --> 00:03:36,806
+The middle 80% of countries now fall between 23.8% and 95.8%.
+
+55
+00:03:36,806 --> 00:03:42,188
+Some countries remain near the lower threshold of 23.8%,
+
+56
+00:03:42,188 --> 00:03:47,186
+while many others cluster toward the top near 95.8%.
+
+57
+00:03:47,186 --> 00:03:54,105
+The compact cluster between 0.0% and 0.1% seen in 1990 transitioned into
+
+58
+00:03:54,105 --> 00:03:55,835
+a dispersed field,
+
+59
+00:03:55,835 --> 00:04:01,986
+where the middle 80% of countries sit between 23.8% and 95.8% in
+
+60
+00:04:01,986 --> 00:04:02,467
+2024.
+
+61
+00:04:03,067 --> 00:04:13,344
+This chart highlights the countries with the biggest increases between 1990 and
+
+62
+00:04:13,344 --> 00:04:13,994
+2024.
+
+63
+00:04:13,994 --> 00:04:21,149
+Saudi Arabia moved from 0.0% in 1990 to 100.0% in 2024,
+
+64
+00:04:21,149 --> 00:04:25,442
+an increase of plus 100.0 points.
+
+65
+00:04:25,442 --> 00:04:32,727
+The United Arab Emirates also moved from 0.0% to 100.0%,
+
+66
+00:04:32,727 --> 00:04:37,931
+recording a change of plus 100.0 points.
+
+67
+00:04:37,931 --> 00:04:45,216
+Denmark began at 0.1% in 1990 and reached 99.8% in 2024,
+
+68
+00:04:45,216 --> 00:04:48,728
+a rise of plus 99.7 points.
+
+69
+00:04:48,728 --> 00:04:56,534
+Norway started at 0.7% in 1990 and climbed to 99.0% in 2024,
+
+70
+00:04:56,534 --> 00:05:01,607
+which was a change of plus 98.3 points.
+
+71
+00:05:01,607 --> 00:05:05,900
+Malaysia rose from 0.0% to 98.0%,
+
+72
+00:05:05,900 --> 00:05:11,104
+showing an increase of plus 98.0 points.
+
+73
+00:05:11,104 --> 00:05:11,884
+Korea,
+
+74
+00:05:11,884 --> 00:05:12,405
+Rep.
+
+75
+00:05:12,405 --> 00:05:17,739
+moved from 0.0% in 1990 to 97.9% in 2024,
+
+76
+00:05:17,739 --> 00:05:24,633
+marking a change of plus 97.9 points across the data.
+
+77
+00:05:25,233 --> 00:05:29,094
+At the other end of the dataset,
+
+78
+00:05:29,094 --> 00:05:37,419
+some countries recorded the smallest increases between 1990 and 2024.
+
+79
+00:05:37,419 --> 00:05:44,055
+Burundi recorded 0.0% in 1990 and reached 8.6% in 2024,
+
+80
+00:05:44,055 --> 00:05:47,795
+an increase of plus 8.6 points.
+
+81
+00:05:47,795 --> 00:05:54,552
+Uganda started at 0.0% in 1990 and rose to 8.9% in 2024,
+
+82
+00:05:54,552 --> 00:05:58,895
+showing a change of plus 8.9 points.
+
+83
+00:05:58,895 --> 00:06:02,515
+Chad moved from 0.0% to 12.6%,
+
+84
+00:06:02,515 --> 00:06:06,376
+an increase of plus 12.6 points.
+
+85
+00:06:06,376 --> 00:06:14,580
+The Central African Republic began at 0.0% in 1990 and reached 13.8%
+
+86
+00:06:14,580 --> 00:06:15,546
+in 2024,
+
+87
+00:06:15,546 --> 00:06:19,044
+a change of plus 13.8 points.
+
+88
+00:06:19,044 --> 00:06:22,664
+Niger rose from 0.0% to 15.6%,
+
+89
+00:06:22,664 --> 00:06:25,922
+a gain of plus 15.6 points.
+
+90
+00:06:25,922 --> 00:06:26,887
+Finally,
+
+91
+00:06:26,887 --> 00:06:33,281
+Afghanistan moved from 0.0% in 1990 to 16.1% in 2024,
+
+92
+00:06:33,281 --> 00:06:40,400
+reflecting an increase of plus 16.1 points over the period.
+
+93
+00:06:41,000 --> 00:06:50,279
+Comparing regional medians shows how numbers developed in different parts of the
+
+94
+00:06:50,279 --> 00:06:50,975
+world.
+
+95
+00:06:50,975 --> 00:06:51,903
+In 1990,
+
+96
+00:06:51,903 --> 00:06:56,658
+every region listed had a median of 0.0%.
+
+97
+00:06:56,658 --> 00:06:57,586
+By 2024,
+
+98
+00:06:57,586 --> 00:07:02,689
+Europe & Central Asia had a median of 92.7%.
+
+99
+00:07:02,689 --> 00:07:08,952
+East Asia & Pacific reached a median of 90.9% in 2024.
+
+100
+00:07:08,952 --> 00:07:11,272
+For the Middle East,
+
+101
+00:07:11,272 --> 00:07:12,780
+North Africa,
+
+102
+00:07:12,780 --> 00:07:16,260
+Afghanistan & Pakistan region,
+
+103
+00:07:16,260 --> 00:07:20,319
+the median rose from 0.0% to 82.0%.
+
+104
+00:07:20,319 --> 00:07:27,394
+Latin America & Caribbean recorded a median of 79.5% in 2024,
+
+105
+00:07:27,394 --> 00:07:29,830
+up from 0.0% in 1990.
+
+106
+00:07:29,830 --> 00:07:31,454
+In South Asia,
+
+107
+00:07:31,454 --> 00:07:36,673
+the regional median moved from 0.0% to 51.7%.
+
+108
+00:07:36,673 --> 00:07:39,341
+For Sub-Saharan Africa,
+
+109
+00:07:39,341 --> 00:07:45,604
+the median shifted from 0.0% in 1990 to 32.2% in 2024.
+
+110
+00:07:45,604 --> 00:07:50,823
+Each regional median started at 0.0% in 1990,
+
+111
+00:07:50,823 --> 00:07:54,767
+ending at distinct levels by 2024.
+
+112
+00:07:55,367 --> 00:08:04,036
+This spotlight compares Saudi Arabia directly against the median across all 116
+
+113
+00:08:04,036 --> 00:08:05,133
+countries.
+
+114
+00:08:05,133 --> 00:08:06,011
+In 1990,
+
+115
+00:08:06,011 --> 00:08:08,974
+Saudi Arabia stood at 0.0%,
+
+116
+00:08:08,974 --> 00:08:12,705
+matching the median value of 0.0%.
+
+117
+00:08:12,705 --> 00:08:13,583
+By 2024,
+
+118
+00:08:13,583 --> 00:08:19,070
+the median across the 116 countries reached 81.5%,
+
+119
+00:08:19,070 --> 00:08:22,582
+an increase of plus 81.5 points.
+
+120
+00:08:22,582 --> 00:08:26,533
+Saudi Arabia rose to 100.0% in 2024,
+
+121
+00:08:26,533 --> 00:08:33,336
+recording a change of plus 100.0 points between 1990 and 2024.
+
+122
+00:08:33,336 --> 00:08:40,579
+This placed Saudi Arabia above the median figure of 81.5% in 2024.
+
+123
+00:08:40,579 --> 00:08:43,652
+In the initial year of 1990,
+
+124
+00:08:43,652 --> 00:08:48,480
+both the country and the median sat at 0.0%.
+
+125
+00:08:48,480 --> 00:08:53,967
+While the typical nation climbed to 81.5% in 2024,
+
+126
+00:08:53,967 --> 00:08:57,040
+Saudi Arabia reached 100.0%,
+
+127
+00:08:57,040 --> 00:09:04,173
+marking one of the largest gains in the dataset with its increase
+
+128
+00:09:04,173 --> 00:09:08,233
+of plus 100.0 points over the period.
+
+129
+00:09:08,833 --> 00:09:16,029
+Here we look at Burundi alongside the median of the 116 countries.
+
+130
+00:09:16,029 --> 00:09:16,901
+In 1990,
+
+131
+00:09:16,901 --> 00:09:19,299
+Burundi began at 0.0%,
+
+132
+00:09:19,299 --> 00:09:24,205
+which was equal to the median figure of 0.0%.
+
+133
+00:09:24,205 --> 00:09:25,078
+By 2024,
+
+134
+00:09:25,078 --> 00:09:28,675
+the median country rose to 81.5%,
+
+135
+00:09:28,675 --> 00:09:33,036
+marking an increase of plus 81.5 points.
+
+136
+00:09:33,036 --> 00:09:34,235
+In Burundi,
+
+137
+00:09:34,235 --> 00:09:39,578
+the rate moved from 0.0% in 1990 to 8.6% in 2024,
+
+138
+00:09:39,578 --> 00:09:43,938
+which is an increase of plus 8.6 points.
+
+139
+00:09:43,938 --> 00:09:51,352
+This outcome placed Burundi below the median level of 81.5% in 2024.
+
+140
+00:09:51,352 --> 00:09:57,675
+While both the median and Burundi started at 0.0% in 1990,
+
+141
+00:09:57,675 --> 00:10:03,453
+Burundi recorded a change of plus 8.6 points by 2024.
+
+142
+00:10:03,453 --> 00:10:05,525
+Across the dataset,
+
+143
+00:10:05,525 --> 00:10:14,356
+Burundi registered the smallest recorded increase between 1990 and 2024 among the
+
+144
+00:10:14,356 --> 00:10:16,100
+nations tracked.
+
+145
+00:10:16,700 --> 00:10:24,170
+Taking a broader look across the entire dataset summarizes the overall direction
+
+146
+00:10:24,170 --> 00:10:25,570
+of the numbers.
+
+147
+00:10:25,570 --> 00:10:31,360
+Of the 116 countries with populations of five million or more,
+
+148
+00:10:31,360 --> 00:10:34,254
+116 rose between 1990 and 2024.
+
+149
+00:10:34,254 --> 00:10:37,709
+Exactly 0 fell between 1990 and 2024.
+
+150
+00:10:37,709 --> 00:10:43,965
+Every single country in the group saw an increase in its percentage
+
+151
+00:10:43,965 --> 00:10:45,832
+over this timeframe.
+
+152
+00:10:45,832 --> 00:10:46,579
+In 1990,
+
+153
+00:10:46,579 --> 00:10:49,661
+the median country stood at 0.0%,
+
+154
+00:10:49,661 --> 00:10:50,781
+and by 2024,
+
+155
+00:10:50,781 --> 00:10:52,368
+it reached 81.5%,
+
+156
+00:10:52,368 --> 00:10:55,356
+an increase of plus 81.5 points.
+
+157
+00:10:55,356 --> 00:10:59,465
+Although the extent of growth varied widely,
+
+158
+00:10:59,465 --> 00:11:05,534
+not one nation experienced a decline in its rate between 1990 and
+
+159
+00:11:05,534 --> 00:11:06,001
+2024.
+
+160
+00:11:06,001 --> 00:11:09,642
+All 116 countries recorded an increase,
+
+161
+00:11:09,642 --> 00:11:11,790
+while 0 countries fell,
+
+162
+00:11:11,790 --> 00:11:19,166
+reflecting a universal upward movement across all 116 countries included in the
+
+163
+00:11:19,166 --> 00:11:19,633
+data.
+
+164
+00:11:20,233 --> 00:11:22,147
+Between 1990 and 2024,
+
+165
+00:11:22,147 --> 00:11:27,716
+the median internet user rate rose from 0.0% to 81.5% across 116
+
+166
+00:11:27,716 --> 00:11:28,586
+countries.
+
+167
+00:11:28,586 --> 00:11:34,589
+Full source details appear on the screen and in the video description
+
+168
+00:11:34,589 --> 00:11:35,111
+below.
+
+169
+00:11:35,111 --> 00:11:40,941
+Which public dataset or global trend would you like to see explored
+
+170
+00:11:40,941 --> 00:11:42,507
+in our next video?
+
+171
+00:11:42,507 --> 00:11:45,900
+Share your suggestions in the comments.
+

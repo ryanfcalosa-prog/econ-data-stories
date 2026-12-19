@@ -1,0 +1,68 @@
+{
+ "script": {
+  "title": "Ukraine in Data: How Have Key Metrics Shifted Since 1990?",
+  "intro": "How has a nation of 39.0 million people changed over recent decades when tracked purely through official global numbers? In some metrics, the country moved far above global averages, while in others, figures dropped over time. What do these public records reveal about its long-term trajectories? We will examine the data across public charts to see where the numbers stand today.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "The latest data records the population of Ukraine at 39.0 million people. That baseline figure represents millions of lives and livelihoods captured across international tracking databases. Understanding a nation of 39.0 million requires looking closely at how broad measures of society, production, and daily life move over time. When we look at global datasets, every record tells part of a larger story. Public numbers give us an objective picture of how conditions change across decades. By starting with this baseline population figure of 39.0 million, we lay the groundwork to track specific economic and social measures. Up next, we begin placing this population figure into a broader geographical context."
+   },
+   {
+    "id": "s2",
+    "narration": "Visualizing Ukraine on a global map highlights a country with 39.0 million people. That population figure sits within a distinct geography tracked by international organizations. Looking at spatial data helps establish a clear frame of reference before examining long-term structural changes in economics and education. The total population of 39.0 million provides the context for evaluating national trends alongside global benchmarks. Statistical profiles allow us to view these public figures cleanly without speculation or narrative spin. Every dataset offers a baseline from which changes over time can be followed step by step. Next, we turn to trade metrics to see how goods and services flow relative to economic output."
+   },
+   {
+    "id": "s3",
+    "narration": "In 1990, exports made up 27.7 percent of Ukraine's gross domestic product. By 2025, that share moved to 25.3 percent. Looking at the median country, exports accounted for 23.1 percent of economic output in 1990 and grew to 30.8 percent by 2025. Over those thirty-five years, Ukraine moved from above the median level to below it. In the 2025 comparison of 108 large countries, Ukraine ranked number 67 out of 108. The metric shows how trade as a portion of overall domestic production shifted over time relative to global benchmark trends. The next chart shifts our attention to the structure of domestic industrial production."
+   },
+   {
+    "id": "s4",
+    "narration": "In 1992, manufacturing accounted for 44.6 percent of GDP in Ukraine. By 2025, that figure changed to 8.3 percent of GDP. Meanwhile, the median country recorded manufacturing at 16.3 percent of GDP in 1992, which adjusted to 12.9 percent in 2025. Over those thirty-three years, the share of manufacturing in Ukraine dropped significantly, placing it at rank number 76 out of 97 large countries in 2025. While the median country experienced a gradual shift, Ukraine went from a high starting percentage in 1992 to a single-digit figure in 2025. Next, we move from economic output metrics to health indicators for young children."
+   },
+   {
+    "id": "s5",
+    "narration": "Under-5 mortality in Ukraine stood at 19.2 per 1,000 live births in 1990. By 2024, that figure dropped to 7.9 per 1,000 live births. Looking at the median country over the same period, under-5 mortality was 58.1 per 1,000 live births in 1990 and fell to 16.3 per 1,000 in 2024. Over those thirty-four years, Ukraine maintained a rate well below the global median figure. In the 2024 global comparison, Ukraine held rank number 87 out of 125 large countries, where rank number 1 represents the highest mortality rate. Next, we examine how the national energy mix transformed over recent decades."
+   },
+   {
+    "id": "s6",
+    "narration": "In 2000, electricity from renewables made up 6.6 percent of total electricity in Ukraine. By 2022, that share expanded to 16.4 percent of electricity. During that same timeframe, the median country generated 20.0 percent of its electricity from renewable sources in 2000, rising to 35.2 percent by 2022. Over those twenty-two years, renewable generation in Ukraine grew, though its percentage remained below the median country figure at both points in time. The data reflects an upward movement in clean power generation within the national grid structure. Moving beyond infrastructure, our next chart looks at patterns in labor force participation among women."
+   },
+   {
+    "id": "s7",
+    "narration": "Female labor force participation in Ukraine was recorded at 53.6 percent of women aged 15 and older in 1990. By 2021, that participation rate stood at 47.7 percent. For the median country, the rate was 48.1 percent in 1990 and climbed to 53.7 percent in 2021. Over those thirty-one years, Ukraine moved from a level above the median country figure to one below it. The opposing directions created a clear crossover between the national trajectory and the median country benchmark over the tracking period. Up next, we turn our attention to higher education enrollment figures across the population."
+   },
+   {
+    "id": "s8",
+    "narration": "Tertiary school enrollment in Ukraine reached 46.6 percent gross in 1990. By 2024, that gross enrollment percentage rose to 87.2 percent. Across the world, the median country recorded tertiary school enrollment at 10.9 percent in 1990, which expanded to 54.4 percent in 2024. Over those thirty-four years, Ukraine retained a position substantially higher than the global median benchmark. In 2024, Ukraine achieved rank number 14 out of 85 large countries tracked for higher education enrollment. That placing positions it near the top of the dataset for gross tertiary school participation. Next, we examine overall economic output measured per individual person."
+   },
+   {
+    "id": "s9",
+    "narration": "In 1990, real GDP per person in Ukraine stood at $3,102 in constant 2015 US dollars. By 2025, that figure was $2,197 per person. Looking at global trends, the median country had a GDP per person of $2,742 in 1990, which grew to $4,809 in 2025. Over those thirty-five years, Ukraine moved from above the median income level to below it. In the 2025 dataset covering 120 large countries, Ukraine ranked at number 84 out of 120. The chart presents a distinct divergence between the national path and the median country line. Finally, we look at basic infrastructure access across the entire country."
+   },
+   {
+    "id": "s10",
+    "narration": "Access to electricity in Ukraine stood at 100.0 percent of the population in 1995 and remained at 100.0 percent in 2024. By comparison, the median country saw electricity access rise from 98.3 percent of its population in 1995 to 99.8 percent in 2024. Over those twenty-nine years, Ukraine maintained complete universal access across its recorded population. In the 2024 ranking of 126 large countries, Ukraine held rank number 30 out of 126, sharing the top tier with other nations that achieved universal coverage. This infrastructure metric rounds out our examination across these public datasets."
+   }
+  ],
+  "outro": "These datasets trace how Ukraine's numbers evolved across education, production, trade, health, and infrastructure. All source datasets are displayed on screen and linked in the description below. What dataset or nation would you like to see explored in our next script? Share your suggestions in the comments section below.",
+  "_words": 1131
+ },
+ "meta": {
+  "title": "Ukraine in Data: How Have Key Metrics Shifted Since 1990?",
+  "description": "This video examines official public datasets for Ukraine across recent decades. Using statistics from international organizations, it tracks key measures including trade as a share of output, manufacturing production, under-5 child mortality, renewable electricity generation, female labor force participation, tertiary education enrollment, and real GDP per person.\n\nEach metric is presented alongside global median benchmarks to show how national figures moved over time relative to broader international trends.\n\n#ukraine #data #economics",
+  "tags": [
+   "ukraine data",
+   "economic statistics",
+   "global trends",
+   "world bank data",
+   "gdp per capita",
+   "manufacturing trends",
+   "tertiary education",
+   "renewable energy",
+   "public datasets",
+   "data visualization"
+  ],
+  "thumbnail_text": "TRACKING THE SHIFTS",
+  "comment": "Which of these public metrics surprised you the most, or what dataset would you like to see explored next?"
+ }
+}

@@ -41,6 +41,8 @@ schedule:
 topics:
   # How many candidates of each format go to the Gemini ranking (more = more often picked).
   format_quota: {divergence: 4, relationship: 3, country_profile: 2, then_vs_now: 1}
+  # Countries in active war or occupation: their charts invite political comments (channel rule: no politics).
+  avoid_countries: [UKR, RUS, ISR, PSE, SYR, YEM, SDN, SSD, AFG, MMR, LBY, IRQ, LBN, HTI, SOM, PRK, IRN, BLR]
   min_surprise: 6               # Gemini 1-10 "would viewers guess wrong?" score; prefer stories at or above this
 
 upload:

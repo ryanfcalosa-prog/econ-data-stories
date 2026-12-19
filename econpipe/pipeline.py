@@ -47,8 +47,13 @@ def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, 
     from .stories import all_candidates
     recent_countries = {c for h in history[-6:] for c in h.get("countries", [])}
     cands = all_candidates(datasets, pop, regions, cfg, seed, recent_countries)
+    avoid = set(cfg.get("topics", {}).get("avoid_countries", []))
     ok = []
     for c in cands:
+        hit = avoid.intersection(c.to_dict().get("countries", []))
+        if hit:
+            log(f"[topic] skip '{c.working_title}': sensitive country {sorted(hit)}")
+            continue
         allowed, why = checks.story_allowed(c.to_dict(), history, cfg["anti_repetition"])
         if allowed and len(c.scenes) >= 7:
             ok.append(c)

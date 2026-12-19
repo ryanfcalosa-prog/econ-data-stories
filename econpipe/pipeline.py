@@ -301,7 +301,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
 
     translations = {}
     langs = cfg["upload"].get("translate_languages", [])
-    if langs and not offline:
+    if langs and not offline and not dry_run:  # dry runs save the 20-requests/day Gemini quota
         from .translate import translate_all
         translations = translate_all(llm, langs, meta["title"], desc, Path(info["srt"]), run_dir)
         result["translations"] = sorted(translations)

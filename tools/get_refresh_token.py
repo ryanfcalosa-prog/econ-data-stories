@@ -13,7 +13,9 @@ import sys
 
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl",
+          # optional, for the growth dashboard: watch time + a Drive mirror of the stats (stats workflow)
+          "https://www.googleapis.com/auth/yt-analytics.readonly", "https://www.googleapis.com/auth/drive.file"]
 
 path = sys.argv[1] if len(sys.argv) > 1 else "client_secret.json"
 flow = InstalledAppFlow.from_client_secrets_file(path, SCOPES)

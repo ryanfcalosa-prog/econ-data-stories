@@ -19,6 +19,11 @@ BG = "#0f1626"
 FG = "#e8edf5"
 MUTED = "#7a8599"
 GRID = "#25304a"
+THEMES = {
+    "dark": {"bg": "#0f1626", "fg": "#e8edf5", "muted": "#7a8599", "grid": "#25304a", "cap_bg": "#000000"},
+    "cream": {"bg": "#f4efe6", "fg": "#14213d", "muted": "#7d7364", "grid": "#e2d9c8", "cap_bg": "#14213d"},
+}
+CREAM_PALETTE = ["#e4572e", "#1d4e89", "#2a9d8f", "#c9a227", "#7b2cbf", "#6c757d", "#bc4749"]
 PALETTES = [
     ["#4cc9f0", "#ffd166", "#f72585", "#06d6a0", "#a78bfa", "#f4a261", "#90be6d"],
     ["#ffb703", "#8ecae6", "#fb8500", "#2a9d8f", "#e76f51", "#c77dff", "#b5e48c"],
@@ -28,7 +33,19 @@ PALETTES = [
 
 def ease(p: float) -> float:
     p = min(max(p, 0.0), 1.0)
-    return 1 - (1 - p) ** 3
+    return p * p * (3 - 2 * p)  # smoothstep: gentle start and finish, works for long line reveals
+
+
+_WORLD = None
+
+
+def _world() -> dict:
+    global _WORLD
+    if _WORLD is None:
+        import json
+        from pathlib import Path
+        _WORLD = json.loads((Path(__file__).parent / "data" / "world110m.json").read_text())
+    return _WORLD
 
 
 def tick_formatter(fmt: str):
@@ -80,53 +97,60 @@ def _frac(ax, y: float) -> float:
 
 
 class Renderer:
-    def __init__(self, width: int, height: int, brand: str, palette_index: int = 0):
+    def __init__(self, width: int, height: int, brand: str, palette_index: int = 0, theme: str = "dark"):
         self.w, self.h = width, height
         self.portrait = height > width
         self.brand = brand
-        self.colors = PALETTES[palette_index % len(PALETTES)]
+        self.palette_index = palette_index
         self.dpi = 100
-        self.fig = plt.figure(figsize=(width / self.dpi, height / self.dpi), dpi=self.dpi, facecolor=BG)
+        self.fig = plt.figure(figsize=(width / self.dpi, height / self.dpi), dpi=self.dpi)
         self.s = width / 1920 if not self.portrait else 0.95  # font scale
+        self.set_theme(theme)
+
+    def set_theme(self, theme: str) -> None:
+        t = THEMES.get(theme, THEMES["dark"])
+        self.theme = theme
+        self.bg, self.fg, self.muted, self.grid, self.cap_bg = t["bg"], t["fg"], t["muted"], t["grid"], t["cap_bg"]
+        self.colors = CREAM_PALETTE if theme == "cream" else PALETTES[self.palette_index % len(PALETTES)]
 
     # ---------------------------------------------------------------- frame shell
     def _frame(self, spec: dict, caption: str | None):
         fig = self.fig
         fig.clf()
-        fig.patch.set_facecolor(BG)
+        fig.patch.set_facecolor(self.bg)
         s = self.s
         title_y = 0.93 if not self.portrait else 0.90
         wrap = 48 if not self.portrait else 26
         title = "\n".join(textwrap.wrap(spec.get("title", ""), wrap)[:2])
-        fig.text(0.06, title_y, title, color=FG, fontsize=40 * s, fontweight="bold", va="top")
+        fig.text(0.06, title_y, title, color=self.fg, fontsize=40 * s, fontweight="bold", va="top")
         if spec.get("subtitle"):
             sub_y = title_y - (0.075 if not self.portrait else 0.075) * (1 + title.count("\n") * 0.9)
-            fig.text(0.06, sub_y, spec["subtitle"], color=MUTED, fontsize=22 * s, va="top")
-        fig.text(0.94, 0.965 if not self.portrait else 0.97, self.brand, color=MUTED, fontsize=18 * s,
+            fig.text(0.06, sub_y, spec["subtitle"], color=self.muted, fontsize=22 * s, va="top")
+        fig.text(0.94, 0.965 if not self.portrait else 0.97, self.brand, color=self.muted, fontsize=18 * s,
                  ha="right", va="top", fontweight="bold")
         src = spec.get("source", "")
         src_lines = textwrap.wrap(src, 120 if not self.portrait else 52)
-        fig.text(0.06, 0.03 if not self.portrait else 0.035, "\n".join(src_lines[:3]), color=MUTED,
+        fig.text(0.06, 0.03 if not self.portrait else 0.035, "\n".join(src_lines[:3]), color=self.muted,
                  fontsize=15 * s, va="bottom")
         if caption:
             cy = 0.22 if self.portrait else 0.16
             fig.text(0.5, cy, "\n".join(textwrap.wrap(caption, 22 if self.portrait else 60)), color="white",
                      fontsize=(46 if self.portrait else 30) * s, fontweight="bold", ha="center", va="center",
-                     bbox=dict(boxstyle="round,pad=0.4", fc="#000000", ec="none", alpha=0.55))
+                     bbox=dict(boxstyle="round,pad=0.4", fc=self.cap_bg, ec="none", alpha=0.6))
 
     def _axes(self, label_chars: int = 0):
-        rect = [0.08, 0.13, 0.80, 0.63] if not self.portrait else [0.14, 0.36, 0.76, 0.38]
+        rect = [0.08, 0.13, 0.80, 0.63] if not self.portrait else [0.13, 0.33, 0.76, 0.45]
         if label_chars > 14:  # leave room on the right for long end labels
             shrink = min(0.20 if not self.portrait else 0.22, (label_chars - 14) * (0.0085 if not self.portrait else 0.016))
             rect[2] -= shrink
         ax = self.fig.add_axes(rect)
-        ax.set_facecolor(BG)
+        ax.set_facecolor(self.bg)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         for side in ("left", "bottom"):
-            ax.spines[side].set_color(GRID)
-        ax.tick_params(colors=MUTED, labelsize=18 * self.s)
-        ax.grid(True, color=GRID, linewidth=1, alpha=0.8)
+            ax.spines[side].set_color(self.grid)
+        ax.tick_params(colors=self.muted, labelsize=18 * self.s)
+        ax.grid(True, color=self.grid, linewidth=1, alpha=0.8)
         ax.set_axisbelow(True)
         return ax
 
@@ -141,9 +165,13 @@ class Renderer:
         self._frame(spec, caption)
         kind = spec["type"]
         getattr(self, f"_{kind}")(spec, p)
-        if overlay:
-            self.fig.text(0.5, 0.5, overlay, color="white", fontsize=110 * self.s, fontweight="bold",
-                          ha="center", va="center", bbox=dict(boxstyle="round,pad=0.3", fc="#000000", ec="none", alpha=0.6))
+        if overlay:  # hook text (Shorts): wrapped, big, on a solid accent box
+            wrapped = "\n".join(textwrap.wrap(overlay, 16 if self.portrait else 28))
+            self.fig.text(0.5, 0.56 if self.portrait else 0.5, wrapped, color="white",
+                          fontsize=(84 if self.portrait else 90) * self.s, fontweight="bold", ha="center", va="center",
+                          linespacing=1.05,
+                          bbox=dict(boxstyle="round,pad=0.45", fc=self.colors[0] if self.theme == "cream" else "#e4572e",
+                                    ec="none", alpha=0.96))
         return self._to_array()
 
     def _line(self, spec, p):
@@ -185,7 +213,7 @@ class Renderer:
                 ci += 1
                 lw = 5 if not self.portrait else 6
             else:
-                color, lw = MUTED, 3
+                color, lw = self.muted, 3
             ax.plot([q[0] for q in pts], [q[1] for q in pts], color=color, linewidth=lw,
                     linestyle="--" if s.get("dashed") else "-", solid_capstyle="round")
             tx, ty = pts[-1]
@@ -249,11 +277,11 @@ class Renderer:
             ax.scatter(v, gi + jitter, s=140, color=self.colors[gi], alpha=0.75 * alpha, edgecolor="none")
             med = float(np.median(v))
             if alpha > 0.5:
-                ax.plot([med, med], [gi - 0.32, gi + 0.32], color=FG, linewidth=4)
-                ax.annotate(f"median {short_value(med, fmt)}", (med, gi + 0.34), color=FG, fontsize=17 * self.s,
+                ax.plot([med, med], [gi - 0.32, gi + 0.32], color=self.fg, linewidth=4)
+                ax.annotate(f"median {short_value(med, fmt)}", (med, gi + 0.34), color=self.fg, fontsize=17 * self.s,
                             ha="center", va="bottom")
         ax.set_yticks(range(len(spec["groups"])))
-        ax.set_yticklabels([g["label"] for g in spec["groups"]], fontsize=24 * self.s, color=FG)
+        ax.set_yticklabels([g["label"] for g in spec["groups"]], fontsize=24 * self.s, color=self.fg)
         ax.set_ylim(-0.6, len(spec["groups"]) - 0.3)
 
     def _scatter(self, spec, p):
@@ -265,10 +293,10 @@ class Renderer:
             ax.set_xscale("log")
         ax.xaxis.set_major_formatter(tick_formatter(spec.get("fmt_x", "num")))
         ax.yaxis.set_major_formatter(tick_formatter(spec.get("fmt", "num")))
-        ax.set_xlabel(spec.get("x_label", ""), color=MUTED, fontsize=18 * self.s)
-        ax.set_ylabel(spec.get("y_label", ""), color=MUTED, fontsize=18 * self.s)
+        ax.set_xlabel(spec.get("x_label", ""), color=self.muted, fontsize=18 * self.s)
+        ax.set_ylabel(spec.get("y_label", ""), color=self.muted, fontsize=18 * self.s)
         hl = set(spec.get("labels", []))
-        base = MUTED if hl else self.colors[0]
+        base = self.muted if hl else self.colors[0]
         ax.scatter(x, y, s=120, color=base, alpha=0.7 * p, edgecolor="none")
         if hl and p > 0.5:
             for i, q in enumerate(pts):
@@ -277,6 +305,59 @@ class Renderer:
                     ax.scatter([q["x"]], [q["y"]], s=260, color=c, zorder=5)
                     ax.annotate(q["label"], (q["x"], q["y"]), xytext=(10, 8), textcoords="offset points",
                                 color=c, fontsize=20 * self.s, fontweight="bold")
+
+    def _map(self, spec, p):
+        """World map. spec: {"highlight": [iso, ...]} colours those countries, or {"values": {iso: v}}
+        makes a choropleth with a small legend. Countries appear progressively with p."""
+        from matplotlib.collections import PolyCollection
+        world = _world()
+        rect = [0.03, 0.10, 0.94, 0.72] if not self.portrait else [0.02, 0.36, 0.96, 0.36]
+        ax = self.fig.add_axes(rect)
+        ax.set_facecolor(self.bg)
+        ax.set_axis_off()
+        ax.set_xlim(-170, 190)
+        ax.set_ylim(-58, 84)
+        ax.set_aspect("equal" if not self.portrait else "auto")
+        hl = spec.get("highlight", [])
+        vals = spec.get("values", {})
+        base = self.grid
+        polys, colors = [], []
+        if vals:
+            import matplotlib.colors as mcolors
+            lo, hi = min(vals.values()), max(vals.values())
+            cmap = mcolors.LinearSegmentedColormap.from_list("m", [self.muted, self.colors[0]])
+        for iso, rings in world.items():
+            if vals and iso in vals:
+                frac = (vals[iso] - lo) / (hi - lo) if hi > lo else 1.0
+                c = cmap(min(1.0, frac) * min(1.0, p * 1.3))
+            elif iso in hl:
+                k = hl.index(iso)
+                c = self.colors[k % len(self.colors)] if p > 0.15 * (k + 1) else base
+            else:
+                c = base
+            for ring in rings:
+                polys.append(ring)
+                colors.append(c)
+        ax.add_collection(PolyCollection(polys, facecolors=colors, edgecolors=self.bg, linewidths=0.6))
+        if hl and p > 0.4:
+            for k, iso in enumerate(hl):
+                if iso in world:
+                    ring = max(world[iso], key=len)
+                    cx = sum(q[0] for q in ring) / len(ring)
+                    cy = sum(q[1] for q in ring) / len(ring)
+                    label = spec.get("labels", {}).get(iso, iso)
+                    ax.annotate(label, (cx, cy), xytext=(0, 26 * self.s), textcoords="offset points", ha="center",
+                                color=self.colors[k % len(self.colors)], fontsize=26 * self.s, fontweight="bold",
+                                bbox=dict(boxstyle="round,pad=0.25", fc=self.bg, ec="none", alpha=0.8))
+        if vals:
+            fmt = spec.get("fmt", "num")
+            self.fig.text(0.06, 0.085 if not self.portrait else 0.33, f"{short_value(lo, fmt)}", color=self.muted,
+                          fontsize=18 * self.s, va="center")
+            self.fig.text(0.22, 0.085 if not self.portrait else 0.33, f"{short_value(hi, fmt)}", color=self.colors[0],
+                          fontsize=18 * self.s, va="center", fontweight="bold")
+            bar = self.fig.add_axes([0.10, 0.075 if not self.portrait else 0.325, 0.11, 0.02])
+            bar.imshow(np.linspace(0, 1, 50)[None, :], aspect="auto", cmap=cmap)
+            bar.set_axis_off()
 
     def _stat(self, spec, p):
         items = spec["items"]
@@ -289,17 +370,17 @@ class Renderer:
             c = self.colors[i % len(self.colors)]
             self.fig.text(cx, cy, count_up(it["value"], p), color=c, fontsize=(88 if n <= 2 else 72) * self.s,
                           fontweight="bold", ha="center", va="center")
-            self.fig.text(cx, cy - (0.11 if not self.portrait else 0.06), it["label"], color=FG,
+            self.fig.text(cx, cy - (0.11 if not self.portrait else 0.06), it["label"], color=self.fg,
                           fontsize=28 * self.s, ha="center", va="center")
 
     def _title(self, spec, p):
         self.fig.text(0.5, 0.42, "\n".join(textwrap.wrap(spec.get("headline", ""), 34 if not self.portrait else 18)),
-                      color=FG, fontsize=60 * self.s, fontweight="bold", ha="center", va="center", alpha=p)
+                      color=self.fg, fontsize=60 * self.s, fontweight="bold", ha="center", va="center", alpha=p)
 
     def _credits(self, spec, p):
         lines = spec.get("lines", [])
         for i, line in enumerate(lines[:8]):
-            self.fig.text(0.08, 0.72 - i * 0.07, "• " + line, color=FG if i else self.colors[0],
+            self.fig.text(0.08, 0.72 - i * 0.07, "• " + line, color=self.fg if i else self.colors[0],
                           fontsize=22 * self.s, va="center", alpha=min(1, p * 1.5))
 
 
@@ -317,3 +398,81 @@ def count_up(value: str, p: float) -> str:
     sign = "+" if tok.startswith("+") and cur >= 0 else ""
     txt = f"{sign}{cur:,.{decimals}f}" if "," in tok or abs(target) >= 1000 else f"{sign}{cur:.{decimals}f}"
     return value[: m.start()] + txt + value[m.end():]
+
+
+# ---------------------------------------------------------------- thumbnail (brand style: cream editorial)
+CREAM, NAVY, RED = "#f4efe6", "#14213d", "#e4572e"
+THUMB_COLORS = [RED, "#1d4e89", "#2a9d8f", "#c9a227", "#7b2cbf", "#6c757d"]
+
+
+def _fit_text(fig, text: str, x: float, y: float, max_w: float, max_h: float, color: str, max_size: int = 150):
+    """Largest font size (wrapping to <=3 lines) whose box fits max_w x max_h (figure fractions)."""
+    words = text.split()
+    renderer = fig.canvas.get_renderer()
+    best = None
+    for size in range(max_size, 30, -6):
+        for lines in (1, 2, 3):
+            per = max(1, int(np.ceil(len(words) / lines)))
+            wrapped = "\n".join(" ".join(words[i:i + per]) for i in range(0, len(words), per))
+            t = fig.text(x, y, wrapped, fontsize=size, fontweight="black", color=color, va="top", ha="left",
+                         linespacing=0.95)
+            bb = t.get_window_extent(renderer=renderer).transformed(fig.transFigure.inverted())
+            if bb.width <= max_w and bb.height <= max_h:
+                best = t
+                break
+            t.remove()
+        if best:
+            return best
+    return fig.text(x, y, text, fontsize=30, fontweight="black", color=color, va="top", ha="left")
+
+
+def thumbnail_image(chart: dict, text: str, brand: str, stats: list[dict] | None = None,
+                    width: int = 1280, height: int = 720) -> np.ndarray:
+    fig = plt.figure(figsize=(width / 100, height / 100), dpi=100, facecolor=CREAM)
+    fig.patch.set_facecolor(CREAM)
+    # red accent bar + brand
+    fig.add_artist(plt.Rectangle((0, 0.955), 1, 0.045, transform=fig.transFigure, color=NAVY))
+    fig.text(0.035, 0.977, brand.upper(), color=CREAM, fontsize=17, fontweight="bold", va="center")
+    # chart on the right, no clutter
+    ax = fig.add_axes([0.50, 0.12, 0.46, 0.76])
+    ax.set_facecolor(CREAM)
+    for side in ("top", "right", "left"):
+        ax.spines[side].set_visible(False)
+    ax.spines["bottom"].set_color("#b8ad9a")
+    ax.tick_params(colors="#7d7364", labelsize=15, left=False, labelleft=False)
+    ax.grid(axis="y", color="#e2d9c8", linewidth=1.5)
+    ax.margins(x=0.06, y=0.12)
+    kind = chart.get("type")
+    if kind == "line":
+        for i, sr in enumerate([s for s in chart["series"] if s.get("highlight", True)][:4]):
+            xs, ys = [p[0] for p in sr["points"]], [p[1] for p in sr["points"]]
+            c = THUMB_COLORS[i % len(THUMB_COLORS)]
+            ax.plot(xs, ys, color=c, linewidth=9, solid_capstyle="round")
+            ax.scatter([xs[-1]], [ys[-1]], s=420, color=c, zorder=5, edgecolor=CREAM, linewidth=3)
+        if chart.get("invert_y"):
+            ax.invert_yaxis()
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}"))
+        ax.locator_params(axis="x", nbins=3)
+    elif kind == "slope":
+        y0, y1 = chart["years"]
+        for i, l in enumerate(chart["lines"][:4]):
+            c = THUMB_COLORS[i % len(THUMB_COLORS)]
+            ax.plot([0, 1], [l["from"], l["to"]], color=c, linewidth=9, solid_capstyle="round")
+            ax.scatter([0, 1], [l["from"], l["to"]], s=380, color=c, zorder=5, edgecolor=CREAM, linewidth=3)
+        ax.set_xticks([0, 1])
+        ax.set_xticklabels([str(y0), str(y1)])
+    else:
+        ax.set_visible(False)
+    # headline on the left, sized to fit
+    _fit_text(fig, text.upper(), 0.04, 0.88, 0.44, 0.40 if stats else 0.70, NAVY)
+    # contrast numbers under the headline
+    if stats:
+        for i, it in enumerate(stats[:2]):
+            y = 0.40 - i * 0.20
+            c = THUMB_COLORS[i % len(THUMB_COLORS)]
+            fig.text(0.04, y, it["value"], color=c, fontsize=58, fontweight="black", va="center")
+            fig.text(0.04, y - 0.085, it["label"], color=NAVY, fontsize=22, fontweight="bold", va="center")
+    fig.canvas.draw()
+    img = np.asarray(fig.canvas.buffer_rgba())[:, :, :3].copy()
+    plt.close(fig)
+    return img

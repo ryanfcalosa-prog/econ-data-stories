@@ -84,8 +84,30 @@ def _eligible(ds: Dataset, pop: pd.DataFrame, min_pop: float) -> pd.DataFrame:
     return panel[panel.index.isin(big)]
 
 
+# Everyday English names for viewers (World Bank style "Korea, Rep." sounds odd when read aloud).
+COMMON_NAMES = {
+    "KOR": "South Korea", "PRK": "North Korea", "VEN": "Venezuela", "IRN": "Iran", "EGY": "Egypt",
+    "COD": "DR Congo", "COG": "Republic of the Congo", "LAO": "Laos", "YEM": "Yemen", "RUS": "Russia",
+    "SYR": "Syria", "VNM": "Vietnam", "KGZ": "Kyrgyzstan", "SVK": "Slovakia", "HKG": "Hong Kong",
+    "GMB": "The Gambia", "BHS": "The Bahamas", "CIV": "Côte d'Ivoire", "TUR": "Türkiye", "CZE": "Czechia",
+    "MKD": "North Macedonia", "FSM": "Micronesia", "MAC": "Macao", "BOL": "Bolivia", "TZA": "Tanzania",
+    "MDA": "Moldova", "PSE": "Palestinian territories", "USA": "United States", "GBR": "United Kingdom",
+    "ARE": "United Arab Emirates", "CAF": "Central African Republic", "DOM": "Dominican Republic",
+}
+
+
+def clean_name(iso: str, raw: str) -> str:
+    if iso in COMMON_NAMES:
+        return COMMON_NAMES[iso]
+    raw = str(raw)
+    if ", " in raw:  # "Bahamas, The" / "Something, Rep." -> drop the suffix
+        raw = raw.split(", ")[0]
+    return raw
+
+
 def _names(ds: Dataset) -> dict:
-    return ds.df.drop_duplicates("iso3").set_index("iso3")["country"].to_dict()
+    raw = ds.df.drop_duplicates("iso3").set_index("iso3")["country"].to_dict()
+    return {iso: clean_name(iso, n) for iso, n in raw.items()}
 
 
 def _series(panel: pd.DataFrame, iso: str, y0: int, y1: int) -> list[list[float]]:
@@ -161,23 +183,9 @@ def divergence(ds: Dataset, pop, min_pop, related: list[Dataset], rng: random.Ra
     st.add_scene({"type": "stat", "title": f"{ds.title}, {y0}", "source": ds.credit,
                   "items": [{"label": na, "value": fmt_value(a0, f)}, {"label": nb, "value": fmt_value(b0, f)}]},
                  [fa], "Hook: the two countries started almost level")
-    st.add_scene(_base_chart("line", ds, f"{na} vs {nb}, {y0}–{y1}",
-                             series=[{"label": na, "points": _series(panel, a, y0, y1), "highlight": True},
-                                     {"label": nb, "points": _series(panel, b, y0, y1), "highlight": True}]),
-                 [fa, fb], "The full paths side by side")
-    st.add_scene({"type": "stat", "title": f"{ds.title}, {y1}", "source": ds.credit,
-                  "items": [{"label": na, "value": fmt_value(a1, f)}, {"label": nb, "value": fmt_value(b1, f)},
-                            {"label": "Ratio", "value": f"{ratio:.1f}x"}]},
-                 [fb, fr], "Where they are now")
-    med = _median_series(panel, y0, y1)
-    m0, m1 = med[0][1], med[-1][1]
-    fm = st.add_fact(f"Median of {len(sub)} countries with 5M+ people: {fmt_value(m0, f)} in {y0}, {fmt_value(m1, f)} in {y1}",
-                     [display_number(m0, f), display_number(m1, f), len(sub)], [y0, y1])
-    st.add_scene(_base_chart("line", ds, "Against the global middle",
-                             series=[{"label": na, "points": _series(panel, a, y0, y1), "highlight": True},
-                                     {"label": nb, "points": _series(panel, b, y0, y1), "highlight": True},
-                                     {"label": "Median country", "points": med, "highlight": False, "dashed": True}]),
-                 [fm], "Context: how both compare with the median country")
+    st.add_scene({"type": "map", "title": f"{na} and {nb}", "subtitle": f"Same starting point in {y0}",
+                  "source": ds.credit, "highlight": [a, b], "labels": {a: na, b: nb}},
+                 [fa], "Where the two countries are on the map (geography only, no other claims)")
     mid = (y0 + y1) // 2
     for lo, hi, label in ((y0, mid, "first"), (mid, y1, "second")):
         va, vb = _value(panel, a, lo), _value(panel, b, lo)
@@ -194,6 +202,20 @@ def divergence(ds: Dataset, pop, min_pop, related: list[Dataset], rng: random.Ra
                                  series=[{"label": na, "points": _series(panel, a, lo, hi), "highlight": True},
                                          {"label": nb, "points": _series(panel, b, lo, hi), "highlight": True}]),
                      [fid], f"Zoom on {lo}–{hi}: when the gap opened")
+    # Suspense order: start level -> first half -> second half -> full picture -> median -> rank -> verdict.
+    st.add_scene(_base_chart("line", ds, f"{na} vs {nb}, {y0}–{y1}",
+                             series=[{"label": na, "points": _series(panel, a, y0, y1), "highlight": True},
+                                     {"label": nb, "points": _series(panel, b, y0, y1), "highlight": True}]),
+                 [fa, fb], "The full paths side by side")
+    med = _median_series(panel, y0, y1)
+    m0, m1 = med[0][1], med[-1][1]
+    fm = st.add_fact(f"Median of {len(sub)} countries with 5M+ people: {fmt_value(m0, f)} in {y0}, {fmt_value(m1, f)} in {y1}",
+                     [display_number(m0, f), display_number(m1, f), len(sub)], [y0, y1])
+    st.add_scene(_base_chart("line", ds, "Against the global middle",
+                             series=[{"label": na, "points": _series(panel, a, y0, y1), "highlight": True},
+                                     {"label": nb, "points": _series(panel, b, y0, y1), "highlight": True},
+                                     {"label": "Median country", "points": med, "highlight": False, "dashed": True}]),
+                 [fm], "Context: how both compare with the median country")
     ranks = panel.rank(ascending=False)
     ra = [[int(y), float(v)] for y, v in ranks.loc[a].items() if y0 <= y <= y1 and pd.notna(v)]
     rb = [[int(y), float(v)] for y, v in ranks.loc[b].items() if y0 <= y <= y1 and pd.notna(v)]
@@ -220,15 +242,18 @@ def divergence(ds: Dataset, pop, min_pop, related: list[Dataset], rng: random.Ra
                           [display_number(sa[0][1], rel.fmt), display_number(sa[-1][1], rel.fmt),
                            display_number(sb[0][1], rel.fmt), display_number(sb[-1][1], rel.fmt)],
                           [sa[0][0], sa[-1][0], sb[0][0], sb[-1][0]])
-        st.add_scene(_base_chart("line", rel, f"Another lens: {rel.title}",
+        st.add_scene(_base_chart("line", rel, f"Also: {rel.title}",
                                  series=[{"label": na, "points": sa, "highlight": True},
                                          {"label": nb, "points": sb, "highlight": True}]),
                      [fid], f"A related indicator, described only (no cause claimed): {rel.title}")
         st.indicators.append(f"{rel.source}:{rel.id}")
         st.credits.append(rel.credit)
         st.urls.append(rel.url)
-        if len(st.scenes) >= 10:
-            break
+        break  # one related indicator at most: more of them breaks the story
+    st.add_scene({"type": "stat", "title": f"{ds.title}, {y1}", "source": ds.credit,
+                  "items": [{"label": na, "value": fmt_value(a1, f)}, {"label": nb, "value": fmt_value(b1, f)},
+                            {"label": "Ratio", "value": f"{ratio:.1f}x"}]},
+                 [fb, fr], "The verdict: where they are now")
     ga, gb = _cagr(a0, a1, y1 - y0), _cagr(b0, b1, y1 - y0)
     fg = st.add_fact(f"Average yearly change {y0}–{y1}: {na} {ga:+.1f}%, {nb} {gb:+.1f}%", [round(ga, 1), round(gb, 1)], [y0, y1])
     st.add_scene({"type": "stat", "title": f"Average yearly change, {y0}–{y1}", "source": ds.credit,
@@ -271,6 +296,9 @@ def then_vs_now(ds: Dataset, pop, min_pop, regions: pd.Series, rng: random.Rando
                              groups=[{"label": str(y0), "values": [float(v) for v in sub[y0]]},
                                      {"label": str(y1), "values": [float(v) for v in sub[y1]]}]),
                  [fb], "Each dot is a country: how the whole distribution moved")
+    st.add_scene({"type": "map", "title": f"{ds.title}, {y1}", "subtitle": ds.unit, "source": ds.credit,
+                  "fmt": f, "values": {iso: float(v) for iso, v in sub[y1].items()}},
+                 [fb], f"The world map coloured by {y1} values (darker = lower, brighter = higher)")
     if f in POSITIVE_FMTS and (sub > 0).all().all():
         change = (sub[y1] / sub[y0] - 1) * 100
         unit_word = "%"
@@ -376,6 +404,9 @@ def country_profile(datasets: list[Dataset], pop, min_pop, rng: random.Random, p
                                                "items": [{"label": "Population", "value": f"{popv / 1e6:.1f}M"},
                                                          {"label": "Indicators", "value": str(len(st.scenes))}]},
                          "facts": [fp], "brief": f"Hook: introduce {name} and what we'll look at"})
+    st.scenes.insert(1, {"id": "m", "chart": {"type": "map", "title": name, "subtitle": "Where it is", "source": st.credits[0],
+                                              "highlight": [iso], "labels": {iso: name}},
+                         "facts": [fp], "brief": f"{name} on the world map (geography only, no other claims)"})
     for i, sc in enumerate(st.scenes):
         sc["id"] = f"s{i + 1}"
     st.score = len(st.scenes)

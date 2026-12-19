@@ -166,6 +166,17 @@ def checked_shorts(llm, story: Story, count: int, history, queued: list[dict] | 
     return out[:count]
 
 
+def thumb_stats(story: Story) -> list[dict] | None:
+    """Two contrasting numbers for the thumbnail: the verdict for two-country stories, else the first stat."""
+    stats = [sc["chart"] for sc in story.scenes if sc["chart"]["type"] == "stat" and len(sc["chart"]["items"]) >= 2]
+    if not stats:
+        return None
+    pick = next((c for c in stats if any(it["label"] == "Ratio" for it in c["items"])), stats[0])
+    year = pick.get("title", "").rsplit(", ", 1)[-1]
+    suffix = f", {year}" if year.isdigit() else ""
+    return [{"value": it["value"], "label": f"{it['label']}{suffix}"} for it in pick["items"] if it["label"] != "Ratio"][:2]
+
+
 # ------------------------------------------------------------------ description
 def chapters(segments: list[dict], starts: list[float]) -> str:
     lines = []
@@ -273,12 +284,14 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     chap = chapters(segments, starts)
     desc = description(meta, story, cfg, chap)
     thumb_scene = next((s for s in story.scenes if s["chart"]["type"] == "line"), story.scenes[0])
-    video.thumbnail(thumb_scene["chart"], meta.get("thumbnail_text", "")[:28], brand, palette, run_dir / "thumb.png")
+    video.thumbnail(thumb_scene["chart"], meta.get("thumbnail_text", "")[:28], brand, palette, run_dir / "thumb.png",
+                    thumb_stats(story))
 
     shorts = []
     for i, sh in enumerate(checked_shorts(llm, story, cfg["video"]["shorts_per_video"], state["history"], queued_shorts)):
         p = run_dir / f"short_{i + 1}.mp4"
-        d = video.build_short(sh["chart"], sh["narration"], narrator, brand, palette, cfg["video"], work, p)
+        d = video.build_short(sh["chart"], sh["narration"], narrator, brand, palette, cfg["video"], work, p,
+                              hook=sh.get("hook") or sh.get("title"))
         shorts.append({**sh, "path": str(p), "duration": d})
         log(f"[shorts] {p.name} {d:.1f}s")
 

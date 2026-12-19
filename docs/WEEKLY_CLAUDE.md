@@ -24,7 +24,7 @@ Work in priority order; stop cleanly if the session runs out.
              "outro": "40-70 words"},
   "meta": {"description": "2 short paragraphs, <=3 hashtags", "tags": ["8-12 lowercase"],
            "thumbnail_text": "2-4 WORDS", "comment": "one neutral question for the first comment"},
-  "shorts": [{"scene_id": "s3", "title": "...", "narration": "<=125 words"}]
+  "shorts": [{"scene_id": "s3", "hook": "<=40 chars, question/contrast, no numbers", "title": "...", "narration": "<=125 words"}]
 }
 ```
 - House rules = `SYSTEM` in `econpipe/writer.py` (descriptive only, no advice, no politics,
@@ -44,3 +44,9 @@ Work in priority order; stop cleanly if the session runs out.
 ## Later stages (planned)
 3. Weekly stats review + report. 4. Alternate titles for weak videos. 5. Topic backlog.
 7. One pipeline improvement per week (dry-run before merge).
+
+## Style notes (from the 19 Dec review)
+- Suspense: scenes are ordered so the result comes late; never reveal end values or the ratio early.
+- Momentum: no repeated numbers back to back, varied openings, a pull line into the next scene.
+- Use everyday country names (the stories already clean them: "Venezuela", "South Korea").
+- thumbnail_text: 2-4 punchy words, contrast or question, no numbers (numbers are drawn separately).

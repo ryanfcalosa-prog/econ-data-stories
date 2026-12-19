@@ -20,7 +20,7 @@ voice:
   kokoro_model: "models/kokoro-v1.0.int8.onnx"
   kokoro_voices: "models/voices-v1.0.bin"
   voice: "am_michael"          # keep one voice: it becomes the channel's identity
-  speed: 1.0
+  speed: 1.15                  # 1.0 sounded slow (~100 wpm on screen)
   lang: "en-us"
 
 video:

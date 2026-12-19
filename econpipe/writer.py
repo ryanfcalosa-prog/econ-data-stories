@@ -62,6 +62,10 @@ def script_prompt(story: dict, target_words: int, avoid_openers: list[str]) -> s
     return _wrap("write_script", payload,
                  f"Write the full narration. Total about {target_words} words. Each scene about {per} words and must "
                  "talk about what its chart shows, using its listed facts (you may also reuse earlier facts). "
+                 "Scenes are in suspense order: never mention a figure, ratio or end result before the scene whose "
+                 "facts first contain it, so the payoff lands late. Keep momentum: each scene adds something new, "
+                 "never restate the same number twice in a row, vary sentence openings, and end most scenes with a "
+                 "short line that pulls the viewer into the next one. "
                  "The intro (40-70 words) opens with a question or a contrast the viewer cannot answer yet (for example "
                  "two countries that started level, or a surprising leader), built only from the facts, and promises "
                  "the answer later in the video; do not start it with any phrase in "
@@ -81,8 +85,10 @@ def shorts_prompt(story: dict, count: int, max_words: int) -> str:
     return _wrap("write_shorts", {"scenes": scenes, "count": count},
                  f"Pick the {count} scenes that work best as standalone vertical Shorts and write a narration of at most "
                  f"{max_words} words each. Open with the single most surprising fact in the first sentence. End with "
-                 "a neutral line pointing to the full video. Same house rules. Reply as "
-                 "{\"shorts\":[{\"scene_id\":str,\"title\":str,\"narration\":str}]}.")
+                 "a neutral line pointing to the full video. hook: max 40 characters shown big on screen for the first "
+                 "2 seconds, a question or contrast that makes people stay (e.g. 'Same start. Who won?'), no numbers. "
+                 "title: max 70 characters for YouTube. Same house rules. Reply as "
+                 "{\"shorts\":[{\"scene_id\":str,\"hook\":str,\"title\":str,\"narration\":str}]}.")
 
 
 def review_prompt(narration: str, facts: list[dict]) -> str:
@@ -101,7 +107,8 @@ def metadata_prompt(title: str, narration: str, credits: list[str]) -> str:
     return _wrap("metadata", {"title": title, "narration": narration[:6000], "credits": credits},
                  "Write YouTube metadata. description: 2 short paragraphs summarising what the video shows (no "
                  "advice, no politics, no hashtags spam; at most 3 hashtags at the end). tags: 8-12 lowercase "
-                 "tags. thumbnail_text: 2-4 words, uppercase, factual. Keep the given title unless it exceeds 70 "
+                 "tags. thumbnail_text: 2-4 punchy words that create a contrast or a question (e.g. 'SAME START, DIFFERENT PATHS', "
+                 "'WHO PULLED AHEAD?'), factual, no numbers (the numbers are drawn separately). Keep the given title unless it exceeds 70 "
                  "characters. comment: one short, friendly, neutral question to post as the first comment that invites "
                  "viewers to share which country or dataset surprised them or what to explore next (no politics). "
                  "Reply as {\"title\":str,\"description\":str,\"tags\":[str],\"thumbnail_text\":str,\"comment\":str}.")

@@ -68,6 +68,8 @@ def mix(narration: np.ndarray, seed: int = 0, level: float = 0.10, duck: float =
     """Narration on top; music sits low and dips further while someone is speaking."""
     m = bed(len(narration) / SR, seed)
     m = m[: len(narration)]
+    if len(m) < len(narration):  # bed() can round one sample short
+        m = np.pad(m, (0, len(narration) - len(m)))
     win = int(0.3 * SR)
     env = np.convolve(np.abs(narration), np.ones(win, dtype=np.float32) / win, mode="same")
     speaking = np.clip(env / (env.max() * 0.15 + 1e-9), 0, 1)

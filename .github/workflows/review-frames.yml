@@ -1,0 +1,53 @@
+name: review-frames
+
+# Contact sheets of a produce run's videos, committed under review/<run_id>/ so they can be inspected.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: art
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Contact sheets
+        env:
+          RID: ${{ inputs.run_id }}
+        run: |
+          D=review/$RID; mkdir -p $D
+          L=$(find art -name long.mp4 | head -1)
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$L")
+          # 24 frames spread over the long video, 6x4 grid
+          fps=$(python3 -c "print(24/float('$dur'))")
+          ffmpeg -loglevel error -i "$L" -vf "fps=$fps,scale=480:-1,tile=6x4" -frames:v 1 -q:v 4 $D/long_sheet.jpg
+          ffmpeg -loglevel error -ss 3 -i "$L" -frames:v 1 -vf scale=1280:-1 -q:v 3 $D/long_3s.jpg
+          ffmpeg -loglevel error -ss 120 -i "$L" -frames:v 1 -vf scale=1280:-1 -q:v 3 $D/long_120s.jpg
+          for S in $(find art -name 'short_*.mp4' | sort); do
+            n=$(basename $S .mp4)
+            ffmpeg -loglevel error -i "$S" -vf "fps=1/6,scale=270:-1,tile=6x1" -frames:v 1 -q:v 4 $D/${n}_sheet.jpg
+          done
+          T=$(find art -name thumb.png | head -1); [ -n "$T" ] && ffmpeg -loglevel error -i "$T" -vf scale=960:-1 -q:v 3 $D/thumb.jpg
+          find art -name long.srt -exec cp {} $D/ \;
+          find art -name script.json -exec cp {} $D/ \;
+          ls -la $D
+      - name: Commit
+        run: |
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          git add review
+          git diff --cached --quiet && exit 0
+          git commit -m "review: frames for run ${{ inputs.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

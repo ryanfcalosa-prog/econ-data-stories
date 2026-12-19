@@ -188,6 +188,11 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     if state.get("paused"):
         log("[run] paused via Telegram (/resume to continue)")
         return {"status": "paused"}
+    import os
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not dry_run and any(
+            h.get("created_at", "")[:10] == checks.utcnow().strftime("%Y-%m-%d") for h in state["history"]):
+        log("[run] a video was already made today; backup schedule does nothing")
+        return {"status": "already_ran_today"}
     if checks.too_many_weekly(state["history"], cfg["anti_repetition"]):
         log("[run] weekly cap reached")
         return {"status": "weekly_cap"}

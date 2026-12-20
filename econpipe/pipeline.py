@@ -447,7 +447,10 @@ def make_candidates(n: int = 24) -> str:
 
 
 def localize() -> list[str]:
-    """Upload Claude's translations in published/<id>/loc/ (subtitles + titles), once each."""
+    """Upload Claude's translations in published/<id>/loc/ (subtitles + titles).
+
+    Each subtitle that uploads gets a <lang>.done marker; UPLOADED is written only when none failed,
+    so a quota error is retried on the next run instead of being lost."""
     from . import queue as q, youtube
     from .translate import LANG_NAMES
     cfg = settings()
@@ -459,15 +462,19 @@ def localize() -> list[str]:
     for loc_dir in todo:
         vid = loc_dir.parent.name
         loc = {}
+        failed = False
         for jf in sorted(loc_dir.glob("*.json")):
             lang = jf.stem
             tr = json.loads(jf.read_text(encoding="utf-8"))
             srt = loc_dir / f"{lang}.srt"
-            if srt.exists():
+            mark = loc_dir / f"{lang}.done"
+            if srt.exists() and not mark.exists():
                 try:
                     youtube.replace_captions(yt, vid, srt, lang, LANG_NAMES.get(lang, lang))
+                    mark.write_text(checks.utcnow().isoformat())
                     done.append(f"{vid} {lang} subtitles")
                 except Exception as exc:
+                    failed = True
                     done.append(f"{vid} {lang} subtitles FAILED: {exc}")
             if tr.get("title") and tr.get("description"):
                 loc[lang] = tr
@@ -483,5 +490,7 @@ def localize() -> list[str]:
                             "defaultLanguage": "en", "defaultAudioLanguage": "en"},
                 "localizations": merged}).execute()
             done.append(f"{vid} titles: {', '.join(sorted(loc))}")
+        if failed:  # keep the folder open; a later run retries only the missing languages
+            continue
         (loc_dir / "UPLOADED").write_text(checks.utcnow().isoformat())
     return done

@@ -90,11 +90,15 @@ def add_comment(yt, video_id: str, text: str) -> None:
 
 
 def replace_captions(yt, video_id: str, srt: Path, language: str, name: str) -> None:
-    """Delete any existing track in this language, then upload the new one."""
+    """Replace the content of an existing track in this language, or upload a new one."""
+    from googleapiclient.http import MediaFileUpload
     items = yt.captions().list(part="snippet", videoId=video_id).execute().get("items", [])
     for it in items:
-        if it["snippet"]["language"] == language:
-            yt.captions().delete(id=it["id"]).execute()
+        sn = it["snippet"]
+        if sn["language"] == language and sn.get("trackKind") != "asr":
+            yt.captions().update(part="snippet", body={"id": it["id"], "snippet": {"isDraft": False}},
+                                 media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
+            return
     add_captions(yt, video_id, srt, language, name)
 
 

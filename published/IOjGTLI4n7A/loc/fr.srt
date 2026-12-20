@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:04,775
+Un pays peut-il garder une faible part de population urbaine tout en donnant accès à l'électricité
+
+2
+00:00:04,775 --> 00:00:06,409
+à presque tout le monde ?
+
+3
+00:00:06,409 --> 00:00:10,933
+Ou des pays plus urbanisés affichent-ils parfois un accès à l'électricité
+
+4
+00:00:10,933 --> 00:00:12,315
+bien plus faible ?
+
+5
+00:00:12,315 --> 00:00:17,845
+Les données mondiales sur la population urbaine et l'accès à l'électricité révèlent des tendances
+
+6
+00:00:17,845 --> 00:00:19,981
+frappantes au fil des décennies.
+
+7
+00:00:19,981 --> 00:00:24,756
+Voyons comment ces relations ont évolué et où se situe chaque
+
+8
+00:00:24,756 --> 00:00:25,133
+pays.
+
+9
+00:00:25,533 --> 00:00:30,426
+Les données de 2024 placent la part de population urbaine sur un axe
+
+10
+00:00:30,426 --> 00:00:34,397
+et l'accès à l'électricité sur l'autre, pour 126 pays.
+
+11
+00:00:34,397 --> 00:00:40,495
+L'ensemble de la distribution montre une relation positive entre ces deux
+
+12
+00:00:40,495 --> 00:00:41,133
+mesures.
+
+13
+00:00:41,133 --> 00:00:42,055
+Plus précisément,
+
+14
+00:00:42,055 --> 00:00:48,011
+la corrélation de rang entre population urbaine et accès à l'électricité
+
+15
+00:00:48,011 --> 00:00:50,919
+dans ces 126 pays atteint 0,63 en 2024.
+
+16
+00:00:50,919 --> 00:00:56,095
+Cette mesure décrit seulement une association et ne prouve aucune causalité.
+
+17
+00:00:56,095 --> 00:01:02,335
+Une part urbaine plus élevée coïncide souvent avec une couverture électrique
+
+18
+00:01:02,335 --> 00:01:03,824
+plus large.
+
+19
+00:01:03,824 --> 00:01:07,086
+Pourtant, les points du graphique ne forment pas une
+
+20
+00:01:07,086 --> 00:01:08,007
+ligne parfaite.
+
+21
+00:01:08,007 --> 00:01:08,575
+Plusieurs
+
+22
+00:01:08,575 --> 00:01:12,475
+pays s'écartent nettement de la tendance
+
+23
+00:01:12,475 --> 00:01:16,233
+générale, avec des combinaisons qui se démarquent.
+
+24
+00:01:16,233 --> 00:01:16,587
+Passons
+
+25
+00:01:16,587 --> 00:01:20,700
+maintenant aux pays situés au-dessus de la ligne de tendance.
+
+26
+00:01:21,100 --> 00:01:23,413
+Au-dessus de la ligne de
+
+27
+00:01:23,413 --> 00:01:31,148
+tendance en 2024, plusieurs pays ont un accès élevé à l'électricité malgré une part urbaine plus
+
+28
+00:01:31,148 --> 00:01:31,706
+faible.
+
+29
+00:01:31,706 --> 00:01:34,497
+Le Sri Lanka se distingue dans ce groupe.
+
+30
+00:01:34,497 --> 00:01:35,135
+En 2024,
+
+31
+00:01:35,135 --> 00:01:40,876
+le Sri Lanka compte 20,3 % de population urbaine et un accès à
+
+32
+00:01:40,876 --> 00:01:43,269
+l'électricité de 100,0 %.
+
+33
+00:01:43,269 --> 00:01:46,618
+Le Tadjikistan occupe une position semblable.
+
+34
+00:01:46,618 --> 00:01:47,256
+En 2024,
+
+35
+00:01:47,256 --> 00:01:52,917
+le Tadjikistan affiche 26,2 % de population urbaine, tandis que son accès à
+
+36
+00:01:52,917 --> 00:01:54,991
+l'électricité atteint 99,9 %.
+
+37
+00:01:54,991 --> 00:02:00,413
+Le Bangladesh se trouve aussi au-dessus de la ligne de tendance la même année.
+
+38
+00:02:00,413 --> 00:02:02,247
+Au Bangladesh, en 2024,
+
+39
+00:02:02,247 --> 00:02:08,308
+la population urbaine atteint 32,7 % et l'accès à l'électricité s'établit à
+
+40
+00:02:08,308 --> 00:02:08,786
+99,5 %.
+
+41
+00:02:08,786 --> 00:02:15,644
+Ces trois cas associent une forte couverture électrique à une urbanisation modeste.
+
+42
+00:02:15,644 --> 00:02:20,189
+Mais que se passe-t-il de l'autre côté de la ligne de
+
+43
+00:02:20,189 --> 00:02:21,067
+tendance ?
+
+44
+00:02:21,467 --> 00:02:23,889
+En dessous de la ligne de
+
+45
+00:02:23,889 --> 00:02:27,313
+tendance en 2024, une autre relation apparaît.
+
+46
+00:02:27,313 --> 00:02:28,566
+Ici, la part
+
+47
+00:02:28,566 --> 00:02:34,747
+urbaine ne coïncide pas avec une forte couverture électrique.
+
+48
+00:02:34,747 --> 00:02:40,760
+La République centrafricaine compte 44,1 % de population urbaine en 2024, mais
+
+49
+00:02:40,760 --> 00:02:41,178
+son
+
+50
+00:02:41,178 --> 00:02:44,435
+accès à l'électricité n'est que de 18,2 %.
+
+51
+00:02:44,435 --> 00:02:49,697
+Le Soudan du Sud affiche 21,4 % de population urbaine en
+
+52
+00:02:49,697 --> 00:02:53,456
+2024, et un accès à l'électricité de 5,4 %.
+
+53
+00:02:53,456 --> 00:02:54,291
+De son côté,
+
+54
+00:02:54,291 --> 00:02:59,469
+la République démocratique du Congo compte 44,7 % de population
+
+55
+00:02:59,469 --> 00:03:03,896
+urbaine en 2024, pour un accès à l'électricité de 22,5 %.
+
+56
+00:03:03,896 --> 00:03:10,244
+Ces points se situent nettement sous la relation générale entre
+
+57
+00:03:10,244 --> 00:03:11,413
+les 126 pays.
+
+58
+00:03:11,413 --> 00:03:16,090
+Pour savoir depuis quand cette tendance
+
+59
+00:03:16,090 --> 00:03:20,433
+existe, il faut remonter le temps.
+
+60
+00:03:20,833 --> 00:03:25,871
+En remontant trente-quatre ans, on arrive aux données de 1990.
+
+61
+00:03:25,871 --> 00:03:26,463
+En 1990,
+
+62
+00:03:26,463 --> 00:03:31,649
+les données couvraient 46 pays disposant de mesures pour les deux variables.
+
+63
+00:03:31,649 --> 00:03:36,242
+Le tableau statistique était alors très différent.
+
+64
+00:03:36,242 --> 00:03:42,316
+La même corrélation de rang entre population urbaine et accès à l'électricité
+
+65
+00:03:42,316 --> 00:03:45,502
+dans ces 46 pays était de 0,15 en 1990.
+
+66
+00:03:45,502 --> 00:03:51,057
+Cette valeur de 0,15 indique une association bien plus faible entre vie
+
+67
+00:03:51,057 --> 00:03:54,910
+urbaine et électricité que les 0,63 mesurés en 2024.
+
+68
+00:03:54,910 --> 00:03:57,058
+Au cours de ces trente-quatre ans,
+
+69
+00:03:57,058 --> 00:04:03,947
+la relation entre urbanisation et accès à l'électricité a changé à mesure que les données nationales s'étoffaient.
+
+70
+00:04:03,947 --> 00:04:06,910
+Les chiffres mondiaux racontent une
+
+71
+00:04:06,910 --> 00:04:13,059
+histoire, mais l'évolution de chaque pays dans le temps révèle une autre dimension.
+
+72
+00:04:13,059 --> 00:04:17,874
+Voyons d'abord comment le Sri Lanka a progressé au cours des dernières
+
+73
+00:04:17,874 --> 00:04:18,467
+décennies.
+
+74
+00:04:18,867 --> 00:04:24,636
+Se concentrer sur le Sri Lanka permet de suivre sa trajectoire propre dans le
+
+75
+00:04:24,636 --> 00:04:25,054
+temps.
+
+76
+00:04:25,054 --> 00:04:25,722
+En 2000,
+
+77
+00:04:25,722 --> 00:04:30,655
+le Sri Lanka avait un accès à l'électricité de 70,3 %.
+
+78
+00:04:30,655 --> 00:04:33,331
+Au cours des vingt-quatre années
+
+79
+00:04:33,331 --> 00:04:39,685
+suivantes, ce chiffre a progressé jusqu'à atteindre 100,0 % en 2024.
+
+80
+00:04:39,685 --> 00:04:42,360
+La même année, en 2024, le
+
+81
+00:04:42,360 --> 00:04:47,042
+Sri Lanka comptait 20,3 % de population urbaine.
+
+82
+00:04:47,042 --> 00:04:52,560
+Le passage de 70,3 % en 2000 à 100,0 % en 2024 signifie que
+
+83
+00:04:52,560 --> 00:04:56,072
+l'électricité a atteint tout le pays, alors
+
+84
+00:04:56,072 --> 00:05:02,593
+que sa part urbaine restait relativement faible par rapport à de nombreux
+
+85
+00:05:02,593 --> 00:05:03,764
+autres pays.
+
+86
+00:05:03,764 --> 00:05:09,365
+Le Sri Lanka se situe au-dessus de la ligne de tendance de 2024, avec une corrélation
+
+87
+00:05:09,365 --> 00:05:11,121
+de 0,63 sur 126 pays.
+
+88
+00:05:11,121 --> 00:05:16,639
+Voyons maintenant comment un autre pays situé au-dessus de la ligne de
+
+89
+00:05:16,639 --> 00:05:19,900
+tendance a évolué sur plusieurs années.
+
+90
+00:05:20,300 --> 00:05:28,522
+Le Tadjikistan est un autre exemple de forte couverture électrique avec
+
+91
+00:05:28,522 --> 00:05:31,351
+une part urbaine modeste.
+
+92
+00:05:31,351 --> 00:05:32,058
+En 1999,
+
+93
+00:05:32,058 --> 00:05:36,567
+le Tadjikistan avait un accès à l'électricité de 97,0 %.
+
+94
+00:05:36,567 --> 00:05:39,838
+Au cours des vingt-cinq années suivantes,
+
+95
+00:05:39,838 --> 00:05:44,612
+ce chiffre a légèrement augmenté pour atteindre 99,9 % en 2024.
+
+96
+00:05:44,612 --> 00:05:45,319
+En 2024,
+
+97
+00:05:45,319 --> 00:05:50,624
+le Tadjikistan comptait aussi 26,2 % de population urbaine.
+
+98
+00:05:50,624 --> 00:05:55,928
+Le passage de 97,0 % en 1999 à 99,9 % en 2024 montre un point
+
+99
+00:05:55,928 --> 00:06:02,913
+de départ élevé, qui s'est rapproché d'une couverture complète en vingt-cinq
+
+100
+00:06:02,913 --> 00:06:03,443
+ans.
+
+101
+00:06:03,443 --> 00:06:08,394
+Le Tadjikistan est resté nettement au-dessus de la ligne de
+
+102
+00:06:08,394 --> 00:06:13,875
+tendance en 2024, avec une corrélation de rang de 0,63 sur 126 pays.
+
+103
+00:06:13,875 --> 00:06:20,152
+Cela nous amène à la trajectoire historique des pays situés de
+
+104
+00:06:20,152 --> 00:06:23,600
+l'autre côté de la distribution de 2024.
+
+105
+00:06:24,000 --> 00:06:27,837
+Pour les pays sous la ligne de tendance de 2024,
+
+106
+00:06:27,837 --> 00:06:33,425
+examinons les chiffres historiques de la République centrafricaine.
+
+107
+00:06:33,425 --> 00:06:34,093
+En 1995,
+
+108
+00:06:34,093 --> 00:06:39,765
+l'accès à l'électricité en République centrafricaine était de 3,0 %.
+
+109
+00:06:39,765 --> 00:06:42,434
+Au cours des vingt-neuf années suivantes,
+
+110
+00:06:42,434 --> 00:06:44,269
+ce chiffre a augmenté
+
+111
+00:06:44,269 --> 00:06:46,187
+pour atteindre 18,2 % en 2024.
+
+112
+00:06:46,187 --> 00:06:47,021
+Dans le
+
+113
+00:06:47,021 --> 00:06:52,360
+même temps, le pays comptait 44,1 % de population urbaine en 2024.
+
+114
+00:06:52,360 --> 00:06:57,781
+Malgré une part urbaine plus élevée que celle du Sri Lanka ou du
+
+115
+00:06:57,781 --> 00:06:58,949
+Tadjikistan, l'accès
+
+116
+00:06:58,949 --> 00:07:04,120
+à l'électricité est passé de 3,0 % en 1995 à 18,2 % en 2024.
+
+117
+00:07:04,120 --> 00:07:09,792
+La République centrafricaine reste ainsi bien en dessous de la ligne de tendance en
+
+118
+00:07:09,792 --> 00:07:10,209
+2024.
+
+119
+00:07:10,209 --> 00:07:10,626
+Examinons
+
+120
+00:07:10,626 --> 00:07:16,465
+ensuite un autre pays situé au bas de l'échelle de l'accès
+
+121
+00:07:16,465 --> 00:07:18,133
+à l'électricité.
+
+122
+00:07:18,533 --> 00:07:25,359
+Le Soudan du Sud présente un autre profil parmi les pays sous la ligne de tendance.
+
+123
+00:07:25,359 --> 00:07:26,068
+En 2007,
+
+124
+00:07:26,068 --> 00:07:31,209
+l'accès à l'électricité au Soudan du Sud était de 0,8 %.
+
+125
+00:07:31,209 --> 00:07:34,843
+Au cours des dix-sept années jusqu'en 2024,
+
+126
+00:07:34,843 --> 00:07:37,945
+l'accès à l'électricité est passé à 5,4 %.
+
+127
+00:07:37,945 --> 00:07:38,654
+En 2024,
+
+128
+00:07:38,654 --> 00:07:44,061
+le Soudan du Sud comptait aussi 21,4 % de population urbaine.
+
+129
+00:07:44,061 --> 00:07:50,266
+Cette combinaison de 21,4 % de population urbaine et de 5,4 % d'accès à l'électricité en
+
+130
+00:07:50,266 --> 00:07:54,255
+2024 place le Soudan du Sud sous la tendance principale.
+
+131
+00:07:54,255 --> 00:07:57,712
+Sur l'ensemble des données, de 1990,
+
+132
+00:07:57,712 --> 00:08:03,119
+avec 46 pays et une corrélation de 0,15, à 2024,
+
+133
+00:08:03,119 --> 00:08:07,551
+avec 126 pays et une corrélation de 0,63, les
+
+134
+00:08:07,551 --> 00:08:11,805
+trajectoires des pays varient nettement.
+
+135
+00:08:11,805 --> 00:08:17,567
+Quelles conclusions générales tirer de ces chiffres ?
+
+136
+00:08:17,967 --> 00:08:20,529
+Sur 126 pays en 2024, la
+
+137
+00:08:20,529 --> 00:08:28,041
+corrélation de rang entre population urbaine et accès à l'électricité a atteint
+
+138
+00:08:28,041 --> 00:08:28,483
+0,63.
+
+139
+00:08:28,483 --> 00:08:35,110
+Cette mesure décrit seulement une association et ne prouve aucune causalité.
+
+140
+00:08:35,110 --> 00:08:42,268
+Une part urbaine plus élevée coïncide souvent avec un meilleur accès à
+
+141
+00:08:42,268 --> 00:08:47,040
+l'électricité, mais la tendance mondiale varie beaucoup.
+
+142
+00:08:47,040 --> 00:08:54,375
+Certains pays ont un accès proche de 100,0 % avec 20,3 % ou 26,2 % de population
+
+143
+00:08:54,375 --> 00:08:55,700
+urbaine.
+
+144
+00:08:55,700 --> 00:09:02,593
+D'autres affichent un accès de 18,2 % ou 22,5 % malgré 44,1 % ou 44,7 %
+
+145
+00:09:02,593 --> 00:09:04,802
+de population urbaine.
+
+146
+00:09:04,802 --> 00:09:11,342
+La corrélation globale est passée de 0,15 sur 46 pays en 1990
+
+147
+00:09:11,342 --> 00:09:14,346
+à 0,63 sur 126 pays en 2024.
+
+148
+00:09:14,346 --> 00:09:23,095
+Ces statistiques publiques montrent comment urbanisation et couverture électrique évoluent ensemble dans le
+
+149
+00:09:23,095 --> 00:09:27,867
+monde, tandis que chaque pays suit sa propre trajectoire.
+
+150
+00:09:28,267 --> 00:09:33,619
+Ainsi se termine notre examen de la population urbaine et de l'accès à l'électricité dans
+
+151
+00:09:33,619 --> 00:09:34,972
+ces données publiques.
+
+152
+00:09:34,972 --> 00:09:38,540
+Toutes les sources de cette vidéo figurent à
+
+153
+00:09:38,540 --> 00:09:41,062
+l'écran et dans la description.
+
+154
+00:09:41,062 --> 00:09:45,307
+Quelles données sociales ou économiques devrions-nous explorer dans le prochain épisode ?
+
+155
+00:09:45,307 --> 00:09:49,367
+Partagez vos idées et suggestions en commentaire.

@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:04,775
+Bisakah sebuah negara mempertahankan porsi penduduk kota yang rendah sambil menyediakan listrik
+
+2
+00:00:04,775 --> 00:00:06,409
+bagi hampir semua warganya?
+
+3
+00:00:06,409 --> 00:00:10,933
+Atau justru negara dengan lebih banyak penduduk kota kadang mencatat akses listrik
+
+4
+00:00:10,933 --> 00:00:12,315
+yang jauh lebih rendah?
+
+5
+00:00:12,315 --> 00:00:17,845
+Data global tentang porsi penduduk perkotaan dan akses listrik memperlihatkan pola
+
+6
+00:00:17,845 --> 00:00:19,981
+mencolok dari dekade ke dekade.
+
+7
+00:00:19,981 --> 00:00:24,756
+Kita akan melihat bagaimana hubungan ini berkembang dan di mana posisi tiap
+
+8
+00:00:24,756 --> 00:00:25,133
+negara.
+
+9
+00:00:25,533 --> 00:00:30,426
+Data tahun 2024 menempatkan porsi penduduk perkotaan di satu sumbu
+
+10
+00:00:30,426 --> 00:00:34,397
+dan akses listrik di sumbu lainnya, untuk 126 negara.
+
+11
+00:00:34,397 --> 00:00:40,495
+Sebaran lengkapnya menunjukkan hubungan positif antara kedua ukuran
+
+12
+00:00:40,495 --> 00:00:41,133
+ini.
+
+13
+00:00:41,133 --> 00:00:42,055
+Tepatnya,
+
+14
+00:00:42,055 --> 00:00:48,011
+korelasi peringkat antara porsi penduduk perkotaan dan akses listrik di 126
+
+15
+00:00:48,011 --> 00:00:50,919
+negara itu mencapai 0,63 pada 2024.
+
+16
+00:00:50,919 --> 00:00:56,095
+Ukuran ini hanya menggambarkan keterkaitan dan tidak membuktikan sebab-akibat.
+
+17
+00:00:56,095 --> 00:01:02,335
+Porsi penduduk perkotaan yang lebih tinggi sering sejalan dengan cakupan listrik
+
+18
+00:01:02,335 --> 00:01:03,824
+yang lebih luas.
+
+19
+00:01:03,824 --> 00:01:07,086
+Namun titik-titik pada grafik tidak membentuk garis
+
+20
+00:01:07,086 --> 00:01:08,007
+yang sempurna.
+
+21
+00:01:08,007 --> 00:01:08,575
+Beberapa
+
+22
+00:01:08,575 --> 00:01:12,475
+negara berada jauh dari pola umum, dengan
+
+23
+00:01:12,475 --> 00:01:16,233
+kombinasi yang menonjol dibanding yang lain.
+
+24
+00:01:16,233 --> 00:01:16,587
+Berikutnya,
+
+25
+00:01:16,587 --> 00:01:20,700
+kita beralih ke negara-negara di atas garis tren.
+
+26
+00:01:21,100 --> 00:01:23,413
+Di atas garis tren pada 2024,
+
+27
+00:01:23,413 --> 00:01:31,148
+beberapa negara memiliki akses listrik tinggi meski porsi penduduk perkotaannya lebih
+
+28
+00:01:31,148 --> 00:01:31,706
+rendah.
+
+29
+00:01:31,706 --> 00:01:34,497
+Sri Lanka menonjol di kelompok ini.
+
+30
+00:01:34,497 --> 00:01:35,135
+Pada
+
+31
+00:01:35,135 --> 00:01:40,876
+2024, porsi penduduk perkotaan Sri Lanka 20,3% dengan
+
+32
+00:01:40,876 --> 00:01:43,269
+akses listrik 100,0%.
+
+33
+00:01:43,269 --> 00:01:46,618
+Posisi serupa terlihat pada Tajikistan.
+
+34
+00:01:46,618 --> 00:01:47,256
+Pada
+
+35
+00:01:47,256 --> 00:01:52,917
+2024, porsi penduduk perkotaan Tajikistan 26,2%, sementara
+
+36
+00:01:52,917 --> 00:01:54,991
+akses listriknya 99,9%.
+
+37
+00:01:54,991 --> 00:02:00,413
+Bangladesh juga berada di atas garis tren pada tahun yang sama.
+
+38
+00:02:00,413 --> 00:02:02,247
+Di Bangladesh pada
+
+39
+00:02:02,247 --> 00:02:08,308
+2024, porsi penduduk perkotaan mencapai 32,7% dan akses listrik
+
+40
+00:02:08,308 --> 00:02:08,786
+99,5%.
+
+41
+00:02:08,786 --> 00:02:15,644
+Ketiga kasus ini memadukan cakupan listrik tinggi dengan tingkat urbanisasi yang sedang.
+
+42
+00:02:15,644 --> 00:02:20,189
+Lalu, apa yang terjadi di sisi lain garis
+
+43
+00:02:20,189 --> 00:02:21,067
+tren?
+
+44
+00:02:21,467 --> 00:02:23,889
+Di bawah garis tren pada
+
+45
+00:02:23,889 --> 00:02:27,313
+2024, muncul pola hubungan yang berbeda.
+
+46
+00:02:27,313 --> 00:02:28,566
+Dalam kasus ini,
+
+47
+00:02:28,566 --> 00:02:34,747
+porsi penduduk perkotaan tidak sejalan dengan cakupan listrik yang tinggi.
+
+48
+00:02:34,747 --> 00:02:40,760
+Republik Afrika Tengah memiliki porsi penduduk perkotaan 44,1%
+
+49
+00:02:40,760 --> 00:02:41,178
+pada
+
+50
+00:02:41,178 --> 00:02:44,435
+2024, tetapi akses listriknya 18,2%.
+
+51
+00:02:44,435 --> 00:02:49,697
+Sudan Selatan mencatat porsi penduduk perkotaan 21,4% pada
+
+52
+00:02:49,697 --> 00:02:53,456
+2024, sementara akses listriknya 5,4%.
+
+53
+00:02:53,456 --> 00:02:54,291
+Sementara
+
+54
+00:02:54,291 --> 00:02:59,469
+itu, RD Kongo mencatat porsi penduduk perkotaan
+
+55
+00:02:59,469 --> 00:03:03,896
+44,7% pada 2024, dengan akses listrik 22,5%.
+
+56
+00:03:03,896 --> 00:03:10,244
+Titik-titik ini jelas berada di bawah hubungan umum di
+
+57
+00:03:10,244 --> 00:03:11,413
+126 negara.
+
+58
+00:03:11,413 --> 00:03:16,090
+Untuk memahami sejak kapan pola ini ada,
+
+59
+00:03:16,090 --> 00:03:20,433
+kita perlu mundur ke dekade sebelumnya.
+
+60
+00:03:20,833 --> 00:03:25,871
+Mundur tiga puluh empat tahun membawa kita ke data tahun 1990.
+
+61
+00:03:25,871 --> 00:03:26,463
+Pada 1990,
+
+62
+00:03:26,463 --> 00:03:31,649
+data mencakup 46 negara yang memiliki ukuran untuk kedua variabel.
+
+63
+00:03:31,649 --> 00:03:36,242
+Gambaran statistiknya saat itu jauh berbeda.
+
+64
+00:03:36,242 --> 00:03:42,316
+Korelasi peringkat yang sama antara porsi penduduk perkotaan dan akses listrik
+
+65
+00:03:42,316 --> 00:03:45,502
+di 46 negara itu adalah 0,15 pada 1990.
+
+66
+00:03:45,502 --> 00:03:51,057
+Nilai 0,15 itu menunjukkan keterkaitan yang jauh lebih lemah antara
+
+67
+00:03:51,057 --> 00:03:54,910
+kehidupan kota dan listrik dibanding 0,63 pada 2024.
+
+68
+00:03:54,910 --> 00:03:57,058
+Selama tiga puluh empat tahun
+
+69
+00:03:57,058 --> 00:04:03,947
+itu, hubungan antara urbanisasi dan akses listrik berubah seiring meluasnya data nasional.
+
+70
+00:04:03,947 --> 00:04:06,910
+Angka global menceritakan satu kisah,
+
+71
+00:04:06,910 --> 00:04:13,059
+tetapi melihat pergerakan tiap negara dari waktu ke waktu membuka sisi lain.
+
+72
+00:04:13,059 --> 00:04:17,874
+Mari kita lihat dulu perkembangan Sri Lanka dalam beberapa dekade
+
+73
+00:04:17,874 --> 00:04:18,467
+terakhir.
+
+74
+00:04:18,867 --> 00:04:24,636
+Dengan fokus pada Sri Lanka, kita bisa menelusuri lintasannya dari waktu ke
+
+75
+00:04:24,636 --> 00:04:25,054
+waktu.
+
+76
+00:04:25,054 --> 00:04:25,722
+Pada
+
+77
+00:04:25,722 --> 00:04:30,655
+2000, akses listrik Sri Lanka tercatat 70,3%.
+
+78
+00:04:30,655 --> 00:04:33,331
+Selama dua puluh empat tahun
+
+79
+00:04:33,331 --> 00:04:39,685
+berikutnya, angka itu terus naik hingga akses listrik mencapai 100,0% pada 2024.
+
+80
+00:04:39,685 --> 00:04:42,360
+Pada tahun yang sama, 2024,
+
+81
+00:04:42,360 --> 00:04:47,042
+porsi penduduk perkotaan Sri Lanka tetap 20,3%.
+
+82
+00:04:47,042 --> 00:04:52,560
+Kenaikan dari 70,3% pada 2000 menjadi 100,0% pada 2024 berarti
+
+83
+00:04:52,560 --> 00:04:56,072
+listrik menjangkau seluruh negeri,
+
+84
+00:04:56,072 --> 00:05:02,593
+meski porsi penduduk perkotaannya tetap relatif rendah dibanding banyak
+
+85
+00:05:02,593 --> 00:05:03,764
+negara lain.
+
+86
+00:05:03,764 --> 00:05:09,365
+Sri Lanka berada di atas garis tren 2024, dengan korelasi
+
+87
+00:05:09,365 --> 00:05:11,121
+0,63 di 126 negara.
+
+88
+00:05:11,121 --> 00:05:16,639
+Sekarang mari lihat bagaimana negara lain di atas garis
+
+89
+00:05:16,639 --> 00:05:19,900
+tren berubah selama beberapa tahun.
+
+90
+00:05:20,300 --> 00:05:28,522
+Tajikistan adalah contoh lain negara dengan cakupan listrik tinggi dan porsi
+
+91
+00:05:28,522 --> 00:05:31,351
+penduduk perkotaan yang sedang.
+
+92
+00:05:31,351 --> 00:05:32,058
+Pada
+
+93
+00:05:32,058 --> 00:05:36,567
+1999, akses listrik Tajikistan tercatat 97,0%.
+
+94
+00:05:36,567 --> 00:05:39,838
+Selama dua puluh lima tahun berikutnya,
+
+95
+00:05:39,838 --> 00:05:44,612
+angka itu naik sedikit menjadi 99,9% pada 2024.
+
+96
+00:05:44,612 --> 00:05:45,319
+Pada
+
+97
+00:05:45,319 --> 00:05:50,624
+2024, porsi penduduk perkotaan Tajikistan tercatat 26,2%.
+
+98
+00:05:50,624 --> 00:05:55,928
+Pergeseran dari 97,0% pada 1999 ke 99,9% pada 2024 menunjukkan
+
+99
+00:05:55,928 --> 00:06:02,913
+titik awal yang tinggi dan nyaris mencapai cakupan penuh dalam dua puluh lima tahun
+
+100
+00:06:02,913 --> 00:06:03,443
+itu.
+
+101
+00:06:03,443 --> 00:06:08,394
+Tajikistan tetap jelas berada di atas garis tren
+
+102
+00:06:08,394 --> 00:06:13,875
+pada 2024, saat korelasi peringkat 0,63 di 126 negara.
+
+103
+00:06:13,875 --> 00:06:20,152
+Ini membawa kita ke lintasan sejarah negara-negara di sisi
+
+104
+00:06:20,152 --> 00:06:23,600
+berlawanan dari sebaran 2024.
+
+105
+00:06:24,000 --> 00:06:27,837
+Beralih ke negara di bawah garis tren
+
+106
+00:06:27,837 --> 00:06:33,425
+2024, kita melihat angka historis Republik Afrika Tengah.
+
+107
+00:06:33,425 --> 00:06:34,093
+Pada
+
+108
+00:06:34,093 --> 00:06:39,765
+1995, akses listrik di Republik Afrika Tengah hanya 3,0%.
+
+109
+00:06:39,765 --> 00:06:42,434
+Selama dua puluh sembilan tahun
+
+110
+00:06:42,434 --> 00:06:44,269
+berikutnya, angka itu naik
+
+111
+00:06:44,269 --> 00:06:46,187
+hingga 18,2% pada 2024.
+
+112
+00:06:46,187 --> 00:06:47,021
+Sementara
+
+113
+00:06:47,021 --> 00:06:52,360
+itu, porsi penduduk perkotaan negara itu 44,1% pada 2024.
+
+114
+00:06:52,360 --> 00:06:57,781
+Walau porsi penduduk perkotaannya lebih tinggi dari Sri Lanka atau
+
+115
+00:06:57,781 --> 00:06:58,949
+Tajikistan,
+
+116
+00:06:58,949 --> 00:07:04,120
+akses listrik naik dari 3,0% pada 1995 menjadi 18,2% pada 2024.
+
+117
+00:07:04,120 --> 00:07:09,792
+Ini membuat Republik Afrika Tengah tetap jauh di bawah garis tren pada
+
+118
+00:07:09,792 --> 00:07:10,209
+2024.
+
+119
+00:07:10,209 --> 00:07:10,626
+Selanjutnya,
+
+120
+00:07:10,626 --> 00:07:16,465
+kita melihat negara lain di ujung bawah ukuran
+
+121
+00:07:16,465 --> 00:07:18,133
+akses listrik.
+
+122
+00:07:18,533 --> 00:07:25,359
+Sudan Selatan menunjukkan pola lain di antara negara di bawah garis tren utama.
+
+123
+00:07:25,359 --> 00:07:26,068
+Pada
+
+124
+00:07:26,068 --> 00:07:31,209
+2007, akses listrik di Sudan Selatan tercatat 0,8%.
+
+125
+00:07:31,209 --> 00:07:34,843
+Selama tujuh belas tahun hingga 2024,
+
+126
+00:07:34,843 --> 00:07:37,945
+akses listrik naik menjadi 5,4%.
+
+127
+00:07:37,945 --> 00:07:38,654
+Pada 2024,
+
+128
+00:07:38,654 --> 00:07:44,061
+Sudan Selatan juga melaporkan porsi penduduk perkotaan 21,4%.
+
+129
+00:07:44,061 --> 00:07:50,266
+Kombinasi porsi perkotaan 21,4% dan akses listrik 5,4% pada 2024
+
+130
+00:07:50,266 --> 00:07:54,255
+menempatkan Sudan Selatan di bawah tren utama.
+
+131
+00:07:54,255 --> 00:07:57,712
+Jika melihat seluruh data, dari 1990
+
+132
+00:07:57,712 --> 00:08:03,119
+saat 46 negara memiliki korelasi peringkat 0,15
+
+133
+00:08:03,119 --> 00:08:07,551
+hingga 2024 saat 126 negara memiliki korelasi
+
+134
+00:08:07,551 --> 00:08:11,805
+0,63, lintasan tiap negara sangat beragam.
+
+135
+00:08:11,805 --> 00:08:17,567
+Kesimpulan umum apa yang bisa kita tarik dari angka-angka ini?
+
+136
+00:08:17,967 --> 00:08:20,529
+Di 126 negara pada 2024,
+
+137
+00:08:20,529 --> 00:08:28,041
+korelasi peringkat antara porsi penduduk perkotaan dan akses listrik mencapai
+
+138
+00:08:28,041 --> 00:08:28,483
+0,63.
+
+139
+00:08:28,483 --> 00:08:35,110
+Ukuran ini hanya menggambarkan keterkaitan dan tidak membuktikan sebab-akibat.
+
+140
+00:08:35,110 --> 00:08:42,268
+Porsi penduduk perkotaan yang lebih tinggi sering sejalan dengan akses listrik
+
+141
+00:08:42,268 --> 00:08:47,040
+yang lebih luas, tetapi pola global sangat bervariasi.
+
+142
+00:08:47,040 --> 00:08:54,375
+Sebagian negara memiliki akses listrik mendekati 100,0% dengan porsi penduduk perkotaan
+
+143
+00:08:54,375 --> 00:08:55,700
+20,3% atau 26,2%.
+
+144
+00:08:55,700 --> 00:09:02,593
+Negara lain mencatat akses 18,2% atau 22,5% meski porsi penduduk perkotaannya
+
+145
+00:09:02,593 --> 00:09:04,802
+44,1% atau 44,7%.
+
+146
+00:09:04,802 --> 00:09:11,342
+Korelasi keseluruhan naik dari 0,15 di 46 negara pada 1990 menjadi
+
+147
+00:09:11,342 --> 00:09:14,346
+0,63 di 126 negara pada 2024.
+
+148
+00:09:14,346 --> 00:09:23,095
+Statistik publik ini menunjukkan bagaimana urbanisasi dan cakupan listrik bergerak bersama secara
+
+149
+00:09:23,095 --> 00:09:27,867
+global, sementara lintasan tiap negara tetap berbeda.
+
+150
+00:09:28,267 --> 00:09:33,619
+Sekian penelusuran kita tentang porsi penduduk perkotaan dan akses listrik
+
+151
+00:09:33,619 --> 00:09:34,972
+dalam data publik ini.
+
+152
+00:09:34,972 --> 00:09:38,540
+Semua sumber dalam video ini tercantum
+
+153
+00:09:38,540 --> 00:09:41,062
+di layar dan di deskripsi.
+
+154
+00:09:41,062 --> 00:09:45,307
+Data sosial atau ekonomi apa yang sebaiknya kita bahas di naskah berikutnya?
+
+155
+00:09:45,307 --> 00:09:49,367
+Bagikan ide dan saranmu di kolom komentar.

@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:04,775
+Kann ein Land einen niedrigen Anteil städtischer Bevölkerung haben und trotzdem fast allen
+
+2
+00:00:04,775 --> 00:00:06,409
+Menschen Zugang zu Strom bieten?
+
+3
+00:00:06,409 --> 00:00:10,933
+Oder verzeichnen Länder mit mehr Stadtbewohnern manchmal einen weit
+
+4
+00:00:10,933 --> 00:00:12,315
+geringeren Stromzugang?
+
+5
+00:00:12,315 --> 00:00:17,845
+Weltweite Daten zum städtischen Bevölkerungsanteil und zum Stromzugang zeigen auffällige
+
+6
+00:00:17,845 --> 00:00:19,981
+Muster über verschiedene Jahrzehnte.
+
+7
+00:00:19,981 --> 00:00:24,756
+Wir sehen uns an, wie sich diese Zusammenhänge entwickelt haben und wo einzelne Länder
+
+8
+00:00:24,756 --> 00:00:25,133
+stehen.
+
+9
+00:00:25,533 --> 00:00:30,426
+Die Daten für 2024 zeigen den städtischen Bevölkerungsanteil auf der einen
+
+10
+00:00:30,426 --> 00:00:34,397
+Achse und den Stromzugang auf der anderen, für 126 Länder.
+
+11
+00:00:34,397 --> 00:00:40,495
+Die gesamte Verteilung zeigt einen positiven Zusammenhang zwischen beiden
+
+12
+00:00:40,495 --> 00:00:41,133
+Größen.
+
+13
+00:00:41,133 --> 00:00:42,055
+Genauer gesagt
+
+14
+00:00:42,055 --> 00:00:48,011
+erreicht die Rangkorrelation zwischen städtischem Bevölkerungsanteil und Stromzugang in
+
+15
+00:00:48,011 --> 00:00:50,919
+diesen 126 Ländern im Jahr 2024 den Wert 0,63.
+
+16
+00:00:50,919 --> 00:00:56,095
+Dieser Wert beschreibt nur einen Zusammenhang und belegt keine Ursache.
+
+17
+00:00:56,095 --> 00:01:02,335
+Ein höherer städtischer Anteil geht oft mit einer breiteren Stromversorgung der
+
+18
+00:01:02,335 --> 00:01:03,824
+Bevölkerung einher.
+
+19
+00:01:03,824 --> 00:01:07,086
+Doch die Punkte im Diagramm liegen nicht auf einer
+
+20
+00:01:07,086 --> 00:01:08,007
+perfekten Linie.
+
+21
+00:01:08,007 --> 00:01:08,575
+Mehrere
+
+22
+00:01:08,575 --> 00:01:12,475
+Länder liegen weit abseits des allgemeinen Musters
+
+23
+00:01:12,475 --> 00:01:16,233
+und zeigen Kombinationen, die herausstechen.
+
+24
+00:01:16,233 --> 00:01:16,587
+Als
+
+25
+00:01:16,587 --> 00:01:20,700
+Nächstes geht es um die Länder oberhalb der Trendlinie.
+
+26
+00:01:21,100 --> 00:01:23,413
+Oberhalb der Trendlinie
+
+27
+00:01:23,413 --> 00:01:31,148
+zeigen 2024 mehrere Länder einen hohen Stromzugang, obwohl ihr städtischer Anteil niedriger
+
+28
+00:01:31,148 --> 00:01:31,706
+ist.
+
+29
+00:01:31,706 --> 00:01:34,497
+Sri Lanka sticht in dieser Gruppe hervor.
+
+30
+00:01:34,497 --> 00:01:35,135
+Im Jahr
+
+31
+00:01:35,135 --> 00:01:40,876
+2024 hat Sri Lanka einen städtischen Bevölkerungsanteil von 20,3 % und
+
+32
+00:01:40,876 --> 00:01:43,269
+einen Stromzugang von 100,0 %.
+
+33
+00:01:43,269 --> 00:01:46,618
+Ähnlich liegt Tadschikistan.
+
+34
+00:01:46,618 --> 00:01:47,256
+Im Jahr
+
+35
+00:01:47,256 --> 00:01:52,917
+2024 hat Tadschikistan einen städtischen Anteil von 26,2 %, während der
+
+36
+00:01:52,917 --> 00:01:54,991
+Stromzugang bei 99,9 % liegt.
+
+37
+00:01:54,991 --> 00:02:00,413
+Auch Bangladesch liegt im selben Jahr oberhalb der Trendlinie.
+
+38
+00:02:00,413 --> 00:02:02,247
+In Bangladesch erreicht
+
+39
+00:02:02,247 --> 00:02:08,308
+der städtische Anteil 2024 32,7 %, und der Stromzugang liegt bei
+
+40
+00:02:08,308 --> 00:02:08,786
+99,5 %.
+
+41
+00:02:08,786 --> 00:02:15,644
+Diese drei Fälle verbinden eine hohe Stromversorgung mit einer eher geringen Verstädterung.
+
+42
+00:02:15,644 --> 00:02:20,189
+Doch was zeigt sich auf der anderen Seite der
+
+43
+00:02:20,189 --> 00:02:21,067
+Trendlinie?
+
+44
+00:02:21,467 --> 00:02:23,889
+Unterhalb der Trendlinie
+
+45
+00:02:23,889 --> 00:02:27,313
+zeigt sich 2024 ein anderes Bild.
+
+46
+00:02:27,313 --> 00:02:28,566
+Hier geht ein
+
+47
+00:02:28,566 --> 00:02:34,747
+hoher städtischer Anteil nicht mit einer hohen Stromversorgung einher.
+
+48
+00:02:34,747 --> 00:02:40,760
+Die Zentralafrikanische Republik hat 2024 einen städtischen Anteil von
+
+49
+00:02:40,760 --> 00:02:41,178
+44,1 %,
+
+50
+00:02:41,178 --> 00:02:44,435
+aber ihr Stromzugang liegt bei 18,2 %.
+
+51
+00:02:44,435 --> 00:02:49,697
+Südsudan verzeichnet 2024 einen städtischen Anteil von 21,4 %,
+
+52
+00:02:49,697 --> 00:02:53,456
+während der Stromzugang bei 5,4 % liegt.
+
+53
+00:02:53,456 --> 00:02:54,291
+Die
+
+54
+00:02:54,291 --> 00:02:59,469
+Demokratische Republik Kongo wiederum hat 2024 einen städtischen
+
+55
+00:02:59,469 --> 00:03:03,896
+Anteil von 44,7 % und einen Stromzugang von 22,5 %.
+
+56
+00:03:03,896 --> 00:03:10,244
+Diese Punkte liegen deutlich unter dem allgemeinen Zusammenhang der
+
+57
+00:03:10,244 --> 00:03:11,413
+126 Länder.
+
+58
+00:03:11,413 --> 00:03:16,090
+Um zu verstehen, wie lange dieses Muster schon
+
+59
+00:03:16,090 --> 00:03:20,433
+besteht, müssen wir die Uhr zurückdrehen.
+
+60
+00:03:20,833 --> 00:03:25,871
+Vierunddreißig Jahre zurück führen uns zu den Daten von 1990.
+
+61
+00:03:25,871 --> 00:03:26,463
+Im Jahr
+
+62
+00:03:26,463 --> 00:03:31,649
+1990 umfassten die Daten 46 Länder mit Werten für beide Größen.
+
+63
+00:03:31,649 --> 00:03:36,242
+Das statistische Bild sah damals deutlich anders aus.
+
+64
+00:03:36,242 --> 00:03:42,316
+Dieselbe Rangkorrelation zwischen städtischem Anteil und Stromzugang lag
+
+65
+00:03:42,316 --> 00:03:45,502
+1990 in diesen 46 Ländern bei 0,15.
+
+66
+00:03:45,502 --> 00:03:51,057
+Dieser Wert von 0,15 zeigt einen viel schwächeren Zusammenhang zwischen
+
+67
+00:03:51,057 --> 00:03:54,910
+Stadtleben und Strom als die 0,63 im Jahr 2024.
+
+68
+00:03:54,910 --> 00:03:57,058
+In diesen vierunddreißig Jahren
+
+69
+00:03:57,058 --> 00:04:03,947
+veränderte sich der Zusammenhang zwischen Verstädterung und Stromzugang, während die nationalen Daten umfangreicher wurden.
+
+70
+00:04:03,947 --> 00:04:06,910
+Die globalen Zahlen erzählen eine
+
+71
+00:04:06,910 --> 00:04:13,059
+Geschichte, doch der Blick auf einzelne Länder im Zeitverlauf zeigt eine weitere Ebene.
+
+72
+00:04:13,059 --> 00:04:17,874
+Schauen wir zuerst, wie sich Sri Lanka in den letzten Jahrzehnten entwickelt
+
+73
+00:04:17,874 --> 00:04:18,467
+hat.
+
+74
+00:04:18,867 --> 00:04:24,636
+Der Blick auf Sri Lanka zeigt seinen ganz eigenen Weg über die
+
+75
+00:04:24,636 --> 00:04:25,054
+Zeit.
+
+76
+00:04:25,054 --> 00:04:25,722
+Im Jahr
+
+77
+00:04:25,722 --> 00:04:30,655
+2000 lag der Stromzugang in Sri Lanka bei 70,3 %.
+
+78
+00:04:30,655 --> 00:04:33,331
+In den folgenden vierundzwanzig
+
+79
+00:04:33,331 --> 00:04:39,685
+Jahren stieg dieser Wert, bis der Stromzugang im Jahr 2024 bei 100,0 % lag.
+
+80
+00:04:39,685 --> 00:04:42,360
+Im selben Jahr 2024 hatte
+
+81
+00:04:42,360 --> 00:04:47,042
+Sri Lanka einen städtischen Anteil von 20,3 %.
+
+82
+00:04:47,042 --> 00:04:52,560
+Der Anstieg von 70,3 % im Jahr 2000 auf 100,0 % im Jahr 2024 bedeutet,
+
+83
+00:04:52,560 --> 00:04:56,072
+dass Strom im ganzen Land verfügbar wurde,
+
+84
+00:04:56,072 --> 00:05:02,593
+obwohl der städtische Anteil im Vergleich zu vielen anderen Ländern relativ
+
+85
+00:05:02,593 --> 00:05:03,764
+niedrig blieb.
+
+86
+00:05:03,764 --> 00:05:09,365
+Sri Lanka liegt über der Trendlinie von 2024 mit einer Korrelation von
+
+87
+00:05:09,365 --> 00:05:11,121
+0,63 über 126 Länder.
+
+88
+00:05:11,121 --> 00:05:16,639
+Sehen wir uns nun an, wie sich ein weiteres Land oberhalb der
+
+89
+00:05:16,639 --> 00:05:19,900
+Trendlinie über mehrere Jahre verändert hat.
+
+90
+00:05:20,300 --> 00:05:28,522
+Tadschikistan ist ein weiteres Beispiel für hohe Stromversorgung bei
+
+91
+00:05:28,522 --> 00:05:31,351
+geringem städtischem Anteil.
+
+92
+00:05:31,351 --> 00:05:32,058
+Im Jahr
+
+93
+00:05:32,058 --> 00:05:36,567
+1999 lag der Stromzugang in Tadschikistan bei 97,0 %.
+
+94
+00:05:36,567 --> 00:05:39,838
+In den folgenden fünfundzwanzig Jahren
+
+95
+00:05:39,838 --> 00:05:44,612
+stieg dieser Wert leicht auf 99,9 % im Jahr 2024.
+
+96
+00:05:44,612 --> 00:05:45,319
+Im Jahr
+
+97
+00:05:45,319 --> 00:05:50,624
+2024 hatte Tadschikistan zudem einen städtischen Anteil von 26,2 %.
+
+98
+00:05:50,624 --> 00:05:55,928
+Der Schritt von 97,0 % im Jahr 1999 auf 99,9 % im Jahr 2024 zeigt einen
+
+99
+00:05:55,928 --> 00:06:02,913
+hohen Ausgangswert, der sich in diesen fünfundzwanzig Jahren der vollständigen Versorgung
+
+100
+00:06:02,913 --> 00:06:03,443
+näherte.
+
+101
+00:06:03,443 --> 00:06:08,394
+Tadschikistan blieb 2024 klar über der Trendlinie,
+
+102
+00:06:08,394 --> 00:06:13,875
+bei einer Rangkorrelation von 0,63 über 126 Länder.
+
+103
+00:06:13,875 --> 00:06:20,152
+Damit kommen wir zum historischen Verlauf der Länder auf der
+
+104
+00:06:20,152 --> 00:06:23,600
+anderen Seite der Verteilung von 2024.
+
+105
+00:06:24,000 --> 00:06:27,837
+Bei den Ländern unterhalb der Trendlinie von 2024
+
+106
+00:06:27,837 --> 00:06:33,425
+betrachten wir die historischen Zahlen der Zentralafrikanischen Republik.
+
+107
+00:06:33,425 --> 00:06:34,093
+Im Jahr
+
+108
+00:06:34,093 --> 00:06:39,765
+1995 lag der Stromzugang in der Zentralafrikanischen Republik bei 3,0 %.
+
+109
+00:06:39,765 --> 00:06:42,434
+In den folgenden neunundzwanzig
+
+110
+00:06:42,434 --> 00:06:44,269
+Jahren stieg dieser Wert
+
+111
+00:06:44,269 --> 00:06:46,187
+und erreichte 2024 18,2 %.
+
+112
+00:06:46,187 --> 00:06:47,021
+Gleichzeitig
+
+113
+00:06:47,021 --> 00:06:52,360
+hatte das Land 2024 einen städtischen Anteil von 44,1 %.
+
+114
+00:06:52,360 --> 00:06:57,781
+Trotz eines höheren städtischen Anteils als in Sri Lanka oder
+
+115
+00:06:57,781 --> 00:06:58,949
+Tadschikistan stieg
+
+116
+00:06:58,949 --> 00:07:04,120
+der Stromzugang von 3,0 % im Jahr 1995 auf 18,2 % im Jahr 2024.
+
+117
+00:07:04,120 --> 00:07:09,792
+Damit liegt die Zentralafrikanische Republik 2024 deutlich unter der
+
+118
+00:07:09,792 --> 00:07:10,209
+Trendlinie.
+
+119
+00:07:10,209 --> 00:07:10,626
+Als
+
+120
+00:07:10,626 --> 00:07:16,465
+Nächstes betrachten wir ein weiteres Land am unteren Ende
+
+121
+00:07:16,465 --> 00:07:18,133
+des Stromzugangs.
+
+122
+00:07:18,533 --> 00:07:25,359
+Südsudan zeigt ein weiteres Muster unter den Ländern unterhalb der Trendlinie.
+
+123
+00:07:25,359 --> 00:07:26,068
+Im Jahr
+
+124
+00:07:26,068 --> 00:07:31,209
+2007 lag der Stromzugang in Südsudan bei 0,8 %.
+
+125
+00:07:31,209 --> 00:07:34,843
+In den siebzehn Jahren bis 2024 stieg
+
+126
+00:07:34,843 --> 00:07:37,945
+der Stromzugang auf 5,4 %.
+
+127
+00:07:37,945 --> 00:07:38,654
+Im Jahr
+
+128
+00:07:38,654 --> 00:07:44,061
+2024 meldete Südsudan außerdem einen städtischen Anteil von 21,4 %.
+
+129
+00:07:44,061 --> 00:07:50,266
+Diese Kombination aus 21,4 % städtischem Anteil und 5,4 % Stromzugang im
+
+130
+00:07:50,266 --> 00:07:54,255
+Jahr 2024 platziert Südsudan unter dem Haupttrend.
+
+131
+00:07:54,255 --> 00:07:57,712
+Über den gesamten Datensatz hinweg, von
+
+132
+00:07:57,712 --> 00:08:03,119
+1990 mit 46 Ländern und einer Rangkorrelation von 0,15 bis 2024
+
+133
+00:08:03,119 --> 00:08:07,551
+mit 126 Ländern und einer Korrelation von 0,63,
+
+134
+00:08:07,551 --> 00:08:11,805
+unterscheiden sich die Wege einzelner Länder deutlich.
+
+135
+00:08:11,805 --> 00:08:17,567
+Welche allgemeinen Schlüsse lassen sich aus diesen Zahlen ziehen?
+
+136
+00:08:17,967 --> 00:08:20,529
+In 126 Ländern erreichte
+
+137
+00:08:20,529 --> 00:08:28,041
+die Rangkorrelation zwischen städtischem Anteil und Stromzugang 2024 den Wert
+
+138
+00:08:28,041 --> 00:08:28,483
+0,63.
+
+139
+00:08:28,483 --> 00:08:35,110
+Dieser Wert beschreibt nur einen Zusammenhang und belegt keine Ursache.
+
+140
+00:08:35,110 --> 00:08:42,268
+Ein höherer städtischer Anteil geht oft mit besserem Stromzugang einher,
+
+141
+00:08:42,268 --> 00:08:47,040
+doch das globale Muster schwankt erheblich.
+
+142
+00:08:47,040 --> 00:08:54,375
+Manche Länder erreichen fast 100,0 % Stromzugang bei einem städtischen Anteil von 20,3 %
+
+143
+00:08:54,375 --> 00:08:55,700
+oder 26,2 %.
+
+144
+00:08:55,700 --> 00:09:02,593
+Andere verzeichnen einen Stromzugang von 18,2 % oder 22,5 % trotz eines städtischen
+
+145
+00:09:02,593 --> 00:09:04,802
+Anteils von 44,1 % oder 44,7 %.
+
+146
+00:09:04,802 --> 00:09:11,342
+Die Gesamtkorrelation stieg von 0,15 über 46 Länder im Jahr 1990 auf
+
+147
+00:09:11,342 --> 00:09:14,346
+0,63 über 126 Länder im Jahr 2024.
+
+148
+00:09:14,346 --> 00:09:23,095
+Diese öffentlichen Statistiken zeigen, wie Verstädterung und Stromversorgung weltweit zusammenhängen,
+
+149
+00:09:23,095 --> 00:09:27,867
+während die Wege einzelner Länder verschieden bleiben.
+
+150
+00:09:28,267 --> 00:09:33,619
+Damit endet unser Blick auf städtischen Bevölkerungsanteil und Stromzugang in diesen
+
+151
+00:09:33,619 --> 00:09:34,972
+öffentlichen Daten.
+
+152
+00:09:34,972 --> 00:09:38,540
+Alle Quellen dieses Videos stehen im
+
+153
+00:09:38,540 --> 00:09:41,062
+Bild und in der Beschreibung.
+
+154
+00:09:41,062 --> 00:09:45,307
+Welche Sozial- oder Wirtschaftsdaten sollen wir im nächsten Skript untersuchen?
+
+155
+00:09:45,307 --> 00:09:49,367
+Teile deine Ideen und Vorschläge in den Kommentaren.

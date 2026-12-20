@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:04,775
+Um país consegue manter baixa a sua parcela de população urbana e, ao mesmo tempo, levar
+
+2
+00:00:04,775 --> 00:00:06,409
+eletricidade a quase toda a população?
+
+3
+00:00:06,409 --> 00:00:10,933
+Ou países com mais moradores nas cidades às vezes registram um acesso à
+
+4
+00:00:10,933 --> 00:00:12,315
+eletricidade muito menor?
+
+5
+00:00:12,315 --> 00:00:17,845
+Os registros globais de população urbana e acesso à eletricidade revelam padrões marcantes
+
+6
+00:00:17,845 --> 00:00:19,981
+ao longo de diferentes décadas.
+
+7
+00:00:19,981 --> 00:00:24,756
+Vamos ver como essas relações evoluíram e onde cada país se
+
+8
+00:00:24,756 --> 00:00:25,133
+encontra.
+
+9
+00:00:25,533 --> 00:00:30,426
+Os dados de 2024 colocam a parcela de população urbana em um eixo
+
+10
+00:00:30,426 --> 00:00:34,397
+e o acesso à eletricidade no outro, para 126 países.
+
+11
+00:00:34,397 --> 00:00:40,495
+A distribuição completa mostra uma relação positiva entre as duas
+
+12
+00:00:40,495 --> 00:00:41,133
+medidas.
+
+13
+00:00:41,133 --> 00:00:42,055
+Mais precisamente,
+
+14
+00:00:42,055 --> 00:00:48,011
+a correlação de postos entre população urbana e acesso à eletricidade
+
+15
+00:00:48,011 --> 00:00:50,919
+nesses 126 países chega a 0,63 em 2024.
+
+16
+00:00:50,919 --> 00:00:56,095
+Essa medida descreve apenas associação e não prova causalidade.
+
+17
+00:00:56,095 --> 00:01:02,335
+Parcelas maiores de população urbana costumam coincidir com uma cobertura
+
+18
+00:01:02,335 --> 00:01:03,824
+elétrica mais ampla.
+
+19
+00:01:03,824 --> 00:01:07,086
+Mesmo assim, os pontos do gráfico não formam uma
+
+20
+00:01:07,086 --> 00:01:08,007
+linha perfeita.
+
+21
+00:01:08,007 --> 00:01:08,575
+Vários
+
+22
+00:01:08,575 --> 00:01:12,475
+países ficam bem longe do padrão geral, com
+
+23
+00:01:12,475 --> 00:01:16,233
+combinações que se destacam das demais.
+
+24
+00:01:16,233 --> 00:01:16,587
+Agora
+
+25
+00:01:16,587 --> 00:01:20,700
+vamos aos países posicionados acima da linha de tendência.
+
+26
+00:01:21,100 --> 00:01:23,413
+Acima da linha de tendência
+
+27
+00:01:23,413 --> 00:01:31,148
+em 2024, vários países têm alto acesso à eletricidade apesar de uma parcela urbana
+
+28
+00:01:31,148 --> 00:01:31,706
+menor.
+
+29
+00:01:31,706 --> 00:01:34,497
+O Sri Lanka se destaca nesse grupo.
+
+30
+00:01:34,497 --> 00:01:35,135
+Em 2024,
+
+31
+00:01:35,135 --> 00:01:40,876
+o Sri Lanka registra uma população urbana de 20,3% e um acesso
+
+32
+00:01:40,876 --> 00:01:43,269
+à eletricidade de 100,0%.
+
+33
+00:01:43,269 --> 00:01:46,618
+O Tajiquistão aparece em posição semelhante.
+
+34
+00:01:46,618 --> 00:01:47,256
+Em 2024,
+
+35
+00:01:47,256 --> 00:01:52,917
+o Tajiquistão tem uma população urbana de 26,2%, enquanto seu acesso à
+
+36
+00:01:52,917 --> 00:01:54,991
+eletricidade fica em 99,9%.
+
+37
+00:01:54,991 --> 00:02:00,413
+Bangladesh também fica acima da linha de tendência no mesmo ano.
+
+38
+00:02:00,413 --> 00:02:02,247
+Em Bangladesh, em 2024,
+
+39
+00:02:02,247 --> 00:02:08,308
+a população urbana chega a 32,7% e o acesso à eletricidade fica em
+
+40
+00:02:08,308 --> 00:02:08,786
+99,5%.
+
+41
+00:02:08,786 --> 00:02:15,644
+Esses três casos combinam alta cobertura elétrica com níveis modestos de urbanização.
+
+42
+00:02:15,644 --> 00:02:20,189
+Mas o que acontece do outro lado da linha de
+
+43
+00:02:20,189 --> 00:02:21,067
+tendência?
+
+44
+00:02:21,467 --> 00:02:23,889
+Abaixo da linha de tendência
+
+45
+00:02:23,889 --> 00:02:27,313
+em 2024, surge outro tipo de relação.
+
+46
+00:02:27,313 --> 00:02:28,566
+Nesses casos,
+
+47
+00:02:28,566 --> 00:02:34,747
+a população urbana não coincide com uma alta cobertura elétrica.
+
+48
+00:02:34,747 --> 00:02:40,760
+A República Centro-Africana tem uma população urbana de 44,1% em 2024,
+
+49
+00:02:40,760 --> 00:02:41,178
+mas
+
+50
+00:02:41,178 --> 00:02:44,435
+seu acesso à eletricidade é de 18,2%.
+
+51
+00:02:44,435 --> 00:02:49,697
+O Sudão do Sul registra uma população urbana de 21,4% em 2024,
+
+52
+00:02:49,697 --> 00:02:53,456
+enquanto seu acesso à eletricidade fica em 5,4%.
+
+53
+00:02:53,456 --> 00:02:54,291
+Já a República
+
+54
+00:02:54,291 --> 00:02:59,469
+Democrática do Congo registra uma população urbana de
+
+55
+00:02:59,469 --> 00:03:03,896
+44,7% em 2024, com acesso à eletricidade de 22,5%.
+
+56
+00:03:03,896 --> 00:03:10,244
+Esses pontos ficam visivelmente abaixo da relação geral entre os
+
+57
+00:03:10,244 --> 00:03:11,413
+126 países.
+
+58
+00:03:11,413 --> 00:03:16,090
+Para entender há quanto tempo esse padrão existe,
+
+59
+00:03:16,090 --> 00:03:20,433
+precisamos voltar a uma década anterior.
+
+60
+00:03:20,833 --> 00:03:25,871
+Voltando trinta e quatro anos, chegamos aos dados de 1990.
+
+61
+00:03:25,871 --> 00:03:26,463
+Em 1990,
+
+62
+00:03:26,463 --> 00:03:31,649
+os dados cobriam 46 países com medições das duas variáveis.
+
+63
+00:03:31,649 --> 00:03:36,242
+O quadro estatístico era bem diferente naquela época.
+
+64
+00:03:36,242 --> 00:03:42,316
+A mesma correlação de postos entre população urbana e acesso à eletricidade
+
+65
+00:03:42,316 --> 00:03:45,502
+nesses 46 países era de 0,15 em 1990.
+
+66
+00:03:45,502 --> 00:03:51,057
+Esse valor de 0,15 indica uma associação muito mais fraca entre vida
+
+67
+00:03:51,057 --> 00:03:54,910
+urbana e eletricidade do que o 0,63 medido em 2024.
+
+68
+00:03:54,910 --> 00:03:57,058
+Ao longo desses trinta e quatro
+
+69
+00:03:57,058 --> 00:04:03,947
+anos, a relação entre urbanização e acesso à eletricidade mudou à medida que os dados nacionais se ampliaram.
+
+70
+00:04:03,947 --> 00:04:06,910
+Os números globais contam uma história,
+
+71
+00:04:06,910 --> 00:04:13,059
+mas observar como cada país se moveu ao longo do tempo revela outra dimensão.
+
+72
+00:04:13,059 --> 00:04:17,874
+Vejamos primeiro como o Sri Lanka avançou nas últimas
+
+73
+00:04:17,874 --> 00:04:18,467
+décadas.
+
+74
+00:04:18,867 --> 00:04:24,636
+Focar no Sri Lanka nos permite acompanhar sua trajetória específica ao longo do
+
+75
+00:04:24,636 --> 00:04:25,054
+tempo.
+
+76
+00:04:25,054 --> 00:04:25,722
+Em 2000,
+
+77
+00:04:25,722 --> 00:04:30,655
+o Sri Lanka registrava um acesso à eletricidade de 70,3%.
+
+78
+00:04:30,655 --> 00:04:33,331
+Nos vinte e quatro anos seguintes,
+
+79
+00:04:33,331 --> 00:04:39,685
+esse número subiu até o acesso à eletricidade chegar a 100,0% em 2024.
+
+80
+00:04:39,685 --> 00:04:42,360
+Nesse mesmo ano de 2024, o
+
+81
+00:04:42,360 --> 00:04:47,042
+Sri Lanka mantinha uma população urbana de 20,3%.
+
+82
+00:04:47,042 --> 00:04:52,560
+A alta de 70,3% em 2000 para 100,0% em 2024 significa que a
+
+83
+00:04:52,560 --> 00:04:56,072
+eletricidade chegou a todo o país, mesmo
+
+84
+00:04:56,072 --> 00:05:02,593
+com uma população urbana relativamente baixa em comparação com muitos
+
+85
+00:05:02,593 --> 00:05:03,764
+outros países.
+
+86
+00:05:03,764 --> 00:05:09,365
+O Sri Lanka fica acima da linha de tendência de 2024, com correlação de
+
+87
+00:05:09,365 --> 00:05:11,121
+0,63 entre 126 países.
+
+88
+00:05:11,121 --> 00:05:16,639
+Agora vejamos como outro país acima da linha de tendência
+
+89
+00:05:16,639 --> 00:05:19,900
+mudou ao longo de vários anos.
+
+90
+00:05:20,300 --> 00:05:28,522
+O Tajiquistão é outro exemplo de país com alta cobertura elétrica e
+
+91
+00:05:28,522 --> 00:05:31,351
+população urbana modesta.
+
+92
+00:05:31,351 --> 00:05:32,058
+Em 1999,
+
+93
+00:05:32,058 --> 00:05:36,567
+o Tajiquistão registrava acesso à eletricidade de 97,0%.
+
+94
+00:05:36,567 --> 00:05:39,838
+Nos vinte e cinco anos seguintes,
+
+95
+00:05:39,838 --> 00:05:44,612
+esse número subiu levemente e chegou a 99,9% em 2024.
+
+96
+00:05:44,612 --> 00:05:45,319
+Em 2024,
+
+97
+00:05:45,319 --> 00:05:50,624
+o Tajiquistão também registrava uma população urbana de 26,2%.
+
+98
+00:05:50,624 --> 00:05:55,928
+A mudança de 97,0% em 1999 para 99,9% em 2024 mostra um
+
+99
+00:05:55,928 --> 00:06:02,913
+ponto de partida alto que se aproximou da cobertura total nesses vinte e cinco
+
+100
+00:06:02,913 --> 00:06:03,443
+anos.
+
+101
+00:06:03,443 --> 00:06:08,394
+O Tajiquistão continuou bem acima da linha de tendência em
+
+102
+00:06:08,394 --> 00:06:13,875
+2024, quando a correlação de postos era de 0,63 entre 126 países.
+
+103
+00:06:13,875 --> 00:06:20,152
+Isso nos leva à trajetória histórica dos países do outro
+
+104
+00:06:20,152 --> 00:06:23,600
+lado da distribuição de 2024.
+
+105
+00:06:24,000 --> 00:06:27,837
+Passando aos países abaixo da linha de tendência
+
+106
+00:06:27,837 --> 00:06:33,425
+de 2024, vemos os números históricos da República Centro-Africana.
+
+107
+00:06:33,425 --> 00:06:34,093
+Em 1995,
+
+108
+00:06:34,093 --> 00:06:39,765
+o acesso à eletricidade na República Centro-Africana era de 3,0%.
+
+109
+00:06:39,765 --> 00:06:42,434
+Nos vinte e nove anos seguintes,
+
+110
+00:06:42,434 --> 00:06:44,269
+esse número subiu e
+
+111
+00:06:44,269 --> 00:06:46,187
+chegou a 18,2% em 2024.
+
+112
+00:06:46,187 --> 00:06:47,021
+Enquanto
+
+113
+00:06:47,021 --> 00:06:52,360
+isso, o país registrava uma população urbana de 44,1% em 2024.
+
+114
+00:06:52,360 --> 00:06:57,781
+Mesmo com uma população urbana maior que a do Sri Lanka ou do
+
+115
+00:06:57,781 --> 00:06:58,949
+Tajiquistão, o
+
+116
+00:06:58,949 --> 00:07:04,120
+acesso à eletricidade passou de 3,0% em 1995 para 18,2% em 2024.
+
+117
+00:07:04,120 --> 00:07:09,792
+Isso mantém a República Centro-Africana bem abaixo da linha de tendência em
+
+118
+00:07:09,792 --> 00:07:10,209
+2024.
+
+119
+00:07:10,209 --> 00:07:10,626
+Em
+
+120
+00:07:10,626 --> 00:07:16,465
+seguida, examinamos outro país no extremo inferior das medições de
+
+121
+00:07:16,465 --> 00:07:18,133
+acesso à eletricidade.
+
+122
+00:07:18,533 --> 00:07:25,359
+O Sudão do Sul apresenta outro padrão entre os países abaixo da linha de tendência principal.
+
+123
+00:07:25,359 --> 00:07:26,068
+Em 2007,
+
+124
+00:07:26,068 --> 00:07:31,209
+o acesso à eletricidade no Sudão do Sul era de 0,8%.
+
+125
+00:07:31,209 --> 00:07:34,843
+Nos dezessete anos até 2024, o acesso
+
+126
+00:07:34,843 --> 00:07:37,945
+à eletricidade subiu para 5,4%.
+
+127
+00:07:37,945 --> 00:07:38,654
+Em 2024,
+
+128
+00:07:38,654 --> 00:07:44,061
+o Sudão do Sul também registrava uma população urbana de 21,4%.
+
+129
+00:07:44,061 --> 00:07:50,266
+Essa combinação de 21,4% de população urbana e 5,4% de acesso à eletricidade em 2024
+
+130
+00:07:50,266 --> 00:07:54,255
+coloca o Sudão do Sul abaixo da tendência principal.
+
+131
+00:07:54,255 --> 00:07:57,712
+Olhando para todo o conjunto de
+
+132
+00:07:57,712 --> 00:08:03,119
+dados, de 1990, com 46 países e correlação de 0,15, até
+
+133
+00:08:03,119 --> 00:08:07,551
+2024, com 126 países e correlação de 0,63, as
+
+134
+00:08:07,551 --> 00:08:11,805
+trajetórias de cada país variam bastante.
+
+135
+00:08:11,805 --> 00:08:17,567
+Que conclusões gerais podemos tirar desses números?
+
+136
+00:08:17,967 --> 00:08:20,529
+Em 126 países em 2024, a
+
+137
+00:08:20,529 --> 00:08:28,041
+correlação de postos entre população urbana e acesso à eletricidade chegou a
+
+138
+00:08:28,041 --> 00:08:28,483
+0,63.
+
+139
+00:08:28,483 --> 00:08:35,110
+Essa medida descreve apenas associação e não prova causalidade.
+
+140
+00:08:35,110 --> 00:08:42,268
+Uma população urbana maior costuma coincidir com mais acesso à eletricidade,
+
+141
+00:08:42,268 --> 00:08:47,040
+mas o padrão global tem muita variação.
+
+142
+00:08:47,040 --> 00:08:54,375
+Alguns países mantêm acesso perto de 100,0% com população urbana de
+
+143
+00:08:54,375 --> 00:08:55,700
+20,3% ou 26,2%.
+
+144
+00:08:55,700 --> 00:09:02,593
+Outros registram acesso de 18,2% ou 22,5% apesar de uma população
+
+145
+00:09:02,593 --> 00:09:04,802
+urbana de 44,1% ou 44,7%.
+
+146
+00:09:04,802 --> 00:09:11,342
+A correlação geral passou de 0,15 em 46 países em 1990 para
+
+147
+00:09:11,342 --> 00:09:14,346
+0,63 em 126 países em 2024.
+
+148
+00:09:14,346 --> 00:09:23,095
+Essas estatísticas públicas mostram como urbanização e cobertura elétrica andam juntas no mundo,
+
+149
+00:09:23,095 --> 00:09:27,867
+enquanto a trajetória de cada país continua sendo única.
+
+150
+00:09:28,267 --> 00:09:33,619
+Assim termina nossa análise da população urbana e do acesso à eletricidade
+
+151
+00:09:33,619 --> 00:09:34,972
+nesses dados públicos.
+
+152
+00:09:34,972 --> 00:09:38,540
+Todas as fontes deste vídeo aparecem na
+
+153
+00:09:38,540 --> 00:09:41,062
+tela e na descrição abaixo.
+
+154
+00:09:41,062 --> 00:09:45,307
+Que dados sociais ou econômicos devemos explorar no próximo roteiro?
+
+155
+00:09:45,307 --> 00:09:49,367
+Deixe suas ideias e sugestões nos comentários.

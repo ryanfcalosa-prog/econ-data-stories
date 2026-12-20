@@ -1,0 +1,699 @@
+1
+00:00:00,000 --> 00:00:05,571
+O que acontece quando duas economias começam quase exatamente no mesmo nível
+
+2
+00:00:05,571 --> 00:00:07,291
+de produção por pessoa?
+
+3
+00:00:07,291 --> 00:00:07,946
+Em 1990,
+
+4
+00:00:07,946 --> 00:00:14,090
+o Turcomenistão registrava 3.498 dólares, enquanto a Venezuela estava em 3.762 dólares.
+
+5
+00:00:14,090 --> 00:00:14,746
+Em 2025,
+
+6
+00:00:14,746 --> 00:00:18,350
+suas posições eram completamente diferentes.
+
+7
+00:00:18,350 --> 00:00:20,234
+Qual delas saiu na frente,
+
+8
+00:00:20,234 --> 00:00:24,986
+e qual era a distância entre elas trinta e cinco anos depois?
+
+9
+00:00:24,986 --> 00:00:29,000
+Vamos ver diretamente nos números.
+
+10
+00:00:29,600 --> 00:00:34,052
+Comecemos pelos números iniciais deste gráfico.
+
+11
+00:00:34,052 --> 00:00:34,666
+Em 1990,
+
+12
+00:00:34,666 --> 00:00:38,580
+os dois países partiam de posições muito próximas.
+
+13
+00:00:38,580 --> 00:00:44,337
+O Turcomenistão registrava um produto interno bruto por pessoa de 3.498 dólares.
+
+14
+00:00:44,337 --> 00:00:46,102
+No mesmo momento, a
+
+15
+00:00:46,102 --> 00:00:48,635
+Venezuela registrava 3.762 dólares.
+
+16
+00:00:48,635 --> 00:00:53,931
+Esses dois números colocavam os dois países lado a lado no gráfico
+
+17
+00:00:53,931 --> 00:00:55,466
+internacional.
+
+18
+00:00:55,466 --> 00:01:01,146
+Quem observasse essas duas economias em 1990 veria dois países
+
+19
+00:01:01,146 --> 00:01:06,059
+com um nível inicial de renda por pessoa quase idêntico.
+
+20
+00:01:06,059 --> 00:01:09,896
+Mas essa quase igualdade não durou.
+
+21
+00:01:09,896 --> 00:01:15,653
+Os caminhos que seguiram nas décadas seguintes acabaram
+
+22
+00:01:15,653 --> 00:01:18,800
+sendo totalmente diferentes.
+
+23
+00:01:19,400 --> 00:01:25,285
+Este gráfico mostra a trajetória completa de trinta e cinco anos, de 1990 a
+
+24
+00:01:25,285 --> 00:01:25,752
+2025.
+
+25
+00:01:25,752 --> 00:01:26,499
+Em 1990,
+
+26
+00:01:26,499 --> 00:01:30,049
+o Turcomenistão começava em 3.498 dólares,
+
+27
+00:01:30,049 --> 00:01:33,692
+enquanto a Venezuela estava em 3.762 dólares.
+
+28
+00:01:33,692 --> 00:01:36,120
+Quando chegamos a 2025, as
+
+29
+00:01:36,120 --> 00:01:40,604
+linhas já se cruzaram e se separaram completamente.
+
+30
+00:01:40,604 --> 00:01:45,461
+O Turcomenistão subiu para 8.605 dólares por pessoa.
+
+31
+00:01:45,461 --> 00:01:46,395
+Enquanto
+
+32
+00:01:46,395 --> 00:01:50,692
+isso, a Venezuela caiu para 1.519 dólares por pessoa.
+
+33
+00:01:50,692 --> 00:01:53,401
+Ao longo desses trinta e
+
+34
+00:01:53,401 --> 00:01:58,819
+cinco anos, uma linha subiu enquanto a outra desceu.
+
+35
+00:01:58,819 --> 00:02:02,649
+As duas economias começaram juntas
+
+36
+00:02:02,649 --> 00:02:07,880
+em 1990, mas em 2025 estavam em extremos opostos
+
+37
+00:02:07,880 --> 00:02:15,446
+da comparação, com duas trajetórias totalmente divergentes no mesmo
+
+38
+00:02:15,446 --> 00:02:16,567
+gráfico.
+
+39
+00:02:17,167 --> 00:02:21,926
+Veja onde os dois países estão no fim do período, em
+
+40
+00:02:21,926 --> 00:02:22,572
+2025.
+
+41
+00:02:22,572 --> 00:02:26,283
+O Turcomenistão chegou a 8.605 dólares por pessoa.
+
+42
+00:02:26,283 --> 00:02:27,089
+A Venezuela,
+
+43
+00:02:27,089 --> 00:02:28,541
+por outro lado,
+
+44
+00:02:28,541 --> 00:02:31,365
+está em 1.519 dólares por pessoa.
+
+45
+00:02:31,365 --> 00:02:35,560
+Comparando diretamente os dois resultados em 2025,
+
+46
+00:02:35,560 --> 00:02:39,755
+o valor do Turcomenistão é 5,7 vezes o da Venezuela.
+
+47
+00:02:39,755 --> 00:02:45,241
+A diferença entre eles é enorme em comparação com o ponto de partida.
+
+48
+00:02:45,241 --> 00:02:50,968
+Uma comparação que antes mostrava duas economias quase empatadas agora mostra
+
+49
+00:02:50,968 --> 00:02:52,743
+um múltiplo de 5,7 vezes.
+
+50
+00:02:52,743 --> 00:02:59,358
+Os números finais de 2025 mostram o quanto o equilíbrio entre esses dois
+
+51
+00:02:59,358 --> 00:03:05,167
+países mudou nos trinta e cinco anos registrados nos dados.
+
+52
+00:03:05,767 --> 00:03:10,000
+Para colocar esses números em perspectiva, este
+
+53
+00:03:10,000 --> 00:03:16,103
+gráfico acrescenta a mediana de 118 países com pelo menos cinco milhões
+
+54
+00:03:16,103 --> 00:03:17,580
+de habitantes.
+
+55
+00:03:17,580 --> 00:03:18,367
+Em 1990,
+
+56
+00:03:18,367 --> 00:03:24,274
+a mediana desses 118 países era de 2.742 dólares.
+
+57
+00:03:24,274 --> 00:03:25,258
+Naquela época,
+
+58
+00:03:25,258 --> 00:03:32,642
+tanto o Turcomenistão, com 3.498 dólares, quanto a Venezuela, com 3.762 dólares, estavam acima
+
+59
+00:03:32,642 --> 00:03:34,807
+dessa referência central.
+
+60
+00:03:34,807 --> 00:03:36,875
+Avançando para 2025,
+
+61
+00:03:36,875 --> 00:03:42,781
+a mediana desses 118 países subiu para 4.809 dólares.
+
+62
+00:03:42,781 --> 00:03:43,569
+Em 2025,
+
+63
+00:03:43,569 --> 00:03:50,164
+o Turcomenistão, com 8.605 dólares, continuava bem acima dessa referência.
+
+64
+00:03:50,164 --> 00:03:51,149
+Já a
+
+65
+00:03:51,149 --> 00:03:51,936
+Venezuela,
+
+66
+00:03:51,936 --> 00:03:54,397
+com 1.519 dólares em
+
+67
+00:03:54,397 --> 00:04:01,485
+2025, ficou bem abaixo da mediana global dos países grandes mostrada
+
+68
+00:04:01,485 --> 00:04:02,667
+na tela.
+
+69
+00:04:03,267 --> 00:04:06,547
+Agora vamos focar no primeiro
+
+70
+00:04:06,547 --> 00:04:08,852
+período, de 1990 a 2007.
+
+71
+00:04:08,852 --> 00:04:11,423
+Durante esses dezessete anos,
+
+72
+00:04:11,423 --> 00:04:15,591
+o movimento foi contrário ao resultado final.
+
+73
+00:04:15,591 --> 00:04:20,822
+O Turcomenistão passou de 3.498 para 3.116 dólares,
+
+74
+00:04:20,822 --> 00:04:26,053
+com uma variação média anual de menos 0,7 por cento.
+
+75
+00:04:26,053 --> 00:04:31,550
+A Venezuela seguiu na direção oposta nesse trecho.
+
+76
+00:04:31,550 --> 00:04:37,224
+A Venezuela passou de 3.762 dólares em 1990 para 4.491 dólares em
+
+77
+00:04:37,224 --> 00:04:37,667
+2007,
+
+78
+00:04:37,667 --> 00:04:41,746
+com um aumento médio de 1,0 por cento ao ano.
+
+79
+00:04:41,746 --> 00:04:43,430
+No fim de 2007,
+
+80
+00:04:43,430 --> 00:04:45,647
+a Venezuela continuava
+
+81
+00:04:45,647 --> 00:04:52,651
+à frente, enquanto o valor do Turcomenistão tinha caído levemente
+
+82
+00:04:52,651 --> 00:04:55,133
+nesses dezessete anos.
+
+83
+00:04:55,733 --> 00:04:57,422
+O segundo período,
+
+84
+00:04:57,422 --> 00:04:59,110
+de 2007 a 2025,
+
+85
+00:04:59,110 --> 00:05:01,924
+inverteu completamente a história.
+
+86
+00:05:01,924 --> 00:05:03,988
+Entre 2007 e 2025,
+
+87
+00:05:03,988 --> 00:05:09,335
+o Turcomenistão passou de 3.116 para 8.605 dólares.
+
+88
+00:05:09,335 --> 00:05:15,056
+Isso representou um aumento médio de 5,8 por cento ao ano.
+
+89
+00:05:15,056 --> 00:05:18,996
+Nesses mesmos dezoito anos, a
+
+90
+00:05:18,996 --> 00:05:23,123
+Venezuela teve uma forte queda.
+
+91
+00:05:23,123 --> 00:05:29,314
+A Venezuela passou de 4.491 dólares em 2007 para 1.519 dólares em
+
+92
+00:05:29,314 --> 00:05:29,783
+2025.
+
+93
+00:05:29,783 --> 00:05:35,036
+Foi uma queda média anual de menos 5,8 por cento.
+
+94
+00:05:35,036 --> 00:05:42,540
+O contraste entre mais 5,8 por cento ao ano para o Turcomenistão e menos 5,8
+
+95
+00:05:42,540 --> 00:05:48,637
+por cento ao ano para a Venezuela marcou essa segunda fase do
+
+96
+00:05:48,637 --> 00:05:49,200
+gráfico.
+
+97
+00:05:49,800 --> 00:05:55,350
+Este gráfico acompanha a posição dos dois países no ranking mundial
+
+98
+00:05:55,350 --> 00:05:56,601
+de países grandes,
+
+99
+00:05:56,601 --> 00:05:59,571
+em que a posição um é a mais alta.
+
+100
+00:05:59,571 --> 00:06:00,196
+Em 1990,
+
+101
+00:06:00,196 --> 00:06:03,558
+os dois eram vizinhos no ranking.
+
+102
+00:06:03,558 --> 00:06:05,590
+O Turcomenistão ocupava a posição
+
+103
+00:06:05,590 --> 00:06:07,857
+52, e a Venezuela, a posição 49.
+
+104
+00:06:07,857 --> 00:06:08,482
+Em 2025,
+
+105
+00:06:08,482 --> 00:06:12,860
+suas posições na tabela tinham se afastado bastante.
+
+106
+00:06:12,860 --> 00:06:16,221
+O Turcomenistão subiu um pouco, da
+
+107
+00:06:16,221 --> 00:06:18,644
+posição 52 para a posição 48.
+
+108
+00:06:18,644 --> 00:06:19,582
+Já a
+
+109
+00:06:19,582 --> 00:06:22,162
+Venezuela caiu no ranking,
+
+110
+00:06:22,162 --> 00:06:26,305
+da posição 49 até a posição 95 em 2025.
+
+111
+00:06:26,305 --> 00:06:31,777
+O ranking reflete a mudança vista nos valores em dólares ao longo
+
+112
+00:06:31,777 --> 00:06:34,200
+desses trinta e cinco anos.
+
+113
+00:06:34,800 --> 00:06:40,059
+A demografia oferece outro olhar sobre o mesmo período.
+
+114
+00:06:40,059 --> 00:06:46,225
+Este gráfico mostra a população com 65 anos ou mais como porcentagem
+
+115
+00:06:46,225 --> 00:06:48,401
+da população total.
+
+116
+00:06:48,401 --> 00:06:49,126
+Em 1990,
+
+117
+00:06:49,126 --> 00:06:52,028
+os dois países tinham parcelas parecidas.
+
+118
+00:06:52,028 --> 00:06:55,110
+O Turcomenistão registrava 3,6 por
+
+119
+00:06:55,110 --> 00:06:58,284
+cento, e a Venezuela, 3,8 por cento.
+
+120
+00:06:58,284 --> 00:06:59,009
+Em 2025,
+
+121
+00:06:59,009 --> 00:07:04,449
+a parcela no Turcomenistão cresceu moderadamente, para 4,8 por cento.
+
+122
+00:07:04,449 --> 00:07:05,628
+Na Venezuela,
+
+123
+00:07:05,628 --> 00:07:08,076
+a mudança foi bem maior:
+
+124
+00:07:08,076 --> 00:07:13,154
+de 3,8 por cento em 1990 para 10,0 por cento em 2025.
+
+125
+00:07:13,154 --> 00:07:19,320
+Embora a parcela de pessoas com 65 anos ou mais tenha aumentado nos
+
+126
+00:07:19,320 --> 00:07:19,864
+dois
+
+127
+00:07:19,864 --> 00:07:23,400
+países, a Venezuela chegou a 10,0 por cento
+
+128
+00:07:23,400 --> 00:07:27,933
+em 2025, contra 4,8 por cento no Turcomenistão.
+
+129
+00:07:28,533 --> 00:07:35,712
+Os indicadores de infraestrutura mostram outro padrão, em que os dois países convergiram no
+
+130
+00:07:35,712 --> 00:07:36,050
+topo.
+
+131
+00:07:36,050 --> 00:07:42,215
+Este gráfico acompanha a parcela da população com acesso à eletricidade.
+
+132
+00:07:42,215 --> 00:07:42,890
+Em 1993, a
+
+133
+00:07:42,890 --> 00:07:46,184
+Venezuela registrava 98,2 por cento de acesso.
+
+134
+00:07:46,184 --> 00:07:51,166
+O Turcomenistão registrava 99,6 por cento de acesso no ano 2000.
+
+135
+00:07:51,166 --> 00:07:53,615
+Nos anos seguintes, as
+
+136
+00:07:53,615 --> 00:07:57,078
+duas linhas foram chegando ao teto.
+
+137
+00:07:57,078 --> 00:07:57,754
+Em 2024,
+
+138
+00:07:57,754 --> 00:08:02,821
+o acesso à eletricidade no Turcomenistão chegou a 100,0 por cento.
+
+139
+00:08:02,821 --> 00:08:03,919
+Na Venezuela,
+
+140
+00:08:03,919 --> 00:08:08,732
+o acesso à eletricidade também chegou a 100,0 por cento em 2024.
+
+141
+00:08:08,732 --> 00:08:12,448
+Apesar da divergência na produção por
+
+142
+00:08:12,448 --> 00:08:19,035
+pessoa, os dois países registravam acesso total à eletricidade em 2024
+
+143
+00:08:19,035 --> 00:08:20,133
+nessa medida.
+
+144
+00:08:20,733 --> 00:08:27,091
+Outro indicador nos dados é a participação feminina na força de trabalho, que
+
+145
+00:08:27,091 --> 00:08:32,517
+mede a porcentagem de mulheres com 15 anos ou mais na força de
+
+146
+00:08:32,517 --> 00:08:33,026
+trabalho.
+
+147
+00:08:33,026 --> 00:08:33,704
+Em 1990, a
+
+148
+00:08:33,704 --> 00:08:37,434
+Venezuela tinha uma taxa mais alta, de 48,6 por cento,
+
+149
+00:08:37,434 --> 00:08:40,910
+enquanto o Turcomenistão estava em 43,6 por cento.
+
+150
+00:08:40,910 --> 00:08:41,588
+Em 2025,
+
+151
+00:08:41,588 --> 00:08:44,979
+essa medida tinha caído nos dois países.
+
+152
+00:08:44,979 --> 00:08:49,811
+O Turcomenistão passou de 43,6 para 38,2 por cento.
+
+153
+00:08:49,811 --> 00:08:55,067
+A Venezuela passou de 48,6 para 37,1 por cento em 2025.
+
+154
+00:08:55,067 --> 00:08:57,526
+Ao longo desses trinta e
+
+155
+00:08:57,526 --> 00:09:02,104
+cinco anos, a participação feminina na força de
+
+156
+00:09:02,104 --> 00:09:08,377
+trabalho caiu nos dois países, que terminaram o período com
+
+157
+00:09:08,377 --> 00:09:09,733
+parcelas menores.
+
+158
+00:09:10,333 --> 00:09:14,779
+Olhando para todo o período de 1990 a 2025, os números-resumo
+
+159
+00:09:14,779 --> 00:09:21,527
+mostram como movimentos anuais constantes moldam o resultado de longo prazo.
+
+160
+00:09:21,527 --> 00:09:23,830
+Nesses trinta e cinco anos,
+
+161
+00:09:23,830 --> 00:09:29,228
+a variação média anual do Turcomenistão foi de mais 2,6 por cento.
+
+162
+00:09:29,228 --> 00:09:30,340
+Na Venezuela,
+
+163
+00:09:30,340 --> 00:09:36,056
+a variação média anual no mesmo período foi de menos 2,6 por cento.
+
+164
+00:09:36,056 --> 00:09:42,090
+Essas taxas anuais espelhadas, de mais 2,6 e menos 2,6 por cento, produziram
+
+165
+00:09:42,090 --> 00:09:44,551
+uma enorme distância em 2025.
+
+166
+00:09:44,551 --> 00:09:46,059
+Nesse último ano, o
+
+167
+00:09:46,059 --> 00:09:52,887
+produto interno bruto por pessoa do Turcomenistão era 5,7 vezes o da Venezuela,
+
+168
+00:09:52,887 --> 00:09:58,365
+mostrando como diferenças anuais sustentadas se acumulam em três décadas
+
+169
+00:09:58,365 --> 00:09:59,000
+e meia.
+
+170
+00:09:59,600 --> 00:10:03,267
+Essa é a história de trinta e cinco anos contada pelos números.
+
+171
+00:10:03,267 --> 00:10:07,667
+Todas as fontes de dados aparecem na tela e na descrição
+
+172
+00:10:07,667 --> 00:10:08,667
+abaixo.
+
+173
+00:10:08,667 --> 00:10:12,867
+Quais países ou dados você gostaria de ver comparados na próxima vez?
+
+174
+00:10:12,867 --> 00:10:15,467
+Deixe suas sugestões nos comentários e
+
+175
+00:10:15,467 --> 00:10:19,333
+inscreva-se para acompanhar mais estatísticas públicas.

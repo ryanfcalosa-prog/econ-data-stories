@@ -36,6 +36,14 @@ BAR_COLORS = ["#e4572e", "#1d4e89", "#2a9d8f", "#c9a227", "#7b2cbf", "#3a86ff", 
               "#f4a261", "#6d597a", "#0081a7", "#d62828", "#5e548e", "#e76f51", "#457b9d", "#8d6e63"]
 
 
+SHORT_NAMES = {"United Arab Emirates": "UAE", "United Kingdom": "UK", "Central African Republic": "Central Africa",
+               "Dominican Republic": "Dominican Rep.", "Republic of the Congo": "Congo", "Bosnia and Herzegovina": "Bosnia"}
+
+
+def short_name(label: str, limit: int = 16) -> str:
+    return SHORT_NAMES.get(label, label) if len(label) > limit else label
+
+
 def bar_color(key: str) -> str:
     import zlib
     return BAR_COLORS[zlib.crc32(key.encode()) % len(BAR_COLORS)]
@@ -573,7 +581,7 @@ def thumbnail_image(chart: dict, text: str, brand: str, stats: list[dict] | None
         for k, it in enumerate(items):
             c = THUMB_COLORS[k % len(THUMB_COLORS)] if k < 3 else "#b8ad9a"
             ax.barh(k, it["value"], height=0.72, color=c)
-            ax.text(-top * 0.04, k, f"{k + 1}. {it['label']}"[:20], color=NAVY, fontsize=19, fontweight="bold",
+            ax.text(-top * 0.04, k, f"{k + 1}. {short_name(it['label'])}"[:20], color=NAVY, fontsize=19, fontweight="bold",
                     ha="right", va="center")
         ax.set_ylim(len(items) - 0.4, -0.6)
         ax.set_xlim(0, top * 1.05)

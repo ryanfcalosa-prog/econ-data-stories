@@ -571,9 +571,10 @@ def ranking(ds: Dataset, pop, min_pop, rng: random.Random, pref_start: int) -> S
         nums = [display_number(float(filled.loc[lead, hi]), f)]
         yrs = [lo, hi]
         if flips:
+            flips = flips if len(flips) <= 6 else flips[:3] + flips[-3:]  # keep the last overtakes: they set up the finish
             parts.append("; changes at the top: " + ", ".join(
-                f"{names.get(c, c)} passed {names.get(p, p)} in {y}" for y, c, p in flips[:4]))
-            yrs += [y for y, _, _ in flips[:4]]
+                f"{names.get(c, c)} passed {names.get(p, p)} in {y}" for y, c, p in flips))
+            yrs += [y for y, _, _ in flips]
         else:
             parts.append(f"; no change at number one between {lo} and {hi}")
         if newcomers:

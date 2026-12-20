@@ -1,0 +1,692 @@
+1
+00:00:00,000 --> 00:00:04,948
+How much did tertiary school enrollment shift around the globe between 1990
+
+2
+00:00:04,948 --> 00:00:05,542
+and 2024?
+
+3
+00:00:05,542 --> 00:00:10,689
+While some countries recorded increases of over one hundred percentage points,
+
+4
+00:00:10,689 --> 00:00:14,449
+others saw their rates move by only three or four points.
+
+5
+00:00:14,449 --> 00:00:18,870
+We examine sixty countries with at least five million people to see
+
+6
+00:00:18,870 --> 00:00:20,718
+where enrollment stood then,
+
+7
+00:00:20,718 --> 00:00:22,037
+where it stands now,
+
+8
+00:00:22,037 --> 00:00:25,600
+and which nation registered the largest recorded gain.
+
+9
+00:00:26,000 --> 00:00:30,114
+This chart tracks the median value across sixty countries,
+
+10
+00:00:30,114 --> 00:00:34,016
+each with a population of at least five million people.
+
+11
+00:00:34,016 --> 00:00:34,583
+In 1990,
+
+12
+00:00:34,583 --> 00:00:38,768
+that median tertiary enrollment rate stood at 15.3 percent.
+
+13
+00:00:38,768 --> 00:00:42,528
+Half of those sixty countries sat above 15.3 percent,
+
+14
+00:00:42,528 --> 00:00:44,088
+and half sat below it.
+
+15
+00:00:44,088 --> 00:00:44,656
+By 2024,
+
+16
+00:00:44,656 --> 00:00:46,926
+the median reached 50.7 percent.
+
+17
+00:00:46,926 --> 00:00:51,678
+That is a shift of 35.4 points across the thirty-four years between
+
+18
+00:00:51,678 --> 00:00:52,813
+those two dates.
+
+19
+00:00:52,813 --> 00:00:58,204
+The midpoint of these sixty countries rose substantially across this period.
+
+20
+00:00:58,204 --> 00:01:02,602
+A level of 50.7 percent means the typical country in the group
+
+21
+00:01:02,602 --> 00:01:04,943
+crossed the halfway mark by 2024.
+
+22
+00:01:04,943 --> 00:01:10,192
+But looking only at the median conceals how widely individual nations were
+
+23
+00:01:10,192 --> 00:01:12,533
+scattered at both points in time.
+
+24
+00:01:12,933 --> 00:01:17,320
+Here we add the band that holds the middle eighty percent of
+
+25
+00:01:17,320 --> 00:01:18,051
+countries.
+
+26
+00:01:18,051 --> 00:01:18,636
+In 1990,
+
+27
+00:01:18,636 --> 00:01:23,242
+that middle band stretched from 0.8 percent on the lower end to
+
+28
+00:01:23,242 --> 00:01:25,508
+36.2 percent on the higher end.
+
+29
+00:01:25,508 --> 00:01:31,284
+Most nations in the group were concentrated within that range thirty-four years
+
+30
+00:01:31,284 --> 00:01:31,576
+ago.
+
+31
+00:01:31,576 --> 00:01:32,161
+By 2024,
+
+32
+00:01:32,161 --> 00:01:34,720
+the entire band had shifted upward.
+
+33
+00:01:34,720 --> 00:01:39,838
+The lower boundary of that middle eighty percent rose to 10.6 percent,
+
+34
+00:01:39,838 --> 00:01:43,274
+while the upper boundary reached 101.1 percent.
+
+35
+00:01:43,274 --> 00:01:46,856
+The median of 50.7 percent sits right in between.
+
+36
+00:01:46,856 --> 00:01:51,243
+Even the lower end of the band in 2024 approaches the median
+
+37
+00:01:51,243 --> 00:01:51,974
+from 1990.
+
+38
+00:01:51,974 --> 00:01:55,410
+The upper end climbed past one hundred percent.
+
+39
+00:01:55,410 --> 00:01:57,969
+To see how individual places moved,
+
+40
+00:01:57,969 --> 00:02:00,967
+we can place every country onto the grid.
+
+41
+00:02:01,367 --> 00:02:02,371
+On this chart,
+
+42
+00:02:02,371 --> 00:02:05,741
+each dot represents one of the sixty countries.
+
+43
+00:02:05,741 --> 00:02:06,315
+In 1990,
+
+44
+00:02:06,315 --> 00:02:09,900
+the dots were packed closely near the bottom left,
+
+45
+00:02:09,900 --> 00:02:14,561
+bounded by the middle eighty percent range of 0.8 percent to 36.2
+
+46
+00:02:14,561 --> 00:02:15,135
+percent.
+
+47
+00:02:15,135 --> 00:02:15,708
+By 2024,
+
+48
+00:02:15,708 --> 00:02:18,935
+those dots moved higher on the vertical axis,
+
+49
+00:02:18,935 --> 00:02:23,166
+filling the wider range from 10.6 percent to 101.1 percent.
+
+50
+00:02:23,166 --> 00:02:27,110
+Several dots sit above the median mark of 50.7 percent,
+
+51
+00:02:27,110 --> 00:02:30,265
+while others remain much closer to the base.
+
+52
+00:02:30,265 --> 00:02:35,069
+The spread between the lower dots and the higher dots expanded over
+
+53
+00:02:35,069 --> 00:02:36,647
+the thirty-four years.
+
+54
+00:02:36,647 --> 00:02:41,021
+Countries that began near each other in 1990 ended up in very
+
+55
+00:02:41,021 --> 00:02:42,455
+different positions.
+
+56
+00:02:42,455 --> 00:02:47,833
+Seeing this distribution across the globe reveals the geographical pattern.
+
+57
+00:02:48,233 --> 00:02:53,306
+This map displays the tertiary enrollment figures for 2024 across the sixty
+
+58
+00:02:53,306 --> 00:02:54,997
+countries in the dataset.
+
+59
+00:02:54,997 --> 00:02:58,243
+Brighter shading marks higher enrollment values,
+
+60
+00:02:58,243 --> 00:03:01,693
+while darker shading marks lower enrollment values.
+
+61
+00:03:01,693 --> 00:03:06,360
+The values across the middle eighty percent span from 10.6 percent up
+
+62
+00:03:06,360 --> 00:03:07,510
+to 101.1 percent,
+
+63
+00:03:07,510 --> 00:03:10,689
+surrounding the overall median of 50.7 percent.
+
+64
+00:03:10,689 --> 00:03:15,423
+A wide spectrum of shades appears across different parts of the world.
+
+65
+00:03:15,423 --> 00:03:19,278
+Some countries display the brightest colors on the scale,
+
+66
+00:03:19,278 --> 00:03:22,863
+having crossed well past the fifty percent threshold.
+
+67
+00:03:22,863 --> 00:03:26,245
+Other countries remain shaded in the darker tones,
+
+68
+00:03:26,245 --> 00:03:29,491
+sitting near the lower boundary of 10.6 percent.
+
+69
+00:03:29,491 --> 00:03:29,830
+Next,
+
+70
+00:03:29,830 --> 00:03:35,173
+we can look specifically at the individual countries that recorded the greatest
+
+71
+00:03:35,173 --> 00:03:37,067
+gains between 1990 and 2024.
+
+72
+00:03:37,467 --> 00:03:44,701
+These six nations recorded the largest increases between 1990 and 2024.
+
+73
+00:03:44,701 --> 00:03:49,389
+Poland rose from 20.5 percent to 80.9 percent,
+
+74
+00:03:49,389 --> 00:03:52,140
+an increase of 60.5 points.
+
+75
+00:03:52,140 --> 00:03:54,993
+Finland climbed 65.0 points,
+
+76
+00:03:54,993 --> 00:03:59,273
+moving from 45.3 percent to 110.3 percent.
+
+77
+00:03:59,273 --> 00:04:04,979
+Saudi Arabia advanced from 16.3 percent to 83.9 percent,
+
+78
+00:04:04,979 --> 00:04:07,221
+a gain of 67.6 points.
+
+79
+00:04:07,221 --> 00:04:13,539
+China began at 3.0 percent in 1990 and reached 76.9 percent in
+
+80
+00:04:13,539 --> 00:04:14,048
+2024,
+
+81
+00:04:14,048 --> 00:04:15,984
+adding 73.9 points.
+
+82
+00:04:15,984 --> 00:04:19,449
+Türkiye increased by 100.7 points,
+
+83
+00:04:19,449 --> 00:04:23,729
+rising from 12.0 percent to 112.7 percent.
+
+84
+00:04:23,729 --> 00:04:27,907
+Greece recorded the largest climb of all,
+
+85
+00:04:27,907 --> 00:04:32,084
+going from 24.7 percent to 165.4 percent,
+
+86
+00:04:32,084 --> 00:04:34,938
+an increase of 140.7 points.
+
+87
+00:04:34,938 --> 00:04:41,867
+The opposite side of the spectrum presents a very different picture.
+
+88
+00:04:42,267 --> 00:04:48,254
+Here are the six countries with the smallest changes between 1990 and
+
+89
+00:04:48,254 --> 00:04:48,688
+2024.
+
+90
+00:04:48,688 --> 00:04:53,287
+Turkmenistan moved from 11.8 percent to 20.4 percent,
+
+91
+00:04:53,287 --> 00:04:55,543
+an increase of 8.6 points.
+
+92
+00:04:55,543 --> 00:04:58,407
+Pakistan increased by 8.0 points,
+
+93
+00:04:58,407 --> 00:05:01,878
+moving from 2.9 percent to 10.9 percent.
+
+94
+00:05:01,878 --> 00:05:07,518
+Burundi started at 0.7 percent in 1990 and reached 6.8 percent in
+
+95
+00:05:07,518 --> 00:05:07,952
+2024,
+
+96
+00:05:07,952 --> 00:05:10,208
+an addition of 6.1 points.
+
+97
+00:05:10,208 --> 00:05:14,027
+Uganda rose from 1.1 percent to 5.8 percent,
+
+98
+00:05:14,027 --> 00:05:15,675
+gaining 4.8 points.
+
+99
+00:05:15,675 --> 00:05:19,233
+Zimbabwe recorded a change of 3.9 points,
+
+100
+00:05:19,233 --> 00:05:22,531
+going from 5.2 percent to 9.1 percent.
+
+101
+00:05:22,531 --> 00:05:27,650
+Madagascar registered the smallest increase in the dataset,
+
+102
+00:05:27,650 --> 00:05:31,035
+moving from 3.2 percent to 6.4 percent,
+
+103
+00:05:31,035 --> 00:05:33,291
+an addition of 3.1 points.
+
+104
+00:05:33,291 --> 00:05:40,667
+Grouping the data by region highlights how these differences align across continents.
+
+105
+00:05:41,067 --> 00:05:45,426
+This chart shows regional medians in 1990 and 2024.
+
+106
+00:05:45,426 --> 00:05:50,383
+Sub-Saharan Africa moved from 1.4 percent to 10.0 percent.
+
+107
+00:05:50,383 --> 00:05:54,571
+South Asia went from 4.9 percent to 23.7 percent.
+
+108
+00:05:54,571 --> 00:05:57,648
+The region covering the Middle East,
+
+109
+00:05:57,648 --> 00:05:58,759
+North Africa,
+
+110
+00:05:58,759 --> 00:05:59,785
+Afghanistan,
+
+111
+00:05:59,785 --> 00:06:05,084
+and Pakistan started at 10.7 percent and reached 43.9 percent.
+
+112
+00:06:05,084 --> 00:06:11,409
+Latin America and the Caribbean shifted from 14.7 percent to 57.7 percent.
+
+113
+00:06:11,409 --> 00:06:16,879
+East Asia and the Pacific rose from 6.3 percent to 65.2 percent.
+
+114
+00:06:16,879 --> 00:06:22,264
+Europe and Central Asia held the highest median at both points,
+
+115
+00:06:22,264 --> 00:06:27,136
+moving from 28.9 percent in 1990 to 78.4 percent in 2024.
+
+116
+00:06:27,136 --> 00:06:29,785
+Every regional median advanced,
+
+117
+00:06:29,785 --> 00:06:34,144
+but the starting and ending levels differed widely.
+
+118
+00:06:34,144 --> 00:06:39,700
+Now we can take a closer look at individual country trajectories.
+
+119
+00:06:40,100 --> 00:06:46,293
+This line traces tertiary enrollment in Greece against the sixty-country median.
+
+120
+00:06:46,293 --> 00:06:46,913
+In 1990,
+
+121
+00:06:46,913 --> 00:06:49,158
+Greece stood at 24.7 percent.
+
+122
+00:06:49,158 --> 00:06:52,797
+That was above the 1990 median of 15.3 percent.
+
+123
+00:06:52,797 --> 00:06:55,274
+Over the next thirty-four years,
+
+124
+00:06:55,274 --> 00:06:59,067
+the rate in Greece rose to 165.4 percent in 2024.
+
+125
+00:06:59,067 --> 00:07:02,474
+That represents an increase of 140.7 points,
+
+126
+00:07:02,474 --> 00:07:07,583
+placing Greece at the top of all sixty countries for total change.
+
+127
+00:07:07,583 --> 00:07:08,203
+By 2024,
+
+128
+00:07:08,203 --> 00:07:12,848
+Greece sat far above the global median mark of 50.7 percent,
+
+129
+00:07:12,848 --> 00:07:17,415
+as well as the upper boundary of the middle eighty percent,
+
+130
+00:07:17,415 --> 00:07:19,273
+which was 101.1 percent.
+
+131
+00:07:19,273 --> 00:07:24,306
+Greece moved along a path that outpaced every other nation in the
+
+132
+00:07:24,306 --> 00:07:24,925
+dataset.
+
+133
+00:07:24,925 --> 00:07:25,312
+Next,
+
+134
+00:07:25,312 --> 00:07:30,267
+we turn to the nation that recorded the smallest overall change.
+
+135
+00:07:30,667 --> 00:07:36,227
+Here is the trajectory of Madagascar compared to the sixty-country median.
+
+136
+00:07:36,227 --> 00:07:36,828
+In 1990,
+
+137
+00:07:36,828 --> 00:07:41,111
+Madagascar had a tertiary enrollment rate of 3.2 percent.
+
+138
+00:07:41,111 --> 00:07:44,718
+That placed it below the median of 15.3 percent,
+
+139
+00:07:44,718 --> 00:07:49,827
+though within the middle eighty percent range of 0.8 percent to 36.2
+
+140
+00:07:49,827 --> 00:07:50,428
+percent.
+
+141
+00:07:50,428 --> 00:07:51,029
+By 2024,
+
+142
+00:07:51,029 --> 00:07:53,359
+Madagascar reached 6.4 percent.
+
+143
+00:07:53,359 --> 00:07:58,543
+That represents an increase of 3.1 points over the thirty-four years.
+
+144
+00:07:58,543 --> 00:08:02,977
+While the median rose by 35.4 points to reach 50.7 percent,
+
+145
+00:08:02,977 --> 00:08:05,832
+Madagascar remained below ten percent.
+
+146
+00:08:05,832 --> 00:08:06,433
+In 2024,
+
+147
+00:08:06,433 --> 00:08:10,566
+its rate of 6.4 percent sat below the lower edge of the
+
+148
+00:08:10,566 --> 00:08:12,595
+middle eighty percent band,
+
+149
+00:08:12,595 --> 00:08:14,698
+which stood at 10.6 percent.
+
+150
+00:08:14,698 --> 00:08:15,300
+Finally,
+
+151
+00:08:15,300 --> 00:08:20,033
+we can summarize the direction of all sixty countries together.
+
+152
+00:08:20,433 --> 00:08:25,835
+This chart summarizes the direction of change for every country in the
+
+153
+00:08:25,835 --> 00:08:28,151
+dataset between 1990 and 2024.
+
+154
+00:08:28,151 --> 00:08:33,089
+Out of sixty countries with populations of five million or more,
+
+155
+00:08:33,089 --> 00:08:35,173
+sixty recorded an increase.
+
+156
+00:08:35,173 --> 00:08:37,797
+Zero countries recorded a decline.
+
+157
+00:08:37,797 --> 00:08:44,125
+Every single nation saw its tertiary enrollment rate rise across these thirty-four
+
+158
+00:08:44,125 --> 00:08:44,588
+years.
+
+159
+00:08:44,588 --> 00:08:49,836
+The scale of those increases ranged from 3.1 points in Madagascar up
+
+160
+00:08:49,836 --> 00:08:51,842
+to 140.7 points in Greece.
+
+161
+00:08:51,842 --> 00:08:55,932
+The median shifted from 15.3 percent to 50.7 percent,
+
+162
+00:08:55,932 --> 00:08:59,096
+marking an overall change of 35.4 points.
+
+163
+00:08:59,096 --> 00:09:01,720
+Across all sixty nations examined,
+
+164
+00:09:01,720 --> 00:09:06,119
+the direction between 1990 and 2024 was uniformly upward,
+
+165
+00:09:06,119 --> 00:09:10,749
+even as the size of the gains varied greatly from country to
+
+166
+00:09:10,749 --> 00:09:11,367
+country.
+
+167
+00:09:11,767 --> 00:09:13,351
+Between 1990 and 2024,
+
+168
+00:09:13,351 --> 00:09:17,458
+tertiary enrollment rose in all sixty countries examined,
+
+169
+00:09:17,458 --> 00:09:21,564
+with the median moving from 15.3 percent to 50.7 percent.
+
+170
+00:09:21,564 --> 00:09:25,958
+All sources and numbers are shown on screen and listed in the
+
+171
+00:09:25,958 --> 00:09:27,255
+description below.
+
+172
+00:09:27,255 --> 00:09:32,225
+What dataset or social indicator should we explore in the next video?
+
+173
+00:09:32,225 --> 00:09:35,467
+Leave your suggestions in the comments below.
+

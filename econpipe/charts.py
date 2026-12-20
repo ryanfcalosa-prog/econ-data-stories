@@ -450,7 +450,8 @@ class Renderer:
         t = y0 + (y1 - y0) * p
         ya = min(int(math.floor(t)), y1 - 1) if y1 > y0 else y0
         frac = t - ya
-        sm = frac * frac * (3 - 2 * frac)
+        q = min(max((frac - 0.3) / 0.4, 0.0), 1.0)  # swap places in the middle of the year, sit still otherwise
+        sm = q * q * (3 - 2 * q)
 
         def val_at(pts, x):
             if not pts or x < pts[0][0] or x > pts[-1][0]:

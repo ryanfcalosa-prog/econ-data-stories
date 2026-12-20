@@ -43,6 +43,20 @@ Work in priority order; stop cleanly if the session runs out.
   - `loc/<lang>.json`: `{"title": "...", "description": "..."}` (keep timestamps, URLs, hashtags).
 - Pushing `published/*/loc/*.json` triggers the `localize` workflow, which uploads them.
 
+## 1b. Ranking-format trial (20 Dec 2026 - 3 Jan 2027, approved by Ryan)
+- New format `ranking`: a narrated bar chart race ("Countries with the Highest X (1990-2024)"),
+  inspired by the Prix Data channel but with real data and a voice. Scenes: number one at the start,
+  starting top 12, the race in three eras (`race` charts), final top 12 (`bars`), climbers, dropouts,
+  map, number one vs median, recap.
+- During the trial, **2 of each week's queued scripts are `ranking`** (never two in a row).
+  Title = search phrase with the measure and years from the facts, not a riddle.
+  Race scenes: narrate the overtakes in the order the facts give them (the years tick by on screen).
+- Shorts: always include the final `bars` scene (leaderboard Short; first sentence names number one,
+  title like "Countries with the Highest Life Expectancy in 2023").
+- Measure: `git fetch origin stats-data && python tools/format_report.py --since 2026-12-20`
+  (median views after 48h per format, long and Shorts). On 3 Jan compare ranking vs the others and
+  set `topics.format_quota` and this section accordingly; tell Ryan the result.
+
 ## Later stages (planned)
 3. Weekly stats review + report. 4. Alternate titles for weak videos. 5. Topic backlog.
 7. One pipeline improvement per week (dry-run before merge).

@@ -143,7 +143,9 @@ def build_long(segments: list[dict], narrator, brand: str, palette: int, vcfg: d
         kind = seg["chart"]["type"]
         # rhythm: number cards and title/credits use the other theme than the charts
         r.set_theme(other if kind in ("stat", "title", "credits", "map") else base)
-        if kind in ("line", "slope"):
+        if kind == "race":
+            rv = dur * 0.9  # the years tick by while the overtakes are narrated
+        elif kind in ("line", "slope"):
             rv = min(max(reveal, dur * 0.55), 22.0)  # the line grows while it is being described
         elif kind in ("scatter", "dotstrip"):
             rv = min(reveal * 1.5, dur * 0.5)
@@ -151,7 +153,7 @@ def build_long(segments: list[dict], narrator, brand: str, palette: int, vcfg: d
             rv = min(1.6, dur * 0.5)
         path = workdir / f"scene_{i:02}.mp4"
         n = render_scene(r, seg["chart"], dur, fps, min(rv, dur * 0.8), path,
-                         zoom=0.0 if kind in ("title", "credits") else 0.045)
+                         zoom=0.0 if kind in ("title", "credits", "race") else 0.045)
         audio.append(_fit(samples, n, fps))
         srt += timed_chunks(seg["narration"], t, n / fps - 0.4, 12)
         t += n / fps
@@ -180,7 +182,7 @@ def build_short(chart: dict, narration: str, narrator, brand: str, palette: int,
     voice_pad = np.zeros(int(hook_s * SR), dtype=np.float32)
     samples = np.concatenate([voice_pad, samples])
     path = workdir / (out.stem + "_v.mp4")
-    growing = chart.get("type") in ("line", "slope")
+    growing = chart.get("type") in ("line", "slope", "race")
     reveal = (dur - hook_s) * 0.7 if growing else min(vcfg["reveal_seconds"], dur * 0.5)
     n = render_scene(r, chart, dur, fps, hook_s + reveal, path, captions=caps, zoom=0.05,
                      hook=(hook, hook_s) if hook else None)

@@ -31,6 +31,16 @@ PALETTES = [
 ]
 
 
+# One stable colour per country in ranking charts (readable on both the dark and the cream theme).
+BAR_COLORS = ["#e4572e", "#1d4e89", "#2a9d8f", "#c9a227", "#7b2cbf", "#3a86ff", "#bc4749", "#588157",
+              "#f4a261", "#6d597a", "#0081a7", "#d62828", "#5e548e", "#e76f51", "#457b9d", "#8d6e63"]
+
+
+def bar_color(key: str) -> str:
+    import zlib
+    return BAR_COLORS[zlib.crc32(key.encode()) % len(BAR_COLORS)]
+
+
 def ease(p: float) -> float:
     p = min(max(p, 0.0), 1.0)
     return p * p * (3 - 2 * p)  # smoothstep: gentle start and finish, works for long line reveals
@@ -161,9 +171,9 @@ class Renderer:
 
     # ---------------------------------------------------------------- chart kinds
     def draw(self, spec: dict, progress: float = 1.0, caption: str | None = None, overlay: str | None = None) -> np.ndarray:
-        p = ease(progress)
-        self._frame(spec, caption)
         kind = spec["type"]
+        p = min(max(progress, 0.0), 1.0) if kind == "race" else ease(progress)  # years tick at a steady pace
+        self._frame(spec, caption)
         getattr(self, f"_{kind}")(spec, p)
         if overlay:  # hook text (Shorts): wrapped, big, on a solid accent box
             wrapped = "\n".join(textwrap.wrap(overlay, 16 if self.portrait else 28))
@@ -373,6 +383,95 @@ class Renderer:
             self.fig.text(cx, cy - (0.11 if not self.portrait else 0.06), it["label"], color=self.fg,
                           fontsize=28 * self.s, ha="center", va="center")
 
+    # ---------------------------------------------------------------- ranking charts
+    def _bar_axes(self, n: int):
+        rect = [0.24, 0.13, 0.66, 0.64] if not self.portrait else [0.38, 0.36, 0.52, 0.44]
+        ax = self.fig.add_axes(rect)
+        ax.set_facecolor(self.bg)
+        ax.set_axis_off()
+        ax.set_ylim(n + 0.5, 0.4)
+        return ax
+
+    def _draw_bars(self, ax, rows: list[tuple[float, str, float, str]], xmax: float, fmt: str, n: int):
+        """rows: (position 1..n, label, value, colour key). Name left of the axis, value at the bar end."""
+        s = self.s
+        fs = (22 if not self.portrait else 25) * s * (12 / max(n, 12)) ** 0.5
+        import matplotlib.transforms as mtransforms
+        rank_tr = mtransforms.blended_transform_factory(self.fig.transFigure, ax.transData)
+        ax.set_xlim(0, xmax * 1.22)
+        for pos, label, val, key in rows:
+            if pos > n + 0.6:
+                continue
+            c = bar_color(key)
+            ax.barh(pos, max(val, 0), height=0.78, color=c, edgecolor="none")
+            ax.text(-xmax * 0.02, pos, label[:22], color=self.fg, fontsize=fs, fontweight="bold", ha="right", va="center",
+                    clip_on=False)
+            ax.text(max(val, 0) + xmax * 0.015, pos, short_value(val, fmt), color=self.fg, fontsize=fs * 0.95,
+                    ha="left", va="center")
+            r = int(round(pos))
+            if abs(pos - r) < 0.08:
+                ax.text(0.04, pos, f"{r}", color=self.muted, fontsize=fs * 0.9, ha="center", va="center",
+                        clip_on=False, transform=rank_tr)
+
+    def _year_mark(self, year: str):
+        x, y = (0.92, 0.17) if not self.portrait else (0.92, 0.272)
+        self.fig.text(x, y, year, color=self.muted, fontsize=(120 if not self.portrait else 100) * self.s,
+                      fontweight="bold", ha="right", va="bottom", alpha=0.55)
+
+    def _bars(self, spec, p):
+        """Static leaderboard: items sorted high to low; bars grow one after another."""
+        items = spec["items"][:10] if self.portrait else spec["items"]
+        n = len(items)
+        ax = self._bar_axes(n)
+        xmax = max(it["value"] for it in items) or 1
+        rows = []
+        for k, it in enumerate(items):
+            grow = min(1.0, max(0.0, p * 1.6 - (n - 1 - k) * 0.6 / n))  # the bottom of the table appears first
+            rows.append((k + 1, it["label"], it["value"] * grow, it["label"]))
+        self._draw_bars(ax, rows, xmax, spec.get("fmt", "num"), n)
+        if spec.get("year"):
+            self._year_mark(str(spec["year"]))
+
+    def _race(self, spec, p):
+        """Bar chart race between spec["years"]; bars glide between yearly ranks."""
+        import math
+        y0, y1 = spec["years"]
+        n = spec.get("top", 12)
+        if self.portrait:
+            n = min(n, 10)
+        t = y0 + (y1 - y0) * p
+        ya = min(int(math.floor(t)), y1 - 1) if y1 > y0 else y0
+        frac = t - ya
+        sm = frac * frac * (3 - 2 * frac)
+
+        def val_at(pts, x):
+            if not pts or x < pts[0][0] or x > pts[-1][0]:
+                return None
+            for (xa, va), (xb, vb) in zip(pts, pts[1:]):
+                if xa <= x <= xb:
+                    return va + (vb - va) * ((x - xa) / (xb - xa) if xb != xa else 0)
+            return pts[-1][1] if x == pts[-1][0] else None
+
+        def ranks(x):
+            vals = [(val_at(sr["points"], x), sr["label"]) for sr in spec["series"]]
+            vals = sorted([v for v in vals if v[0] is not None], key=lambda v: -v[0])
+            return {lab: k + 1 for k, (_, lab) in enumerate(vals)}
+
+        ra, rb = ranks(ya), ranks(min(ya + 1, y1))
+        rows = []
+        for sr in spec["series"]:
+            v = val_at(sr["points"], t)
+            if v is None:
+                continue
+            pa, pb = ra.get(sr["label"], n + 2), rb.get(sr["label"], n + 2)
+            pos = pa + (pb - pa) * sm
+            if pos <= n + 0.6:
+                rows.append((pos, sr["label"], v, sr.get("key", sr["label"])))
+        ax = self._bar_axes(n)
+        xmax = max((r[2] for r in rows), default=1) or 1
+        self._draw_bars(ax, rows, xmax, spec.get("fmt", "num"), n)
+        self._year_mark(str(int(round(t)) if p < 1 else y1))
+
     def _title(self, spec, p):
         self.fig.text(0.5, 0.42, "\n".join(textwrap.wrap(spec.get("headline", ""), 34 if not self.portrait else 18)),
                       color=self.fg, fontsize=60 * self.s, fontweight="bold", ha="center", va="center", alpha=p)
@@ -461,6 +560,23 @@ def thumbnail_image(chart: dict, text: str, brand: str, stats: list[dict] | None
             ax.scatter([0, 1], [l["from"], l["to"]], s=380, color=c, zorder=5, edgecolor=CREAM, linewidth=3)
         ax.set_xticks([0, 1])
         ax.set_xticklabels([str(y0), str(y1)])
+    elif kind in ("bars", "race"):
+        items = chart.get("items") or []
+        if not items and kind == "race":
+            y1 = chart["years"][1]
+            last = [(sr["points"][-1][1], sr["label"]) for sr in chart["series"] if sr["points"] and sr["points"][-1][0] == y1]
+            items = [{"label": lab, "value": v} for v, lab in sorted(last, reverse=True)]
+        items = items[:6]
+        ax.set_position([0.70, 0.10, 0.27, 0.78])
+        ax.set_axis_off()
+        top = max(it["value"] for it in items) or 1
+        for k, it in enumerate(items):
+            c = THUMB_COLORS[k % len(THUMB_COLORS)] if k < 3 else "#b8ad9a"
+            ax.barh(k, it["value"], height=0.72, color=c)
+            ax.text(-top * 0.04, k, f"{k + 1}. {it['label']}"[:20], color=NAVY, fontsize=19, fontweight="bold",
+                    ha="right", va="center")
+        ax.set_ylim(len(items) - 0.4, -0.6)
+        ax.set_xlim(0, top * 1.05)
     else:
         ax.set_visible(False)
     # headline on the left, sized to fit

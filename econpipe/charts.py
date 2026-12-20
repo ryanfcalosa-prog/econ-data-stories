@@ -385,7 +385,7 @@ class Renderer:
 
     # ---------------------------------------------------------------- ranking charts
     def _bar_axes(self, n: int):
-        rect = [0.24, 0.13, 0.66, 0.64] if not self.portrait else [0.38, 0.36, 0.52, 0.44]
+        rect = [0.24, 0.13, 0.66, 0.64] if not self.portrait else [0.38, 0.33, 0.52, 0.40]
         ax = self.fig.add_axes(rect)
         ax.set_facecolor(self.bg)
         ax.set_axis_off()

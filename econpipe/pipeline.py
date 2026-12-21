@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import checks, state as st_mod, telegram, writer
 from .config import OUT_DIR, ROOT, settings
-from .llm import make_llm
+from .llm import LLMError, make_llm
 from .stories import Story
 
 
@@ -147,7 +147,15 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
             problems.append(f"script reuses {ov:.0%} of recent phrasing")
         if not problems:
             log(f"[script] {words} words passed code checks; running Gemini review")
-            review = llm.json(writer.review_prompt(text, story.facts), writer.SYSTEM, temperature=0.0)
+            try:
+                review = llm.json(writer.review_prompt(text, story.facts), writer.SYSTEM, temperature=0.0)
+            except LLMError as exc:
+                if not (attempt == 0 and first_draft):
+                    raise
+                # Claude's queued scripts already passed tools/validate_queue.py; the Gemini review is a
+                # second opinion, so a quota outage must not stop the upload.
+                log(f"[script] Gemini review unavailable ({str(exc)[:80]}); queued script passed code checks, using it")
+                review = {}
             if review.get("investment_advice"):
                 problems.append("reviewer: investment advice")
             if review.get("political_stance"):

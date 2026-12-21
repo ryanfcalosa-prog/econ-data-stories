@@ -1,14 +1,69 @@
 {
- "at": "2026-12-21T15:04:38Z",
+ "at": "2026-12-21T22:40:26Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 307,
-  "videos": 17
+  "views": 361,
+  "videos": 22
  },
  "videos": [
+  {
+   "id": "Vm8UPdDNJYI",
+   "title": "Countries with the Highest Life Expectancy (1960-2024)",
+   "published": "2026-12-21T16:29:36Z",
+   "type": "long",
+   "duration_s": 484,
+   "privacy": "public",
+   "views": 11,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "q5lC8lTIBv0",
+   "title": "Hong Kong vs Japan: the race for number one #Shorts",
+   "published": "2026-12-21T16:29:30Z",
+   "type": "short",
+   "duration_s": 29,
+   "privacy": "public",
+   "views": 32,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "GDTRM4BV9E0",
+   "title": "Countries that dropped out of the life expectancy top 12 #Shorts",
+   "published": "2026-12-21T16:29:29Z",
+   "type": "short",
+   "duration_s": 25,
+   "privacy": "public",
+   "views": 20,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "IqJyQ2IWL-s",
+   "title": "The biggest climbers in life expectancy since 1960 #Shorts",
+   "published": "2026-12-21T16:29:20Z",
+   "type": "short",
+   "duration_s": 34,
+   "privacy": "public",
+   "views": 14,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "FObLUhkG7pM",
+   "title": "Countries with the Highest Life Expectancy in 2024 #Shorts",
+   "published": "2026-12-21T16:29:17Z",
+   "type": "short",
+   "duration_s": 34,
+   "privacy": "public",
+   "views": 56,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Y1zjNNZsvvo",
    "title": "University enrollment by region #Shorts",
@@ -16,7 +71,7 @@
    "type": "short",
    "duration_s": 28,
    "privacy": "public",
-   "views": 16,
+   "views": 15,
    "likes": 0,
    "comments": 0
   },
@@ -27,7 +82,7 @@
    "type": "short",
    "duration_s": 24,
    "privacy": "public",
-   "views": 40,
+   "views": 38,
    "likes": 0,
    "comments": 0
   },
@@ -49,7 +104,7 @@
    "type": "short",
    "duration_s": 24,
    "privacy": "public",
-   "views": 40,
+   "views": 41,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +115,7 @@
    "type": "short",
    "duration_s": 27,
    "privacy": "public",
-   "views": 47,
+   "views": 48,
    "likes": 0,
    "comments": 0
   },
@@ -71,7 +126,7 @@
    "type": "short",
    "duration_s": 24,
    "privacy": "public",
-   "views": 38,
+   "views": 39,
    "likes": 0,
    "comments": 0
   },
@@ -220,6 +275,34 @@
   }
  ],
  "runs": [
+  {
+   "workflow": "produce",
+   "started": "2026-12-21T16:03:24Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50841223747"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-21T15:35:43Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50835698922"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-21T15:35:17Z",
+   "event": "workflow_dispatch",
+   "status": "cancelled",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50835608364"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-21T15:10:31Z",
+   "event": "workflow_dispatch",
+   "status": "failure",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50830622985"
+  },
   {
    "workflow": "candidates",
    "started": "2026-12-21T12:02:50Z",

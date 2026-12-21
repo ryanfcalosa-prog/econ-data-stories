@@ -111,6 +111,12 @@ def story_allowed(story: dict, history: list[dict], cfg: dict) -> tuple[bool, st
     return True, "ok"
 
 
+def word_range(cfg_video: dict) -> tuple[int, int]:
+    """Accepted script length in words (queued and Gemini scripts alike)."""
+    t = cfg_video["target_words"]
+    return int(cfg_video.get("min_words", 0.85 * t)), int(cfg_video.get("max_words", 1.12 * t))
+
+
 def title_too_similar(title: str, history: list[dict], cfg: dict) -> str | None:
     t = title.lower()
     for h in history[-80:]:

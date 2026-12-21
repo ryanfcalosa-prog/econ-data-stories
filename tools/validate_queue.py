@@ -29,9 +29,9 @@ def validate(p: Path, cfg: dict, history: list[dict]) -> list[str]:
         probs.append(f"missing scenes {sorted(ids - got)}")
     text = full_text(script)
     words = len(text.split())
-    target = cfg["video"]["target_words"]
-    if not (0.85 * target <= words <= 1.12 * target):
-        probs.append(f"length {words} words, need {int(0.85 * target)}-{int(1.12 * target)}")
+    lo, hi = checks.word_range(cfg["video"])
+    if not (lo <= words <= hi):
+        probs.append(f"length {words} words, need {lo}-{hi}")
     bad = checks.numbers_check(text, story["facts"])
     if bad:
         probs.append(f"numbers not in facts: {bad[:12]}")

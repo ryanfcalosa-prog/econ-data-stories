@@ -24,7 +24,11 @@ voice:
   lang: "en-us"
 
 video:
-  target_words: 1150           # ~9-10 min incl. chart pauses (1450 rendered 14 min)
+  target_words: 1300           # what Gemini is asked for
+  # Accepted script length. Measured 21 Dec 2026: 989 words rendered 6.4 min (too short to upload),
+  # 1246 words 9.6 min. Under ~1200 words a video can fall below min_minutes and is not uploaded.
+  min_words: 1200
+  max_words: 1400
   min_minutes: 8
   max_minutes: 12
   fps: 30

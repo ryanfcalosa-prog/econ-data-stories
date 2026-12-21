@@ -131,8 +131,9 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
             problems.append(f"missing scenes {sorted(ids - got)}")
         text = full_text(script)
         words = len(text.split())
-        if not offline and not (0.85 * target <= words <= 1.12 * target):
-            problems.append(f"length {words} words, target {target}")
+        lo, hi = checks.word_range(cfg["video"])
+        if not offline and not (lo <= words <= hi):
+            problems.append(f"length {words} words, need {lo}-{hi}")
         bad_nums = checks.numbers_check(text, story.facts)
         if bad_nums:
             problems.append(f"numbers not in facts: {bad_nums[:12]}")

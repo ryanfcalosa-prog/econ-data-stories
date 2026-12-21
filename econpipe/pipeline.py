@@ -345,7 +345,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         vid = youtube.upload(yt, long_path, meta["title"], desc, meta.get("tags", []),
                              "" if now_mode else publish_at.isoformat().replace("+00:00", "Z"), cfg["upload"],
                              cfg["channel"]["default_category_id"], privacy=privacy)
-        log(f"[upload] long video {vid} scheduled {publish_at.isoformat()}")
+        log(f"[upload] long video {vid} " + ("public now" if now_mode else f"scheduled {publish_at.isoformat()}"))
         if cfg["upload"]["upload_captions"]:
             try:
                 youtube.add_captions(yt, vid, Path(info["srt"]))
@@ -384,7 +384,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
                                  cfg["channel"]["default_category_id"], privacy=privacy)
             state["pending"].append({"video_id": sid, "kind": "short", "title": sh["title"], "publish_at": when.isoformat(),
                                      "parent": vid})
-            log(f"[upload] short {sid} scheduled {when.isoformat()}")
+            log(f"[upload] short {sid} " + ("public now" if now_mode else f"scheduled {when.isoformat()}"))
         result["status"] = "scheduled"
         result["video_id"] = vid
         telegram.send_photo(run_dir / "thumb.png",

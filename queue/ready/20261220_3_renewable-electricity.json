@@ -2168,7 +2168,7 @@
   "scenes": [
    {
     "id": "s1",
-    "narration": "First, the median country among 123 countries with more than five million people. In 2000, the median country got 20.0 percent of its electricity from renewable sources. By 2024, that figure was 35.2 percent. So the middle of the world moved up by 15.2 points. That is a clear rise for the typical country. But a single median can hide a lot of movement in both directions, and this measure has more of that than most. Renewable sources here include things like hydropower, wind and solar, all counted together as one share of the electricity a country produces."
+    "narration": "First, the median country among 123 countries with more than five million people. In 2000, the median country got 20.0 percent of its electricity from renewable sources. By 2024, that figure was 35.2 percent. So the middle of the world moved up by 15.2 points. That is a clear rise for the typical country. But a single median can hide a lot of movement in both directions, and this measure has more of that than most. Keep the two numbers in mind as we go: 20.0 percent in 2000, and 35.2 percent in 2024."
    },
    {
     "id": "s2",
@@ -2180,11 +2180,11 @@
    },
    {
     "id": "s4",
-    "narration": "On the map, each country is coloured by its 2024 share. Brighter means more of the electricity comes from renewable sources, darker means less. The bright areas are spread across several continents, including parts of South America, Europe and Africa. The darker areas include large parts of the Middle East and North Africa. In that region, the median country rose from 0.6 percent to 10.0 percent, still well below the rest. Keep that in mind for the regional chart coming up."
+    "narration": "On the map, each country is coloured by its 2024 share. Brighter means more of the electricity comes from renewable sources, darker means less. In the Middle East and North Africa group, the median country rose from 0.6 percent to 10.0 percent, the lowest regional median in both years. Keep that in mind for the regional chart coming up."
    },
    {
     "id": "s5",
-    "narration": "So who climbed the most? Sierra Leone went from 11.1 percent in 2000 to 95.2 percent in 2024. Denmark rose from 15.5 percent to 89.2 percent. Portugal went from 29.8 percent to 85.2 percent. Liberia climbed from 0.0 percent to 54.4 percent. Germany went from 6.2 percent to 58.6 percent, and Kenya from 40.4 percent to 91.5 percent. That list mixes wealthy European economies with West and East African countries. Big increases happened at very different income levels. Wealthy or not, large or small, the countries at the top of this list all ended the period with a much larger renewable share than they started with."
+    "narration": "So who climbed the most? Sierra Leone went from 11.1 percent in 2000 to 95.2 percent in 2024. Denmark rose from 15.5 percent to 89.2 percent. Portugal went from 29.8 percent to 85.2 percent. Liberia climbed from 0.0 percent to 54.4 percent. Germany went from 6.2 percent to 58.6 percent, and Kenya from 40.4 percent to 91.5 percent. That list mixes European and African countries. All six ended the period with a much larger renewable share than they started with."
    },
    {
     "id": "s6",
@@ -2192,7 +2192,7 @@
    },
    {
     "id": "s7",
-    "narration": "Group the countries by World Bank region and look at the medians. Europe and Central Asia rose from 14.6 percent to 46.5 percent, the biggest regional climb. East Asia and the Pacific went from 16.6 percent to 23.7 percent. Latin America and the Caribbean moved from 53.9 percent to 61.9 percent, already high and higher still. South Asia went from 30.7 percent to 37.5 percent. Sub-Saharan Africa is the only region where the median fell, from 50.6 percent to 42.4 percent."
+    "narration": "Group the countries by World Bank region and look at the medians. Europe and Central Asia rose from 14.6 percent to 46.5 percent, the biggest regional climb. East Asia and the Pacific went from 16.6 percent to 23.7 percent. Latin America and the Caribbean moved from 53.9 percent to 61.9 percent, already high in 2000 and higher in 2024. South Asia went from 30.7 percent to 37.5 percent. Sub-Saharan Africa is the only region where the median fell, from 50.6 percent to 42.4 percent."
    },
    {
     "id": "s8",
@@ -2200,11 +2200,11 @@
    },
    {
     "id": "s9",
-    "narration": "And the opposite spotlight, the Republic of the Congo. In 2000, the data shows 100.0 percent of its electricity from renewable sources, the top of the scale. By 2024, it shows 20.9 percent, below the median line of that year. That is the biggest decline on the chart. A country that started at the very top ended the period below the middle. The data tells us that the mix changed, not why it changed. A falling share can mean less renewable power, or simply more power from other sources being added on top. This chart alone cannot separate the two."
+    "narration": "And the opposite spotlight, the Republic of the Congo. In 2000, the data shows 100.0 percent of its electricity from renewable sources, the top of the scale. By 2024, it shows 20.9 percent, below the median line of that year. That is the biggest decline on the chart. In 2024, the median country stood at 35.2 percent, so the Republic of the Congo ended the period below it. A country that started at the very top ended the period below the middle. The data tells us that the mix changed, not why it changed. The share went down, and this chart alone cannot tell us what drove that."
    },
    {
     "id": "s10",
-    "narration": "Here is the full count. Of 123 countries, 87 rose and 34 fell between 2000 and 2024. So most countries moved toward a higher renewable share, and the median went from 20.0 percent to 35.2 percent. But 34 countries went the other way, and several of the steepest drops came from countries that started near the top. The overall story is a rise, but it is not a one way street."
+    "narration": "Here is the full count. Of 123 countries, 87 rose and 34 fell between 2000 and 2024. So most countries moved toward a higher renewable share, and the median went from 20.0 percent to 35.2 percent. But 34 countries went the other way, and several of the steepest drops came from countries that started near the top. The overall story is a rise, but it is not a one way street. Sierra Leone at 95.2 percent and the Republic of the Congo at 20.9 percent show how far apart two individual paths can end up."
    }
   ],
   "outro": "So, who went green? Most countries, including some you might not expect at the top of the list. But the chart also shows countries that once ran almost entirely on renewables and now rely on them far less. If you like data stories that show both sides of a trend, subscribe to Median World. And tell us in the comments which number surprised you most."

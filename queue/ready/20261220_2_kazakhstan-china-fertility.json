@@ -1646,19 +1646,19 @@
    },
    {
     "id": "s2",
-    "narration": "On the map, the two countries share a long border in the heart of Asia. Kazakhstan is the large country to the north west, and China stretches to the east. That is all the map tells us, and it is enough to make the point. These are neighbours, and in 1990 they were close in this measure too. What happened next is where the paths split, and the story comes in two halves. We will cut the period at 2007, almost exactly in the middle, and look at each half on its own before putting the full picture together."
+    "narration": "Here are the two countries on the map. We show it only to place them, nothing more. What matters for this story is the starting point we just saw: in 1990, Kazakhstan at 2.75 and China at 2.51, close enough to call almost level. What happened next is where the paths split, and the story comes in two halves. We will cut the period at 2007, almost exactly in the middle, and look at each half on its own before putting the full picture together."
    },
    {
     "id": "s3",
-    "narration": "The first half runs from 1990 to 2007. Both lines fall. Kazakhstan went from 2.75 to 2.49, an average change of minus 0.6 percent a year. China went from 2.51 to 1.67, an average of minus 2.4 percent a year. So in this first stretch they moved in the same direction, just at different speeds. Kazakhstan dipped and then started to climb again toward the end of the period, while China kept sliding. By 2007, the gap had already opened. Kazakhstan sat at 2.49 and China at 1.67. Still, at this point, both lines had fallen. Nothing yet suggested that they would soon head in opposite directions."
+    "narration": "The first half runs from 1990 to 2007. Both lines fall. Kazakhstan went from 2.75 to 2.49, an average change of minus 0.6 percent a year. China went from 2.51 to 1.67, an average of minus 2.4 percent a year. So in this first stretch they moved in the same direction, just at different speeds. By 2007, the gap had already opened. Kazakhstan sat at 2.49 and China at 1.67. Still, at this point, both lines had fallen. Nothing yet suggested that they would soon head in opposite directions."
    },
    {
     "id": "s4",
-    "narration": "Now the second half, from 2007 to 2024. This is where the two lines turn their backs on each other. Kazakhstan rose from 2.49 to 2.98, an average of plus 1.1 percent a year. China fell from 1.67 to 1.01, an average of minus 2.9 percent a year. One line goes up, the other goes down, and both keep their direction for most of these years. A small gap in 2007 becomes a very large one by the end. Notice also how steady both lines are. There are a few bumps along the way, but no sudden reversal. Each country simply kept going in its own direction, year after year, for seventeen years."
+    "narration": "Now the second half, from 2007 to 2024. This is where the two lines turn their backs on each other. Kazakhstan rose from 2.49 to 2.98, an average of plus 1.1 percent a year. China fell from 1.67 to 1.01, an average of minus 2.9 percent a year. One line goes up, the other goes down, and both keep their direction for most of these years. A small gap in 2007 becomes a very large one by the end. Over these seventeen years, the two averages point in opposite directions: plus 1.1 percent a year for Kazakhstan, minus 2.9 percent a year for China."
    },
    {
     "id": "s5",
-    "narration": "Put the full paths side by side, from 1990 to 2024. On the left, the two lines start almost together, at 2.75 and 2.51. Watch them drift apart through the first half, and then split completely in the second. By 2024, Kazakhstan's fertility rate was 2.98, slightly higher than where it started. China's was 1.01, far lower than where it started. Same starting line, opposite directions. If you only looked at the first and the last year for Kazakhstan, you might think almost nothing had changed. The full line shows a dip and a recovery. For China, the first and last years tell the story of a long, steady fall."
+    "narration": "Put the full paths side by side, from 1990 to 2024. On the left, the two lines start almost together, at 2.75 and 2.51. Watch them drift apart through the first half, and then split completely in the second. By 2024, Kazakhstan's fertility rate was 2.98, slightly higher than where it started. China's was 1.01, far lower than where it started. Same starting line, opposite directions. For Kazakhstan, the first and last values, 2.75 and 2.98, are not far apart. For China, the first and last values, 2.51 and 1.01, are very far apart."
    },
    {
     "id": "s6",
@@ -1666,11 +1666,11 @@
    },
    {
     "id": "s7",
-    "narration": "Rankings make the split even clearer. In this ranking, number one means the highest fertility rate among large countries. In 1990, Kazakhstan ranked number 85 and China number 89, right next to each other. By 2024, Kazakhstan had climbed to number 42. China had dropped to number 122, near the very bottom of the list. Two neighbours that once sat four places apart now sit at opposite ends of the table. Ranks only show position, not size, but here the position alone tells the story. Kazakhstan climbed past dozens of countries. China was passed by dozens."
+    "narration": "Rankings make the split even clearer. In this ranking, number one means the highest fertility rate among large countries. In 1990, Kazakhstan ranked number 85 and China number 89, right next to each other. By 2024, Kazakhstan had climbed to number 42. China had dropped to number 122, near the very bottom of the list. Two countries that once sat close together now sit at opposite ends of the table. Ranks only show position, not size, but here the position alone tells the story. Kazakhstan moved up the list. China moved down it."
    },
    {
     "id": "s9",
-    "narration": "So here is the verdict. In 2024, Kazakhstan's fertility rate was 2.98 and China's was 1.01. Put another way, Kazakhstan's value is 2.9 times China's. Remember where they started, at 2.75 and 2.51, almost level. Thirty-four years later, one figure is close to three, and the other is close to one. That is how far two similar starting points can travel. And this is not a comparison of a tiny country with a giant one by size alone. It is a comparison of averages, births per woman, which already adjusts for the size of each population."
+    "narration": "So here is the verdict. In 2024, Kazakhstan's fertility rate was 2.98 and China's was 1.01. Put another way, Kazakhstan's value is 2.9 times China's. Remember where they started, at 2.75 and 2.51, almost level. Thirty-four years later, one figure is close to three, and the other is close to one. That is how far two similar starting points can travel. Two countries, one measure, and by 2024, two very different results."
    },
    {
     "id": "s10",

@@ -2680,35 +2680,35 @@
   "scenes": [
    {
     "id": "s1",
-    "narration": "The latest data puts the population of the United States at 341.8 million people. For each of the eight measures that follow, you will see two lines. The orange line is the United States. The dashed line is the median country among large countries, those with more than five million people. That median is not an average and not a rich country benchmark. It is simply the country in the middle. Comparing against the middle tells you how far from typical the United States really is."
+    "narration": "The latest data puts the population of the United States at 341.8 million people. For each of the eight measures that follow, you will see two lines. The orange line is the United States. The dashed line is the median country among large countries, those with more than five million people. That median is simply the country in the middle of the list. Comparing against the middle tells you how far from typical the United States really is."
    },
    {
     "id": "s2",
-    "narration": "Here is the United States on the world map. We start here only to place it, not to explain anything about it. Everything in this video comes from public statistics, mostly from the World Bank and from Our World in Data. No forecasts, no opinions about policy, just how the numbers moved since 1990, and where the United States stands against the global middle today. As we go, try to guess before each chart whether the United States will sit above the median, below it, or close to it. The answers are not always the ones you would expect from the richest large economies."
+    "narration": "Here is the United States on the world map. We start here only to place it, not to explain anything about it. Everything in this video comes from public statistics from the World Bank and Our World in Data. No forecasts, no opinions about policy, just how the numbers moved since 1990, and where the United States stands against the global middle today. As we go, try to guess before each chart whether the United States will sit above the median, below it, or close to it. The answers are not always the ones you would expect from the richest large economies."
    },
    {
     "id": "s3",
-    "narration": "First, food. The daily calorie supply per person in the United States was 3,509 kilocalories in 1990. By 2024, it reached 3,950. The median country went from 2,418 to 2,931. So both lines rose, but the United States started higher and stayed far above the middle. In 2024, it ranked number 2 of 117 large countries, where number one is the highest. This measure tracks the food available per person, not what people actually eat, but the gap with the typical country is very wide."
+    "narration": "First, food. The daily calorie supply per person in the United States was 3,509 kilocalories in 1990. By 2024, it reached 3,950. The median country went from 2,418 to 2,931. So both lines rose, but the United States started higher and stayed far above the middle. In 2024, it ranked number 2 of 117 large countries, where number one is the highest. The gap with the typical country is very wide, and it stayed wide over the whole period."
    },
    {
     "id": "s4",
-    "narration": "Next, forest area, as a share of land. In 1990, forests covered 33.0 percent of land in the United States. In 2024, the figure was 33.8 percent. The median country went from 28.8 percent to 29.8 percent. These two lines are close and both are remarkably flat. In 2024, the United States ranked number 52 of 124 large countries. On this chart, the United States looks surprisingly ordinary. It sits only a little above the middle of the world. For a country this size, that is a useful reminder that wealth and land use do not always move together."
+    "narration": "Next, forest area, as a share of land. In 1990, forests covered 33.0 percent of land in the United States. In 2024, the figure was 33.8 percent. The median country went from 28.8 percent to 29.8 percent. These two lines are close and both are remarkably flat. In 2024, the United States ranked number 52 of 124 large countries. On this chart, the United States looks surprisingly ordinary. It sits only a little above the middle of the world. Of all eight charts, this is the one where the two lines sit closest together: 33.8 percent for the United States in 2024, and 29.8 percent for the median country."
    },
    {
     "id": "s5",
-    "narration": "Now exports, measured as a share of the economy. Here the United States is below the typical country. In 1990, exports were 9.3 percent of its GDP. In 2024, they were 11.0 percent. The median country went from 23.1 percent to 30.8 percent. So the typical country rose faster and further, and the gap widened. This does not measure how much the United States sells abroad in dollars. It measures how big exports are compared with the rest of its own economy. A very large economy can sell a great deal abroad and still have a small export share, simply because so much of what it produces is bought at home."
+    "narration": "Now exports, measured as a share of the economy. Here the United States is below the typical country. In 1990, exports were 9.3 percent of its GDP. In 2024, they were 11.0 percent. The median country went from 23.1 percent to 30.8 percent. So the typical country rose faster and further, and the gap widened. Note what this chart measures: exports as a share of GDP, not the total value of exports. On that share, the United States stayed below the typical country in both years."
    },
    {
     "id": "s6",
-    "narration": "Female labor force participation, the share of women aged fifteen and over who are working or looking for work. In the United States it was 56.0 percent in 1990 and 56.3 percent in 2025, almost unchanged over thirty-five years. The median country moved from 48.1 percent to 53.7 percent. So the middle of the world has been catching up, and the gap is now small. In 2025, the United States ranked number 51 of 121 large countries. That puts it close to the middle of the list, on a measure where many people would assume it leads."
+    "narration": "Female labor force participation, the share of women aged fifteen and over who are working or looking for work. In the United States it was 56.0 percent in 1990 and 56.3 percent in 2025, almost unchanged over thirty-five years. The American line is close to flat from start to finish. The median country moved from 48.1 percent to 53.7 percent. So the middle of the world has been catching up, and the gap is now small. In 2025, the United States ranked number 51 of 121 large countries. That puts it close to the middle of the list."
    },
    {
     "id": "s7",
-    "narration": "Manufacturing as a share of GDP. In 1997, manufacturing was 16.0 percent of the US economy. By 2024, it was 9.9 percent. The median country also fell, from 16.3 percent to 12.9 percent. Notice the starting point. In 1997, the United States and the median country were almost level. Since then, both lines dropped, but the American line fell further, and today it sits below the middle of the world."
+    "narration": "Manufacturing as a share of GDP. In 1997, manufacturing was 16.0 percent of the US economy. By 2024, it was 9.9 percent. The median country also fell, from 16.3 percent to 12.9 percent. Notice the starting point. In 1997, the United States and the median country were almost level. Since then, both lines dropped, but the American line fell further, and today it sits below the middle of the world, at 9.9 percent against 12.9 percent for the median country."
    },
    {
     "id": "s8",
-    "narration": "Now the chart many people expect first, GDP per person in constant 2015 dollars. In 1990, the United States stood at $39,200. In 2025, it reached $67,946. The median country went from $2,742 to $4,809. The scale of this chart makes the median line look almost flat at the bottom. In 2025, the United States ranked number 5 of 120 large countries. This is the biggest gap in the entire video, and by a wide margin."
+    "narration": "Now the chart many people expect first, GDP per person in constant 2015 dollars. In 1990, the United States stood at $39,200. In 2025, it reached $67,946. The median country went from $2,742 to $4,809. In 2025, the United States ranked number 5 of 120 large countries. This is the biggest gap in the entire video, and by a wide margin. The median country, at $4,809 in 2025, sits far below the American line."
    },
    {
     "id": "s9",
@@ -2716,7 +2716,7 @@
    },
    {
     "id": "s10",
-    "narration": "Finally, agriculture as a share of GDP. In the United States, it was 1.3 percent in 1997 and 0.9 percent in 2024. The median country went from 18.6 percent to 8.7 percent. So the typical country's farm share fell sharply, while the American share was already tiny and got smaller still. Put this next to the calorie chart from earlier. The United States has one of the highest food supplies per person, with one of the smallest farm shares of its economy."
+    "narration": "Finally, agriculture as a share of GDP. In the United States, it was 1.3 percent in 1997 and 0.9 percent in 2024. The median country went from 18.6 percent to 8.7 percent. So the typical country's farm share fell sharply, while the American share was already tiny and got smaller still. Put this next to the calorie chart from earlier. The United States ranks number 2 of 117 for food supply per person, while agriculture is just 0.9 percent of its economy."
    }
   ],
   "outro": "Eight charts, eight different distances from the global middle. Far above it on income and food. Below it on exports and manufacturing. Close to typical on forests and on women in the workforce. If you want to see your own country compared with the median, tell us which one in the comments, and subscribe to Median World for the next story."

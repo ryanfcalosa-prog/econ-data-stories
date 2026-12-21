@@ -2550,15 +2550,15 @@
  },
  "script": {
   "title": "Money Sent Home: The Countries Where It Became 30% of the Economy",
-  "intro": "Every month, millions of people working abroad send part of their pay back to their families. Economists call that money remittances. In 1990, for most countries, it barely registered. By 2025, for a few countries, it had become one of the biggest parts of the whole economy. Today we follow that change across sixty-one countries, from the typical case to the most extreme. Everything here comes from World Bank data, and we only describe what the numbers show. Where the money comes from, and why it grew, is a bigger story than these charts can tell on their own.",
+  "intro": "Every month, millions of people working abroad send part of their pay back to their families. That money is called remittances. In 1990, for most countries, it barely registered. By 2025, for a few countries, it had become one of the biggest parts of the whole economy. Today we follow that change across sixty-one countries, from the typical case to the most extreme. Everything here comes from World Bank data, and we only describe what the numbers show. Where the money comes from, and why it grew, is a bigger story than these charts can tell on their own.",
   "scenes": [
    {
     "id": "s1",
-    "narration": "We measure remittances received as a share of GDP, the size of the money sent home compared with the size of the whole economy. Start with the median country among 61 countries with more than five million people. In 1990, remittances were 0.4 percent of its GDP. In 2025, they were 1.6 percent. That is a change of 1.2 points. Small numbers, but notice that the typical country's figure roughly quadrupled. And the median, as we will see, is not where the real story is."
+    "narration": "We measure remittances received as a share of GDP, the size of the money sent home compared with the size of the whole economy. Start with the median country among 61 countries with more than five million people. In 1990, remittances were 0.4 percent of its GDP. In 2025, they were 1.6 percent. That is a change of 1.2 points. Small numbers, but a clear rise. And the median, as we will see, is not where the real story is."
    },
    {
     "id": "s2",
-    "narration": "Here is the median line inside a band holding the middle eighty percent of countries. In 1990, that band ran from 0.0 percent to 5.0 percent. In 2025, it ran from 0.1 percent to 10.8 percent. So the bottom barely moved, while the top of the band roughly doubled. For most of the world, money sent home is still a small share of the economy. For a growing group at the top, it has become much more important."
+    "narration": "Here is the median line inside a band holding the middle eighty percent of countries. In 1990, that band ran from 0.0 percent to 5.0 percent. In 2025, it ran from 0.1 percent to 10.8 percent. So the bottom barely moved, while the top of the band rose a long way. For most of the world, money sent home is still a small share of the economy. For a growing group at the top, it has become much more important."
    },
    {
     "id": "s3",
@@ -2566,7 +2566,7 @@
    },
    {
     "id": "s4",
-    "narration": "On the map, countries are coloured by their 2025 values, brighter for higher shares and darker for lower ones. Most of the map is dark, because for most countries, remittances are a small part of the economy. The bright spots stand out in Central America, in parts of South Asia and in parts of Africa. Remember the top of the middle band, 10.8 percent. The brightest countries on this map are above even that."
+    "narration": "On the map, countries are coloured by their 2025 values, brighter for higher shares and darker for lower ones. Remember the top of the middle band in 2025, 10.8 percent. The brightest countries on this map are above even that, and we will meet some of them next."
    },
    {
     "id": "s5",
@@ -2590,7 +2590,7 @@
    },
    {
     "id": "s10",
-    "narration": "The final count. Of 61 countries, 48 rose and 13 fell between 1990 and 2025. So for most countries, money sent home became a bigger share of the economy. The median went from 0.4 percent to 1.6 percent. But the headline is at the very top, where Honduras reached 30.1 percent and El Salvador 27.5 percent. For a few countries, money sent home is no longer a side story. It is a central part of the economy."
+    "narration": "The final count. Of 61 countries, 48 rose and 13 fell between 1990 and 2025. So for most countries, money sent home became a bigger share of the economy. The median went from 0.4 percent to 1.6 percent. But the headline is at the very top, where Honduras reached 30.1 percent and El Salvador 27.5 percent. Guatemala, at 20.8 percent, completes the top three. For a few countries, money sent home is no longer a side story. It is a central part of the economy."
    }
   ],
   "outro": "Money sent home rarely makes the news, but in some countries it rivals entire industries. If you have ever sent money to family in another country, or received it, tell us in the comments where you send it from and to. And subscribe to Median World for more stories told only with public data."

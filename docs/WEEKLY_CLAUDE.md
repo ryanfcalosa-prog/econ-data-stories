@@ -57,3 +57,8 @@ Work in priority order; stop cleanly if the session runs out.
 - Never pick a candidate that involves a country in `topics.avoid_countries` (config/channel.yaml): wars and occupations pull the comments into politics.
 - Prefer divergence and relationship candidates; use country_profile only when no other candidate is strong.
 - No filler sentences ("every record tells part of a larger story", "public numbers give us an objective picture"). Every sentence either sets up a question or delivers a number.
+- The produce run still sends Claude scripts to the Gemini reviewer, which rejects: definitions or explanations
+  not in the facts ("that is the gross rate, which..."), computed ratios ("one in seven", "roughly quadrupled",
+  "dozens of places"), and geography read off the map ("bright areas cluster in Europe"). A rejected queue script
+  is replaced by a Gemini rewrite, so write strictly inside the facts. (If Gemini is out of quota, the queued
+  script is used as is.)

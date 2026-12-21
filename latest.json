@@ -1,14 +1,124 @@
 {
- "at": "2026-12-19T18:34:30Z",
+ "at": "2026-12-21T15:04:38Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 91,
-  "videos": 9
+  "views": 307,
+  "videos": 17
  },
  "videos": [
+  {
+   "id": "Y1zjNNZsvvo",
+   "title": "University enrollment by region #Shorts",
+   "published": "2026-12-20T11:08:12Z",
+   "type": "short",
+   "duration_s": 28,
+   "privacy": "public",
+   "views": 16,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "KO0IdgDFBR8",
+   "title": "Madagascar vs the world #Shorts",
+   "published": "2026-12-20T11:08:10Z",
+   "type": "short",
+   "duration_s": 24,
+   "privacy": "public",
+   "views": 40,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "yXNimqvgUIY",
+   "title": "Tertiary School Enrollment: 1990 vs 2024 Across 60 Nations",
+   "published": "2026-12-20T11:08:09Z",
+   "type": "long",
+   "duration_s": 576,
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "LOgTYg7hdCg",
+   "title": "60 countries, zero declines #Shorts",
+   "published": "2026-12-20T11:08:08Z",
+   "type": "short",
+   "duration_s": 24,
+   "privacy": "public",
+   "views": 40,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "x3Tq0twBCWg",
+   "title": "The country with 165% university enrollment #Shorts",
+   "published": "2026-12-20T11:07:58Z",
+   "type": "short",
+   "duration_s": 27,
+   "privacy": "public",
+   "views": 47,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "SRvaTRs6lsM",
+   "title": "Sri Lanka Electricity Access Growth From 2000 to 2024 #Shorts",
+   "published": "2026-12-19T18:46:04Z",
+   "type": "short",
+   "duration_s": 24,
+   "privacy": "public",
+   "views": 38,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "lHH39kRzRlI",
+   "title": "Central African Republic Electricity Access: 1995 to 2024 #Shorts",
+   "published": "2026-12-19T18:46:03Z",
+   "type": "short",
+   "duration_s": 25,
+   "privacy": "public",
+   "views": 21,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "IOjGTLI4n7A",
+   "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+   "published": "2026-12-19T18:45:59Z",
+   "type": "long",
+   "duration_s": 590,
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "MFkOny4WMSc",
+   "title": "Electricity Access and Urban Share Above Trend in 2024 #Shorts",
+   "published": "2026-12-19T18:45:55Z",
+   "type": "short",
+   "duration_s": 44,
+   "privacy": "public",
+   "views": 7,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Jr0sEbnDreY",
+   "title": "Electricity Access and Urban Population Shares Below Trend #Shorts",
+   "published": "2026-12-19T18:45:51Z",
+   "type": "short",
+   "duration_s": 42,
+   "privacy": "public",
+   "views": 7,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "ZJld5cMo1uw",
    "title": "Shift in Population Aged 65+ #Shorts",
@@ -27,7 +137,7 @@
    "type": "long",
    "duration_s": 620,
    "privacy": "public",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -38,7 +148,7 @@
    "type": "short",
    "duration_s": 43,
    "privacy": "public",
-   "views": 10,
+   "views": 22,
    "likes": 0,
    "comments": 0
   },
@@ -49,7 +159,7 @@
    "type": "short",
    "duration_s": 32,
    "privacy": "public",
-   "views": 34,
+   "views": 49,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +170,7 @@
    "type": "short",
    "duration_s": 39,
    "privacy": "public",
-   "views": 10,
+   "views": 17,
    "likes": 0,
    "comments": 0
   },
@@ -71,7 +181,7 @@
    "type": "short",
    "duration_s": 52,
    "privacy": "public",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 0
   },
@@ -82,7 +192,7 @@
    "type": "short",
    "duration_s": 48,
    "privacy": "public",
-   "views": 17,
+   "views": 18,
    "likes": 1,
    "comments": 0
   },
@@ -112,16 +222,72 @@
  "runs": [
   {
    "workflow": "candidates",
+   "started": "2026-12-21T12:02:50Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50796263393"
+  },
+  {
+   "workflow": "localize",
+   "started": "2026-12-21T08:15:40Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50758345457"
+  },
+  {
+   "workflow": "localize",
+   "started": "2026-12-20T14:42:07Z",
+   "event": "push",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50638958506"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-20T10:23:20Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50612958701"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-20T06:16:48Z",
+   "event": "schedule",
+   "status": "failure",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50590233168"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-20T03:00:49Z",
+   "event": "workflow_dispatch",
+   "status": "failure",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50573290694"
+  },
+  {
+   "workflow": "candidates",
+   "started": "2026-12-20T01:45:44Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50566638806"
+  },
+  {
+   "workflow": "candidates",
+   "started": "2026-12-19T19:06:05Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50527585574"
+  },
+  {
+   "workflow": "candidates",
    "started": "2026-12-19T17:49:41Z",
    "event": "workflow_dispatch",
-   "status": "pending",
+   "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519602124"
   },
   {
    "workflow": "produce",
    "started": "2026-12-19T17:48:58Z",
    "event": "workflow_dispatch",
-   "status": "in_progress",
+   "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519530965"
   },
   {

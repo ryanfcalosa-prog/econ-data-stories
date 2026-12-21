@@ -1,6 +1,14 @@
 workflow,started,event,status,url
-candidates,2026-12-19T17:49:41Z,workflow_dispatch,pending,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519602124
-produce,2026-12-19T17:48:58Z,workflow_dispatch,in_progress,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519530965
+candidates,2026-12-21T12:02:50Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50796263393
+localize,2026-12-21T08:15:40Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50758345457
+localize,2026-12-20T14:42:07Z,push,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50638958506
+produce,2026-12-20T10:23:20Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50612958701
+produce,2026-12-20T06:16:48Z,schedule,failure,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50590233168
+produce,2026-12-20T03:00:49Z,workflow_dispatch,failure,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50573290694
+candidates,2026-12-20T01:45:44Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50566638806
+candidates,2026-12-19T19:06:05Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50527585574
+candidates,2026-12-19T17:49:41Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519602124
+produce,2026-12-19T17:48:58Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50519530965
 produce,2026-12-19T10:16:36Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50475240798
 produce,2026-12-19T09:12:04Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50469322443
 produce,2026-12-19T08:16:50Z,workflow_dispatch,failure,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50464306837

@@ -38,10 +38,14 @@ Work in priority order; stop cleanly if the session runs out.
 ## 2. Translations (published/<video_id>/)
 - Every upload saves `meta.json` and `long.en.srt` there.
 - For each video without `loc/UPLOADED`, write for each language in
-  `upload.translate_languages` + fr, ja, ar:
+  `upload.localize_languages` (es, pt, hi, de, id, fr, ja, ar). Produce no longer uploads
+  Gemini subtitles (21 Dec 2026), so these are the only translations a video gets:
   - `loc/<lang>.srt`: same cue numbers and timings as `long.en.srt`, text translated.
   - `loc/<lang>.json`: `{"title": "...", "description": "..."}` (keep timestamps, URLs, hashtags).
 - Pushing `published/*/loc/*.json` triggers the `localize` workflow, which uploads them.
+  YouTube quota: ~3,650 units per video (8 languages) out of 10,000 a day, so one run takes at most
+  `upload.localize_max_videos_per_run` (2) videos, oldest first; a daily cron (15:37 WIB) does the rest.
+  Pushing many videos at once is fine; they go out over the following days.
 
 ## 1b. Ranking-format trial (20 Dec 2026 - 3 Jan 2027, approved by Ryan)
 - New format `ranking`: a narrated bar chart race ("Countries with the Highest X (1990-2024)"),

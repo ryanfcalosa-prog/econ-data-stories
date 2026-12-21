@@ -457,6 +457,13 @@ def make_candidates(n: int = 24) -> str:
     return f"{len(pool)} candidates -> {path.relative_to(ROOT)}"
 
 
+def _published_at(loc_dir: Path) -> str:
+    try:
+        return json.loads((loc_dir.parent / "meta.json").read_text(encoding="utf-8")).get("published_at", "")
+    except (OSError, ValueError):
+        return ""
+
+
 def localize() -> list[str]:
     """Upload Claude's translations in published/<id>/loc/ (subtitles + titles).
 
@@ -466,9 +473,14 @@ def localize() -> list[str]:
     from .translate import LANG_NAMES
     cfg = settings()
     done = []
-    todo = [d for d in sorted(q.PUBLISHED.glob("*/loc")) if any(d.glob("*.json")) and not (d / "UPLOADED").exists()]
+    todo = [d for d in q.PUBLISHED.glob("*/loc") if any(d.glob("*.json")) and not (d / "UPLOADED").exists()]
     if not todo:
         return ["nothing to upload"]
+    todo.sort(key=_published_at)  # oldest video first
+    cap = int(cfg["upload"].get("localize_max_videos_per_run", 2))
+    if len(todo) > cap:  # stay inside the 10,000-unit daily quota; the daily cron takes the rest
+        done.append(f"{len(todo) - cap} video(s) left for the next run (limit {cap} per run)")
+        todo = todo[:cap]
     yt = youtube.client()
     for loc_dir in todo:
         vid = loc_dir.parent.name
@@ -487,6 +499,9 @@ def localize() -> list[str]:
                 except Exception as exc:
                     failed = True
                     done.append(f"{vid} {lang} subtitles FAILED: {exc}")
+                    if "quotaExceeded" in str(exc):  # failed calls cost quota too: stop until the reset
+                        done.append("quota exceeded: stopping, the next run retries the rest")
+                        return done
             if tr.get("title") and tr.get("description"):
                 loc[lang] = tr
         if loc:

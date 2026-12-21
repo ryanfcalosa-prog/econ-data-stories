@@ -1,10 +1,13 @@
 name: localize
 
 # Upload translated subtitles + titles that the weekly Claude session committed under published/<id>/loc/.
+# At most upload.localize_max_videos_per_run videos per run; the daily cron uploads the rest.
 on:
   push:
     branches: [main]
     paths: ["published/*/loc/*.json"]
+  schedule:
+    - cron: "37 8 * * *"   # daily 15:37 WIB, just after the YouTube quota resets (00:00 Pacific)
   workflow_dispatch:
 
 permissions:

@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import shutil
+from datetime import datetime, timezone
 from pathlib import Path
 
 from . import checks
@@ -44,7 +45,8 @@ def mark_used(item: dict, failed: bool = False) -> None:
 def record_published(video_id: str, title: str, description: str, tags: list[str], srt: Path) -> None:
     d = PUBLISHED / video_id
     (d / "loc").mkdir(parents=True, exist_ok=True)
-    (d / "meta.json").write_text(json.dumps({"title": title, "description": description, "tags": tags},
+    (d / "meta.json").write_text(json.dumps({"title": title, "description": description, "tags": tags,
+                                             "published_at": datetime.now(timezone.utc).isoformat()},
                                             indent=1, ensure_ascii=False), encoding="utf-8")
     if srt.exists():
         shutil.copy(srt, d / "long.en.srt")

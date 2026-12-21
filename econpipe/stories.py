@@ -1,6 +1,7 @@
 """Turns datasets into story candidates: scenes (chart specs) plus a list of
 verified facts. The LLM later writes narration, but it may only use these facts.
-Formats are deliberately varied; none of them is a bar chart race."""
+Formats are deliberately varied. "ranking" is the only bar chart race, and it is always narrated:
+the voice explains the overtakes, so it never ships as a music-only template video."""
 from __future__ import annotations
 
 import math
@@ -12,7 +13,7 @@ import pandas as pd
 
 from .sources import Dataset
 
-FORMATS = ("divergence", "then_vs_now", "country_profile", "relationship")
+FORMATS = ("divergence", "then_vs_now", "country_profile", "relationship", "ranking")
 POSITIVE_FMTS = {"usd", "years", "num", "per1000", "tonnes"}
 
 
@@ -484,6 +485,169 @@ def relationship(dx: Dataset, dy: Dataset, pop, min_pop, rng: random.Random) -> 
     return st
 
 
+# ------------------------------------------------------------------ format: ranking (narrated bar chart race)
+RACE_TOP = 12
+# Volatile yearly rates make a race flicker, and some rankings read as grim league tables.
+RACE_SKIP = {"NGDP_RPCH", "PCPIPCH", "BCA_NGDPD", "LUR", "SH.DYN.MORT", "share-of-population-in-extreme-poverty"}
+RACE_FMTS = {"usd", "years", "pct", "num", "tonnes"}
+
+
+def _ranks_by_year(filled: pd.DataFrame) -> dict[int, list[str]]:
+    """Year -> isos sorted from highest to lowest value (countries with no value that year left out)."""
+    out = {}
+    for y in filled.columns:
+        col = filled[y].dropna()
+        out[int(y)] = list(col.sort_values(ascending=False, kind="mergesort").index)
+    return out
+
+
+def _leaderboard(order: list[str], filled: pd.DataFrame, year: int, names: dict, n: int) -> list[dict]:
+    return [{"label": names.get(i, i), "value": float(filled.loc[i, year])} for i in order[:n]]
+
+
+def ranking(ds: Dataset, pop, min_pop, rng: random.Random, pref_start: int) -> Story | None:
+    if ds.fmt not in RACE_FMTS or ds.id in RACE_SKIP:
+        return None
+    panel = _eligible(ds, pop, min_pop)
+    y0, y1 = _coverage_years(panel)
+    if y1 - y0 < 20:
+        return None
+    cols = [c for c in panel.columns if y0 <= c <= y1]
+    # Fill short gaps between two real values only (never extrapolate past a country's first/last value).
+    filled = panel[cols].interpolate(axis=1, limit=3, limit_area="inside")
+    if filled[y0].notna().sum() < 30 or filled[y1].notna().sum() < 30:
+        return None
+    names = _names(ds)
+    f = ds.fmt
+    n = RACE_TOP
+    order = _ranks_by_year(filled)
+    group = f"countries with {min_pop / 1e6:.0f}M+ people"
+
+    leaders = [(y, order[y][0]) for y in sorted(order) if order[y]]
+    changes = [(y, cur, prev) for (y, cur), (_, prev) in zip(leaders[1:], leaders[:-1]) if cur != prev]
+    distinct_leaders = list(dict.fromkeys(i for _, i in leaders))
+    top_sets = [set(order[y][:n]) for y in sorted(order)]
+    always = set.intersection(*top_sets) if top_sets else set()
+    churn = len(set.union(*top_sets)) - n if top_sets else 0
+
+    a0, a1 = order[y0][0], order[y1][0]
+    title_word = "Highest"
+    st = Story("ranking", f"Countries with the {title_word} {ds.title} ({y0}–{y1})",
+               [f"{ds.source}:{ds.id}"], list(dict.fromkeys([a1, a0])), credits=[ds.credit], urls=[ds.url])
+    st.score = float(len(changes) * 2 + churn)
+
+    def top_txt(year: int, k: int) -> tuple[str, list[float]]:
+        board = order[year][:k]
+        txt = ", ".join(f"{r + 1}. {names.get(i, i)} {fmt_value(filled.loc[i, year], f)}" for r, i in enumerate(board))
+        return txt, [display_number(float(filled.loc[i, year]), f) for i in board]
+
+    # 1. hook: the leader at the start (the end result stays hidden until scene 6)
+    v_a0 = float(filled.loc[a0, y0])
+    fh = st.add_fact(f"Among {group}, the highest {ds.title} in {y0} was {names.get(a0, a0)} at {fmt_value(v_a0, f)}",
+                     [display_number(v_a0, f)], [y0])
+    st.add_scene({"type": "stat", "title": f"Number one in {y0}", "source": ds.credit,
+                  "items": [{"label": names.get(a0, a0), "value": fmt_value(v_a0, f)}]},
+                 [fh], f"Hook: who was number one in {y0}, and will they still be on top at the end?")
+    # 2. the starting grid
+    txt, nums = top_txt(y0, n)
+    fs = st.add_fact(f"Top {n} {group} by {ds.title} in {y0}: {txt}", nums, [y0])
+    sub = f"{ds.title}, {ds.unit} · {group}"
+    st.add_scene({"type": "bars", "title": f"The starting line: top {n} in {y0}", "subtitle": sub, "fmt": f,
+                  "source": ds.credit, "year": y0, "items": _leaderboard(order[y0], filled, y0, names, n)},
+                 [fs], "The full top of the table at the start")
+    # 3-5. the race in three eras
+    keep = set()
+    for y in order:
+        keep.update(order[y][:n + 3])
+    series = [{"label": names.get(i, i), "key": i,
+               "points": [[int(y), float(v)] for y, v in filled.loc[i].items() if pd.notna(v)]} for i in sorted(keep)]
+    e1 = y0 + (y1 - y0) // 3
+    e2 = y0 + 2 * (y1 - y0) // 3
+    for lo, hi in ((y0, e1), (e1, e2), (e2, y1)):
+        lead = order[hi][0]
+        newcomers = [i for i in order[hi][:n] if i not in order[lo][:n]]
+        flips = [(y, c, p) for y, c, p in changes if lo < y <= hi]
+        parts = [f"{lo}–{hi}: number one in {hi} was {names.get(lead, lead)} ({fmt_value(filled.loc[lead, hi], f)})"]
+        nums = [display_number(float(filled.loc[lead, hi]), f)]
+        yrs = [lo, hi]
+        if flips:
+            flips = flips if len(flips) <= 6 else flips[:3] + flips[-3:]  # keep the last overtakes: they set up the finish
+            parts.append("; changes at the top: " + ", ".join(
+                f"{names.get(c, c)} passed {names.get(p, p)} in {y}" for y, c, p in flips))
+            yrs += [y for y, _, _ in flips]
+        else:
+            parts.append(f"; no change at number one between {lo} and {hi}")
+        if newcomers:
+            parts.append(f"; new in the top {n} by {hi}: " + ", ".join(
+                f"{names.get(i, i)} (#{order[hi].index(i) + 1})" for i in newcomers[:4]))
+            nums += [order[hi].index(i) + 1 for i in newcomers[:4]]
+        fid = st.add_fact("".join(parts), nums, yrs)
+        st.add_scene({"type": "race", "title": f"The race, {lo}–{hi}", "subtitle": sub, "fmt": f,
+                      "source": ds.credit, "years": [lo, hi], "top": n, "series": series},
+                     [fid], f"Bars race from {lo} to {hi}: narrate who moves up and who passes whom")
+    # 6. the finish
+    txt, nums = top_txt(y1, n)
+    fe = st.add_fact(f"Top {n} {group} by {ds.title} in {y1}: {txt}", nums, [y1])
+    st.add_scene({"type": "bars", "title": f"The top {n} in {y1}", "subtitle": sub, "fmt": f, "source": ds.credit,
+                  "year": y1, "items": _leaderboard(order[y1], filled, y1, names, n)},
+                 [fe], "The payoff: the final table")
+    # 7. biggest climbers among countries present at both ends
+    both = [i for i in order[y1] if i in order[y0]]
+    pos0 = {i: order[y0].index(i) + 1 for i in both}
+    pos1 = {i: order[y1].index(i) + 1 for i in both}
+    climb = sorted(both, key=lambda i: pos1[i] - pos0[i])[:5]
+    if climb and pos0[climb[0]] > pos1[climb[0]]:
+        ftxt = "; ".join(f"{names.get(i, i)} #{pos0[i]} in {y0} -> #{pos1[i]} in {y1} "
+                         f"({fmt_value(filled.loc[i, y0], f)} -> {fmt_value(filled.loc[i, y1], f)})" for i in climb)
+        nums = [x for i in climb for x in (pos0[i], pos1[i], display_number(float(filled.loc[i, y0]), f),
+                                           display_number(float(filled.loc[i, y1]), f))]
+        fc = st.add_fact(f"Biggest climbers in the ranking of {len(both)} {group}, {y0} -> {y1}: {ftxt}", nums, [y0, y1])
+        st.add_scene(_base_chart("slope", ds, f"Biggest climbers, {y0} → {y1}", years=[y0, y1],
+                                 lines=[{"label": names.get(i, i), "from": float(filled.loc[i, y0]),
+                                         "to": float(filled.loc[i, y1])} for i in climb]),
+                     [fc], "The countries that climbed the most places")
+    # 8. who left the top table
+    gone = [i for i in order[y0][:n] if i not in order[y1][:n] and i in pos1]
+    if gone:
+        ftxt = "; ".join(f"{names.get(i, i)} #{pos0[i]} in {y0} -> #{pos1[i]} in {y1}" for i in gone[:5])
+        fg = st.add_fact(f"In the top {n} in {y0} but not in {y1}: {ftxt}",
+                         [x for i in gone[:5] for x in (pos0[i], pos1[i])], [y0, y1])
+        st.add_scene(_base_chart("slope", ds, f"Out of the top {n}", years=[y0, y1],
+                                 lines=[{"label": names.get(i, i), "from": float(filled.loc[i, y0]),
+                                         "to": float(filled.loc[i, y1])} for i in gone[:5]]),
+                     [fg], f"Countries that were in the top {n} at the start and dropped out (described, not explained)")
+    # 9. the whole world, not just the top
+    vals = filled[y1].dropna()
+    st.add_scene({"type": "map", "title": f"{ds.title}, {y1}", "subtitle": ds.unit, "source": ds.credit, "fmt": f,
+                  "values": {i: float(v) for i, v in vals.items()}},
+                 [fe], f"Beyond the top {n}: every country on the map in {y1}")
+    # 10. number one vs the middle
+    med = float(vals.median())
+    v_a1 = float(filled.loc[a1, y1])
+    items = [{"label": f"#1 {names.get(a1, a1)}", "value": fmt_value(v_a1, f)},
+             {"label": "Median country", "value": fmt_value(med, f)}]
+    nums = [display_number(v_a1, f), display_number(med, f), len(vals)]
+    txt = (f"In {y1}, number one {names.get(a1, a1)} had {fmt_value(v_a1, f)}; the median of {len(vals)} {group} "
+           f"had {fmt_value(med, f)}")
+    if med > 0 and f != "pct":
+        ratio = v_a1 / med
+        txt += f"; number one is {ratio:.1f} times the median"
+        nums.append(round(ratio, 1))
+        items.append({"label": "Ratio", "value": f"{ratio:.1f}x"})
+    fm = st.add_fact(txt, nums, [y1])
+    st.add_scene({"type": "stat", "title": f"Number one vs the middle, {y1}", "source": ds.credit, "items": items},
+                 [fm], "Context: how far the top is from the typical country")
+    # 11. recap
+    fr = st.add_fact(f"{y0}–{y1}: {len(distinct_leaders)} different countries held number one; "
+                     f"{len(always)} countries stayed in the top {n} in every year",
+                     [len(distinct_leaders), len(always)], [y0, y1])
+    st.add_scene({"type": "stat", "title": f"{y0}–{y1} in two numbers", "source": ds.credit,
+                  "items": [{"label": "Different number ones", "value": str(len(distinct_leaders))},
+                            {"label": f"Always in the top {n}", "value": str(len(always))}]},
+                 [fr, fe], "Recap: how stable the top of the table was")
+    return st
+
+
 def all_candidates(datasets: dict[str, Dataset], pop, regions, settings: dict, seed: int, avoid_countries: set[str]) -> list[Story]:
     rng = random.Random(seed)
     min_pop = settings["data"]["min_population"]
@@ -493,7 +657,8 @@ def all_candidates(datasets: dict[str, Dataset], pop, regions, settings: dict, s
     for key in keys:
         ds = datasets[key]
         rel = [datasets[k] for k in rng.sample(keys, min(len(keys), 6)) if k != key and datasets[k].source == ds.source]
-        for fn in (lambda: divergence(ds, pop, min_pop, rel, rng, pref), lambda: then_vs_now(ds, pop, min_pop, regions, rng, pref)):
+        for fn in (lambda: divergence(ds, pop, min_pop, rel, rng, pref), lambda: then_vs_now(ds, pop, min_pop, regions, rng, pref),
+                   lambda: ranking(ds, pop, min_pop, rng, pref)):
             try:
                 st = fn()
             except Exception as exc:  # one bad series must not kill the run

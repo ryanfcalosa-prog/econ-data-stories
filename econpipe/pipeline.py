@@ -304,7 +304,10 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         t += video.ffprobe_duration(work / f"scene_{i:02}.mp4")
     chap = chapters(segments, starts)
     desc = description(meta, story, cfg, chap)
-    thumb_scene = next((s for s in story.scenes if s["chart"]["type"] == "line"), story.scenes[0])
+    if story.format == "ranking":  # the final table, like the top of a league table
+        thumb_scene = [s for s in story.scenes if s["chart"]["type"] == "bars"][-1]
+    else:
+        thumb_scene = next((s for s in story.scenes if s["chart"]["type"] == "line"), story.scenes[0])
     video.thumbnail(thumb_scene["chart"], meta.get("thumbnail_text", "")[:28], brand, palette, run_dir / "thumb.png",
                     thumb_stats(story))
 

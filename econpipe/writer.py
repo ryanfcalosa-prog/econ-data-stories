@@ -73,18 +73,24 @@ def script_prompt(story: dict, target_words: int, avoid_openers: list[str]) -> s
                  "description, and invites comments on what dataset to explore next. Title: max 70 characters, honest, "
                  "and framed as a question or a contrast that creates curiosity (e.g. 'Same Start, Different Paths: "
                  "A vs B', 'Which Region Gained the Most Years of Life?'). Never 'Why...' (the data shows what happened, "
-                 "not why) and no clickbait claims the data does not support. Reply as {\"title\":str,\"intro\":str,"
+                 "not why) and no clickbait claims the data does not support. If format is 'ranking', the title is a "
+                 "search phrase people type, not a riddle: 'Countries with the Highest <measure> (<first year>-<last "
+                 "year>)' or 'Richest Countries by GDP per Person (1990-2024)', using the measure and the years in the "
+                 "facts; in the race scenes, narrate the overtakes in order as the years tick by. Reply as {\"title\":str,\"intro\":str,"
                  "\"scenes\":[{\"id\":str,\"narration\":str}],\"outro\":str}.")
 
 
 def shorts_prompt(story: dict, count: int, max_words: int) -> str:
     facts = {f["id"]: f["text"] for f in story["facts"]}
-    scenes = [{"id": s["id"], "brief": s["brief"], "chart_title": s["chart"].get("title"),
+    scenes = [{"id": s["id"], "brief": s["brief"], "chart_title": s["chart"].get("title"), "chart_type": s["chart"]["type"],
                "fact_texts": [facts[f] for f in s["facts"]]} for s in story["scenes"]
-              if s["chart"]["type"] in ("line", "slope", "scatter", "dotstrip")]
+              if s["chart"]["type"] in ("line", "slope", "scatter", "dotstrip", "race", "bars")]
     return _wrap("write_shorts", {"scenes": scenes, "count": count},
                  f"Pick the {count} scenes that work best as standalone vertical Shorts and write a narration of at most "
-                 f"{max_words} words each. Open with the single most surprising fact in the first sentence. End with "
+                 f"{max_words} words each. Open with the single most surprising fact in the first sentence. If any scene "
+                 "has chart_type 'bars' (a top-of-the-table leaderboard), always include the last one: its title is a "
+                 "search phrase such as 'Countries with the Highest Life Expectancy in 2023' and its first sentence "
+                 "names number one. End with "
                  "a neutral line pointing to the full video. hook: max 40 characters shown big on screen for the first "
                  "2 seconds, a question or contrast that makes people stay (e.g. 'Same start. Who won?'), no numbers. "
                  "title: max 70 characters for YouTube. Same house rules. Reply as "

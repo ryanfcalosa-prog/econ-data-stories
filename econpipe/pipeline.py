@@ -398,7 +398,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
                       f"{meta['title']} ({minutes:.1f} min). Files are in the workflow artifacts.")
     if item and script is not None and not item.get("_failed") and not dry_run and can_upload:
         q.mark_used(item)
-    if not dry_run and not story.synthetic:
+    if not dry_run and not story.synthetic and entry.get("video_id"):  # only uploaded videos count for cooldowns
         state["history"].append(entry)
         state["runs"] = state.get("runs", 0) + 1
         st_mod.save(state)

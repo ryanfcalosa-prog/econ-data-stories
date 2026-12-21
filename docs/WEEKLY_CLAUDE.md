@@ -8,13 +8,16 @@ Work in priority order; stop cleanly if the session runs out.
 - For any failed `produce` run, read the job log, fix the cause, push a fix.
 
 ## 1. Scripts for the week (queue/ready/)
-- First count `queue/ready/*.json`. If 4 or more items are already waiting, skip this step
+- Since 21 Dec 2026 a long video goes out **every day** (produce runs daily 08:17 WIB).
+- First count `queue/ready/*.json`. If 7 or more items are already waiting, skip this step
   (only add new items that pass `tools/validate_queue.py` after the existing ones) and go to step 2.
 - Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
   Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
-- Pick 4 stories (one per run: Sun, Tue, Thu, Sat). Prefer surprise + audience value
-  (money/living standards; countries US/UK/CA/AU/EU viewers care about). Never two of the same
-  `format` in a row; no country or first indicator reused across the 4 (cooldowns).
+- Top the queue up to 7 stories (one per day, Sun-Sat), plus 1 spare if the candidates allow.
+  Prefer surprise + audience value (money/living standards; countries US/UK/CA/AU/EU viewers care about).
+  Never two of the same `format` in a row; no country or first indicator reused across the week
+  (cooldowns: indicator 21 days, country 14 days). If the candidates cannot fill 7, write what passes
+  and say so in the report: the produce run falls back to Gemini for the missing days.
 - Write `queue/ready/<YYYYMMDD>_<n>_<slug>.json`, numbered in publish order:
 
 ```json

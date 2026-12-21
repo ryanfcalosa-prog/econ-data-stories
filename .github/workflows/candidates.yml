@@ -26,7 +26,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m econpipe candidates --n 24
+      - run: python -m econpipe candidates --n 36
       - name: Commit candidates
         run: |
           git config user.name "pipeline-bot"

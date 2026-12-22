@@ -64,6 +64,23 @@ def avoid_list(extra=""):
     return "; ".join(seen[-60:])
 
 
+def next_topic(bank):
+    """First question in the bank that no earlier video (or running night job) has used."""
+    import difflib
+    made = [x.lower() for x in avoid_list().split("; ") if x]
+    taken = set()
+    for f in glob.glob(os.path.join(LAB, "build", "*", "topic.txt")):
+        taken.add(open(f).read().strip().lower())
+    for line in open(bank):
+        q = line.strip()
+        if not q or q.startswith("#") or q.lower() in taken:
+            continue
+        if any(difflib.SequenceMatcher(None, q.lower(), m).ratio() > 0.75 for m in made):
+            continue
+        return q
+    return ""
+
+
 def write_script(a, out):
     from muse_script import call, extract_json
     messages = muse_prompt.messages(a.topic, a.format, avoid_list(a.avoid))
@@ -82,6 +99,8 @@ def write_script(a, out):
             errs += check_similarity.check(spec)
         if spec is not None and not errs and not a.no_sources:
             errs += source_problems(spec)
+        if spec is not None and not errs and not a.no_fact_review:
+            errs += fact_review(spec, a)
         log.append({"attempt": attempt, "seconds": round(time.time() - t0, 1), "problems": errs, "fixes": fixes, **(info or {})})
         print(f"attempt {attempt}: {time.time() - t0:.0f}s, {len(errs)} problem(s), {len(fixes)} fix(es)", flush=True)
         for e in errs:
@@ -95,6 +114,34 @@ def write_script(a, out):
                      {"role": "user", "content": "Fix these problems and answer with the full corrected JSON only:\n- " + "\n- ".join(errs)}]
     REPORT["problems"] += log[-1]["problems"]
     return None
+
+
+REVIEW_PROMPT = """You are a strict science fact-checker for a kids-friendly science Short. Read the script below.
+List every sentence or on-screen text that is false, misleading, uses a scientific word wrongly (e.g. molecules "split" light
+instead of "scatter" it), states a number the claims do not support, or is a fact that does not help answer the video's question.
+Ignore style. Be precise; do not invent problems. Answer with JSON only:
+{"issues": [{"scene": <number>, "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
+Return {"issues": []} if everything is correct.
+
+SCRIPT:
+"""
+
+
+def fact_review(spec, a):
+    """Second pass: Muse re-reads the script as a fact-checker in a fresh conversation."""
+    from muse_script import call, extract_json
+    plain = {"title": spec.get("title"), "scenes": [{k: v for k, v in sc.items() if k in ("title", "narration", "groups", "steps", "items", "left", "right", "note", "myth", "fact", "timer", "value", "label")}
+                                                   for sc in spec.get("scenes", [])], "claims": [{k: c.get(k) for k in ("claim", "source", "url")} for c in spec.get("claims", [])]}
+    t0 = time.time()
+    try:
+        reply, _ = call(a.url, a.model, [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}], 0.2, a.think, 16000)
+        issues = (extract_json(reply) or {}).get("issues") or []
+    except Exception as e:  # noqa: BLE001
+        print("   fact review failed:", e)
+        return []
+    REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "issues": issues})
+    print(f"   fact review: {len(issues)} issue(s) in {time.time() - t0:.0f}s", flush=True)
+    return [f"fact check, scene {i.get('scene')}: '{i.get('text')}' - {i.get('why')}. Better: {i.get('better')}" for i in issues if isinstance(i, dict)]
 
 
 def source_problems(spec):
@@ -323,6 +370,8 @@ def main():
     ap.add_argument("--spec")
     ap.add_argument("--format", default="short", choices=["short", "long"])
     ap.add_argument("--avoid", default="onions and tears, coffee and sleep")
+    ap.add_argument("--no-fact-review", action="store_true", help="skip Muse's second pass as fact-checker")
+    ap.add_argument("--topic-bank", default="", help="file with one question per line; use the first one not made yet")
     ap.add_argument("--url", default="http://127.0.0.1:8885/v1")
     ap.add_argument("--model", default="qwen3.8-27b-sglang")
     ap.add_argument("--voice", default="af_heart")
@@ -339,6 +388,9 @@ def main():
     ap.add_argument("--script-only", action="store_true", help="stop after the checked script (spec.json)")
     ap.add_argument("--allow-similar", action="store_true", help="skip the repetition check (re-rendering an old spec)")
     a = ap.parse_args()
+    if a.topic_bank and not a.topic and not a.spec:
+        a.topic = next_topic(a.topic_bank)
+        print("topic from bank:", a.topic)
     out = os.path.abspath(a.out)
     os.makedirs(out, exist_ok=True)
     t_all = time.time()
@@ -349,6 +401,8 @@ def main():
         print(("DONE " if ok else "HELD ") + (why or out))
         return 0 if ok else 1
 
+    if a.topic:
+        open(os.path.join(out, "topic.txt"), "w").write(a.topic)
     # 1 script
     with stage("script"):
         if a.spec:

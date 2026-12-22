@@ -1,0 +1,102 @@
+# Molipedia topic bank: one everyday question per line, in order. make_short --topic-bank takes the first one not made yet.
+# Rules: everyday, well-established science (sources on Wikipedia, NASA, NOAA, NIH/NCBI, USDA, university pages), no health advice, no politics.
+Why do our fingers wrinkle in the bath?
+Why does popcorn pop?
+Why do we get goosebumps?
+Why is the ocean salty?
+Why do leaves change color in autumn?
+Why does ice float?
+Why do we hiccup?
+Why do cats always land on their feet?
+Why does bread turn brown in the toaster?
+Why do we have fingerprints?
+Why does a microwave heat food?
+Why do bubbles always look round?
+Why do bananas turn brown?
+Why do we sneeze?
+Why do stars twinkle?
+Why does soap clean grease?
+Why do dogs sniff everything?
+Why does thunder come after lightning?
+Why do our ears pop on a plane?
+Why do apples turn brown after you cut them?
+Why does salt melt ice on roads?
+Why do we dream?
+Why is the moon sometimes visible in the day?
+Why do chili peppers feel hot?
+Why does a fridge keep food fresh?
+Why do mosquitoes bite some people more?
+Why does hair turn gray?
+Why do rainbows appear after rain?
+Why does mint feel cold?
+Why do we blink?
+Why do bees make honey?
+Why does the wind blow?
+Why is snow white?
+Why do our stomachs growl?
+Why does milk go sour?
+Why do owls turn their heads so far?
+Why does a balloon stick to your hair?
+Why do some people get carsick?
+Why does chocolate melt in your hand?
+Why do zebras have stripes?
+Why does a seashell sound like the ocean?
+Why do we get brain freeze?
+Why do plants need sunlight?
+Why does fizzy soda go flat?
+Why do we have eyebrows?
+Why do geckos stick to walls?
+Why does metal feel colder than wood?
+Why do onions grow in layers?
+Why do we get freckles?
+Why does honey never spoil?
+Why do flamingos look pink?
+Why does a spoon look bent in water?
+Why do we feel dizzy after spinning?
+Why do clouds float?
+Why does yeast make bread rise?
+Why do fireflies glow?
+Why do we get pins and needles?
+Why does a magnet stick to the fridge?
+Why do tomatoes count as fruit?
+Why do we yawn when others yawn?
+Why does the moon change shape?
+Why do teeth need enamel?
+Why does a candle flame point up?
+Why do penguins not freeze?
+Why does pasta water foam?
+Why do we have belly buttons?
+Why does the sea look blue but water in a glass is clear?
+Why do bats hang upside down?
+Why does rubbing your hands make them warm?
+Why do we cry when we are sad?
+Why do eggs turn white when cooked?
+Why do giraffes have long necks?
+Why does a bicycle stay upright?
+Why do our voices sound different on recordings?
+Why does rust happen?
+Why do pineapples sting your tongue?
+Why do sunflowers face the sun?
+Why do we get sunburned?
+Why does a kettle whistle?
+Why do octopuses have three hearts?
+Why does wet sand hold its shape?
+Why do we have two eyes?
+Why does garlic smell so strong?
+Why do snakes stick out their tongues?
+Why does a glass of ice water sweat?
+Why do knuckles crack?
+Why does salt make food taste better?
+Why do camels have humps?
+Why does the sun look orange at sunrise?
+Why do we lose baby teeth?
+Why does a phone screen crack so easily?
+Why do ants walk in lines?
+Why does cut grass smell so fresh?
+Why do our muscles get sore after exercise?
+Why do frogs croak at night?
+Why does a cold drink hurt sensitive teeth?
+Why does a shower curtain move toward you?
+Why do parrots copy words?
+Why does a ripe avocado feel soft?
+Why do we get hungry?

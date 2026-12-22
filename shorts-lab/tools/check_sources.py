@@ -105,6 +105,9 @@ def check(claim):
             try:
                 js = json.loads(body)
                 title, text = js.get("title", ""), js.get("extract", "")
+                if js.get("type") == "disambiguation":
+                    r.update({"ok": False, "http": code, "title": title, "note": "Wikipedia disambiguation page, not an article"})
+                    return r
             except Exception:  # noqa: BLE001
                 pass
             _, body2 = fetch(url)
@@ -175,7 +178,8 @@ def missing_numbers(claim_text, page):
     for n in nums(claim_text):
         if n <= 10 and n == int(n):
             continue   # small counting numbers ("two", "3 steps") are not checked
-        if not any(abs(n - h) <= 0.05 * max(abs(h), 1e-9) for h in have):
+        # also accept the same figure in another unit scale (% vs g/kg vs per mille, m vs km...)
+        if not any(abs(n - h * f) <= 0.05 * max(abs(h * f), 1e-9) for h in have for f in (1, 10, 100, 1000, 0.1, 0.01, 0.001)):
             miss.append(n)
     return miss
 

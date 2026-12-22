@@ -179,6 +179,9 @@ def source_problems(spec):
         if r.get("numbers_missing"):
             probs.append(f"source {r.get('url') or r.get('doi')} never states {', '.join(f'{n:g}' for n in r['numbers_missing'])} "
                          f"(claim: '{c.get('claim', '')[:60]}'); cite the page that gives this number, or drop the number")
+        if r.get("note", "").startswith("Wikipedia disambiguation"):
+            probs.append(f"{r.get('url')} is a Wikipedia disambiguation page; link the actual article that states the claim")
+            continue
         if not r["ok"] and not r.get("review"):
             probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
                          "give a real, checkable source or drop the claim and its number")

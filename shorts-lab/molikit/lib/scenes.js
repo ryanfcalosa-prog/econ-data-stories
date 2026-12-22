@@ -200,7 +200,8 @@
         if (s.value !== undefined && s.value !== '') {
           const dec = (String(s.value).split('.')[1] || '').length;
           const v = isNaN(Number(s.value)) ? s.value : MK.num(lerp(Math.min(1, Number(s.value)), Number(s.value), eo(k)), dec);
-          st += `<text x="${cx}" y="420" text-anchor="middle" font-weight="900" font-size="64" fill="${s.good ? '#2FA36B' : '#E0464E'}" data-k="widget">${esc(v)}${MK.unitSep(s.unit)}${esc(s.unit || '')}</text>`;
+          const vt = `${v}${MK.unitSep(s.unit)}${s.unit || ''}`, vfs = Math.min(64, Math.floor(64 * 360 / Math.max(1, MK.textW(vt, 64))));
+          st += `<text x="${cx}" y="420" text-anchor="middle" font-weight="900" font-size="${vfs}" fill="${s.good ? '#2FA36B' : '#E0464E'}" data-k="widget">${esc(vt)}</text>`;
         }
         if (tl > d * (0.2 + 0.05 * i)) st += `<g transform="translate(${x + 360} 40) scale(${eb(seg(tl, d * (0.2 + 0.05 * i), d * (0.2 + 0.05 * i) + 0.4))})"><circle r="34" fill="${s.good ? '#2FA36B' : '#E0464E'}"/>${s.good ? `<path d="M-14,0 l9,10 l18,-20" fill="none" stroke="#FFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M-12,-12 l24,24 M12,-12 l-24,24" stroke="#FFF" stroke-width="8" stroke-linecap="round"/>`}</g>`;
       });

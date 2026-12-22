@@ -1,6 +1,7 @@
 """Kokoro TTS per scene -> WAVs + timings.json (input for the renderer).
 
 usage: python tts_kokoro.py episodes.onion OUTDIR [--voice af_heart] [--speed 1.0]
+       python tts_kokoro.py spec.json OUTDIR      (JSON spec from tools/muse_script.py)
 """
 import argparse
 import importlib
@@ -19,7 +20,11 @@ ap.add_argument("--voice", default="af_heart")
 ap.add_argument("--speed", type=float, default=1.0)
 a = ap.parse_args()
 
-scenes = importlib.import_module(a.episode).SCENES
+if a.episode.endswith(".json"):
+    from shortkit.templates import scenes_from_spec
+    scenes = scenes_from_spec(json.load(open(a.episode)))
+else:
+    scenes = importlib.import_module(a.episode).SCENES
 os.makedirs(a.outdir, exist_ok=True)
 pipe = KPipeline(lang_code="a")
 out, t0 = [], time.time()

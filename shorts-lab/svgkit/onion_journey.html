@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Molipedia: "Why do onions make you cry?" as a journey (knife -> cell -> gas -> eyes).
+     render(t) redraws the whole frame for time t (seconds). Timings come from window.TL
+     (scene durations from the TTS step) injected by render_svg.js. -->
+<style>
+@font-face{font-family:P;font-weight:700;src:url(fonts/Poppins-Bold.ttf)}
+@font-face{font-family:P;font-weight:800;src:url(fonts/Poppins-ExtraBold.ttf)}
+@font-face{font-family:P;font-weight:900;src:url(fonts/Poppins-Black.ttf)}
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+svg{display:block}
+text{font-family:P}
+</style></head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1E2"/><stop offset="1" stop-color="#FFD8BC"/></linearGradient>
+  <radialGradient id="glow" cx="0.2" cy="0.12" r="0.6"><stop offset="0" stop-color="#FFF" stop-opacity="0.85"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+  <pattern id="tiles" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="none" stroke="#FFF" stroke-opacity="0.55" stroke-width="4"/></pattern>
+  <linearGradient id="counterTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D99C68"/><stop offset="1" stop-color="#B9784A"/></linearGradient>
+  <linearGradient id="counterFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A6240"/><stop offset="1" stop-color="#6E412A"/></linearGradient>
+  <linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3CE9F"/><stop offset="1" stop-color="#DDA972"/></linearGradient>
+  <radialGradient id="onionSkin" cx="0.38" cy="0.42" r="0.75"><stop offset="0" stop-color="#FCD98A"/><stop offset="0.45" stop-color="#F2B254"/><stop offset="0.85" stop-color="#D9862F"/><stop offset="1" stop-color="#B9661F"/></radialGradient>
+  <radialGradient id="eyeW" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#FFF"/><stop offset="1" stop-color="#EDE6F2"/></radialGradient>
+  <radialGradient id="pupil" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#5A3A2E"/><stop offset="1" stop-color="#1E120E"/></radialGradient>
+  <linearGradient id="tear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE8FF"/><stop offset="1" stop-color="#3FA8F0"/></linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF"/><stop offset="0.45" stop-color="#DDE3EA"/><stop offset="1" stop-color="#A9B3BF"/></linearGradient>
+  <linearGradient id="bladeDull" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9CED4"/><stop offset="1" stop-color="#8C949E"/></linearGradient>
+  <linearGradient id="handle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A4F2E"/><stop offset="0.5" stop-color="#B26B3E"/><stop offset="1" stop-color="#7A4327"/></linearGradient>
+  <radialGradient id="gas" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#F2FFB8"/><stop offset="0.55" stop-color="#C6EA63"/><stop offset="1" stop-color="#8DBF35"/></radialGradient>
+  <radialGradient id="ringIn" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFDF3"/><stop offset="1" stop-color="#F7E7B8"/></radialGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE45C"/><stop offset="1" stop-color="#FF9F1C"/></linearGradient>
+  <linearGradient id="titleQ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D8ECFF"/></linearGradient>
+  <radialGradient id="cellBg" cx="0.5" cy="0.4" r="0.8"><stop offset="0" stop-color="#FFF6DC"/><stop offset="1" stop-color="#F6D98B"/></radialGradient>
+  <radialGradient id="cellIn" cx="0.45" cy="0.4" r="0.7"><stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#FBEFCB"/></radialGradient>
+  <radialGradient id="sulfur" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFF7A8"/><stop offset="0.6" stop-color="#FFD93D"/><stop offset="1" stop-color="#E3A400"/></radialGradient>
+  <radialGradient id="enzyme" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFD0E6"/><stop offset="0.6" stop-color="#FF7EB6"/><stop offset="1" stop-color="#D9488C"/></radialGradient>
+  <radialGradient id="enzyme2" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#D8E8FF"/><stop offset="0.6" stop-color="#7FA8FF"/><stop offset="1" stop-color="#4A6FD9"/></radialGradient>
+  <radialGradient id="acid" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFE0B8"/><stop offset="0.6" stop-color="#FF9F4A"/><stop offset="1" stop-color="#E06A12"/></radialGradient>
+  <radialGradient id="faceSkin" cx="0.5" cy="0.4" r="0.7"><stop offset="0" stop-color="#FFE3CF"/><stop offset="1" stop-color="#F6C29E"/></radialGradient>
+  <radialGradient id="iris" cx="0.45" cy="0.4" r="0.6"><stop offset="0" stop-color="#A86B3D"/><stop offset="0.7" stop-color="#6B3F22"/><stop offset="1" stop-color="#3B2112"/></radialGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD3FF"/><stop offset="1" stop-color="#3D8BFF"/></linearGradient>
+  <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5A2E14" flood-opacity="0.28"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3A1F14" flood-opacity="0.25"/></filter>
+  <clipPath id="badgeClip"><circle cx="0" cy="0" r="1"/></clipPath>
+</defs>
+<g id="dyn"></g>
+</svg>
+<script>
+const W = 1080, H = 1920, INK = '#3A1F14';
+const TL = window.TL || {durs: [4.6, 6.8, 4.2, 8.6, 1.8, 4.4, 3.8, 9.6, 7.6], words: []};
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const tr = (x, y, s = 1, r = 0) => `translate(${x} ${y}) rotate(${r}) scale(${s})`;
+const bob = (t, a = 6, f = 2.2, ph = 0) => a * Math.sin(t * f + ph);
+
+// ---------------------------------------------------------------- backgrounds
+function kitchen(counterY = 1120) {
+  return `<rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect width="1080" height="${counterY + 20}" fill="url(#tiles)"/>
+  <rect width="1080" height="1100" fill="url(#glow)"/>
+  <g opacity="0.35"><polygon points="40,0 260,0 520,${counterY} 230,${counterY}" fill="#FFF"/>
+  <polygon points="300,0 380,0 640,${counterY} 560,${counterY}" fill="#FFF" opacity="0.6"/></g>
+  <rect x="0" y="${counterY}" width="1080" height="56" fill="url(#counterTop)"/>
+  <rect x="0" y="${counterY}" width="1080" height="8" fill="#F0B987" opacity="0.8"/>
+  <rect x="0" y="${counterY + 56}" width="1080" height="${H}" fill="url(#counterFront)"/>
+  <g stroke="#5E3722" stroke-width="5" opacity="0.5"><line x1="360" y1="${counterY + 80}" x2="360" y2="1920"/><line x1="720" y1="${counterY + 80}" x2="720" y2="1920"/></g>
+  <g fill="#C99062"><rect x="320" y="${counterY + 130}" width="18" height="90" rx="9"/><rect x="742" y="${counterY + 130}" width="18" height="90" rx="9"/></g>`;
+}
+function cellBackdrop(t) {
+  // looking through the microscope: warm onion-flesh field with neighbour cells
+  let s = `<rect width="1080" height="1920" fill="url(#cellBg)"/>`;
+  const cells = [[-40, 120, 260, 200], [820, 160, 300, 230], [-80, 1150, 330, 260], [860, 1200, 300, 250], [380, -120, 330, 200], [420, 1620, 360, 220]];
+  for (const [x, y, w, h] of cells)
+    s += `<rect x="${x}" y="${y + bob(t, 6, 1.2, x)}" width="${w}" height="${h}" rx="60" fill="#FFF8E4" stroke="#E7B95A" stroke-width="10" opacity="0.8"/>`;
+  for (let i = 0; i < 18; i++) {
+    const x = (i * 197) % 1080, y = (i * 331 + t * 30) % 1920;
+    s += `<circle cx="${x}" cy="${y}" r="${4 + (i % 3) * 3}" fill="#FFF" opacity="0.55"/>`;
+  }
+  return s;
+}
+
+// ---------------------------------------------------------------- characters
+function onion(x, y, s, mood, t, look = [0, 0]) {
+  const b = bob(t, 5, 2.4);
+  const cry = mood === 'cry';
+  const happy = mood === 'happy';
+  let face = `
+  <ellipse cx="470" cy="815" rx="34" ry="18" fill="#FF8FA3" opacity="0.55"/><ellipse cx="612" cy="815" rx="34" ry="18" fill="#FF8FA3" opacity="0.55"/>`;
+  const blink = (t % 3.3) < 0.12 && !cry;
+  if (happy && !blink) {
+    face += `<path d="M458,758 Q490,722 522,758" fill="none" stroke="${INK}" stroke-width="10" stroke-linecap="round"/>
+             <path d="M560,758 Q592,722 624,758" fill="none" stroke="${INK}" stroke-width="10" stroke-linecap="round"/>`;
+  } else if (blink) {
+    face += `<path d="M458,752 Q490,770 522,752" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>
+             <path d="M560,752 Q592,770 624,752" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>`;
+  } else {
+    const [lx, ly] = look;
+    face += `<ellipse cx="490" cy="752" rx="38" ry="44" fill="url(#eyeW)" stroke="${INK}" stroke-width="6"/>
+    <ellipse cx="592" cy="752" rx="38" ry="44" fill="url(#eyeW)" stroke="${INK}" stroke-width="6"/>
+    <ellipse cx="${494 + lx}" cy="${748 + ly}" rx="22" ry="27" fill="url(#pupil)"/><ellipse cx="${596 + lx}" cy="${748 + ly}" rx="22" ry="27" fill="url(#pupil)"/>
+    <circle cx="${502 + lx}" cy="${737 + ly}" r="9" fill="#FFF"/><circle cx="${604 + lx}" cy="${737 + ly}" r="9" fill="#FFF"/>`;
+  }
+  if (cry) {
+    face += `<path d="M456,768 Q490,792 524,768 L524,772 Q490,800 456,772 Z" fill="#8FD3FF"/>
+    <path d="M558,768 Q592,792 626,768 L626,772 Q592,800 558,772 Z" fill="#8FD3FF"/>
+    <path d="M452,694 Q478,676 512,690" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round" transform="rotate(-10 482 688)"/>
+    <path d="M570,690 Q604,676 630,694" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round" transform="rotate(10 600 688)"/>
+    <path d="M512,830 Q526,812 541,826 Q556,812 570,830 Q560,870 541,868 Q522,870 512,830 Z" fill="#6E1F2E" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M526,856 Q541,844 556,856 Q548,866 541,866 Q534,866 526,856 Z" fill="#FF7A8E"/>`;
+    const k = (t * 1.6) % 1;
+    face += `<path d="M448,770 C432,800 430,840 444,870 C452,850 456,810 448,770 Z" fill="url(#tear)" stroke="#1F7CC4" stroke-width="4"/>
+    <path d="M634,770 C650,800 652,840 638,870 C630,850 626,810 634,770 Z" fill="url(#tear)" stroke="#1F7CC4" stroke-width="4"/>
+    <g fill="url(#tear)" stroke="#1F7CC4" stroke-width="4" opacity="${1 - k}">
+      <path transform="translate(${-30 * k} ${70 * k})" d="M440,870 c-10,14 -10,26 0,30 c10,-4 10,-16 0,-30 z"/>
+      <path transform="translate(${30 * k} ${70 * k})" d="M642,866 c-10,14 -10,26 0,30 c10,-4 10,-16 0,-30 z"/></g>`;
+  } else {
+    face += `<path d="M452,700 Q480,684 512,694" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>
+    <path d="M570,694 Q602,684 630,700" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>`;
+    face += happy || mood === 'smile'
+      ? `<path d="M512,822 Q541,860 570,822 Q541,836 512,822 Z" fill="#6E1F2E" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>`
+      : `<ellipse cx="541" cy="840" rx="20" ry="24" fill="#6E1F2E" stroke="${INK}" stroke-width="6"/>`;
+  }
+  return `<g transform="translate(${x} ${y + b}) scale(${s}) translate(-540 -760)">
+  <g filter="url(#shadow)">
+    <g stroke="#E8D3B0" stroke-width="6" stroke-linecap="round" fill="none"><path d="M520,955 q-10,25 -28,35"/><path d="M540,958 q0,28 -4,40"/><path d="M560,955 q12,25 30,33"/></g>
+    <path d="M540,455 C585,540 725,590 748,720 C772,865 660,958 540,958 C420,958 308,865 332,720 C355,590 495,540 540,455 Z" fill="url(#onionSkin)" stroke="#6B3A1E" stroke-width="8" stroke-linejoin="round"/>
+    <g fill="none" stroke="#C26F26" stroke-width="5" stroke-linecap="round" opacity="0.55">
+      <path d="M540,470 C505,600 420,700 440,900"/><path d="M540,470 C575,600 660,700 640,900"/>
+      <path d="M540,470 C470,620 360,700 380,860" opacity="0.6"/><path d="M540,470 C610,620 720,700 700,860" opacity="0.6"/></g>
+    <ellipse cx="425" cy="660" rx="38" ry="80" fill="#FFF" opacity="0.35" transform="rotate(25 425 660)"/>
+    <ellipse cx="450" cy="590" rx="12" ry="22" fill="#FFF" opacity="0.6" transform="rotate(30 450 590)"/>
+    <path d="M528,470 C530,430 525,410 512,392 C532,398 548,418 552,470 Z" fill="#C98A4B" stroke="#6B3A1E" stroke-width="6" stroke-linejoin="round"/>
+    <path transform="rotate(${4 * Math.sin(t * 2.5)} 550 450)" d="M546,440 C560,380 610,360 640,372 C612,392 584,420 560,462 Z" fill="#8CCB5E" stroke="#3E6B23" stroke-width="6" stroke-linejoin="round"/>
+  </g>${face}</g>`;
+}
+function slice(x, y, s) {   // a slice of the same yellow onion: golden rim, creamy rings
+  return `<g filter="url(#soft)" transform="translate(${x} ${y}) scale(${s})">
+  <ellipse rx="112" ry="44" fill="#E59A3E" stroke="#7A4120" stroke-width="6"/>
+  <ellipse rx="98" ry="37" fill="url(#ringIn)" stroke="#E9C77A" stroke-width="5"/>
+  <ellipse rx="74" ry="28" fill="none" stroke="#E9C77A" stroke-width="5"/><ellipse rx="50" ry="19" fill="none" stroke="#E9C77A" stroke-width="5"/>
+  <ellipse rx="26" ry="10" fill="none" stroke="#E9C77A" stroke-width="5"/></g>`;
+}
+function board(cx = 540, y = 935, w = 780) {
+  const x = cx - w / 2;
+  return `<g filter="url(#shadow)"><rect x="${x}" y="${y + 20}" width="${w}" height="110" rx="55" fill="#B97A47"/>
+  <rect x="${x}" y="${y}" width="${w}" height="104" rx="52" fill="url(#board)" stroke="#9A5F33" stroke-width="6"/>
+  <ellipse cx="${x + 150}" cy="${y + 40}" rx="70" ry="10" fill="#FFF" opacity="0.35"/></g>`;
+}
+function knife(x, y, rot, s = 1, dull = false) {
+  // blade tip at local (0,0); a properly pointed tip, edge on the bottom
+  const bl = dull ? 'url(#bladeDull)' : 'url(#blade)';
+  return `<g transform="${tr(x, y, s, rot)}" filter="url(#soft)">
+  <path d="M0,0 C40,-40 120,-62 300,-62 L300,0 C200,8 90,10 0,0 Z" fill="${bl}" stroke="#5B6470" stroke-width="6" stroke-linejoin="round"/>
+  ${dull ? `<path d="M10,2 l25,6 l25,-5 l25,7 l25,-6 l25,6 l25,-5 l25,6 l25,-4" fill="none" stroke="#6E7680" stroke-width="5"/>`
+         : `<path d="M30,-30 C80,-52 160,-52 290,-52" fill="none" stroke="#FFF" stroke-width="6" stroke-linecap="round" opacity="0.9"/>`}
+  <rect x="294" y="-76" width="24" height="90" rx="8" fill="#8E98A4" stroke="#5B6470" stroke-width="5"/>
+  <rect x="314" y="-64" width="200" height="66" rx="30" fill="url(#handle)" stroke="#4A2614" stroke-width="6"/>
+  <circle cx="360" cy="-31" r="8" fill="#E8D3B0"/><circle cx="410" cy="-31" r="8" fill="#E8D3B0"/><circle cx="460" cy="-31" r="8" fill="#E8D3B0"/></g>`;
+}
+function puff(x, y, s, t, ph = 0, face = 'sly') {
+  const w = 1 + 0.04 * Math.sin(t * 5 + ph);
+  let f = face === 'sly'
+    ? `<path d="M-34,-2 q10,-10 20,0" fill="none" stroke="#2B3A10" stroke-width="7" stroke-linecap="round"/><path d="M14,-2 q10,-10 20,0" fill="none" stroke="#2B3A10" stroke-width="7" stroke-linecap="round"/>
+       <path d="M-38,-18 l18,6 M38,-18 l-18,6" stroke="#2B3A10" stroke-width="6" stroke-linecap="round"/><path d="M-16,16 q16,16 32,0" fill="#5A2030" stroke="#2B3A10" stroke-width="5" stroke-linejoin="round"/>`
+    : `<circle cx="-22" cy="-6" r="9" fill="#2B3A10"/><circle cx="22" cy="-6" r="9" fill="#2B3A10"/><ellipse cx="0" cy="20" rx="10" ry="12" fill="#5A2030"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s * w} ${s / w}) rotate(${4 * Math.sin(t * 2 + ph)})">
+  <path d="M-70,30 C-100,30 -100,-20 -68,-22 C-70,-60 -20,-75 0,-48 C15,-80 70,-70 66,-28 C100,-26 100,30 68,32 C60,60 -50,62 -70,30 Z" fill="url(#gas)" stroke="#5F8A1E" stroke-width="7" stroke-linejoin="round"/>
+  <ellipse cx="-30" cy="-38" rx="22" ry="10" fill="#FFF" opacity="0.55" transform="rotate(-20 -30 -38)"/>${f}</g>`;
+}
+function blobChar(x, y, r, grad, stroke, t, ph, mouth = 'smile', extra = '') {
+  const sq = 1 + 0.05 * Math.sin(t * 4 + ph);
+  const m = mouth === 'smile' ? `<path d="M-14,12 Q0,26 14,12" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`
+          : mouth === 'chomp' ? `<path d="M-16,8 L16,8 L0,24 Z" fill="#6E1F2E" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>`
+          : `<ellipse cx="0" cy="16" rx="8" ry="9" fill="#6E1F2E"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${sq} ${1 / sq})">
+  <circle r="${r}" fill="url(#${grad})" stroke="${stroke}" stroke-width="6"/>${extra}
+  <ellipse cx="${-r * 0.35}" cy="${-r * 0.45}" rx="${r * 0.28}" ry="${r * 0.14}" fill="#FFF" opacity="0.6" transform="rotate(-25 ${-r * 0.35} ${-r * 0.45})"/>
+  <circle cx="-12" cy="-4" r="6" fill="${INK}"/><circle cx="12" cy="-4" r="6" fill="${INK}"/>${m}</g>`;
+}
+const sulfur = (x, y, t, ph) => blobChar(x, y, 40, 'sulfur', '#B07F00', t, ph, 'smile', `<text y="${-48}" text-anchor="middle" font-weight="900" font-size="26" fill="#8A6000">S</text>`);
+const enzyme = (x, y, t, ph, g = 'enzyme', st = '#A3306A') => blobChar(x, y, 54, g, st, t, ph, 'chomp');
+const acid = (x, y, t, ph) => blobChar(x, y, 42, 'acid', '#B0500A', t, ph, 'o');
+
+// ---------------------------------------------------------------- widgets
+function pill(n, label, k) {
+  if (k <= 0) return '';
+  const w = 120 + label.length * 21, x = 540 - w / 2;
+  return `<g filter="url(#soft)" opacity="${clamp(k * 2)}" transform="translate(0 ${(1 - eo(k)) * -40})">
+  <rect x="${x}" y="118" width="${w}" height="76" rx="38" fill="#FFF"/>
+  <circle cx="${x + 45}" cy="156" r="27" fill="#FF8A1F"/>
+  <text x="${x + 45}" y="168" text-anchor="middle" font-weight="900" font-size="34" fill="#FFF">${n}</text>
+  <text x="${x + 80 + (w - 100) / 2}" y="168" text-anchor="middle" font-weight="800" font-size="34" fill="${INK}" letter-spacing="1">${label}</text></g>`;
+}
+function title(lines, k, y = 320, grad = 'title', size = 104) {
+  if (k <= 0) return '';
+  const s = eb(clamp(k));
+  let out = `<g filter="url(#soft)" transform="translate(540 ${y}) scale(${s}) translate(-540 ${-y})">`;
+  lines.forEach((ln, i) => {
+    out += `<text x="540" y="${y + i * (size * 1.02)}" text-anchor="middle" font-weight="900" font-size="${size}" fill="url(#${grad})" stroke="${INK}" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${ln}</text>`;
+  });
+  return out + '</g>';
+}
+function caption(sceneIdx, tl) {
+  // karaoke: words appear chunk by chunk (2 lines max), the spoken word in yellow
+  const words = (TL.words[sceneIdx] || []);
+  if (!words.length) return '';
+  let cur = 0;
+  for (let i = 0; i < words.length; i++) if (tl >= words[i][1]) cur = i;
+  // chunk words into lines of ~22 chars, 2 lines per page
+  const lines = []; let line = [];
+  words.forEach((w, i) => {
+    const len = line.reduce((a, j) => a + words[j][0].length + 1, 0);
+    if (len + w[0].length > 24 && line.length) { lines.push(line); line = []; }
+    line.push(i);
+  });
+  if (line.length) lines.push(line);
+  let li = lines.findIndex(l => l.includes(cur));
+  const page = Math.floor(li / 2);
+  const show = lines.slice(page * 2, page * 2 + 2);
+  let out = `<rect x="110" y="1300" width="780" height="${show.length > 1 ? 168 : 104}" rx="34" fill="#2A1C3A" opacity="0.84"/>`;
+  show.forEach((l, j) => {
+    const tsp = l.map(i => `<tspan fill="${i === cur ? '#FFD54A' : '#FFF'}">${words[i][0]}</tspan>`).join(' ');
+    out += `<text x="500" y="${1370 + j * 64}" text-anchor="middle" font-weight="800" font-size="50" fill="#FFF">${tsp}</text>`;
+  });
+  return out;
+}
+function source(txt, k) {
+  if (!txt || k <= 0) return '';
+  return `<text x="500" y="${1300 - 18}" text-anchor="middle" font-weight="700" font-size="26" fill="${INK}" opacity="${0.75 * clamp(k * 3)}">Source: ${txt}</text>`;
+}
+function badge(x, y, r, k, t) {   // Moli, exactly as in the channel logo, in a round badge
+  if (k <= 0) return '';
+  const s = eb(clamp(k));
+  return `<g transform="translate(${x} ${y + bob(t, 6, 3)}) scale(${s}) rotate(${6 * Math.sin(t * 2.2)})" filter="url(#soft)">
+  <circle r="${r + 10}" fill="#FFF"/><circle r="${r}" fill="#FDE3D2"/>
+  <g clip-path="url(#bc${r})"><image href="moli.png" x="${-r * 1.05}" y="${-r * 1.18}" width="${r * 2.1}" height="${r * 2.1}"/></g>
+  <clipPath id="bc${r}"><circle r="${r}"/></clipPath>
+  <circle r="${r}" fill="none" stroke="${INK}" stroke-width="7"/></g>`;
+}
+function sparkle(x, y, s, t, ph) {
+  const k = 0.6 + 0.4 * Math.sin(t * 5 + ph);
+  return `<path transform="translate(${x} ${y}) scale(${s * k})" d="M0,-24 l7,17 17,7 -17,7 -7,17 -7,-17 -17,-7 17,-7z" fill="#FFF"/>`;
+}
+function qmarks(t, pts) {
+  return pts.map(([x, y, s], i) => `<text x="${x}" y="${y + bob(t, 10, 3, i)}" font-weight="900" font-size="${s}" fill="#FFC93C" stroke="${INK}" stroke-width="8" paint-order="stroke" transform="rotate(${10 * Math.sin(t * 2 + i)} ${x} ${y})">?</text>`).join('');
+}
+function card(x, y, w, h, inner) {
+  return `<g filter="url(#shadow)"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="34" fill="#FFF" stroke="${INK}" stroke-width="6"/>${inner}</g>`;
+}
+function stopwatch(x, y, r, sec, t) {
+  const a = (sec / 60) * 360 - 90;
+  return `<g filter="url(#soft)" transform="translate(${x} ${y})">
+  <rect x="-18" y="${-r - 34}" width="36" height="30" rx="8" fill="#FF8A1F" stroke="${INK}" stroke-width="6"/>
+  <circle r="${r}" fill="#FFF" stroke="${INK}" stroke-width="10"/>
+  <path d="M0,0 L0,${-r + 10} A${r - 10},${r - 10} 0 ${sec > 30 ? 1 : 0},1 ${Math.cos(a * Math.PI / 180) * (r - 10)},${Math.sin(a * Math.PI / 180) * (r - 10)} Z" fill="#C6EA63" opacity="0.8"/>
+  <line x1="0" y1="0" x2="${Math.cos(a * Math.PI / 180) * (r - 18)}" y2="${Math.sin(a * Math.PI / 180) * (r - 18)}" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>
+  <circle r="10" fill="${INK}"/></g>`;
+}
+
+// ---------------------------------------------------------------- scenes (tl = local time, d = duration)
+const SC = [];
+// 0 hook: an innocent onion, a question
+SC.push((tl, d, t) => {
+  let s = kitchen() + `<g transform="translate(0 80) translate(540 760) scale(1.12) translate(-540 -760)">${board()}${onion(540, 760, 1, tl < d * 0.55 ? 'smile' : 'cry', t, [0, -6])}</g>`;
+  s += qmarks(t, [[150, 640, 120], [880, 560, 100], [820, 860, 80]].map(([x, y, z], i) => [x, y, z * eb(seg(tl, 0.4 + i * 0.15, 0.8 + i * 0.15))]));
+  s += title(['WHY DO ONIONS', 'MAKE YOU CRY?'], seg(tl, 0.0, 0.35), 250, 'title', 96);
+  s += badge(150, 1180, 82, seg(tl, 0.3, 0.7), t);
+  return s;
+});
+// 1 inside the cell: two ingredients kept apart
+SC.push((tl, d, t) => {
+  let s = cellBackdrop(t);
+  s += `<g filter="url(#shadow)"><rect x="120" y="430" width="840" height="700" rx="120" fill="url(#cellIn)" stroke="#E0A93A" stroke-width="14"/></g>
+  <rect x="${532}" y="450" width="16" height="660" rx="8" fill="#E0A93A" opacity="0.85"/>`;
+  const k1 = seg(tl, 0.15, 0.5), k2 = seg(tl, 0.55, 0.95);
+  [[270, 640], [400, 760], [270, 900], [420, 1000], [330, 560]].forEach(([x, y], i) => {
+    const k = eb(seg(tl, 0.4 + i * 0.12, 0.8 + i * 0.12));
+    if (k > 0) s += `<g transform="translate(${x + bob(t, 12, 1.6, i)} ${y + bob(t, 10, 2, i * 2)}) scale(${k})">${sulfur(0, 0, t, i)}</g>`;
+  });
+  [[700, 680], [820, 900]].forEach(([x, y], i) => {
+    const k = eb(seg(tl, d * 0.55 + i * 0.2, d * 0.55 + 0.4 + i * 0.2));
+    if (k > 0) s += `<g transform="translate(${x + bob(t, 12, 1.4, i)} ${y + bob(t, 10, 1.8, i)}) scale(${k})">${enzyme(0, 0, t, i)}</g>`;
+  });
+  s += k1 > 0 ? `<g filter="url(#soft)" opacity="${k1}"><rect x="170" y="1050" width="330" height="58" rx="29" fill="#FFF" stroke="${INK}" stroke-width="5"/><text x="335" y="1090" text-anchor="middle" font-weight="800" font-size="30" fill="${INK}">sulfur compounds</text></g>` : '';
+  const ke = seg(tl, d * 0.6, d * 0.75);
+  s += ke > 0 ? `<g filter="url(#soft)" opacity="${ke}"><rect x="640" y="1050" width="240" height="58" rx="29" fill="#FFF" stroke="${INK}" stroke-width="5"/><text x="760" y="1090" text-anchor="middle" font-weight="800" font-size="30" fill="${INK}">enzyme</text></g>` : '';
+  // the wall that keeps them apart, with a little lock
+  s += `<g transform="translate(540 ${780 + bob(t, 4, 2)})" filter="url(#soft)"><rect x="-30" y="-18" width="60" height="48" rx="10" fill="#FFC93C" stroke="${INK}" stroke-width="6"/><path d="M-18,-18 v-14 a18,18 0 0 1 36,0 v14" fill="none" stroke="${INK}" stroke-width="7"/></g>`;
+  s += pill(1, 'INSIDE THE ONION', seg(tl, 0, 0.3));
+  s += title(['KEPT APART'], seg(tl, 0.1, 0.45), 330);
+  return s;
+});
+// 2 the knife strikes
+SC.push((tl, d, t) => {
+  const chop = (k) => Math.abs(Math.sin(k * Math.PI));
+  const cyc = tl * 2.4;
+  const down = tl > 0.25 ? chop(cyc) : 0;
+  let s = kitchen() + `<g transform="translate(0 80) translate(540 760) scale(1.12) translate(-540 -760)">${board()}${slice(770, 985, 1)}${onion(540, 760, 1, tl > 0.6 ? 'cry' : 'worried', t, [12, -10])}</g>`;
+  s += knife(lerp(700, 760, down), lerp(860, 1060, down), -28 + 12 * down);
+  s += `<g fill="none" stroke="#FFF" stroke-width="10" stroke-linecap="round" opacity="${0.9 * down}"><path d="M1000,700 C1030,780 1020,880 980,960"/></g>`;
+  // cells burst: juice droplets and gas puffs from the cut
+  for (let i = 0; i < 10; i++) {
+    const k = seg(tl, 0.5 + i * 0.12, 1.6 + i * 0.12);
+    if (k > 0 && k < 1) s += `<circle cx="${820 + Math.cos(i * 2.3) * 200 * k}" cy="${1040 - 260 * k + 300 * k * k}" r="${10 - 5 * k}" fill="#BFE8FF" stroke="#1F7CC4" stroke-width="3" opacity="${1 - k}"/>`;
+  }
+  const gk = seg(tl, 0.9, 2.0);
+  if (gk > 0) {
+    s += puff(800, 640 - 60 * gk, 0.85 * eb(gk), t, 0);
+    s += puff(910, 470 - 40 * gk, 0.65 * eb(seg(tl, 1.3, 2.3)), t, 1);
+    s += `<g filter="url(#soft)" opacity="${seg(tl, 1.4, 1.8)}"><rect x="690" y="${625 - 60 * gk}" width="220" height="58" rx="29" fill="#FFF" stroke="${INK}" stroke-width="5"/><text x="800" y="${665 - 60 * gk}" text-anchor="middle" font-weight="800" font-size="32" fill="${INK}">tear gas!</text></g>`;
+  }
+  s += sparkle(250, 600, 1, t, 0) + sparkle(200, 860, 0.7, t, 2);
+  s += pill(2, 'THE KNIFE STRIKES', seg(tl, 0, 0.3));
+  s += title(['CELLS BURST!'], seg(tl, 0.15, 0.5), 320);
+  return s;
+});
+// 3 the tear gas is born: sulfur -> acid -> gas, second enzyme found in 2002
+SC.push((tl, d, t) => {
+  let s = cellBackdrop(t);
+  s += `<g filter="url(#shadow)"><rect x="90" y="470" width="900" height="640" rx="110" fill="url(#cellIn)" stroke="#E0A93A" stroke-width="14"/></g>`;
+  const a1 = seg(tl, 0.4, 1.6), a2 = seg(tl, d * 0.5, d * 0.5 + 1.2);
+  // step 1: enzyme chomps sulfur into acid
+  s += `<g transform="translate(0 ${bob(t, 6, 2)})">${a1 < 0.5 ? sulfur(230, 720, t, 0) : acid(230, 720, t, 0)}</g>`;
+  s += enzyme(230, 900, t, 1);
+  s += `<text x="230" y="610" text-anchor="middle" font-weight="800" font-size="30" fill="${INK}">${a1 < 0.5 ? 'sulfur' : 'acid'}</text>`;
+  s += `<path d="M300,720 L470,720" stroke="${INK}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${170 * eo(a1)} 400"/>`;
+  s += a1 > 0.9 ? `<path d="M470,720 l-24,-16 v32z" fill="${INK}"/>` : '';
+  // step 2: the second enzyme (blue) turns acid into tear gas
+  const k2 = eb(seg(tl, d * 0.35, d * 0.35 + 0.5));
+  if (k2 > 0) s += `<g transform="translate(560 720) scale(${k2})">${acid(0, 0, t, 2)}</g><g transform="translate(560 900) scale(${k2})">${enzyme(0, 0, t, 3, 'enzyme2', '#2F4DA8')}</g>`;
+  s += `<path d="M640,720 L790,720" stroke="${INK}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${150 * eo(a2)} 400"/>`;
+  s += a2 > 0.9 ? `<path d="M790,720 l-24,-16 v32z" fill="${INK}"/>` : '';
+  if (a2 > 0.5) s += puff(870, 720 - 30 * seg(tl, d * 0.6, d), 0.9 * eb(seg(tl, d * 0.5 + 0.6, d * 0.5 + 1.1)), t, 0);
+  // year counter: 1950 -> 2002 when the second enzyme shows up
+  const yk = seg(tl, d * 0.35, d * 0.35 + 1.4);
+  if (yk > 0) {
+    const yr = Math.round(lerp(1950, 2002, eo(yk)));
+    s += card(300, 960, 480, 120, `<text x="540" y="1012" text-anchor="middle" font-weight="700" font-size="28" fill="#7A6A60">second enzyme found in</text><text x="540" y="1062" text-anchor="middle" font-weight="900" font-size="52" fill="#2F4DA8">${yr}</text>`);
+  }
+  s += pill(3, 'TEAR GAS IS BORN', seg(tl, 0, 0.3));
+  s += title(['TWO-STEP RECIPE'], seg(tl, 0.1, 0.45), 330, 'title', 92);
+  return s;
+});
+// 4 second question
+SC.push((tl, d, t) => {
+  let s = `<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  for (let i = 0; i < 12; i++) s += `<circle cx="${(i * 233) % 1080}" cy="${(i * 457 + t * 60) % 1920}" r="${6 + (i % 4) * 4}" fill="#FFF" opacity="0.4"/>`;
+  s += `<circle cx="540" cy="760" r="${300 + 20 * Math.sin(t * 3)}" fill="url(#burst)"/>`;
+  s += puff(540, 760, 2.4 * eb(seg(tl, 0, 0.35)), t, 0);
+  s += qmarks(t, [[200, 600, 130], [820, 560, 110], [870, 1000, 90], [170, 1020, 80]]);
+  s += title(['BUT HOW DOES', 'GAS MAKE TEARS?'], seg(tl, 0.0, 0.3), 300, 'titleQ', 90);
+  return s;
+});
+// 5 up to your eyes: peaks ~30 s after the cut, drifts up
+SC.push((tl, d, t) => {
+  let s = kitchen() + `<g transform="translate(0 80) translate(540 760) scale(1.12) translate(-540 -760)">${board()}${slice(770, 985, 1)}${onion(540, 760, 1, 'worried', t, [10, -18])}</g>`;
+  for (let i = 0; i < 6; i++) {
+    const k = ((tl / d) * 1.2 + i / 6) % 1;
+    const x = 820 + Math.sin(k * 6 + i) * 60 - 260 * k * (i % 2 ? 0.4 : 0.9);
+    s += puff(x, 1000 - 900 * k, 0.5 + 0.25 * (i % 3) * 0.5, t, i, 'o');
+  }
+  const sec = Math.min(30, 30 * eo(seg(tl, 0.3, d * 0.7)));
+  s += card(110, 430, 300, 260, '') + stopwatch(260, 550, 80, sec, t) + `<text x="260" y="676" text-anchor="middle" font-weight="900" font-size="40" fill="${INK}">${Math.round(sec)} sec</text>`;
+  s += sec >= 29.5 ? `<g filter="url(#soft)" transform="translate(260 410) scale(${eb(seg(tl, d * 0.7, d * 0.7 + 0.4))})"><rect x="-80" y="-28" width="160" height="56" rx="28" fill="#FF5F6D"/><text y="12" text-anchor="middle" font-weight="900" font-size="32" fill="#FFF">PEAK!</text></g>` : '';
+  s += `<g opacity="0.9">${[0, 1, 2].map(i => `<path d="M${600 + i * 90},${360 - 10 * Math.sin(t * 4 + i)} l0,-60 m-22,22 l22,-22 l22,22" fill="none" stroke="#FFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</g>`;
+  s += pill(4, 'UP TO YOUR EYES', seg(tl, 0, 0.3));
+  s += title(['RISING UP'], seg(tl, 0.1, 0.45), 320);
+  return s;
+});
+// 6 your eyes fight back: nerves fire, tears wash the gas away
+SC.push((tl, d, t) => {
+  let s = `<rect width="1080" height="1920" fill="#FFD9C2"/>
+  <ellipse cx="540" cy="760" rx="520" ry="330" fill="url(#faceSkin)"/>`;
+  // big eye
+  s += `<g filter="url(#shadow)"><path d="M140,760 Q540,420 940,760 Q540,1100 140,760 Z" fill="#FFF" stroke="${INK}" stroke-width="12"/></g>
+  <circle cx="${540 + 20 * Math.sin(t * 7)}" cy="760" r="170" fill="url(#iris)"/><circle cx="${540 + 20 * Math.sin(t * 7)}" cy="760" r="78" fill="#1E120E"/>
+  <circle cx="${600 + 20 * Math.sin(t * 7)}" cy="700" r="34" fill="#FFF"/>
+  <path d="M140,760 Q540,420 940,760" fill="none" stroke="${INK}" stroke-width="18"/>
+  ${[0, 1, 2, 3, 4, 5, 6].map(i => { const x = 230 + i * 105, y = 530 + Math.abs(i - 3) * 38; return `<path d="M${x},${y} l${(i - 3) * 8},-50" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>`; }).join('')}`;
+  // nerves zap
+  const z = seg(tl, 0.2, 1.0);
+  if (z > 0) for (let i = 0; i < 4; i++) {
+    const on = Math.sin(t * 20 + i) > 0 ? 1 : 0.4;
+    const x = 180 + i * 240;
+    s += `<path d="M${x},440 l30,-50 l-25,0 l35,-60" fill="none" stroke="#FFC93C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="${on * z}"/>`;
+  }
+  // gas puffs come in, tears flood and carry them off
+  const flood = seg(tl, d * 0.45, d * 0.9);
+  for (let i = 0; i < 3; i++) {
+    const k = seg(tl, i * 0.2, 0.9 + i * 0.2);
+    const x = lerp(1100, 700 - i * 160, eo(k)), y = 560 + i * 120 + flood * 700;
+    s += puff(x, y, 0.6, t, i, flood > 0.2 ? 'o' : 'sly');
+  }
+  if (flood > 0) {
+    s += `<path d="M150,${780 + 20 * Math.sin(t * 6)} Q300,${740 + 40 * flood} 540,${800} T930,${780} L930,${780 + 1200 * flood} L150,${780 + 1200 * flood} Z" fill="url(#tear)" opacity="0.75"/>`;
+    for (let i = 0; i < 6; i++) {
+      const k = ((tl * 1.5 + i / 6) % 1);
+      s += `<path transform="translate(${200 + i * 130} ${900 + 500 * k})" d="M0,-30 c-16,22 -16,40 0,46 c16,-6 16,-24 0,-46z" fill="url(#tear)" stroke="#1F7CC4" stroke-width="4" opacity="${flood}"/>`;
+    }
+  }
+  s += pill(5, 'YOUR EYES FIGHT BACK', seg(tl, 0, 0.3));
+  s += title(['TEARS TO', 'THE RESCUE'], seg(tl, 0.1, 0.45), 270, 'title', 92);
+  return s;
+});
+// 7 the fix: sharp vs dull blade, chilled onions do not help
+SC.push((tl, d, t) => {
+  let s = kitchen(1180);
+  const n = Math.round(lerp(1, 40, eo(seg(tl, d * 0.25, d * 0.6))));
+  // two cards: sharp (few droplets) vs dull (many)
+  s += card(110, 470, 400, 520, '') + card(570, 470, 400, 520, '');
+  s += knife(170, 700, -8, 0.62) + knife(630, 700, -8, 0.62, true);
+  for (let i = 0; i < 3; i++) s += `<circle cx="${230 + i * 60}" cy="${800 + bob(t, 8, 3, i)}" r="9" fill="#BFE8FF" stroke="#1F7CC4" stroke-width="3"/>`;
+  const many = Math.min(40, n);
+  for (let i = 0; i < many; i++) s += `<circle cx="${620 + (i * 53) % 310}" cy="${770 + ((i * 37) % 150) + bob(t, 10, 3, i)}" r="${7 + (i % 3) * 2}" fill="#BFE8FF" stroke="#1F7CC4" stroke-width="3"/>`;
+  s += `<text x="310" y="950" text-anchor="middle" font-weight="900" font-size="64" fill="#2FA36B">1x</text>`;
+  s += `<text x="770" y="950" text-anchor="middle" font-weight="900" font-size="64" fill="#E0464E">${n}x</text>`;
+  s += `<g transform="translate(470 520)">${tl > d * 0.2 ? `<circle r="34" fill="#2FA36B"/><path d="M-14,0 l9,10 l18,-20" fill="none" stroke="#FFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : ''}</g>`;
+  s += `<g transform="translate(930 520)">${tl > d * 0.25 ? `<circle r="34" fill="#E0464E"/><path d="M-12,-12 l24,24 M12,-12 l-24,24" stroke="#FFF" stroke-width="8" stroke-linecap="round"/>` : ''}</g>`;
+  s += `<text x="310" y="550" text-anchor="middle" font-weight="800" font-size="34" fill="${INK}">sharp</text><text x="770" y="550" text-anchor="middle" font-weight="800" font-size="34" fill="${INK}">dull</text>`;
+  // chilled onion: snowflake, more spray, red X
+  const ck = eb(seg(tl, d * 0.68, d * 0.68 + 0.5));
+  if (ck > 0) {
+    s += `<g transform="translate(540 1110) scale(${ck})">${card(-230, -80, 460, 150, '')}
+      <g transform="translate(-150 -5) scale(0.22) translate(-540 -760)">${onion(540, 760, 1, 'worried', t)}</g>
+      <path d="M-70,-30 v60 M-96,-15 l52,30 M-96,15 l52,-30" stroke="#5BB8F0" stroke-width="10" stroke-linecap="round"/>
+      <text x="80" y="-2" text-anchor="middle" font-weight="900" font-size="34" fill="${INK}">chilled?</text>
+      <text x="80" y="40" text-anchor="middle" font-weight="900" font-size="34" fill="#E0464E">even more!</text></g>`;
+  }
+  s += pill(6, 'THE FIX', seg(tl, 0, 0.3));
+  s += title(['SHARP KNIFE WINS'], seg(tl, 0.1, 0.45), 330, 'title', 92);
+  return s;
+});
+// 8 outro: happy onion, Moli asks, then the follow card
+SC.push((tl, d, t) => {
+  const voice = d - (TL.tail || 2.8);
+  let s = kitchen() + `<g transform="translate(0 80) translate(540 760) scale(1.12) translate(-540 -760)">${board()}${onion(540, 760, 1, 'happy', t)}</g>`;
+  s += sparkle(200, 560, 1.2, t, 0) + sparkle(880, 640, 1, t, 1) + sparkle(860, 420, 0.8, t, 2);
+  s += title(["WHAT'S YOUR", 'ONION TRICK?'], seg(tl, voice * 0.45, voice * 0.45 + 0.35), 260, 'title', 92);
+  s += badge(150, 1180, 82, seg(tl, 0.2, 0.6), t);
+  const fk = seg(tl, voice, voice + 0.5);
+  if (fk > 0) {
+    s += `<rect width="1080" height="1920" fill="#2A1C3A" opacity="${0.55 * fk}"/>`;
+    const sc = eb(fk);
+    const clicked = tl > voice + 1.4;
+    s += `<g transform="translate(540 860) scale(${sc}) translate(-540 -860)">${card(190, 560, 700, 640, '')}
+      ${badge(540, 760, 140, 1, t)}
+      <text x="540" y="990" text-anchor="middle" font-weight="900" font-size="72" fill="${INK}">Molipedia</text>
+      <text x="540" y="1040" text-anchor="middle" font-weight="700" font-size="32" fill="#7A6A60">Weird little questions. Quick answers.</text>
+      <g filter="url(#soft)"><rect x="350" y="1080" width="380" height="88" rx="44" fill="${clicked ? '#2FA36B' : '#FF3B4E'}"/>
+      <text x="540" y="1138" text-anchor="middle" font-weight="900" font-size="40" fill="#FFF">${clicked ? '✓ FOLLOWING' : '+ FOLLOW'}</text></g></g>`;
+    const ck = seg(tl, voice + 0.6, voice + 1.3);
+    if (ck > 0 && ck < 1 || (tl > voice + 1.3 && tl < voice + 1.6)) {
+      const cx = lerp(820, 600, eo(ck)), cy = lerp(1300, 1130, eo(ck));
+      s += `<path transform="translate(${cx} ${cy}) scale(${tl > voice + 1.3 ? 0.9 : 1})" d="M0,0 L0,70 L18,54 L32,84 L44,78 L30,50 L54,50 Z" fill="#FFF" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`;
+    }
+  }
+  return s;
+});
+const SOURCES = ['', 'Imai et al., Nature, 2002', '', 'Imai et al., Nature, 2002', '', 'Scientific American', 'Scientific American', 'Smithsonian / PNAS, 2025', ''];
+
+function render(t) {
+  const durs = TL.durs;
+  let acc = 0, i = 0;
+  while (i < durs.length - 1 && t >= acc + durs[i]) { acc += durs[i]; i++; }
+  const tl = t - acc;
+  let s = SC[i](tl, durs[i], t);
+  // iris transition: new scene grows out of a circle over the last frame of the old one
+  const IR = 0.4;
+  if (i > 0 && tl < IR) {
+    const prev = SC[i - 1](durs[i - 1], durs[i - 1], t);
+    const r = 1150 * eio(tl / IR);
+    s = `${prev}<clipPath id="iris"><circle cx="540" cy="800" r="${r}"/></clipPath><g clip-path="url(#iris)">${s}</g>
+         <circle cx="540" cy="800" r="${r}" fill="none" stroke="#FFF" stroke-width="16"/>`;
+  }
+  if (i < durs.length - 1 || tl < durs[i] - (TL.tail || 2.8) + 0.2) {
+    s += source(SOURCES[i], seg(tl, 0.3, 0.6));
+    s += caption(i, tl);
+  }
+  const total = durs.reduce((a, b) => a + b, 0);
+  s += `<rect x="0" y="0" width="1080" height="10" fill="#FFF" opacity="0.6"/><rect x="0" y="0" width="${1080 * t / total}" height="10" fill="#FF8A1F"/>`;
+  document.getElementById('dyn').innerHTML = s;
+}
+window.render = render;
+render(window.T0 || 9.0);
+</script>
+</body></html>

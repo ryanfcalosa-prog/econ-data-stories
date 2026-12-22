@@ -1,14 +1,69 @@
 {
- "at": "2026-12-22T06:52:08Z",
+ "at": "2026-12-22T16:58:58Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 560,
-  "videos": 33
+  "views": 622,
+  "videos": 38
  },
  "videos": [
+  {
+   "id": "rNgzCx0N0FA",
+   "title": "US Economy Doubled. CO2? Down 1% #Shorts",
+   "published": "2026-12-22T08:24:06Z",
+   "type": "short",
+   "duration_s": 19,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "F1qje8f76h0",
+   "title": "Belgium Cut Its CO2. Or Did It? #Shorts",
+   "published": "2026-12-22T08:23:34Z",
+   "type": "short",
+   "duration_s": 20,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "cjx1vCB8mSQ",
+   "title": "The UK Economy Grew 74%. CO2 Fell 48% #Shorts",
+   "published": "2026-12-22T08:21:58Z",
+   "type": "short",
+   "duration_s": 21,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "mhXb-U9DpEg",
+   "title": "Biggest CO2 Cuts While the Economy Grew #Shorts",
+   "published": "2026-12-22T08:20:15Z",
+   "type": "short",
+   "duration_s": 26,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "vIoHM8FH6oM",
+   "title": "29 Countries Grew Their Economies and Cut CO2. Here Is the Catch",
+   "published": "2026-12-22T08:11:38Z",
+   "type": "long",
+   "duration_s": 523,
+   "privacy": "public",
+   "views": 4,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "id": "AfvcoWHpr-Q",
    "title": "Taiwan Was 75th in 1950. Now It Is 8th #Shorts",
@@ -60,7 +115,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "comments": 0
   },
@@ -93,7 +148,7 @@
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -115,7 +170,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 1
   },
@@ -126,7 +181,7 @@
    "type": "short",
    "duration_s": 29,
    "privacy": "public",
-   "views": 40,
+   "views": 41,
    "likes": 0,
    "comments": 0
   },
@@ -137,7 +192,7 @@
    "type": "short",
    "duration_s": 25,
    "privacy": "public",
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 0
   },
@@ -148,7 +203,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 19,
+   "views": 13,
    "likes": 0,
    "comments": 0
   },
@@ -159,7 +214,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 155,
+   "views": 148,
    "likes": 0,
    "comments": 0
   },
@@ -375,6 +430,27 @@
  ],
  "runs": [
   {
+   "workflow": "localize",
+   "started": "2026-12-22T16:08:06Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51105058888"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-22T12:03:14Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51052542304"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-22T07:37:23Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51001991270"
+  },
+  {
    "workflow": "produce",
    "started": "2026-12-22T04:44:38Z",
    "event": "workflow_dispatch",
@@ -562,27 +638,6 @@
    "event": "workflow_dispatch",
    "status": "failure",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50346113937"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T12:52:06Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50299116270"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T11:26:16Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50285522401"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T10:23:28Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50275457371"
   }
  ],
  "daily": [],

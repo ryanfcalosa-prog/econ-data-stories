@@ -87,6 +87,7 @@ def check(spec, fmt="short"):
     cat, fluent, objects = load_catalog()
     T, FT = cat["templates"], cat["field_types"]
     errs, fixes, missing = [], [], []
+    ALL_OBJ = []
     sc = spec.get("scenes") or []
     lim = LIMITS[fmt]
 
@@ -179,6 +180,17 @@ def check(spec, fmt="short"):
                 for v in x:
                     walk(v)
         walk(s)
+        def objs(x):
+            if isinstance(x, dict):
+                for k, v in x.items():
+                    if k in ("object", "hero", "part", "tool", "from", "to", "traveler", "incoming", "particle") and isinstance(v, str):
+                        ALL_OBJ.append(v)
+                    else:
+                        objs(v)
+            elif isinstance(x, list):
+                for v in x:
+                    objs(v)
+        objs(s)
         needs = [k for k, typ in fields.items() if typ in ("object", "lines") and k not in ("to",)]
         for k in needs:
             if not s.get(k):
@@ -227,6 +239,10 @@ def check(spec, fmt="short"):
         errs.append("youtube.title missing or over 90 characters")
     if not yt.get("description"):
         errs.append("youtube.description missing")
+    blobs = [o for o in ALL_OBJ if o.startswith("blob_")]
+    if len(blobs) > 4 and len(blobs) > 0.4 * len(ALL_OBJ):
+        errs.append(f"{len(blobs)} of {len(ALL_OBJ)} pictures are plain blobs; draw real things from the library "
+                    "(the actual food, body part, animal, tool) and keep blobs for invisible stuff like molecules or light")
     return errs, fixes, sorted(set(missing)), {"words": total_words, "est_seconds": round(secs, 1)}
 
 

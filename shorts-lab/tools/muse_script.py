@@ -57,6 +57,7 @@ Rules:
 - Scene 1 is a hook and uses "moli": Moli reacts to the topic in a funny way (e.g. sleepy -> wow after
   a sip of coffee). Start with the most surprising or funny moment, not "Ever wonder".
 - Include exactly one surprising, checkable fact with a number ("surprise").
+- Give every molecule/chemical actor a "label" with its name. For "X blocks/replaces Y" use "seats".
 - Never repeat an idea from an earlier scene. small and big must say different things.
 - Use "moli" in 1-2 scenes for emotional moments. Do not use "clip".
 - If you need an object that is not in the library, still use it by a simple name: it will be

@@ -139,14 +139,14 @@ def draw_question(v):
     text = v.get("text", "What do you think?")
 
     def f(pen, p, t):
-        k = ease_back(seg(p, 0.05, 0.35))
+        k = ease_back(seg(p, 0.0, 0.15))
         w, h = 820 * k, 520 * k
         cx, cy = 540, 680
         if k > 0:
             pen.poly([(cx - w * 0.25, cy + h / 2 - 6), (cx - w * 0.36, cy + h / 2 + 80),
                       (cx - w * 0.06, cy + h / 2 - 6)], fill=WHITE)
             pen.rect((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), fill=WHITE, r=60)
-        if k > 0.8:
+        if k > 0.55:
             lines, s = _fit_lines(pen, text, 70, 700, 4)
             y0 = cy - (len(lines) - 1) * (s + 8) / 2
             for i, ln in enumerate(lines):
@@ -199,7 +199,7 @@ def scenes_from_spec(spec, clips_dir=None):
 # ======================================================================
 from . import actors as A  # noqa: E402
 
-MOLI_POS = (100, 1075, 58)
+MOLI_POS = (135, 1060, 88)
 
 
 def _actor(pen, spec, x, y, s, t, p, appear=0.0):
@@ -222,12 +222,12 @@ def draw_actors(v):
 
     def f(pen, p, t):
         if n == 1:
-            _actor(pen, acts[0], 540, 600, 320, t, p, 0.0)
+            _actor(pen, acts[0], 580, 600, 300, t, p, 0.0)
             return
         if n == 2:
-            pos, s = [(255, 680), (825, 680)], 200
+            pos, s = [(255, 600), (825, 600)], 200
         else:
-            pos, s = [(255, 470), (825, 470), (540, 900)], 175
+            pos, s = [(255, 430), (825, 430), (600, 860)], 175
         for i, a in enumerate(acts):
             _actor(pen, a, pos[i][0], pos[i][1], s, t, p, i * 0.1)
         if n >= 2 and link != "none":
@@ -241,7 +241,7 @@ def draw_actors(v):
                 if k > 0.6:
                     pen.text(mid_x, mid_y, sym, size=48, weight="Black")
             if n == 3 and link == "arrow":
-                pen.arrow(540, 600, 540, 680, t=ease_out(seg(p, 0.45, 0.65)), width=12, head=26)
+                pen.arrow(560, 560, 590, 650, t=ease_out(seg(p, 0.45, 0.65)), width=12, head=26)
     return f
 
 
@@ -253,11 +253,11 @@ def draw_seats(v):
     fd, _ = A.get(blocked.get("name"))
 
     def f(pen, p, t):
-        base = 900
-        pen.rect((80, base, 1000, base + 90), fill=(255, 220, 200), width=8, r=30)
+        base = 880
+        pen.rect((250, base, 960, base + 90), fill=(255, 220, 200), width=8, r=30)
         if v.get("place_label"):
-            pen.text(540, base + 45, str(v["place_label"]).upper()[:24], size=36, weight="Black", color=INK)
-        xs = [200, 420, 660, 880]
+            pen.text(605, base + 45, str(v["place_label"]).upper()[:24], size=36, weight="Black", color=INK)
+        xs = [330, 510, 690, 870]
         for i, x in enumerate(xs):
             pen.line([(x - 70, base - 90), (x - 70, base), (x + 70, base), (x + 70, base - 90)], INK, 14)
             # blocked actor comes in, then gets kicked out by the blocker
@@ -294,7 +294,7 @@ def draw_steps_icons(v):
     n = len(items)
 
     def f(pen, p, t):
-        top, bottom = 260, 1040
+        top, bottom = 220, 960
         gap = (bottom - top) / n
         h = min(170, gap - 70)
         for i in range(n):
@@ -354,9 +354,10 @@ def with_moli(draw, state):
     def f(pen, p, t):
         draw(pen, p, t)
         x, y, s = MOLI_POS
-        k = ease_back(seg(p, 0.15, 0.35))
+        k = ease_back(seg(p, 0.0, 0.2))
+        hop = abs(math.sin(min(t, 0.6) * 5.2)) * 22 * (1 - min(t, 0.6) / 0.6)
         if k > 0.05:
-            A.moli(pen, x, y, s * k, t, state, p)
+            A.moli(pen, x, y - hop, s * k, t, state, p)
     return f
 
 

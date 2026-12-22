@@ -257,6 +257,16 @@ def molecule(pen, x, y, s, t, state="purple", p=0.0):
     pen.circle(x, y, s * 0.38, fill=col, width=s * 0.07)
     for i, q in enumerate(pts):
         pen.circle(q[0], q[1], s * 0.24, fill=(WHITE, YELLOW, mix(col, WHITE, 0.4))[i], width=s * 0.06)
+    pen.circle(x, y, s * 0.38, fill=col, width=s * 0.07)  # face on top of the bonds
+    blink = (t + s) % 2.7 < 0.12
+    for sx in (-1, 1):
+        if blink:
+            pen.line([(x + sx * s * 0.13 - s * 0.05, y - s * 0.06), (x + sx * s * 0.13 + s * 0.05, y - s * 0.06)],
+                     INK, s * 0.04)
+        else:
+            pen.circle(x + sx * s * 0.13, y - s * 0.06, s * 0.065, fill=WHITE, width=s * 0.025)
+            pen.circle(x + sx * s * 0.13, y - s * 0.05, s * 0.03, fill=INK, outline=None)
+    pen.arc((x - s * 0.12, y - s * 0.02, x + s * 0.12, y + s * 0.18), 20, 160, INK, s * 0.035)
 
 
 def onion(pen, x, y, s, t, state="", p=0.0):

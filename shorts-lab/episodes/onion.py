@@ -159,7 +159,7 @@ def s09_knives(pen, p, t):
     P.knife(pen, 930, 480 + 200 * abs(math.sin(k * math.pi)), -0.1, 0.6)
     P.droplets(pen, 290, 790, 40, 520, k, seed=3)
     P.droplets(pen, 790, 790, 4, 260, k, seed=5)
-    n = int(40 * ease_out(seg(p, 0.3, 0.8)))
+    n = int(round(40 * ease_out(seg(p, 0.25, 0.55))))
     if p > 0.3:
         pen.label(290, 1080, f"{max(1, n)}x drops", 44, fill=PINK)
         pen.label(790, 1080, "1x", 44, fill=MINT)

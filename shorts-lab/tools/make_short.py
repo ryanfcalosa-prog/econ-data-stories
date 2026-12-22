@@ -122,7 +122,9 @@ instead of "scatter" it), states a number the claims do not support, or is a fac
 the cited page. Flag a claim whose source_says does not support it (wrong paper, wrong year, wrong institution or authors).
 Also flag a scene that only repeats what an earlier scene already said.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
-{"issues": [{"scene": <number>, "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
+{"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
+kind: "error" = false, misleading, wrong word, wrong date/number, or not supported by its source; "repeat" = says again what an
+earlier scene said; "off_topic" = true but does not help answer the question.
 Return {"issues": []} if everything is correct.
 
 SCRIPT:
@@ -145,7 +147,9 @@ def fact_review(spec, a):
         return []
     REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "issues": issues})
     print(f"   fact review: {len(issues)} issue(s) in {time.time() - t0:.0f}s", flush=True)
-    return [f"fact check, scene {i.get('scene')}: '{i.get('text')}' - {i.get('why')}. Better: {i.get('better')}" for i in issues if isinstance(i, dict)]
+    # errors and repeats send the script back; true-but-off-topic lines are only noted (they cost rewrites for little gain)
+    return [f"fact check ({i.get('kind', 'error')}), scene {i.get('scene')}: '{i.get('text')}' - {i.get('why')}. Better: {i.get('better')}"
+            for i in issues if isinstance(i, dict) and i.get("kind", "error") != "off_topic"]
 
 
 def source_problems(spec):

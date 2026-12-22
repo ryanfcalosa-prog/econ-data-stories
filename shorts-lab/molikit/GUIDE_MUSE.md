@@ -66,3 +66,4 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Sources are now opened and their real title/abstract compared with your claim. Cite the exact paper or page that says it (for the finger-wrinkle grip study that is Kareklas, Nettle & Smulders, Biology Letters 2013). Do not guess Wikipedia page names or PubMed ids; a wrong id is caught and the script is sent back.
 - Do not make one picture the hero of nearly every scene; show causes, tools, places and comparisons too.
 - Every scene must add something new. Do not tell the same step twice in two scenes (e.g. "the hull bursts" and then "the hull splits"), and do not repeat the same claim for two scenes.
+- Dates: "the 15th century" means the 1400s, not the fifteen hundreds. Say the years ("in the 1400s") rather than centuries, and keep narration, screen text and claim identical.

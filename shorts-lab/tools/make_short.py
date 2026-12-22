@@ -87,9 +87,13 @@ def write_script(a, out):
     log = []
     for attempt in range(1, a.tries + 1):
         t0 = time.time()
-        reply, info = call(a.url, a.model, messages, 0.7 if attempt == 1 else 0.4, a.think, 32000 if a.think else 16000)
-        if not reply.strip():
-            reply, info = call(a.url, a.model, messages, 0.5, True, 24000)
+        reply, info = call(a.url, a.model, messages, 0.7 if attempt == 1 else 0.4, a.think, 40000 if a.think else 32000)
+        if not re.search(r"\{.*\}", re.sub(r"<think>.*?</think>", "", reply, flags=re.S), flags=re.S):
+            # Muse thought past its budget (finish_reason length) and gave no JSON: retry at once, not counted as a try
+            print(f"   no JSON (finish={info.get('finish_reason')}, content={len(reply)}, reasoning={info.get('reasoning_chars')}); retrying with thinking on", flush=True)
+            info = {**info, "first_try_no_json": True}
+            reply, info2 = call(a.url, a.model, messages, 0.5, True, 48000)
+            info.update(info2)
         try:
             spec = extract_json(reply)
             errs, fixes, missing, meta = check_spec.check(spec, a.format)

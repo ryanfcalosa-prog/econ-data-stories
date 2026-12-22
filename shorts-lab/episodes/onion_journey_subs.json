@@ -1,0 +1,112 @@
+{
+ "title": "Why Do Onions Make You Cry? The 30-Second Chemistry Trip",
+ "description": "An onion has no tear gas inside it. So why does cutting one make you cry? Follow the gas on its trip from the knife to your eyes, and learn the simple fix.",
+ "languages": [
+  "es",
+  "pt",
+  "hi",
+  "de",
+  "id",
+  "fr",
+  "ja",
+  "ar"
+ ],
+ "units": [
+  {
+   "id": 1,
+   "start": 0.15,
+   "end": 2.32,
+   "text": "An onion has no tear gas inside it."
+  },
+  {
+   "id": 2,
+   "start": 2.32,
+   "end": 4.85,
+   "text": "So why does cutting one make you cry?"
+  },
+  {
+   "id": 3,
+   "start": 4.95,
+   "end": 11.92,
+   "text": "Our trip starts inside one onion cell, where two ingredients are kept apart: sulfur compounds and an enzyme."
+  },
+  {
+   "id": 4,
+   "start": 12.03,
+   "end": 13.31,
+   "text": "Then the knife strikes."
+  },
+  {
+   "id": 5,
+   "start": 13.31,
+   "end": 16.34,
+   "text": "It breaks the cells open, and the two finally mix."
+  },
+  {
+   "id": 6,
+   "start": 16.44,
+   "end": 19.54,
+   "text": "The enzyme turns the sulfur into an acid."
+  },
+  {
+   "id": 7,
+   "start": 19.54,
+   "end": 25.32,
+   "text": "Then a second enzyme, discovered only in 2002, turns that acid into a gas."
+  },
+  {
+   "id": 8,
+   "start": 25.42,
+   "end": 27.17,
+   "text": "But how does a gas make you cry?"
+  },
+  {
+   "id": 9,
+   "start": 27.27,
+   "end": 31.77,
+   "text": "The gas peaks about thirty seconds after you cut, and drifts up toward your face."
+  },
+  {
+   "id": 10,
+   "start": 31.87,
+   "end": 35.82,
+   "text": "Nerves in your eyes feel the sting, so your tear glands flood it away."
+  },
+  {
+   "id": 11,
+   "start": 35.92,
+   "end": 36.53,
+   "text": "The fix?"
+  },
+  {
+   "id": 12,
+   "start": 36.53,
+   "end": 37.53,
+   "text": "A sharp knife."
+  },
+  {
+   "id": 13,
+   "start": 37.53,
+   "end": 43.26,
+   "text": "In a 2025 study, dull blades sprayed up to forty times more droplets than sharp ones."
+  },
+  {
+   "id": 14,
+   "start": 43.26,
+   "end": 47.41,
+   "text": "And chilled onions sprayed more than room-temperature ones."
+  },
+  {
+   "id": 15,
+   "start": 47.51,
+   "end": 50.68,
+   "text": "So every onion tear is a thirty-second chemistry trip."
+  },
+  {
+   "id": 16,
+   "start": 50.68,
+   "end": 52.37,
+   "text": "What's your onion trick?"
+  }
+ ]
+}

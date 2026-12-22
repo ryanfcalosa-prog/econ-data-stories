@@ -127,7 +127,9 @@ the cited page. source_says holds the sentences of the cited page that best matc
 Flag a claim as "error" only when source_says CONTRADICTS it or is clearly about something else (wrong paper, wrong year,
 wrong institution or authors). If the excerpt simply does not mention a detail, do not flag it.
 Also flag a scene that only repeats what an earlier scene already said, a question that is never answered (kind "error"),
-and any contested or debated idea stated as settled fact (kind "error").
+and any contested or debated idea stated as settled fact (kind "error"). Popular but outdated figures (e.g. "sneezes travel
+at 160 km/h"; measured is about 16 km/h) are errors even if a web page repeats them. Flag misspelled on-screen words (kind "error").
+Do NOT flag the outro's closing question to the viewer (e.g. "What makes you sneeze most?"): it is meant to stay open.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
 kind: "error" = false, misleading, wrong word, wrong date/number, or not supported by its source; "repeat" = says again what an

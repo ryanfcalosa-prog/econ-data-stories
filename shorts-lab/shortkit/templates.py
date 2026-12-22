@@ -60,7 +60,8 @@ def draw_number(v):
         s = 190
         while s > 60 and pen.text_width(txt, s, "Black") > 500:
             s -= 8
-        pen.text(540, 610, txt, size=s, weight="Black", color=INK)
+        grow = ease_back(seg(p, 0, 0.3))  # text grows with its circle
+        pen.text(540, 610, txt, size=int(s * grow), weight="Black", color=INK)
         if v.get("unit"):
             pen.text(540, 770, v["unit"], size=56, weight="Bold", color=GREY)
         if v.get("label"):
@@ -397,7 +398,7 @@ def draw_moli_scene(v):
                 k = ease_in_out(seg(p, 0.12, 0.35)) - ease_in_out(seg(p, flip + 0.05, flip + 0.25))
                 px, py = lerp(830, cx + s * 0.75, k), lerp(900, cy + s * 0.55, k)
                 if 0.35 < p < flip:  # sip
-                    pen.text(px + 40, py - 170, "sip...", size=64, weight="Black", color=COFFEE_TXT,
+                    pen.text(cx + s * 1.05, cy - s * 0.55, "sip...", size=64, weight="Black", color=COFFEE_TXT,
                              stroke=5, stroke_color=WHITE)
             fn(pen, px, py, ps, t, prop.get("state", ""), p)
         if action == "think" and p < flip:

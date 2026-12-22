@@ -61,3 +61,4 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Every number shown on screen (titles, labels, notes, items) needs a claim with a source, just like numbers in narration.
 - Sources: prefer pages that a script can open: Wikipedia, NASA, NOAA, NIH/NCBI, CDC, university pages, journal DOIs. Britannica, Mayo Clinic and many news sites block automatic checks (HTTP 403), so the claim cannot be verified and the video is held for a human.
 - Do not reuse the example's scene order; follow the suggested order in the request when one is given.
+- Prefer real pictures. Plain blob_<colour> circles are only for invisible things (molecules, light, signals). If more than 40% of the pictures are blobs, the script is sent back.

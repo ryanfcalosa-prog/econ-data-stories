@@ -135,6 +135,8 @@ and any contested or debated idea stated as settled fact (kind "error"). Popular
 at 160 km/h"; measured is about 16 km/h) are errors even if a web page repeats them. Flag misspelled on-screen words (kind "error").
 Check the youtube title and description too (scene 0). Flag grammar mistakes in on-screen titles (missing words), and a
 picture that shows what the narration calls a myth (e.g. drawing "bubbles" while saying micelles do the work).
+Flag a story told out of order (an effect shown before its cause) and any health, safety or food-safety advice
+("still safe to eat") as "error".
 Do NOT flag the outro's closing question to the viewer (e.g. "What makes you sneeze most?"): it is meant to stay open.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}

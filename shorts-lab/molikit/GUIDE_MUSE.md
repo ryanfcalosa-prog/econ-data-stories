@@ -75,3 +75,4 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Myths must be real myths, and the "fact" must not overclaim the other way ("holding a sneeze never hurts" is also wrong; say "rarely").
 - Units: metric first (°C, km, kg); add the imperial value only in narration if it helps ("minus 21 degrees Celsius, about minus 6 Fahrenheit"). Never mix miles and kilometres as the main unit in one video.
 - Limits are limits: say "down to", "up to", "at best" when a number is an extreme (salt works down to about -21 °C at best).
+- Tell cause before effect, in the order it happens. No health, safety or food-safety advice ("safe to eat", "good for you").

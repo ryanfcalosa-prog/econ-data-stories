@@ -118,7 +118,8 @@ def write_script(a, out):
 
 REVIEW_PROMPT = """You are a strict science fact-checker for a kids-friendly science Short. Read the script below.
 List every sentence or on-screen text that is false, misleading, uses a scientific word wrongly (e.g. molecules "split" light
-instead of "scatter" it), states a number the claims do not support, or is a fact that does not help answer the video's question.
+instead of "scatter" it), states a number the claims do not support, or is a fact that does not help answer the video's question. Each claim has "source_says": the real title and start of
+the cited page. Flag a claim whose source_says does not support it (wrong paper, wrong year, wrong institution or authors).
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
 Return {"issues": []} if everything is correct.
@@ -131,7 +132,9 @@ def fact_review(spec, a):
     """Second pass: Muse re-reads the script as a fact-checker in a fresh conversation."""
     from muse_script import call, extract_json
     plain = {"title": spec.get("title"), "scenes": [{k: v for k, v in sc.items() if k in ("title", "narration", "groups", "steps", "items", "left", "right", "note", "myth", "fact", "timer", "value", "label")}
-                                                   for sc in spec.get("scenes", [])], "claims": [{k: c.get(k) for k in ("claim", "source", "url")} for c in spec.get("claims", [])]}
+                                                   for sc in spec.get("scenes", [])], "claims": [{**{k: c.get(k) for k in ("claim", "source", "url")},
+                         "source_says": ((c.get("_check") or {}).get("title", "") + " :: " + (c.get("_check") or {}).get("snippet", ""))[:700]}
+                        for c in spec.get("claims", [])]}
     t0 = time.time()
     try:
         reply, _ = call(a.url, a.model, [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}], 0.2, a.think, 16000)
@@ -154,6 +157,9 @@ def source_problems(spec):
             u = r.get("doi") or r.get("url")
             if u not in REPORT.setdefault("unverified_sources", []):
                 REPORT["unverified_sources"].append(u)   # site blocks robots: a human must open it before queueing
+        if r["ok"] and r.get("relevance") is not None and r["relevance"] < 0.25:
+            probs.append(f"source {r.get('doi') or r.get('url')} is about \"{r.get('title', '')[:90]}\", which does not support "
+                         f"'{c.get('claim', '')[:60]}'; cite a source that actually says this, or drop the claim")
         if not r["ok"] and not r.get("review"):
             probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
                          "give a real, checkable source or drop the claim and its number")

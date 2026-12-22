@@ -2,7 +2,8 @@
 
 usage: python tools/check_sources.py SPEC.json
 exit code 1 when any source is dead or made up; results in SPEC.sources.json.
-This only proves the source exists, not that it supports the claim.
+Also fetches the source's title/abstract and scores how many of the claim's key words it contains
+(relevance); a real but unrelated paper scores near 0.
 """
 import json
 import re
@@ -10,32 +11,114 @@ import sys
 import urllib.error
 import urllib.request
 
-UA = {"User-Agent": "shorts-lab-source-check/1.0"}
+UA = {"User-Agent": "shorts-lab-source-check/1.1"}
+STOP = set("""about after again also among based because become before being between both could does during each every
+from have here into just like made make many more most much must only other over same should since some such than that their
+there these they this those through under until very were what when where which while with would your people researchers
+study studies found shows showed report reported reports scientists""".split())
+
+
+def fetch(url, accept=None):
+    h = dict(UA)
+    if accept:
+        h["Accept"] = accept
+    req = urllib.request.Request(url, headers=h, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status, r.read(400000).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, ""
+    except Exception:  # noqa: BLE001
+        return 0, ""
 
 
 def status(url):
-    req = urllib.request.Request(url, headers=UA, method="GET")
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            return r.status
-    except urllib.error.HTTPError as e:
-        return e.code
-    except Exception:  # noqa: BLE001
-        return 0
+    return fetch(url)[0]
+
+
+def strip_html(html):
+    html = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", html)
+    txt = re.sub(r"(?s)<[^>]+>", " ", html)
+    txt = re.sub(r"&[a-z#0-9]+;", " ", txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def words(text):
+    return {w for w in re.findall(r"[a-z]{5,}", (text or "").lower()) if w not in STOP}
+
+
+def relevance(claim_text, title, text):
+    """Share of the claim's key words that appear in what the source says about itself."""
+    kw = words(claim_text)
+    if not kw:
+        return 1.0
+    have = words(title + " " + text)
+    hit = {w for w in kw if w in have or any(h.startswith(w[:6]) for h in have if len(w) >= 6)}
+    return round(len(hit) / len(kw), 2)
 
 
 def check(claim):
+    """Does the source exist, what is it about, and does that match the claim?"""
     url = (claim.get("url") or "").strip()
-    m = re.search(r"10\.\d{4,9}/\S+", url)
+    ctext = claim.get("claim", "")
+    m = re.search(r"10\.\d{4,9}/[^\s?#]+", url)
+    pm = re.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", url) or re.search(r"ncbi\.nlm\.nih\.gov/pmc/articles/(PMC\d+)", url)
+    wk = re.search(r"https?://en\.(?:m\.)?wikipedia\.org/wiki/([^#?]+)", url)
+    title, text, code, r = "", "", 0, {}
     if m:
         doi = m.group(0).rstrip(".)")
-        code = status("https://api.crossref.org/works/" + doi)
-        return {"doi": doi, "ok": code == 200, "http": code}
-    if url.startswith("http"):
-        code = status(url)
-        # 403 often means a bot wall on a real page: flag for a human, not as fake
-        return {"url": url, "ok": 200 <= code < 400, "http": code, "review": code == 403}
-    return {"ok": False, "http": None, "note": "no url given"}
+        code, body = fetch("https://api.crossref.org/works/" + doi)
+        r = {"doi": doi}
+        if code == 200:
+            try:
+                msg = json.loads(body)["message"]
+                title = " ".join(msg.get("title") or [])
+                text = strip_html(msg.get("abstract") or "") + " " + " ".join(msg.get("container-title") or [])
+                r["year"] = ((msg.get("issued") or {}).get("date-parts") or [[None]])[0][0]
+            except Exception:  # noqa: BLE001
+                pass
+    elif pm:
+        pid = pm.group(1)
+        db = "pmc" if pid.startswith("PMC") else "pubmed"
+        code, body = fetch(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db={db}&id={pid.replace('PMC', '')}&retmode=json")
+        r = {"url": url, "pmid": pid}
+        if code == 200:
+            try:
+                res = json.loads(body)["result"]
+                doc = res[res["uids"][0]]
+                title = doc.get("title", "")
+                r["year"] = (doc.get("pubdate") or "")[:4]
+                r["journal"] = doc.get("fulljournalname") or doc.get("source")
+            except Exception:  # noqa: BLE001
+                code = 404   # an id that does not resolve is as good as a dead link
+            _, ab = fetch(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db={db}&id={pid.replace('PMC', '')}&rettype=abstract&retmode=text")
+            text = re.sub(r"\s+", " ", ab)[:3000]
+    elif wk:
+        code, body = fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + wk.group(1))
+        r = {"url": url}
+        if code == 200:
+            try:
+                js = json.loads(body)
+                title, text = js.get("title", ""), js.get("extract", "")
+            except Exception:  # noqa: BLE001
+                pass
+            _, body2 = fetch(url)
+            text += " " + strip_html(body2)[:20000]
+    elif url.startswith("http"):
+        code, body = fetch(url)
+        r = {"url": url}
+        t = re.search(r"(?is)<title[^>]*>(.*?)</title>", body)
+        title = strip_html(t.group(1)) if t else ""
+        text = strip_html(body)[:20000]
+    else:
+        return {"ok": False, "http": None, "note": "no url given"}
+    r.update({"ok": 200 <= code < 400, "http": code, "title": title[:200]})
+    if code == 403:
+        r["review"] = True   # bot wall on a (maybe) real page: a human must open it
+    if r["ok"] and (title or text):
+        r["relevance"] = relevance(ctext, title, text)
+        r["snippet"] = text[:600]
+    return r
 
 
 def main():

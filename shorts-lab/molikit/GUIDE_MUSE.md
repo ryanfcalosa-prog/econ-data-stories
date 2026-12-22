@@ -62,3 +62,6 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Sources: prefer pages that a script can open: Wikipedia, NASA, NOAA, NIH/NCBI, CDC, university pages, journal DOIs. Britannica, Mayo Clinic and many news sites block automatic checks (HTTP 403), so the claim cannot be verified and the video is held for a human.
 - Do not reuse the example's scene order; follow the suggested order in the request when one is given.
 - Prefer real pictures. Plain blob_<colour> circles are only for invisible things (molecules, light, signals). If more than 40% of the pictures are blobs, the script is sent back.
+- Never invent numbers to fill a widget (values 0/1, units like "stage" or "level"). If the fact has no real measured number, use a template without numbers (process, reaction, myth, question).
+- Sources are now opened and their real title/abstract compared with your claim. Cite the exact paper or page that says it (for the finger-wrinkle grip study that is Kareklas, Nettle & Smulders, Biology Letters 2013). Do not guess Wikipedia page names or PubMed ids; a wrong id is caught and the script is sent back.
+- Do not make one picture the hero of nearly every scene; show causes, tools, places and comparisons too.

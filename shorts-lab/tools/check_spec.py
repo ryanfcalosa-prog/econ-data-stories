@@ -239,6 +239,31 @@ def check(spec, fmt="short"):
         errs.append("youtube.title missing or over 90 characters")
     if not yt.get("description"):
         errs.append("youtube.description missing")
+    # fake numbers: placeholder units or 0/1 values only there to fill a widget
+    for i, s in enumerate(sc, 1):
+        vals = []
+        for side in ("left", "right"):
+            if isinstance(s.get(side), dict):
+                vals.append((s[side].get("value"), s[side].get("unit")))
+        for it in (s.get("items") or []) if s.get("template") == "scale" else []:
+            if isinstance(it, dict):
+                vals.append((it.get("value"), it.get("unit")))
+        tm = s.get("timer") or s.get("counter") or {}
+        if isinstance(tm, dict) and tm.get("to") is not None:
+            vals.append((tm.get("to"), tm.get("unit")))
+        if s.get("template") == "number":
+            vals.append((s.get("value"), s.get("unit")))
+        for v, u in vals:
+            if str(u or "").strip().lower() in ("stage", "stages", "step", "steps", "level", "levels", "points", "score"):
+                errs.append(f"scene {i}: unit '{u}' is a made-up measure; show a real measured number with its source, or use a template without numbers")
+        nums = [v for v, _ in vals if isinstance(v, (int, float))]
+        if nums and all(v in (0, 1) for v in nums) and len(nums) >= 2:
+            errs.append(f"scene {i}: values {nums} are placeholders, not facts; use a template without numbers (e.g. process, reaction, myth)")
+    # variety: one picture should not be the main character of almost every scene
+    from collections import Counter
+    common = Counter(ALL_OBJ).most_common(1)
+    if common and common[0][1] >= max(6, 0.45 * len(ALL_OBJ)) and not common[0][0].startswith("blob_"):
+        errs.append(f"'{common[0][0]}' appears {common[0][1]} times; show other things too (tools, places, causes, comparisons)")
     blobs = [o for o in ALL_OBJ if o.startswith("blob_")]
     if len(blobs) > 4 and len(blobs) > 0.4 * len(ALL_OBJ):
         errs.append(f"{len(blobs)} of {len(ALL_OBJ)} pictures are plain blobs; draw real things from the library "

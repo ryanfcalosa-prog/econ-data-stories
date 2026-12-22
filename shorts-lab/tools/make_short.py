@@ -141,13 +141,16 @@ def fact_review(spec, a):
     t0 = time.time()
     msg = [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}]
     issues = None
-    for think, budget in ((a.think, 16000), (False, 24000)):   # never fail open: retry once, then send the script back
+    # never fail open: Muse sometimes spends the whole budget thinking and returns empty content, so retry with
+    # more room; if it still gives nothing, the script goes back
+    for think, budget in ((a.think, 24000), (False, 32000), (True, 32000)):
+        reply, info = "", {}
         try:
-            reply, _ = call(a.url, a.model, msg, 0.2, think, budget)
+            reply, info = call(a.url, a.model, msg, 0.2, think, budget)
             issues = (extract_json(reply) or {}).get("issues") or []
             break
         except Exception as e:  # noqa: BLE001
-            print("   fact review failed:", e)
+            print(f"   fact review failed ({e}); think={think} budget={budget} content_chars={len(reply)} info={info}")
     if issues is None:
         REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "failed": True})
         return ["the fact review could not run (no JSON); keep the script exactly as it is and answer with the same full JSON"]

@@ -303,6 +303,7 @@ def main():
     ap.add_argument("--no-translate", action="store_true", help="skip the 8 translated titles/descriptions")
     ap.add_argument("--srt", action="store_true", help="also write en.srt (off: Shorts carry their own captions)")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--script-only", action="store_true", help="stop after the checked script (spec.json)")
     a = ap.parse_args()
     out = os.path.abspath(a.out)
     os.makedirs(out, exist_ok=True)
@@ -329,6 +330,8 @@ def main():
                 return finish(False, f"Muse could not write a valid script in {a.tries} tries")
     spec["format"] = a.format
     json.dump(spec, open(os.path.join(out, "spec.json"), "w"), indent=1, ensure_ascii=False)
+    if a.script_only:
+        return finish(True, "script only")
     # 2 voice
     with stage("voice"):
         durs, words = tts(spec, out, a)

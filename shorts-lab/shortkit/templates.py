@@ -57,8 +57,10 @@ def draw_number(v):
         else:
             txt = raw
         pen.circle(540, 640, 330 * ease_back(seg(p, 0, 0.3)) + 1, fill=WHITE, width=12)
-        lines, s = _fit_lines(pen, txt, 190, 560, 1)
-        pen.text(540, 610, lines[0], size=s, weight="Black", color=INK)
+        s = 190
+        while s > 60 and pen.text_width(txt, s, "Black") > 500:
+            s -= 8
+        pen.text(540, 610, txt, size=s, weight="Black", color=INK)
         if v.get("unit"):
             pen.text(540, 770, v["unit"], size=56, weight="Bold", color=GREY)
         if v.get("label"):
@@ -191,7 +193,7 @@ def scenes_from_spec(spec, clips_dir=None):
 # ======================================================================
 from . import actors as A  # noqa: E402
 
-MOLI_POS = (105, 1150, 60)
+MOLI_POS = (100, 1075, 58)
 
 
 def _actor(pen, spec, x, y, s, t, p, appear=0.0):
@@ -221,7 +223,7 @@ def draw_actors(v):
         else:
             pos, s = [(255, 470), (825, 470), (540, 900)], 175
         for i, a in enumerate(acts):
-            _actor(pen, a, pos[i][0], pos[i][1], s, t, p, i * 0.22)
+            _actor(pen, a, pos[i][0], pos[i][1], s, t, p, i * 0.1)
         if n >= 2 and link != "none":
             mid_x, mid_y = (pos[0][0] + pos[1][0]) / 2, pos[0][1]
             k = seg(p, 0.2, 0.4)

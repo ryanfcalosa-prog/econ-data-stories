@@ -197,8 +197,8 @@
         const k = seg(tl, d * (0.2 + 0.1 * i), d * 0.6);
         if (s.value !== undefined && s.value !== '') {
           const dec = (String(s.value).split('.')[1] || '').length;
-          const v = isNaN(Number(s.value)) ? s.value : lerp(Math.min(1, Number(s.value)), Number(s.value), eo(k)).toFixed(dec);
-          st += `<text x="${cx}" y="420" text-anchor="middle" font-weight="900" font-size="64" fill="${s.good ? '#2FA36B' : '#E0464E'}" data-k="widget">${esc(v)}${esc(s.unit || '')}</text>`;
+          const v = isNaN(Number(s.value)) ? s.value : MK.num(lerp(Math.min(1, Number(s.value)), Number(s.value), eo(k)), dec);
+          st += `<text x="${cx}" y="420" text-anchor="middle" font-weight="900" font-size="64" fill="${s.good ? '#2FA36B' : '#E0464E'}" data-k="widget">${esc(v)}${MK.unitSep(s.unit)}${esc(s.unit || '')}</text>`;
         }
         if (tl > d * (0.2 + 0.05 * i)) st += `<g transform="translate(${x + 360} 40) scale(${eb(seg(tl, d * (0.2 + 0.05 * i), d * (0.2 + 0.05 * i) + 0.4))})"><circle r="34" fill="${s.good ? '#2FA36B' : '#E0464E'}"/>${s.good ? `<path d="M-14,0 l9,10 l18,-20" fill="none" stroke="#FFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M-12,-12 l24,24 M12,-12 l-24,24" stroke="#FFF" stroke-width="8" stroke-linecap="round"/>`}</g>`;
       });
@@ -216,7 +216,7 @@
     draw(p, tl, d, t, L) {
       const k = seg(tl, 0.4, d * 0.6);
       const dec = (String(p.value).split('.')[1] || '').length;
-      const v = lerp(Number(p.from || 0), Number(p.value), eo(k)).toFixed(dec);
+      const v = MK.num(lerp(Number(p.from || 0), Number(p.value), eo(k)), dec);
       let st = stand(p, 300, 380) + obj(p.hero, 300, 450, 360, { t, mood: mood2(p, tl, d, ['smile', 'wow']) });
       st += MK.card(560, 170, 460, 360) + `<text x="790" y="250" text-anchor="middle" font-weight="800" font-size="32" fill="#7A6A60" data-k="widget">${esc(p.label || '')}</text>
         <text x="790" y="390" text-anchor="middle" font-weight="900" font-size="${MK.textW(v, 120) > 400 ? Math.floor(120 * 400 / MK.textW(v, 120)) : 120}" fill="#FF8A1F" stroke="${INK}" stroke-width="10" paint-order="stroke" data-k="widget">${esc(v)}</text>
@@ -275,7 +275,9 @@
         const size = Math.max(70, Math.min(420, 0.9 * 760 / n) * Math.sqrt(vals[i] / vmax)) * k;
         if (k <= 0) return;
         st += obj(it.object, x, 630 - size / 2 - 10 + bob(t, 6, 2, i), size, { t, ph: i, mood: vals[i] === vmax ? 'proud' : 'wow' });
-        st += `<text x="${x}" y="${720}" text-anchor="middle" font-weight="900" font-size="44" fill="#FF8A1F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget">${esc(String(it.value ?? ''))}${esc(it.unit || '')}</text>`;
+        const vt = MK.num(it.value, (String(it.value).split('.')[1] || '').length) + MK.unitSep(it.unit) + (it.unit || ''), room = 760 / n - 20;
+        const fs = Math.min(44, Math.floor(44 * room / Math.max(1, MK.textW(vt, 44))));
+        st += `<text x="${x}" y="${720}" text-anchor="middle" font-weight="900" font-size="${fs}" fill="#FF8A1F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget">${esc(vt)}</text>`;
         if (it.label) st += `<text x="${x}" y="772" text-anchor="middle" font-weight="900" font-size="36" fill="#FFF" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="label">${esc(it.label)}</text>`;
       });
       return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };

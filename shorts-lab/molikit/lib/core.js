@@ -59,6 +59,14 @@ var MK = (typeof MK !== 'undefined') ? MK : {};
   // stage -> screen point
   const toScreen = (L, x, y) => [L.stage.x + x * L.stage.s, L.stage.y + y * L.stage.s];
 
-  Object.assign(MK, { INK, clamp, seg, eo, eio, eb, lerp, bob, tr, esc, rnd, rg, lg, DEFS, STATIC_DEFS, LAYOUTS, toScreen });
+  // numbers people can read: 5000000 -> "5,000,000", years stay "1872"; a word unit gets a space ("5,000 follicles")
+  function num(v, dec = 0) {
+    const n = Number(v);
+    if (!isFinite(n)) return String(v);
+    const s = n.toFixed(dec);
+    return Math.abs(n) >= 10000 ? Number(s).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) : s;
+  }
+  function unitSep(u) { return /^[A-Za-z]{3,}/.test(u || '') ? ' ' : ''; }
+  Object.assign(MK, { num, unitSep, INK, clamp, seg, eo, eio, eb, lerp, bob, tr, esc, rnd, rg, lg, DEFS, STATIC_DEFS, LAYOUTS, toScreen });
 })(MK);
 if (typeof module !== 'undefined') module.exports = MK;

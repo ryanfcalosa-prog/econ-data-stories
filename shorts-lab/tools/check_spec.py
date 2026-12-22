@@ -259,6 +259,10 @@ def check(spec, fmt="short"):
         nums = [v for v, _ in vals if isinstance(v, (int, float))]
         if nums and all(v in (0, 1) for v in nums) and len(nums) >= 2:
             errs.append(f"scene {i}: values {nums} are placeholders, not facts; use a template without numbers (e.g. process, reaction, myth)")
+    for i, s in enumerate(sc, 1):
+        tm = s.get("timer") or {}
+        if isinstance(tm, dict) and tm.get("type") == "stopwatch" and str(tm.get("unit", "sec")).strip().lower() not in ("s", "sec", "secs", "second", "seconds", "min", "mins", "minute", "minutes"):
+            errs.append(f"scene {i}: a stopwatch can only count time, not '{tm.get('unit')}'; use type 'count' for other units")
     # variety: one picture should not be the main character of almost every scene
     from collections import Counter
     common = Counter(ALL_OBJ).most_common(1)

@@ -276,7 +276,7 @@
         const x = 110 + 760 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + i * d * 0.2, 0.8 + i * d * 0.2));   // keep clear of the Shorts buttons (x > 900)
         const size = Math.max(70, Math.min(420, 0.9 * 760 / n) * Math.sqrt(vals[i] / vmax)) * k;
         if (k <= 0) return;
-        st += obj(it.object, x, 630 - size / 2 - 10 + bob(t, 6, 2, i), size, { t, ph: i, mood: vals[i] === vmax ? 'proud' : 'wow' });
+        st += obj(it.object, x + 8 * Math.sin(t * 1.4 + i), 630 - size / 2 - 10 - Math.abs(18 * Math.sin(t * 2.2 + i * 1.3)), size, { t, ph: i, squash: 1 + 0.04 * Math.sin(t * 4.4 + i * 2.6), mood: vals[i] === vmax ? 'proud' : 'wow' });
         const vt = MK.num(it.value, (String(it.value).split('.')[1] || '').length) + MK.unitSep(it.unit) + (it.unit || ''), room = 760 / n - 20;
         const fs = Math.min(44, Math.floor(44 * room / Math.max(1, MK.textW(vt, 44))));
         st += `<text x="${x}" y="${720}" text-anchor="middle" font-weight="900" font-size="${fs}" fill="#FF8A1F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget">${esc(vt)}</text>`;

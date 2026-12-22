@@ -266,6 +266,8 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: values {nums} are placeholders, not facts; use a template without numbers (e.g. process, reaction, myth)")
     for i, s in enumerate(sc, 1):
         tm = s.get("timer") or {}
+        if isinstance(tm, dict) and tm.get("from") is not None and tm.get("from") == tm.get("to"):
+            errs.append(f"scene {i}: the timer counts from {tm.get('from')} to the same value; a counter must show a real change, or drop it")
         if isinstance(tm, dict) and tm.get("type") == "stopwatch" and str(tm.get("unit", "sec")).strip().lower() not in ("s", "sec", "secs", "second", "seconds", "min", "mins", "minute", "minutes"):
             errs.append(f"scene {i}: a stopwatch can only count time, not '{tm.get('unit')}'; use type 'count' for other units")
     # variety: one picture should not be the main character of almost every scene

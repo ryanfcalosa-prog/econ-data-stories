@@ -273,6 +273,19 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: the timer counts from {tm.get('from')} to the same value; a counter must show a real change, or drop it")
         if isinstance(tm, dict) and tm.get("type") == "stopwatch" and str(tm.get("unit", "sec")).strip().lower() not in ("s", "sec", "secs", "second", "seconds", "min", "mins", "minute", "minutes"):
             errs.append(f"scene {i}: a stopwatch can only count time, not '{tm.get('unit')}'; use type 'count' for other units")
+    # sensitive comparisons: no ranking of ethnic groups, nationalities or sexes
+    ETH = r"\b(asian|african|european|caucasian|black people|white people|hispanic|latino|arab|indian people|chinese people|ethnic|ancestry|race|races)\b"
+    for i, s in enumerate(sc, 1):
+        blob = json.dumps(s).lower()
+        if re.search(ETH, blob):
+            errs.append(f"scene {i}: compares ethnic groups or ancestry; Molipedia does not do that, explain the mechanism instead")
+        L, R = s.get("left") or {}, s.get("right") or {}
+        people = {"man", "woman", "person", "boy", "girl", "baby", "older_person", "older_man", "older_woman"}
+        if s.get("template") == "compare" and L.get("object") in people and R.get("object") in people and (L.get("good") or R.get("good")):
+            errs.append(f"scene {i}: do not mark one group of people as good and another as bad; set good to false on both or compare things instead")
+    for c in claims:
+        if re.search(ETH, (c.get("claim") or "").lower()):
+            errs.append(f"claim '{c.get('claim', '')[:40]}' compares ethnic groups; drop it")
     # variety: one picture should not be the main character of almost every scene
     from collections import Counter
     lead = next((x.get("hero") for x in sc if x.get("template") == "hook"), None)

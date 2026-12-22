@@ -165,6 +165,9 @@ def check(claim):
         r["review"] = True   # bot wall on a (maybe) real page: a human must open it
     if r["ok"] and (title or text):
         r["relevance"] = relevance(ctext, title, text)
+        if len(text) > 3000:
+            # a readable page must actually contain most of the claim's key words, not just share the title's topic
+            r["relevance"] = min(r["relevance"], round(relevance(ctext, "", text) * 0.5 / 0.5, 2)) if relevance(ctext, "", text) < 0.5 else r["relevance"]
         r["snippet"] = text[:600]
         r["evidence"] = evidence(ctext, title + ". " + text)
         miss = missing_numbers(ctext, title + " " + text)

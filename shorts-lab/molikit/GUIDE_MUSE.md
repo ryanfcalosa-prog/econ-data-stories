@@ -76,3 +76,4 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Units: metric first (°C, km, kg); add the imperial value only in narration if it helps ("minus 21 degrees Celsius, about minus 6 Fahrenheit"). Never mix miles and kilometres as the main unit in one video.
 - Limits are limits: say "down to", "up to", "at best" when a number is an extreme (salt works down to about -21 °C at best).
 - Tell cause before effect, in the order it happens. No health, safety or food-safety advice ("safe to eat", "good for you").
+- Never compare or rank ethnic groups, nationalities or sexes, and never mark one group of people good and another bad. Explain the mechanism instead.

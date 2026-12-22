@@ -75,8 +75,12 @@ def next_topic(bank):
         q = line.strip()
         if not q or q.startswith("#") or q.lower() in taken:
             continue
-        if any(difflib.SequenceMatcher(None, q.lower(), m).ratio() > 0.75 for m in made):
-            continue
+        qw = set(re.findall(r"[a-z]{4,}", q.lower())) - {"why", "does", "do", "we", "our", "always", "look", "come", "after", "before", "turn"}
+        def overlap(m):
+            mw = set(re.findall(r"[a-z]{4,}", m)) - {"does", "always", "look", "come", "after", "before", "turn"}
+            return len(qw & mw) / max(1, min(len(qw), len(mw)))
+        if any(difflib.SequenceMatcher(None, q.lower(), m).ratio() > 0.75 or overlap(m) >= 0.67 for m in made):
+            continue   # same topic in other words ("thunder after lightning" = "lightning before thunder")
         return q
     return ""
 
@@ -197,7 +201,8 @@ def source_problems(spec):
             continue
         if not r["ok"] and not r.get("review"):
             probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
-                         "give a real, checkable source or drop the claim and its number")
+                         "give a real, checkable source or drop the claim and its number"
+                         + (f". Real Wikipedia pages with similar names: {', '.join(r['suggest'])}" if r.get("suggest") else ""))
     return probs
 
 

@@ -9,6 +9,7 @@ import json
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 UA = {"User-Agent": "shorts-lab-source-check/1.1"}
@@ -152,6 +153,14 @@ def check(claim):
     else:
         return {"ok": False, "http": None, "note": "no url given"}
     r.update({"ok": 200 <= code < 400, "http": code, "title": title[:200]})
+    if wk and code == 404:
+        # Muse often guesses page names: offer the closest real titles
+        c2, b2 = fetch("https://en.wikipedia.org/w/api.php?action=opensearch&limit=3&namespace=0&format=json&search="
+                       + urllib.parse.quote(urllib.parse.unquote(wk.group(1)).replace("_", " ")))
+        try:
+            r["suggest"] = [u for u in json.loads(b2)[3]][:3] if c2 == 200 else []
+        except Exception:  # noqa: BLE001
+            pass
     if code == 403:
         r["review"] = True   # bot wall on a (maybe) real page: a human must open it
     if r["ok"] and (title or text):

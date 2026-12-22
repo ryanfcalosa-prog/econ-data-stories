@@ -148,7 +148,7 @@
         const sec = Math.min(tm.to, tm.to * eo(seg(tl, 0.3, d * 0.7)));
         st += MK.card(40, 30, 260, 250) + MK.stopwatch(170, 140, 76, sec, tm.max || 60) + `<text x="170" y="262" text-anchor="middle" font-weight="900" font-size="38" fill="${INK}" data-k="widget">${Math.round(sec)} ${esc(tm.unit || 'sec')}</text>`;
       } else if (tm.to !== undefined) st += MK.counter(200, 40, 330, tm.label || '', tm.from || 0, tm.to, seg(tl, 0.3, d * 0.7), tm.unit || '');
-      if (tm.badge) st += MK.badgeText(170, 20, tm.badge, seg(tl, d * 0.7, d * 0.7 + 0.4));
+      if (tm.badge) st += MK.badgeText(200, tm.type === 'stopwatch' ? 20 : 230, tm.badge, seg(tl, d * 0.7, d * 0.7 + 0.4));
       return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };
     },
   };
@@ -287,14 +287,15 @@
     fields: { bg: 'bg', chapter: 'text', title: 'lines', items: 'items' },
     draw(p, tl, d, t, L) {
       const I = (p.items || []).slice(0, 4), n = I.length || 1;
-      const prog = eo(seg(tl, 0.2, d * 0.85));
+      const prog = eo(seg(tl, 0.2, 0.8 + d * 0.65 * (n - 1) / n));
       let st = `<rect x="80" y="420" width="920" height="14" rx="7" fill="#FFF" stroke="${INK}" stroke-width="5"/><rect x="80" y="420" width="${920 * prog}" height="14" rx="7" fill="#FF8A1F"/>`;
+      for (let j = 0; j < 3; j++) { const q = (t * 0.35 + j / 3) % 1; st += `<circle cx="${80 + 920 * q * prog}" cy="427" r="${12 + 6 * Math.sin(t * 6 + j)}" fill="#FFD23F" stroke="${INK}" stroke-width="4" opacity="${prog > 0.05 ? 0.9 : 0}"/>`; }
       I.forEach((it, i) => {
-        const x = 80 + 920 * (i + 0.5) / n, k = eb(seg(tl, 0.2 + (d * 0.8) * (i + 0.5) / n - 0.3, 0.2 + (d * 0.8) * (i + 0.5) / n + 0.2));
+        const x = 80 + 920 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + (d * 0.65) * i / n, 0.8 + (d * 0.65) * i / n));
         if (k <= 0) return;
         const up = i % 2 === 0;
         st += `<circle cx="${x}" cy="427" r="${18 * k}" fill="#FF8A1F" stroke="${INK}" stroke-width="5"/>`;
-        st += `<g transform="translate(${x} ${up ? 250 : 600}) scale(${k})">${obj(it.object, 0, bob(t, 6, 2, i), 170, { t, ph: i, mood: 'happy' })}</g>`;
+        st += `<g transform="translate(${x} ${(up ? 250 : 600) + bob(t, 14, 1.6, i)}) rotate(${6 * Math.sin(t * 1.7 + i)}) scale(${k})">${obj(it.object, 0, 0, 190, { t, ph: i, mood: 'happy' })}</g>`;
         st += `<text x="${x}" y="${up ? 400 : 485}" text-anchor="middle" font-weight="900" font-size="40" fill="#FFD23F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget" opacity="${clamp(k)}">${esc(String(it.value ?? ''))}</text>`;
         if (it.label) st += `<text x="${x}" y="${up ? 120 : 735}" text-anchor="middle" font-weight="900" font-size="34" fill="#FFF" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="label" opacity="${clamp(k)}">${esc(it.label)}</text>`;
       });

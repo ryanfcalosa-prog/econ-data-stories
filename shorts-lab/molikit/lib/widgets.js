@@ -89,8 +89,8 @@
     if (k <= 0) return '';
     const dec = (String(to).split('.')[1] || '').length;
     const v = lerp(Number(from), Number(to), eo(k)).toFixed(dec);
-    return card(x - w / 2, y, w, 130, `<text x="${x}" y="${y + 48}" text-anchor="middle" font-weight="700" font-size="28" fill="#7A6A60" data-k="widget">${esc(label)}</text>
-      <text x="${x}" y="${y + 104}" text-anchor="middle" font-weight="900" font-size="54" fill="${color}" data-k="widget">${v}${esc(unit)}</text>`);
+    return card(x - w / 2, y, w, 144, `<text x="${x}" y="${y + 44}" text-anchor="middle" font-weight="700" font-size="28" fill="#7A6A60" data-k="widget">${esc(label)}</text>
+      <text x="${x}" y="${y + 120}" text-anchor="middle" font-weight="900" font-size="54" fill="${color}" data-k="widget">${v}${esc(unit)}</text>`);
   }
   function badgeText(x, y, txt, k, fill = '#FF5F6D') {
     if (k <= 0) return '';

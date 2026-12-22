@@ -22,7 +22,7 @@ while [ "$(date +%H:%M)" \< "$STOP_AT" ] || [ "$(date +%H)" -ge 20 ]; do
   THINK=""; [ $((i % 2)) -eq 0 ] && THINK="--think"
   OUT="build/night-$(date +%H%M)-$i"
   echo "=== run $i $(date '+%F %T') $THINK -> $OUT" >> build/night.log
-  timeout 45m "$PY" tools/make_short.py "$OUT" --model "$MODEL" $THINK --avoid "$(ls build/night-*/spec.json 2>/dev/null | xargs -r -n1 python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("title",""))' | tr '\n' ';')" >> build/night.log 2>&1
+  timeout 45m "$PY" tools/make_short.py "$OUT" --model "$MODEL" $THINK >> build/night.log 2>&1
   echo "=== run $i exit $? $(date '+%T')" >> build/night.log
   python3 - "$OUT" >> build/night.log 2>&1 <<'PY'
 import json, sys

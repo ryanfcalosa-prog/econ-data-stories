@@ -67,7 +67,9 @@ def main():
             shutil.copytree(os.path.join(out, "package"), tmp)
             for f in ("preview.jpg", "spec.json", "report.json"):
                 shutil.copy(os.path.join(out, f), tmp)
-            if a.approve:
+            if a.approve and rep.get("unverified_sources"):
+                print(f"  not auto-approved: sources a script could not open: {rep['unverified_sources']}")
+            elif a.approve:
                 open(os.path.join(tmp, "approved.txt"), "w").write(
                     f"auto-approved {time.strftime('%Y-%m-%d %H:%M')} by make_batch --approve\n"
                     "passed: script check, repetition check, source links exist, layout check, duration, loudness, motion\n"

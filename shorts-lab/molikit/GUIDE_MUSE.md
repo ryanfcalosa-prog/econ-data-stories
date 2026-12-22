@@ -53,3 +53,11 @@ Every lesson below comes from a real review of a finished video. Follow all of t
 Answer with ONE JSON object only, in exactly the shape of the example: title, format, scenes, claims,
 youtube {title (max 90 chars, curiosity, no clickbait lies), description (2-3 sentences, no sources: they are added
 automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
+
+## Lessons from test runs (read before writing)
+- Every fact must help answer THIS video's question. A true but unrelated fact (e.g. "sunlight takes 8 minutes to reach Earth" in a sky-colour video) is filler: leave it out.
+- Use the physics/biology words correctly: air molecules SCATTER light, they do not "split" it; a prism splits light. When unsure, say it more simply rather than wrongly.
+- Colour must match the label: "blue light" is blob_blue, never blob_yellow. The checker rejects mismatches.
+- Every number shown on screen (titles, labels, notes, items) needs a claim with a source, just like numbers in narration.
+- Sources: prefer pages that a script can open: Wikipedia, NASA, NOAA, NIH/NCBI, CDC, university pages, journal DOIs. Britannica, Mayo Clinic and many news sites block automatic checks (HTTP 403), so the claim cannot be verified and the video is held for a human.
+- Do not reuse the example's scene order; follow the suggested order in the request when one is given.

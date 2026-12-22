@@ -164,6 +164,21 @@ def check(spec, fmt="short"):
                 text_field(f"{w}.{k}.sub", v.get("sub"), 30)
             elif typ == "text" and v:
                 text_field(f"{w}.{k}", v, LABEL_CHARS + 4)
+        # a picture must not contradict its own label ("blue light" drawn as a yellow blob)
+        COLS = ("red", "orange", "yellow", "green", "blue", "purple", "pink", "white", "brown", "teal", "violet", "black")
+        def walk(x):
+            if isinstance(x, dict):
+                o, lab = str(x.get("object") or ""), str(x.get("label") or "").lower()
+                said = [c for c in COLS if re.search(rf"\b{c}\b", lab)]
+                have = [c for c in COLS if re.search(rf"(^|_){c}(_|$)", o)]
+                if said and have and not set(said) & set(have):
+                    errs.append(f"{w}: '{o}' is {have[0]} but its label says '{lab}'; pick blob_{said[0]} or a {said[0]} object")
+                for v in x.values():
+                    walk(v)
+            elif isinstance(x, list):
+                for v in x:
+                    walk(v)
+        walk(s)
         needs = [k for k, typ in fields.items() if typ in ("object", "lines") and k not in ("to",)]
         for k in needs:
             if not s.get(k):

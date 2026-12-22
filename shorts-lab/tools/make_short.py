@@ -11,6 +11,7 @@ Every stage writes into OUT_DIR, so a failed run can be inspected; report.json l
 happened, how long each stage took, and every problem found. Nothing is uploaded anywhere.
 """
 import argparse
+import glob
 import json
 import os
 import re
@@ -49,9 +50,23 @@ def stage(name):
 
 
 # ------------------------------------------------------------------ script
+def avoid_list(extra=""):
+    """Topics already made: published + history + every spec in build/, plus whatever was passed."""
+    seen = [x.strip() for x in (extra or "").replace(";", ",").split(",") if x.strip()]
+    for pat in ("episodes/published/*.json", "build/history/*.json", "build/*/spec.json"):
+        for f in glob.glob(os.path.join(LAB, pat)):
+            try:
+                t = json.load(open(f)).get("title", "").strip()
+            except Exception:
+                continue
+            if t and t.lower() not in [x.lower() for x in seen]:
+                seen.append(t)
+    return "; ".join(seen[-60:])
+
+
 def write_script(a, out):
     from muse_script import call, extract_json
-    messages = muse_prompt.messages(a.topic, a.format, a.avoid)
+    messages = muse_prompt.messages(a.topic, a.format, avoid_list(a.avoid))
     log = []
     for attempt in range(1, a.tries + 1):
         t0 = time.time()
@@ -88,6 +103,10 @@ def source_problems(spec):
     for c in spec.get("claims", []):
         r = check_one(c)
         c["_check"] = r
+        if r.get("review"):
+            u = r.get("doi") or r.get("url")
+            if u not in REPORT.setdefault("unverified_sources", []):
+                REPORT["unverified_sources"].append(u)   # site blocks robots: a human must open it before queueing
         if not r["ok"] and not r.get("review"):
             probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
                          "give a real, checkable source or drop the claim and its number")

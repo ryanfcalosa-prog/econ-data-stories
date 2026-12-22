@@ -86,7 +86,7 @@ def load_package(pkg: Path) -> dict:
     srts = {p.stem: p for p in sorted(pkg.glob("*.srt"))}
     locs = {}
     for p in sorted(pkg.glob("*.json")):
-        if p.name == "upload.json" or len(p.stem) > 5:
+        if p.stem not in LANG_NAMES:   # spec.json, report.json, notes: not translations
             continue
         d = json.loads(p.read_text(encoding="utf-8"))
         if "title" in d and "description" in d:
@@ -463,7 +463,7 @@ def cmd_publish_next(a) -> int:
     if PAUSE.exists():
         print(f"Paused ({PAUSE} exists). Nothing uploaded."); return 0
     ready = sorted(d for d in (QUEUE / "ready").glob("*") if d.is_dir()) if (QUEUE / "ready").exists() else []
-    ready = [d for d in ready if (d / "approved.txt").exists()]
+    ready = [d for d in ready if not d.name.endswith(".part") and (d / "approved.txt").exists()]
     if not ready:
         print("Queue empty (no folder with approved.txt in queue/ready). Nothing uploaded."); return 0
     pkg = ready[0]

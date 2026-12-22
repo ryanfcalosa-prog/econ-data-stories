@@ -2570,19 +2570,19 @@
    },
    {
     "id": "s5",
-    "narration": "Here are the biggest increases. Honduras went from 1.7 percent of GDP in 1990 to 30.1 percent in 2025, an increase of 28.4 points. El Salvador rose from 7.6 percent to 27.5 percent. Guatemala went from 1.6 percent to 20.8 percent. Nigeria rose from 0.0 percent to 7.8 percent, Zimbabwe from 0.0 percent to 6.9 percent, and the Philippines from 2.9 percent to 8.5 percent. Three Central American neighbours sit at the top of this list. Honduras, El Salvador and Guatemala all ended the period above 20 percent. No other country in this group comes close to that level. Read the left side of the chart, the 1990 values, and then the right side, the 2025 values. Every line slopes upward. The Honduras line is the steepest, a change of 28.4 points. El Salvador follows with 19.9 points, and Guatemala with 19.3 points."
+    "narration": "Here are the biggest increases. Honduras went from 1.7 percent of GDP in 1990 to 30.1 percent in 2025, an increase of 28.4 points. El Salvador rose from 7.6 percent to 27.5 percent. Guatemala went from 1.6 percent to 20.8 percent. Nigeria rose from 0.0 percent to 7.8 percent, Zimbabwe from 0.0 percent to 6.9 percent, and the Philippines from 2.9 percent to 8.5 percent. Three Central American neighbours sit at the top of this list: Honduras, El Salvador and Guatemala. Read the left side of the chart, the 1990 values, and then the right side, the 2025 values. Every line slopes upward. The Honduras line is the steepest, a change of 28.4 points. El Salvador follows with 19.9 points, and Guatemala with 19.3 points."
    },
    {
     "id": "s6",
-    "narration": "And the smallest changes or declines. Portugal went from 5.7 percent in 1990 to 0.8 percent in 2025. Jordan fell from 12.0 percent to 9.0 percent. Türkiye went from 2.2 percent to 0.0 percent. Greece fell from 1.9 percent to 0.2 percent, Israel from 1.3 percent to 0.2 percent, and Australia from 0.8 percent to 0.1 percent. Several of these countries had larger shares in 1990 than the median country has even today. For them, the trend ran the other way. On this chart, every line slopes downward. Portugal has the steepest line, a change of minus 4.9 points. Jordan follows at minus 3.0 points, and Türkiye at minus 2.1 points. Compare those with the climbs we just saw: the drops are much smaller than the biggest rises."
+    "narration": "And the smallest changes or declines. Portugal went from 5.7 percent in 1990 to 0.8 percent in 2025. Jordan fell from 12.0 percent to 9.0 percent. Türkiye went from 2.2 percent to 0.0 percent. Greece fell from 1.9 percent to 0.2 percent, Israel from 1.3 percent to 0.2 percent, and Australia from 0.8 percent to 0.1 percent. Portugal and Jordan started well above the median of 0.4 percent in 1990. For them, the trend ran the other way. On this chart, every line slopes downward. Portugal has the steepest line, a change of minus 4.9 points. Jordan follows at minus 3.0 points, and Türkiye at minus 2.1 points."
    },
    {
     "id": "s7",
-    "narration": "By World Bank region, using the median country in each. South Asia rose from 2.5 percent to 7.5 percent. Latin America and the Caribbean went from 0.3 percent to 3.1 percent. Sub-Saharan Africa rose from 0.2 percent to 2.7 percent. The Middle East and North Africa group went from 4.7 percent to 5.4 percent. Europe and Central Asia moved from 0.4 percent to 0.8 percent, and East Asia and the Pacific stayed at 0.8 percent. Very different regional paths. South Asia now has the highest regional median, and Latin America saw one of the steepest climbs from a very low starting point. East Asia ended exactly where it began. Follow the regional lines on the chart. The South Asia line ends highest, at 7.5 percent. The Middle East and North Africa line starts highest, at 4.7 percent in 1990, and ends at 5.4 percent. The East Asia and Pacific line starts and ends at 0.8 percent."
+    "narration": "By World Bank region, using the median country in each. South Asia rose from 2.5 percent to 7.5 percent. Latin America and the Caribbean went from 0.3 percent to 3.1 percent. Sub-Saharan Africa rose from 0.2 percent to 2.7 percent. The Middle East and North Africa group went from 4.7 percent to 5.4 percent. Europe and Central Asia moved from 0.4 percent to 0.8 percent, and East Asia and the Pacific stayed at 0.8 percent. Very different regional paths. East Asia ended exactly where it began. Follow the regional lines on the chart. The South Asia line ends at 7.5 percent. The Middle East and North Africa line starts at 4.7 percent in 1990 and ends at 5.4 percent. The East Asia and Pacific line starts and ends at 0.8 percent."
    },
    {
     "id": "s8",
-    "narration": "Let's spotlight Honduras. In 1990, remittances were 1.7 percent of its GDP, not far from the median line. Then the line starts to climb, and it keeps climbing, all the way to 30.1 percent in 2025. Put simply, money sent home by people working abroad is now a very large part of the economy of Honduras, at 30.1 percent of GDP. That is the highest figure among all 61 countries in this dataset. Compare the two lines on this chart: the median, which ends at 1.6 percent, and Honduras, which ends at 30.1 percent."
+    "narration": "Let's spotlight Honduras. In 1990, remittances were 1.7 percent of its GDP, not far from the median line. Then the line starts to climb, and it keeps climbing, all the way to 30.1 percent in 2025. Put simply, money sent home by people working abroad is now a very large part of the economy of Honduras, at 30.1 percent of GDP. Its line ends far above the median line. Compare the two lines on this chart: the median, which ends at 1.6 percent, and Honduras, which ends at 30.1 percent."
    },
    {
     "id": "s9",
@@ -2617,7 +2617,7 @@
    "scene_id": "s8",
    "hook": "This country runs on money sent home",
    "title": "Honduras: remittances at 30.1% of GDP",
-   "narration": "In 1990, money sent home by Hondurans working abroad equalled 1.7 percent of the economy. In 2025, it equalled 30.1 percent, the highest of 61 large countries. Full story on Median World."
+   "narration": "In 1990, money sent home by Hondurans working abroad equalled 1.7 percent of the economy. In 2025, it equalled 30.1 percent. Full story on Median World."
   },
   {
    "scene_id": "s5",

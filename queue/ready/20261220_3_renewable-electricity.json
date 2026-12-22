@@ -2168,7 +2168,7 @@
   "scenes": [
    {
     "id": "s1",
-    "narration": "First, the median country among 123 countries with more than five million people. In 2000, the median country got 20.0 percent of its electricity from renewable sources. By 2024, that figure was 35.2 percent. So the middle of the world moved up by 15.2 points. That is a clear rise for the typical country. But a single median can hide a lot of movement in both directions, and this measure has more of that than most. Keep the two numbers in mind as we go: 20.0 percent in 2000, and 35.2 percent in 2024. The measure here is simple: the share of a country's electricity that comes from renewable sources, in percent. 20.0 percent in 2000, 35.2 percent in 2024. That is the median, the country in the exact middle of the list."
+    "narration": "First, the median country among 123 countries with more than five million people. In 2000, the median country got 20.0 percent of its electricity from renewable sources. By 2024, that figure was 35.2 percent. So the middle of the world moved up by 15.2 points. That is a clear rise for the typical country. But a single median can hide a lot of movement in both directions. Keep the two numbers in mind as we go: 20.0 percent in 2000, and 35.2 percent in 2024. The measure here is simple: the share of a country's electricity that comes from renewable sources, in percent. 20.0 percent in 2000, 35.2 percent in 2024. That is the median, the country in the exact middle of the list."
    },
    {
     "id": "s2",
@@ -2176,11 +2176,11 @@
    },
    {
     "id": "s3",
-    "narration": "Each dot here is one country, first in 2000, then in 2024. In 2000, many dots are stacked at the very bottom, near zero, and another group sits near the very top. By 2024, the bottom pile has thinned out as countries moved up, and the top group has also shrunk. The cloud has drifted toward the middle. This is the shape behind the median. Countries came from both ends, not only from the bottom. That is unusual. In most of the charts we show on this channel, the whole cloud moves in one direction. Here, part of it moved up and part of it moved down, and the two movements met somewhere in the middle. Look again at the top of the strip. In 2000, a group of dots sits near 100 percent. In 2024, fewer dots sit that high, while more dots fill the middle of the range."
+    "narration": "Each dot here is one country, first in 2000, then in 2024. In 2000, many dots are stacked at the very bottom, near zero, and another group sits near the very top. By 2024, the bottom pile has thinned out as countries moved up, and the top group has also shrunk. The cloud has drifted toward the middle. This is the shape behind the median. Countries came from both ends, not only from the bottom. Part of the cloud moved up and part of it moved down. Look again at the top of the strip. In 2000, a group of dots sits near 100 percent. In 2024, fewer dots sit that high, while more dots fill the middle of the range."
    },
    {
     "id": "s4",
-    "narration": "On the map, each country is coloured by its 2024 share. Brighter means more of the electricity comes from renewable sources, darker means less. In the Middle East and North Africa group, the median country rose from 0.6 percent to 10.0 percent, the lowest regional median in both years. Keep that in mind for the regional chart coming up. Look for the brightest and the darkest areas as we move on to the individual countries. The next two charts name the countries that moved the most, in each direction."
+    "narration": "On the map, each country is coloured by its 2024 share. Brighter means more of the electricity comes from renewable sources, darker means less. In the Middle East and North Africa group, the median country rose from 0.6 percent to 10.0 percent. Keep that in mind for the regional chart coming up. Look for the brightest and the darkest areas as we move on to the individual countries. The next two charts name the countries that moved the most, in each direction."
    },
    {
     "id": "s5",
@@ -2192,11 +2192,11 @@
    },
    {
     "id": "s7",
-    "narration": "Group the countries by World Bank region and look at the medians. Europe and Central Asia rose from 14.6 percent to 46.5 percent, the biggest regional climb. East Asia and the Pacific went from 16.6 percent to 23.7 percent. Latin America and the Caribbean moved from 53.9 percent to 61.9 percent, already high in 2000 and higher in 2024. South Asia went from 30.7 percent to 37.5 percent. Sub-Saharan Africa is the only region where the median fell, from 50.6 percent to 42.4 percent. Follow the regional lines on the chart. Most of them end higher than they start. The Sub-Saharan Africa line is the exception, ending at 42.4 percent, below its 2000 value of 50.6 percent."
+    "narration": "Group the countries by World Bank region and look at the medians. Europe and Central Asia rose from 14.6 percent to 46.5 percent. East Asia and the Pacific went from 16.6 percent to 23.7 percent. Latin America and the Caribbean moved from 53.9 percent to 61.9 percent, already high in 2000 and higher in 2024. South Asia went from 30.7 percent to 37.5 percent. In Sub-Saharan Africa, the median went from 50.6 percent to 42.4 percent. Follow the regional lines on the chart. The Sub-Saharan Africa line ends at 42.4 percent, below its 2000 value of 50.6 percent."
    },
    {
     "id": "s8",
-    "narration": "Let's spotlight Sierra Leone. In 2000, it got 11.1 percent of its electricity from renewable sources, well below the median line. By 2024, it reached 95.2 percent, the biggest increase among all 123 countries. Follow the line and you can see how it leaves the median far behind. Sierra Leone moved from the lower part of the chart to the very top. In this dataset, few countries changed their position as much. Compare the two lines on this chart: the median, which ends at 35.2 percent, and Sierra Leone, which ends at 95.2 percent."
+    "narration": "Let's spotlight Sierra Leone. In 2000, it got 11.1 percent of its electricity from renewable sources, well below the median line. By 2024, it reached 95.2 percent, the biggest increase among all 123 countries. Follow the line and you can see how it leaves the median far behind. Sierra Leone moved from the lower part of the chart to the very top. Its line ends far above the median line. Compare the two lines on this chart: the median, which ends at 35.2 percent, and Sierra Leone, which ends at 95.2 percent."
    },
    {
     "id": "s9",
@@ -2243,7 +2243,7 @@
    "scene_id": "s7",
    "hook": "Only one region went down",
    "title": "Renewable electricity by region",
-   "narration": "Europe and Central Asia raised their median renewable share from 14.6 percent to 46.5 percent between 2000 and 2024. Latin America went from 53.9 percent to 61.9 percent. Sub-Saharan Africa is the only region where the median fell, from 50.6 percent to 42.4 percent. More on Median World."
+   "narration": "Europe and Central Asia raised their median renewable share from 14.6 percent to 46.5 percent between 2000 and 2024. Latin America went from 53.9 percent to 61.9 percent. In Sub-Saharan Africa, the median went from 50.6 percent to 42.4 percent. More on Median World."
   },
   {
    "scene_id": "s10",

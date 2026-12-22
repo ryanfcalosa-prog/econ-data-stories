@@ -56,7 +56,7 @@ def step1(msg=""):
     return f"""{msg}<p><b>Langkah 1.</b> Pilih file JSON klien OAuth (Desktop app) yang tadi diunduh.</p>
 <form method=post enctype=multipart/form-data action="client"><input type=file name=f>
 <p><small>Kalau file tidak bisa dipilih: buka file JSON itu, salin seluruh isinya, tempel di sini.</small></p>
-<textarea name=t rows=4 placeholder='{"installed":{"client_id":...}}'></textarea>
+<textarea name=t rows=4 placeholder='isi file client_secret...json'></textarea>
 <button class=b>Lanjut</button></form>"""
 
 

@@ -266,6 +266,9 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: values {nums} are placeholders, not facts; use a template without numbers (e.g. process, reaction, myth)")
     for i, s in enumerate(sc, 1):
         tm = s.get("timer") or {}
+        if isinstance(tm, dict) and tm.get("type", "count") == "count" and isinstance(tm.get("to"), (int, float)) \
+                and tm["to"] <= 10 and float(tm["to"]) not in claim_nums and str(tm.get("unit", "")).strip().lower() not in ("s", "sec", "min", "%", "°c", "km", "m"):
+            errs.append(f"scene {i}: the counter shows {tm['to']} {tm.get('unit', '')} with no source; counting made-up items is filler, drop the timer or use a sourced number")
         if isinstance(tm, dict) and tm.get("from") is not None and tm.get("from") == tm.get("to"):
             errs.append(f"scene {i}: the timer counts from {tm.get('from')} to the same value; a counter must show a real change, or drop it")
         if isinstance(tm, dict) and tm.get("type") == "stopwatch" and str(tm.get("unit", "sec")).strip().lower() not in ("s", "sec", "secs", "second", "seconds", "min", "mins", "minute", "minutes"):

@@ -133,6 +133,8 @@ wrong institution or authors). If the excerpt simply does not mention a detail, 
 Also flag a scene that only repeats what an earlier scene already said, a question that is never answered (kind "error"),
 and any contested or debated idea stated as settled fact (kind "error"). Popular but outdated figures (e.g. "sneezes travel
 at 160 km/h"; measured is about 16 km/h) are errors even if a web page repeats them. Flag misspelled on-screen words (kind "error").
+Check the youtube title and description too (scene 0). Flag grammar mistakes in on-screen titles (missing words), and a
+picture that shows what the narration calls a myth (e.g. drawing "bubbles" while saying micelles do the work).
 Do NOT flag the outro's closing question to the viewer (e.g. "What makes you sneeze most?"): it is meant to stay open.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
@@ -150,7 +152,8 @@ def fact_review(spec, a):
     plain = {"title": spec.get("title"), "scenes": [{k: v for k, v in sc.items() if k in ("title", "narration", "groups", "steps", "items", "left", "right", "note", "myth", "fact", "timer", "value", "label")}
                                                    for sc in spec.get("scenes", [])], "claims": [{**{k: c.get(k) for k in ("claim", "source", "url")},
                          "source_says": ((c.get("_check") or {}).get("title", "") + " :: " + ((c.get("_check") or {}).get("evidence") or (c.get("_check") or {}).get("snippet", "")))[:2600]}
-                        for c in spec.get("claims", [])]}
+                        for c in spec.get("claims", [])],
+             "youtube": {k: (spec.get("youtube") or {}).get(k) for k in ("title", "description")}}
     t0 = time.time()
     msg = [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}]
     issues = None

@@ -44,7 +44,9 @@
           if (k <= 0) continue;
           const cols = two ? 2 : 4, rows = Math.ceil(n / cols), cw = (w - 40) / cols, rh = 380 / Math.max(rows, 2);
           const x = x0 + 20 + cw * (i % cols + 0.5) + (rnd(i + gi * 9) - 0.5) * cw * 0.35, y = 150 + rh * (Math.floor(i / cols) + 0.5) + (rnd(i * 3 + gi) - 0.5) * rh * 0.3;
-          st += `<g transform="translate(${x + bob(t, 12, 1.6, i)} ${y + bob(t, 10, 2, i * 2)}) scale(${k})">${obj(g.object, 0, 0, n > 5 ? 95 : 120, { t, ph: i, mood: g.mood || 'smile' })}</g>`;
+          // particles wander and jostle (molecules are never still), within their own cell of the grid
+          const wx = 0.32 * cw * Math.sin(t * (1.1 + 0.13 * i) + i * 1.7 + gi), wy = 0.3 * rh * Math.cos(t * (0.9 + 0.11 * i) + i * 2.3);
+          st += `<g transform="translate(${x + wx} ${y + wy}) rotate(${10 * Math.sin(t * 1.5 + i)}) scale(${k})">${obj(g.object, 0, 0, n > 5 ? 95 : 120, { t, ph: i, mood: g.mood || 'smile' })}</g>`;
         }
         const lk = seg(tl, start + 0.3, start + 0.7);
         if (lk > 0 && g.label) { const w2 = 60 + g.label.length * 17; st += `<g filter="url(#soft)" opacity="${lk}"><rect x="${x0 + w / 2 - w2 / 2}" y="560" width="${w2}" height="58" rx="29" fill="#FFF" stroke="${INK}" stroke-width="5"/><text x="${x0 + w / 2}" y="600" text-anchor="middle" font-weight="800" font-size="30" fill="${INK}" data-k="label">${esc(g.label)}</text></g>`; }

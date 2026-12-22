@@ -63,7 +63,7 @@ def check(spec, dirs=None):
             name = old.get("title") or os.path.basename(f)
             c = compare(spec, old)
             if c["same_hero"]:
-                probs.append(f"the hero '{hero(spec)}' was already the hero of '{name}'; pick another topic")
+                probs.append(f"the hero '{hero(spec)}' was already the hero of '{name}'; use a different hero object (a cause, tool or place from this topic), keep the topic")
             if c["title"] > MAX_TITLE:
                 probs.append(f"the title is too close to '{name}'")
             if c["templates"] > MAX_TEMPLATE_SEQ:

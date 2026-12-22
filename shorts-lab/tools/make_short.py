@@ -55,7 +55,7 @@ def write_script(a, out):
     log = []
     for attempt in range(1, a.tries + 1):
         t0 = time.time()
-        reply, info = call(a.url, a.model, messages, 0.7 if attempt == 1 else 0.4, False, 16000)
+        reply, info = call(a.url, a.model, messages, 0.7 if attempt == 1 else 0.4, a.think, 32000 if a.think else 16000)
         if not reply.strip():
             reply, info = call(a.url, a.model, messages, 0.5, True, 24000)
         try:
@@ -310,6 +310,7 @@ def main():
     ap.add_argument("--speed", type=float, default=1.0)
     ap.add_argument("--kokoro-model")
     ap.add_argument("--tries", type=int, default=4)
+    ap.add_argument("--think", action="store_true", help="let Muse reason before writing (slower, maybe better)")
     ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--no-music", action="store_true", help="no music bed (whoosh + bell stay)")
     ap.add_argument("--no-sources", action="store_true")

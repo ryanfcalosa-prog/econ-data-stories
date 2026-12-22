@@ -1,0 +1,780 @@
+1
+00:00:00,000 --> 00:00:01,302
+You might expect that,
+
+2
+00:00:01,302 --> 00:00:02,486
+since the year 2000,
+
+3
+00:00:02,486 --> 00:00:07,103
+every country has been getting more of its electricity from renewable sources.
+
+4
+00:00:07,103 --> 00:00:08,228
+For most countries,
+
+5
+00:00:08,228 --> 00:00:08,997
+that is true.
+
+6
+00:00:08,997 --> 00:00:10,418
+But not for all of them.
+
+7
+00:00:10,418 --> 00:00:13,851
+Some of the biggest moves on this chart go in the opposite
+
+8
+00:00:13,851 --> 00:00:14,443
+direction,
+
+9
+00:00:14,443 --> 00:00:18,467
+and a few countries that once ran almost entirely on renewables look
+
+10
+00:00:18,467 --> 00:00:19,710
+very different today.
+
+11
+00:00:19,710 --> 00:00:21,427
+Let's go through the numbers.
+
+12
+00:00:21,427 --> 00:00:23,735
+We will start with the typical country,
+
+13
+00:00:23,735 --> 00:00:25,511
+then look at the whole spread,
+
+14
+00:00:25,511 --> 00:00:26,754
+the biggest climbers,
+
+15
+00:00:26,754 --> 00:00:27,820
+the biggest drops,
+
+16
+00:00:27,820 --> 00:00:28,767
+and the regions.
+
+17
+00:00:29,167 --> 00:00:29,636
+First,
+
+18
+00:00:29,636 --> 00:00:35,422
+the median country among 123 countries with more than five million people.
+
+19
+00:00:35,422 --> 00:00:36,048
+In 2000,
+
+20
+00:00:36,048 --> 00:00:42,147
+the median country got 20.0 percent of its electricity from renewable sources.
+
+21
+00:00:42,147 --> 00:00:42,773
+By 2024,
+
+22
+00:00:42,773 --> 00:00:45,041
+that figure was 35.2 percent.
+
+23
+00:00:45,041 --> 00:00:49,029
+So the middle of the world moved up by 15.2 points.
+
+24
+00:00:49,029 --> 00:00:52,548
+That is a clear rise for the typical country.
+
+25
+00:00:52,548 --> 00:00:56,770
+But a single median can hide a lot of movement in both
+
+26
+00:00:56,770 --> 00:00:57,631
+directions.
+
+27
+00:00:57,631 --> 00:01:00,602
+Keep the two numbers in mind as we go:
+
+28
+00:01:00,602 --> 00:01:02,244
+20.0 percent in 2000,
+
+29
+00:01:02,244 --> 00:01:04,199
+and 35.2 percent in 2024.
+
+30
+00:01:04,199 --> 00:01:06,310
+The measure here is simple:
+
+31
+00:01:06,310 --> 00:01:11,862
+the share of a country's electricity that comes from renewable sources,
+
+32
+00:01:11,862 --> 00:01:12,723
+in percent.
+
+33
+00:01:12,723 --> 00:01:14,365
+20.0 percent in 2000,
+
+34
+00:01:14,365 --> 00:01:16,007
+35.2 percent in 2024.
+
+35
+00:01:16,007 --> 00:01:17,493
+That is the median,
+
+36
+00:01:17,493 --> 00:01:20,933
+the country in the exact middle of the list.
+
+37
+00:01:21,333 --> 00:01:26,342
+Here the median line sits inside a shaded band holding the middle
+
+38
+00:01:26,342 --> 00:01:28,499
+eighty percent of countries.
+
+39
+00:01:28,499 --> 00:01:30,580
+Look how wide that band is.
+
+40
+00:01:30,580 --> 00:01:31,196
+In 2000,
+
+41
+00:01:31,196 --> 00:01:35,203
+it ran from 0.0 percent all the way to 95.5 percent.
+
+42
+00:01:35,203 --> 00:01:35,819
+In 2024,
+
+43
+00:01:35,819 --> 00:01:38,362
+from 4.1 percent to 90.3 percent.
+
+44
+00:01:38,362 --> 00:01:39,209
+That means,
+
+45
+00:01:39,209 --> 00:01:40,288
+in both years,
+
+46
+00:01:40,288 --> 00:01:45,528
+some countries got almost none of their electricity from renewables,
+
+47
+00:01:45,528 --> 00:01:48,147
+while others got almost all of it.
+
+48
+00:01:48,147 --> 00:01:49,611
+The median climbed,
+
+49
+00:01:49,611 --> 00:01:53,541
+but the range of what countries do stayed enormous.
+
+50
+00:01:53,541 --> 00:01:57,856
+Watch the median line inside the band as the years pass.
+
+51
+00:01:57,856 --> 00:02:01,246
+It does not climb in a perfectly smooth way,
+
+52
+00:02:01,246 --> 00:02:04,020
+but by 2024 it sits at 35.2 percent,
+
+53
+00:02:04,020 --> 00:02:07,333
+well above the 20.0 percent where it began.
+
+54
+00:02:07,733 --> 00:02:09,771
+Each dot here is one country,
+
+55
+00:02:09,771 --> 00:02:10,754
+first in 2000,
+
+56
+00:02:10,754 --> 00:02:11,667
+then in 2024.
+
+57
+00:02:11,667 --> 00:02:12,229
+In 2000,
+
+58
+00:02:12,229 --> 00:02:15,110
+many dots are stacked at the very bottom,
+
+59
+00:02:15,110 --> 00:02:15,812
+near zero,
+
+60
+00:02:15,812 --> 00:02:18,693
+and another group sits near the very top.
+
+61
+00:02:18,693 --> 00:02:19,255
+By 2024,
+
+62
+00:02:19,255 --> 00:02:23,048
+the bottom pile has thinned out as countries moved up,
+
+63
+00:02:23,048 --> 00:02:25,437
+and the top group has also shrunk.
+
+64
+00:02:25,437 --> 00:02:28,247
+The cloud has drifted toward the middle.
+
+65
+00:02:28,247 --> 00:02:30,776
+This is the shape behind the median.
+
+66
+00:02:30,776 --> 00:02:32,884
+Countries came from both ends,
+
+67
+00:02:32,884 --> 00:02:34,640
+not only from the bottom.
+
+68
+00:02:34,640 --> 00:02:38,363
+Part of the cloud moved up and part of it moved down.
+
+69
+00:02:38,363 --> 00:02:40,822
+Look again at the top of the strip.
+
+70
+00:02:40,822 --> 00:02:41,384
+In 2000,
+
+71
+00:02:41,384 --> 00:02:44,054
+a group of dots sits near 100 percent.
+
+72
+00:02:44,054 --> 00:02:44,616
+In 2024,
+
+73
+00:02:44,616 --> 00:02:46,372
+fewer dots sit that high,
+
+74
+00:02:46,372 --> 00:02:49,533
+while more dots fill the middle of the range.
+
+75
+00:02:49,933 --> 00:02:50,662
+On the map,
+
+76
+00:02:50,662 --> 00:02:53,509
+each country is coloured by its 2024 share.
+
+77
+00:02:53,509 --> 00:02:58,013
+Brighter means more of the electricity comes from renewable sources,
+
+78
+00:02:58,013 --> 00:02:59,205
+darker means less.
+
+79
+00:02:59,205 --> 00:03:01,986
+In the Middle East and North Africa group,
+
+80
+00:03:01,986 --> 00:03:05,761
+the median country rose from 0.6 percent to 10.0 percent.
+
+81
+00:03:05,761 --> 00:03:09,139
+Keep that in mind for the regional chart coming up.
+
+82
+00:03:09,139 --> 00:03:12,980
+Look for the brightest and the darkest areas as we move on
+
+83
+00:03:12,980 --> 00:03:14,834
+to the individual countries.
+
+84
+00:03:14,834 --> 00:03:18,741
+The next two charts name the countries that moved the most,
+
+85
+00:03:18,741 --> 00:03:19,933
+in each direction.
+
+86
+00:03:20,333 --> 00:03:22,437
+So who climbed the most?
+
+87
+00:03:22,437 --> 00:03:27,872
+Sierra Leone went from 11.1 percent in 2000 to 95.2 percent in
+
+88
+00:03:27,872 --> 00:03:28,311
+2024.
+
+89
+00:03:28,311 --> 00:03:32,431
+Denmark rose from 15.5 percent to 89.2 percent.
+
+90
+00:03:32,431 --> 00:03:36,638
+Portugal went from 29.8 percent to 85.2 percent.
+
+91
+00:03:36,638 --> 00:03:40,934
+Liberia climbed from 0.0 percent to 54.4 percent.
+
+92
+00:03:40,934 --> 00:03:44,966
+Germany went from 6.2 percent to 58.6 percent,
+
+93
+00:03:44,966 --> 00:03:48,823
+and Kenya from 40.4 percent to 91.5 percent.
+
+94
+00:03:48,823 --> 00:03:52,943
+That list mixes European and African countries.
+
+95
+00:03:52,943 --> 00:03:58,554
+All six ended the period with a much larger renewable share than
+
+96
+00:03:58,554 --> 00:04:00,132
+they started with.
+
+97
+00:04:00,132 --> 00:04:03,550
+Read the left side of this chart first,
+
+98
+00:04:03,550 --> 00:04:04,953
+the 2000 values,
+
+99
+00:04:04,953 --> 00:04:07,057
+and then the right side,
+
+100
+00:04:07,057 --> 00:04:08,459
+the 2024 values.
+
+101
+00:04:08,459 --> 00:04:10,651
+Every line slopes upward.
+
+102
+00:04:10,651 --> 00:04:13,807
+Sierra Leone's line is the steepest,
+
+103
+00:04:13,807 --> 00:04:15,911
+a change of 84.1 points.
+
+104
+00:04:15,911 --> 00:04:18,803
+Denmark follows with 73.7 points,
+
+105
+00:04:18,803 --> 00:04:21,433
+and Portugal with 55.4 points.
+
+106
+00:04:21,833 --> 00:04:23,375
+Now the other end,
+
+107
+00:04:23,375 --> 00:04:26,287
+and this is where the surprise is.
+
+108
+00:04:26,287 --> 00:04:31,427
+The Republic of the Congo went from 100.0 percent in 2000 to
+
+109
+00:04:31,427 --> 00:04:33,225
+20.9 percent in 2024.
+
+110
+00:04:33,225 --> 00:04:37,080
+Ghana fell from 91.4 percent to 36.2 percent.
+
+111
+00:04:37,080 --> 00:04:41,448
+Tanzania dropped from 86.4 percent to 32.9 percent.
+
+112
+00:04:41,448 --> 00:04:45,303
+Haiti went from 51.9 percent to 18.6 percent.
+
+113
+00:04:45,303 --> 00:04:48,643
+Togo from 55.6 percent to 29.6 percent,
+
+114
+00:04:48,643 --> 00:04:52,669
+and Cameroon from 98.8 percent to 73.1 percent.
+
+115
+00:04:52,669 --> 00:04:54,810
+These are not small dips.
+
+116
+00:04:54,810 --> 00:05:00,464
+Several of these countries started near the very top of the chart.
+
+117
+00:05:00,464 --> 00:05:01,663
+On this chart,
+
+118
+00:05:01,663 --> 00:05:03,975
+every line slopes downward.
+
+119
+00:05:03,975 --> 00:05:08,087
+The Republic of the Congo has the steepest line,
+
+120
+00:05:08,087 --> 00:05:10,656
+a change of minus 79.1 points.
+
+121
+00:05:10,656 --> 00:05:13,654
+Ghana follows at minus 55.1 points,
+
+122
+00:05:13,654 --> 00:05:16,567
+and Tanzania at minus 53.5 points.
+
+123
+00:05:16,967 --> 00:05:22,497
+Group the countries by World Bank region and look at the medians.
+
+124
+00:05:22,497 --> 00:05:27,857
+Europe and Central Asia rose from 14.6 percent to 46.5 percent.
+
+125
+00:05:27,857 --> 00:05:33,388
+East Asia and the Pacific went from 16.6 percent to 23.7 percent.
+
+126
+00:05:33,388 --> 00:05:39,514
+Latin America and the Caribbean moved from 53.9 percent to 61.9 percent,
+
+127
+00:05:39,514 --> 00:05:42,917
+already high in 2000 and higher in 2024.
+
+128
+00:05:42,917 --> 00:05:47,172
+South Asia went from 30.7 percent to 37.5 percent.
+
+129
+00:05:47,172 --> 00:05:49,044
+In Sub-Saharan Africa,
+
+130
+00:05:49,044 --> 00:05:53,298
+the median went from 50.6 percent to 42.4 percent.
+
+131
+00:05:53,298 --> 00:05:56,616
+Follow the regional lines on the chart.
+
+132
+00:05:56,616 --> 00:06:00,785
+The Sub-Saharan Africa line ends at 42.4 percent,
+
+133
+00:06:00,785 --> 00:06:03,933
+below its 2000 value of 50.6 percent.
+
+134
+00:06:04,333 --> 00:06:06,501
+Let's spotlight Sierra Leone.
+
+135
+00:06:06,501 --> 00:06:07,099
+In 2000,
+
+136
+00:06:07,099 --> 00:06:11,733
+it got 11.1 percent of its electricity from renewable sources,
+
+137
+00:06:11,733 --> 00:06:13,752
+well below the median line.
+
+138
+00:06:13,752 --> 00:06:14,349
+By 2024,
+
+139
+00:06:14,349 --> 00:06:16,143
+it reached 95.2 percent,
+
+140
+00:06:16,143 --> 00:06:19,507
+the biggest increase among all 123 countries.
+
+141
+00:06:19,507 --> 00:06:23,693
+Follow the line and you can see how it leaves the median
+
+142
+00:06:23,693 --> 00:06:24,515
+far behind.
+
+143
+00:06:24,515 --> 00:06:28,851
+Sierra Leone moved from the lower part of the chart to the
+
+144
+00:06:28,851 --> 00:06:29,523
+very top.
+
+145
+00:06:29,523 --> 00:06:32,513
+Its line ends far above the median line.
+
+146
+00:06:32,513 --> 00:06:35,204
+Compare the two lines on this chart:
+
+147
+00:06:35,204 --> 00:06:36,026
+the median,
+
+148
+00:06:36,026 --> 00:06:38,044
+which ends at 35.2 percent,
+
+149
+00:06:38,044 --> 00:06:39,315
+and Sierra Leone,
+
+150
+00:06:39,315 --> 00:06:41,333
+which ends at 95.2 percent.
+
+151
+00:06:41,733 --> 00:06:43,677
+And the opposite spotlight,
+
+152
+00:06:43,677 --> 00:06:45,548
+the Republic of the Congo.
+
+153
+00:06:45,548 --> 00:06:46,124
+In 2000,
+
+154
+00:06:46,124 --> 00:06:51,234
+the data shows 100.0 percent of its electricity from renewable sources,
+
+155
+00:06:51,234 --> 00:06:52,746
+the top of the scale.
+
+156
+00:06:52,746 --> 00:06:53,322
+By 2024,
+
+157
+00:06:53,322 --> 00:06:54,905
+it shows 20.9 percent,
+
+158
+00:06:54,905 --> 00:06:57,424
+below the median line of that year.
+
+159
+00:06:57,424 --> 00:07:00,375
+That is the biggest decline on the chart.
+
+160
+00:07:00,375 --> 00:07:00,951
+In 2024,
+
+161
+00:07:00,951 --> 00:07:03,902
+the median country stood at 35.2 percent,
+
+162
+00:07:03,902 --> 00:07:07,861
+so the Republic of the Congo ended the period below it.
+
+163
+00:07:07,861 --> 00:07:12,251
+A country that started at the very top ended the period below
+
+164
+00:07:12,251 --> 00:07:13,043
+the middle.
+
+165
+00:07:13,043 --> 00:07:15,850
+The data tells us that the mix changed,
+
+166
+00:07:15,850 --> 00:07:17,218
+not why it changed.
+
+167
+00:07:17,218 --> 00:07:18,657
+The share went down,
+
+168
+00:07:18,657 --> 00:07:22,400
+and this chart alone cannot tell us what drove that.
+
+169
+00:07:22,800 --> 00:07:24,547
+Here is the full count.
+
+170
+00:07:24,547 --> 00:07:25,838
+Of 123 countries,
+
+171
+00:07:25,838 --> 00:07:29,028
+87 rose and 34 fell between 2000 and 2024.
+
+172
+00:07:29,028 --> 00:07:33,281
+So most countries moved toward a higher renewable share,
+
+173
+00:07:33,281 --> 00:07:37,383
+and the median went from 20.0 percent to 35.2 percent.
+
+174
+00:07:37,383 --> 00:07:40,117
+But 34 countries went the other way,
+
+175
+00:07:40,117 --> 00:07:45,510
+and several of the steepest drops came from countries that started near
+
+176
+00:07:45,510 --> 00:07:46,117
+the top.
+
+177
+00:07:46,117 --> 00:07:48,244
+The overall story is a rise,
+
+178
+00:07:48,244 --> 00:07:50,599
+but it is not a one way street.
+
+179
+00:07:50,599 --> 00:07:55,232
+Sierra Leone at 95.2 percent and the Republic of the Congo at
+
+180
+00:07:55,232 --> 00:08:00,093
+20.9 percent show how far apart two individual paths can end up.
+
+181
+00:08:00,093 --> 00:08:00,321
+So,
+
+182
+00:08:00,321 --> 00:08:02,144
+two numbers to remember:
+
+183
+00:08:02,144 --> 00:08:03,511
+87 countries rose,
+
+184
+00:08:03,511 --> 00:08:04,878
+34 countries fell.
+
+185
+00:08:04,878 --> 00:08:09,359
+And the middle of the world moved from 20.0 percent to 35.2
+
+186
+00:08:09,359 --> 00:08:09,967
+percent.
+
+187
+00:08:10,367 --> 00:08:10,557
+So,
+
+188
+00:08:10,557 --> 00:08:11,507
+who went green?
+
+189
+00:08:11,507 --> 00:08:12,458
+Most countries,
+
+190
+00:08:12,458 --> 00:08:16,196
+including some you might not expect at the top of the list.
+
+191
+00:08:16,196 --> 00:08:20,441
+But the chart also shows countries that once ran almost entirely on
+
+192
+00:08:20,441 --> 00:08:23,039
+renewables and now rely on them far less.
+
+193
+00:08:23,039 --> 00:08:26,651
+If you like data stories that show both sides of a trend,
+
+194
+00:08:26,651 --> 00:08:28,298
+subscribe to Median World.
+
+195
+00:08:28,298 --> 00:08:32,100
+And tell us in the comments which number surprised you most.
+

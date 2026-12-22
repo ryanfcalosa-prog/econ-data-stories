@@ -293,7 +293,9 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
                 caption_panel(img)
             pen = Pen(img)
             sc.draw(pen, p, t)
-            draw_caption(pen, sc.small, sc.big, sc.color, t / 1.0)
+            # dark accents (blue/purple) fade on the dark panel: lighten them over clips
+            cap = mix(sc.color, WHITE, 0.45) if reader and sum(sc.color) < 520 else sc.color
+            draw_caption(pen, sc.small, sc.big, cap, t / 1.0)
             if sc.source:
                 pen.text(W / 2, 1745, sc.source, size=26, color=INK,
                          weight="SemiBold", stroke=4, stroke_color=WHITE)

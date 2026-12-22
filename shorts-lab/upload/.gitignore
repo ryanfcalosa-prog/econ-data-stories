@@ -1,1 +1,6 @@
 state/
+queue/
+PAUSE
+publish.log
+packages/
+bak-*/

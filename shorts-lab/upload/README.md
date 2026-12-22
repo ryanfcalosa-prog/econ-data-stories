@@ -37,3 +37,13 @@ Languages: es pt hi de id fr ja ar (same as Median World).
 
 Synthetic/altered flag is ON by default (AI-written script, synthetic voice). For animation YouTube shows
 it only in the expanded description. `--no-synthetic` turns it off.
+
+## Schedule (2 Shorts/day, 05:00 and 19:00 WIB)
+
+    sh upload/schedule.sh on | off | pause | resume | status
+
+Each slot runs `molipedia_upload.py publish-next`: takes the oldest folder in `upload/queue/ready/` that has
+`approved.txt`, runs `check`, uploads it Public (no subtitle files), moves it to `queue/done/`.
+A package that fails `check` goes to `queue/failed/`. An empty queue uploads nothing. `pause` keeps the
+timer but makes every slot a no-op. Log: `upload/publish.log`. The timer is a systemd user timer
+(`~/.config/systemd/user/`), installed only by `schedule.sh on`.

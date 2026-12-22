@@ -453,7 +453,52 @@ def cmd_resume(a) -> int:
     return rc
 
 
+QUEUE = Path(os.environ.get("MOLIPEDIA_YT_QUEUE", HERE / "queue"))
+PAUSE = HERE / "PAUSE"
+
+
+def cmd_publish_next(a) -> int:
+    """Scheduled slot: upload the oldest approved package in queue/ready as Public, then move it to queue/done.
+    Uploads nothing when paused, when the queue is empty, or when the package fails `check`."""
+    if PAUSE.exists():
+        print(f"Paused ({PAUSE} exists). Nothing uploaded."); return 0
+    ready = sorted(d for d in (QUEUE / "ready").glob("*") if d.is_dir()) if (QUEUE / "ready").exists() else []
+    ready = [d for d in ready if (d / "approved.txt").exists()]
+    if not ready:
+        print("Queue empty (no folder with approved.txt in queue/ready). Nothing uploaded."); return 0
+    pkg = ready[0]
+    done = QUEUE / "done" / pkg.name
+    if done.exists() or read_state(pkg.name).get("video_id"):
+        print(f"{pkg.name} was already uploaded; moving it out of ready without uploading.")
+        (QUEUE / "done").mkdir(parents=True, exist_ok=True)
+        if not done.exists():
+            pkg.rename(done)
+        return 0
+    print(f"Slot {dt.datetime.now().strftime('%Y-%m-%d %H:%M')}: {pkg.name}")
+    a2 = argparse.Namespace(package=str(pkg), privacy="public", approved=True, dry_run=a.dry_run,
+                            subtitles="none", synthetic=True)
+    rc = cmd_upload(a2)
+    if rc == 0 and not a.dry_run:
+        (QUEUE / "done").mkdir(parents=True, exist_ok=True)
+        st = read_state(pkg.name)
+        st["package"] = str(done)
+        pkg.rename(done)
+        write_state(pkg.name, st)
+    elif rc not in (0, EXIT_QUOTA):
+        bad = QUEUE / "failed" / pkg.name
+        bad.parent.mkdir(parents=True, exist_ok=True)
+        if not read_state(pkg.name).get("video_id"):
+            pkg.rename(bad)
+            print(f"Moved to {bad} so the next slot does not retry it.")
+    return rc
+
+
 def cmd_status(a) -> int:
+    if PAUSE.exists():
+        print("SCHEDULE PAUSED (upload/PAUSE exists)")
+    if (QUEUE / "ready").exists():
+        r = sorted(d.name for d in (QUEUE / "ready").glob("*") if d.is_dir())
+        print(f"Queue ready: {len(r)} ({sum((QUEUE / 'ready' / x / 'approved.txt').exists() for x in r)} approved)")
     print(f"Units used today (quota day {quota_day()}): {spent_today()} / budget {DAILY_BUDGET}")
     for f in sorted(STATE.glob("*.json")) if STATE.exists() else []:
         if f.name == "quota.json":
@@ -480,6 +525,8 @@ def main(argv=None) -> int:
                         "animation YouTube shows it only in the expanded description, not as an overlay")
     u.set_defaults(fn=cmd_upload)
     sub.add_parser("resume").set_defaults(fn=cmd_resume)
+    n = sub.add_parser("publish-next", help="scheduled slot: upload the oldest approved queued package")
+    n.add_argument("--dry-run", action="store_true"); n.set_defaults(fn=cmd_publish_next)
     sub.add_parser("status").set_defaults(fn=cmd_status)
     a = ap.parse_args(argv)
     try:

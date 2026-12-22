@@ -54,7 +54,9 @@
   // ---------------- Fluent emoji stickers. Symbols are injected by the renderer (window.SYMBOLS)
   const FACEPOS = {};   // name -> {cx, cy, s} measured from the picture (0..1 of the view box)
   const has = n => !!(NATIVE[n] || (MK.PACK && MK.PACK[n]));
-  const ownFace = n => !!(MK.PACK && MK.PACK[n] && MK.PACK[n].face);
+  // body parts that read wrong with a face on them (a face on a tongue or a lung looks like a creature)
+  const FACELESS = new Set(['tongue', 'mouth', 'lungs', 'anatomical_heart', 'tooth', 'bone', 'nose', 'ear', 'ear_with_hearing_aid', 'foot', 'leg', 'footprints']);
+  const ownFace = n => FACELESS.has(n) || !!(MK.PACK && MK.PACK[n] && MK.PACK[n].face);
 
   function obj(name, x, y, size, o = {}) {
     const t = o.t || 0, ph = o.ph || 0;

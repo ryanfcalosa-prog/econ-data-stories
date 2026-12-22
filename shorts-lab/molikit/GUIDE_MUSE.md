@@ -10,12 +10,20 @@ Every lesson below comes from a real review of a finished video. Follow all of t
    Each scene is the next step of that trip. Never a list of loose facts.
 3. Scene 1 (hook) opens with a paradox or surprising statement plus the question.
    Never start with "Ever wonder" or "Did you know".
-4. Use 4-6 numbered chapters (the templates number them). Halfway, put ONE second question
-   (template "question") that makes the viewer want the second half ("But how does a gas make you cry?").
+4. Use 4-6 numbered chapters (the templates number them). Often a second question halfway
+   (template "question") keeps viewers for the second half ("But how does a gas make you cry?"), but not always.
 5. Include one twist or myth-buster near the end (compare template with a note works well).
 6. The last scene (outro) sums up in one line and asks the viewer a question to comment on.
 7. Length: 120-150 spoken words in 7-10 scenes (45-58 seconds). One idea per scene, max 30 words.
    Short, plain, spoken sentences. Numbers written as words when spoken naturally ("thirty seconds").
+
+## Every video must be different (YouTube rejects mass-produced look-alikes)
+- Do NOT copy the example's scene order. Build the storyline this topic needs: some topics are a
+  journey, some a comparison, some a countdown of numbers, some a myth-buster. Use different templates,
+  orders, backgrounds and heroes. The script is checked against every earlier video and sent back
+  if the scene order, backgrounds, hero or phrases are too similar.
+- Only hook (first) and outro (last) are fixed. Use 0 or 1 "question" scene.
+- Teach something real: each scene adds a new, concrete piece of explanation.
 
 ## The pictures
 - The hero is the object of the topic, drawn with a face (the onion cries, the coffee smiles).

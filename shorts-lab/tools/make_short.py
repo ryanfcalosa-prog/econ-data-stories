@@ -27,6 +27,7 @@ LAB = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_spec      # noqa: E402
 import check_layout    # noqa: E402
+import check_similarity  # noqa: E402
 import check_video     # noqa: E402
 import muse_prompt     # noqa: E402
 
@@ -62,6 +63,8 @@ def write_script(a, out):
             errs, fixes, missing, meta = check_spec.check(spec, a.format)
         except Exception as e:  # noqa: BLE001
             spec, errs, fixes, missing, meta = None, [f"reply was not valid JSON: {e}"], [], [], {}
+        if spec is not None and not errs:
+            errs += check_similarity.check(spec)
         if spec is not None and not errs and not a.no_sources:
             errs += source_problems(spec)
         log.append({"attempt": attempt, "seconds": round(time.time() - t0, 1), "problems": errs, "fixes": fixes, **(info or {})})
@@ -304,6 +307,7 @@ def main():
     ap.add_argument("--srt", action="store_true", help="also write en.srt (off: Shorts carry their own captions)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--script-only", action="store_true", help="stop after the checked script (spec.json)")
+    ap.add_argument("--allow-similar", action="store_true", help="skip the repetition check (re-rendering an old spec)")
     a = ap.parse_args()
     out = os.path.abspath(a.out)
     os.makedirs(out, exist_ok=True)
@@ -320,6 +324,8 @@ def main():
         if a.spec:
             spec = json.load(open(a.spec))
             errs, fixes, missing, meta = check_spec.check(spec, a.format)
+            if not a.allow_similar:
+                errs += check_similarity.check(spec)
             REPORT["fixes"] += fixes
             if errs and not a.force:
                 REPORT["problems"] += errs
@@ -373,6 +379,9 @@ def main():
     preview(frames, durs, a.fps, a.format, os.path.join(out, "preview.jpg"))
     with stage("package"):
         REPORT["package"] = package(spec, out, mp4, a, durs, words)
+    hist = os.path.join(LAB, "build", "history")
+    os.makedirs(hist, exist_ok=True)
+    shutil.copy(os.path.join(out, "spec.json"), os.path.join(hist, f"{time.strftime('%Y%m%d-%H%M%S')}-{os.path.basename(out)}.json"))
     shutil.rmtree(frames, ignore_errors=True)
     return finish(not vp, "; ".join(vp))
 

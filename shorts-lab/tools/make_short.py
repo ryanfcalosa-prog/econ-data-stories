@@ -122,7 +122,8 @@ instead of "scatter" it), states a number the claims do not support, or is a fac
 the cited page. source_says holds the sentences of the cited page that best match the claim (an excerpt, not the whole page).
 Flag a claim as "error" only when source_says CONTRADICTS it or is clearly about something else (wrong paper, wrong year,
 wrong institution or authors). If the excerpt simply does not mention a detail, do not flag it.
-Also flag a scene that only repeats what an earlier scene already said.
+Also flag a scene that only repeats what an earlier scene already said, a question that is never answered (kind "error"),
+and any contested or debated idea stated as settled fact (kind "error").
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
 kind: "error" = false, misleading, wrong word, wrong date/number, or not supported by its source; "repeat" = says again what an

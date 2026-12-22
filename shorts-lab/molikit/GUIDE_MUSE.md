@@ -68,3 +68,5 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Every scene must add something new. Do not tell the same step twice in two scenes (e.g. "the hull bursts" and then "the hull splits"), and do not repeat the same claim for two scenes.
 - Dates: "the 15th century" means the 1400s, not the fifteen hundreds. Say the years ("in the 1400s") rather than centuries, and keep narration, screen text and claim identical.
 - Use the timeline template only when the history itself answers the question. "Archimedes 250 BC" in an ice video, or "Franklin 1752" in a thunder-delay video, is filler.
+- Every question scene must be answered by a later scene or the outro. Never leave the viewer with "maybe".
+- When science is not settled (fingerprints and grip, why we dream, contagious yawns), say so plainly ("scientists still argue") and give the leading ideas; never state a contested idea as fact, and never use an example the research contradicts (fingerprints actually REDUCE friction on smooth glass).

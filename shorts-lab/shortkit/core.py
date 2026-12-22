@@ -284,7 +284,7 @@ def camera(img, p, idx):
     z = 1 + ZOOM * ease_in_out(p)
     w, h = img.size
     cw, ch = w / z, h / z
-    drift = (1 if idx % 2 else -1) * (w - cw) * 0.3 * p
+    drift = (1 if idx % 2 else -1) * (w - cw) * 0.15 * p
     cx = w / 2 + drift
     cy = h * 0.36  # zoom toward the illustration, not the captions
     left = min(max(0, cx - cw / 2), w - cw)
@@ -346,7 +346,8 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
                 prev_last = None
             # dark accents (blue/purple) fade on the dark panel: lighten them over clips
             cap = mix(sc.color, WHITE, 0.45) if reader and sum(sc.color) < 520 else sc.color
-            draw_caption(pen, sc.small, sc.big, cap, t / 1.0)
+            # first scene: caption already fully shown on frame 0 (it doubles as the thumbnail)
+            draw_caption(pen, sc.small, sc.big, cap, t + (1.0 if fi == i and scenes.index(sc) == 0 else 0.0))
             if sc.source:
                 pen.text(W / 2, 1205, sc.source, size=28, color=INK,
                          weight="SemiBold", stroke=4, stroke_color=WHITE)

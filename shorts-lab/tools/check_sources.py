@@ -52,9 +52,14 @@ def relevance(claim_text, title, text):
     kw = words(claim_text)
     if not kw:
         return 1.0
+    def match(w, pool):
+        return w in pool or any(h.startswith(w[:6]) for h in pool if len(w) >= 6)
     have = words(title + " " + text)
-    hit = {w for w in kw if w in have or any(h.startswith(w[:6]) for h in have if len(w) >= 6)}
-    return round(len(hit) / len(kw), 2)
+    full = len({w for w in kw if match(w, have)}) / len(kw)
+    # short titles with no abstract (e.g. Nature news items): does the title's topic appear in the claim?
+    tw = words(title)
+    by_title = len({w for w in tw if match(w, kw)}) / max(1, min(len(tw), 3)) if tw else 0
+    return round(max(full, by_title), 2)
 
 
 def check(claim):
@@ -87,7 +92,7 @@ def check(claim):
                 res = json.loads(body)["result"]
                 doc = res[res["uids"][0]]
                 title = doc.get("title", "")
-                r["year"] = (doc.get("pubdate") or "")[:4]
+                r["year"] = (doc.get("epubdate") or doc.get("pubdate") or "")[:4]
                 r["journal"] = doc.get("fulljournalname") or doc.get("source")
             except Exception:  # noqa: BLE001
                 code = 404   # an id that does not resolve is as good as a dead link
@@ -127,9 +132,10 @@ def main():
     out, bad = [], 0
     for c in spec.get("claims", []):
         r = {"scene": c.get("scene"), "source": c.get("source"), **check(c)}
-        bad += not r["ok"] and not r.get("review")
+        weak = r["ok"] and r.get("relevance") is not None and r["relevance"] < 0.25
+        bad += (not r["ok"] and not r.get("review")) or weak
         out.append(r)
-        print(("OK  " if r["ok"] else "BAD ") + json.dumps(r))
+        print(("UNRELATED " if weak else "OK  " if r["ok"] else "BAD ") + json.dumps(r))
     json.dump(out, open(path.replace(".json", ".sources.json"), "w"), indent=1)
     sys.exit(1 if bad else 0)
 

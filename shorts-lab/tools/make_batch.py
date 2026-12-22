@@ -67,7 +67,9 @@ def main():
             shutil.copytree(os.path.join(out, "package"), tmp)
             for f in ("preview.jpg", "spec.json", "report.json"):
                 shutil.copy(os.path.join(out, f), tmp)
-            if a.approve and rep.get("unverified_sources"):
+            if a.approve and rep.get("needs_human_check"):
+                print("  not auto-approved: the fact review could not run")
+            elif a.approve and rep.get("unverified_sources"):
                 print(f"  not auto-approved: sources a script could not open: {rep['unverified_sources']}")
             elif a.approve:
                 open(os.path.join(tmp, "approved.txt"), "w").write(

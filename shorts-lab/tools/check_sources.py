@@ -28,7 +28,10 @@ def fetch(url, accept=None):
             return r.status, r.read(3_000_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, ""
-    except Exception:  # noqa: BLE001
+    except Exception as e:  # noqa: BLE001
+        # some reputable sites (e.g. HyperPhysics) have a broken https certificate but serve http fine
+        if url.startswith("https://") and ("CERTIFICATE" in str(e).upper() or "SSL" in str(e).upper()):
+            return fetch("http://" + url[len("https://"):], accept)
         return 0, ""
 
 

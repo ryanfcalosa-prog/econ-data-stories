@@ -148,20 +148,26 @@ def fact_review(spec, a):
     t0 = time.time()
     msg = [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}]
     issues = None
-    # never fail open: Muse sometimes spends the whole budget thinking and returns empty content, so retry with
-    # more room; if it still gives nothing, the script goes back
-    for think, budget in ((a.think, 24000), (False, 32000), (True, 32000)):
+    # Muse can loop in its reasoning on this prompt (finish_reason length, empty content) whatever the budget, so:
+    # short tries, a "/no_think" switch, smaller evidence on the second try; if it still fails, the video is made
+    # but marked "not reviewed" and is never auto-approved (a person must check it).
+    for think, budget, short in ((a.think, 20000, False), (False, 12000, True)):
         reply, info = "", {}
+        m = msg if not short else [{"role": "user", "content": REVIEW_PROMPT + json.dumps(
+            {**plain, "claims": [{**c, "source_says": c["source_says"][:500]} for c in plain["claims"]]}, ensure_ascii=False)}]
+        m = [{**m[0], "content": m[0]["content"] + "\n\nAnswer with the JSON now. /no_think"}]
         try:
-            reply, info = call(a.url, a.model, msg, 0.2, think, budget)
+            reply, info = call(a.url, a.model, m, 0.2, think, budget)
             issues = (extract_json(reply) or {}).get("issues") or []
             break
         except Exception as e:  # noqa: BLE001
             print(f"   fact review failed ({e}); think={think} budget={budget} content_chars={len(reply)} info={info}")
     if issues is None:
         REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "failed": True})
-        return ["the fact review could not run (no JSON); keep the script exactly as it is and answer with the same full JSON"]
+        REPORT["needs_human_check"] = True
+        return []
     REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "issues": issues})
+    REPORT["needs_human_check"] = False
     print(f"   fact review: {len(issues)} issue(s) in {time.time() - t0:.0f}s", flush=True)
     # errors and repeats send the script back; true-but-off-topic lines are only noted (they cost rewrites for little gain)
     return [f"fact check ({i.get('kind', 'error')}), scene {i.get('scene')}: '{i.get('text')}' - {i.get('why')}. Better: {i.get('better')}"

@@ -231,6 +231,8 @@ def check(spec, fmt="short"):
         said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
         def backed(n):
             # a rounded figure is fine ("19 g" for 19.35 g, "1.3" for 1.29), within 5% of a claimed number
+            if any(abs(abs(x - y) - n) < 1e-9 for x in claim_nums for y in claim_nums if x != y):
+                return True   # a simple difference of two claimed figures ("60 degrees above boiling")
             return n in claim_nums or any(c and abs(n - c) <= 0.05 * abs(c) and len(f"{n:g}".replace(".", "")) <= len(f"{c:g}".replace(".", "")) for c in claim_nums)
         unbacked = sorted(n for n in said if not backed(n))
         if unbacked:

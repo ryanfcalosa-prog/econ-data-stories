@@ -44,7 +44,7 @@ def messages(topic, fmt="short", avoid=""):
     if fmt == "short":
         # a different suggested shape every run, so scripts do not copy the example's scene order
         import random
-        mid = ["inside", "action", "process", "journey", "reaction", "compare", "number", "myth", "scale", "timeline", "question"]
+        mid = ["inside", "action", "process", "journey", "reaction", "compare", "number", "myth", "scale", "question"]   # timeline only when the history IS the answer
         random.shuffle(mid)
         shape = ["hook"] + mid[:random.randint(5, 7)] + ["outro"]
         ask += (" Suggested scene order for THIS video (change it only if the story needs it, and do NOT copy the example's order): "

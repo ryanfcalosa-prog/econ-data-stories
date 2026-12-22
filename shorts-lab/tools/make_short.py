@@ -139,12 +139,18 @@ def fact_review(spec, a):
                          "source_says": ((c.get("_check") or {}).get("title", "") + " :: " + (c.get("_check") or {}).get("snippet", ""))[:700]}
                         for c in spec.get("claims", [])]}
     t0 = time.time()
-    try:
-        reply, _ = call(a.url, a.model, [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}], 0.2, a.think, 16000)
-        issues = (extract_json(reply) or {}).get("issues") or []
-    except Exception as e:  # noqa: BLE001
-        print("   fact review failed:", e)
-        return []
+    msg = [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}]
+    issues = None
+    for think, budget in ((a.think, 16000), (False, 24000)):   # never fail open: retry once, then send the script back
+        try:
+            reply, _ = call(a.url, a.model, msg, 0.2, think, budget)
+            issues = (extract_json(reply) or {}).get("issues") or []
+            break
+        except Exception as e:  # noqa: BLE001
+            print("   fact review failed:", e)
+    if issues is None:
+        REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "failed": True})
+        return ["the fact review could not run (no JSON); keep the script exactly as it is and answer with the same full JSON"]
     REPORT.setdefault("fact_review", []).append({"seconds": round(time.time() - t0, 1), "issues": issues})
     print(f"   fact review: {len(issues)} issue(s) in {time.time() - t0:.0f}s", flush=True)
     # errors and repeats send the script back; true-but-off-topic lines are only noted (they cost rewrites for little gain)
@@ -442,12 +448,12 @@ def main():
     lo, hi = check_video.DUR[a.format]
     base_speed = a.speed
     for _ in range(3):
-        if total <= hi or a.force:
+        if total <= hi - 0.8 or a.force:   # the encoded video runs a little longer than the voice track
             break
         # a little too long: speak up to 20% faster instead of throwing the script away (Kokoro's speed is not
         # exactly linear, so measure again and repeat)
         fixed = GAP * len(durs) + TAIL
-        need = a.speed * (total - fixed) / (hi - 2.5 - fixed)
+        need = a.speed * (total - fixed) / (hi - 3.0 - fixed)
         if need > base_speed * 1.2 + 1e-6:
             break
         REPORT["fixes"].append(f"voice was {total:.1f} s; re-voiced at speed {need:.3f}")

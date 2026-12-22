@@ -218,9 +218,9 @@
       const dec = (String(p.value).split('.')[1] || '').length;
       const v = lerp(Number(p.from || 0), Number(p.value), eo(k)).toFixed(dec);
       let st = stand(p, 300, 380) + obj(p.hero, 300, 450, 360, { t, mood: mood2(p, tl, d, ['smile', 'wow']) });
-      st += MK.card(560, 170, 460, 340) + `<text x="790" y="250" text-anchor="middle" font-weight="800" font-size="32" fill="#7A6A60" data-k="widget">${esc(p.label || '')}</text>
+      st += MK.card(560, 170, 460, 360) + `<text x="790" y="250" text-anchor="middle" font-weight="800" font-size="32" fill="#7A6A60" data-k="widget">${esc(p.label || '')}</text>
         <text x="790" y="390" text-anchor="middle" font-weight="900" font-size="${MK.textW(v, 120) > 400 ? Math.floor(120 * 400 / MK.textW(v, 120)) : 120}" fill="#FF8A1F" stroke="${INK}" stroke-width="10" paint-order="stroke" data-k="widget">${esc(v)}</text>
-        <text x="790" y="460" text-anchor="middle" font-weight="900" font-size="42" fill="${INK}" data-k="widget">${esc(p.unit || '')}</text>`;
+        <text x="790" y="490" text-anchor="middle" font-weight="900" font-size="42" fill="${INK}" data-k="widget">${esc(p.unit || '')}</text>`;
       if (k >= 1) st += MK.sparkle(1000, 170, 1.3, t, 0) + MK.sparkle(580, 520, 1, t, 2);
       return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };
     },
@@ -268,11 +268,11 @@
     draw(p, tl, d, t, L) {
       const I = (p.items || []).slice(0, 3), n = I.length || 1;
       const vals = I.map(it => Math.max(0.0001, Number(it.value) || 1)), vmax = Math.max(...vals);
-      let st = `<rect x="80" y="640" width="920" height="16" rx="8" fill="#FFF" stroke="${INK}" stroke-width="5"/>`;
-      for (let k = 0; k <= 10; k++) st += `<rect x="${90 + k * 90}" y="${k % 5 ? 620 : 604}" width="6" height="${k % 5 ? 20 : 36}" fill="#FFF" stroke="${INK}" stroke-width="3"/>`;
+      let st = `<rect x="80" y="640" width="800" height="16" rx="8" fill="#FFF" stroke="${INK}" stroke-width="5"/>`;
+      for (let k = 0; k <= 10; k++) st += `<rect x="${90 + k * 78}" y="${k % 5 ? 620 : 604}" width="6" height="${k % 5 ? 20 : 36}" fill="#FFF" stroke="${INK}" stroke-width="3"/>`;
       I.forEach((it, i) => {
-        const x = 1080 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + i * d * 0.2, 0.8 + i * d * 0.2));
-        const size = Math.max(70, 420 * Math.sqrt(vals[i] / vmax)) * k;
+        const x = 110 + 760 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + i * d * 0.2, 0.8 + i * d * 0.2));   // keep clear of the Shorts buttons (x > 900)
+        const size = Math.max(70, Math.min(420, 0.9 * 760 / n) * Math.sqrt(vals[i] / vmax)) * k;
         if (k <= 0) return;
         st += obj(it.object, x, 630 - size / 2 - 10 + bob(t, 6, 2, i), size, { t, ph: i, mood: vals[i] === vmax ? 'proud' : 'wow' });
         st += `<text x="${x}" y="${720}" text-anchor="middle" font-weight="900" font-size="44" fill="#FF8A1F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget">${esc(String(it.value ?? ''))}${esc(it.unit || '')}</text>`;
@@ -288,10 +288,10 @@
     draw(p, tl, d, t, L) {
       const I = (p.items || []).slice(0, 4), n = I.length || 1;
       const prog = eo(seg(tl, 0.2, 0.8 + d * 0.65 * (n - 1) / n));
-      let st = `<rect x="80" y="420" width="920" height="14" rx="7" fill="#FFF" stroke="${INK}" stroke-width="5"/><rect x="80" y="420" width="${920 * prog}" height="14" rx="7" fill="#FF8A1F"/>`;
-      for (let j = 0; j < 3; j++) { const q = (t * 0.35 + j / 3) % 1; st += `<circle cx="${80 + 920 * q * prog}" cy="427" r="${12 + 6 * Math.sin(t * 6 + j)}" fill="#FFD23F" stroke="${INK}" stroke-width="4" opacity="${prog > 0.05 ? 0.9 : 0}"/>`; }
+      let st = `<rect x="80" y="420" width="800" height="14" rx="7" fill="#FFF" stroke="${INK}" stroke-width="5"/><rect x="80" y="420" width="${800 * prog}" height="14" rx="7" fill="#FF8A1F"/>`;
+      for (let j = 0; j < 3; j++) { const q = (t * 0.35 + j / 3) % 1; st += `<circle cx="${80 + 800 * q * prog}" cy="427" r="${12 + 6 * Math.sin(t * 6 + j)}" fill="#FFD23F" stroke="${INK}" stroke-width="4" opacity="${prog > 0.05 ? 0.9 : 0}"/>`; }
       I.forEach((it, i) => {
-        const x = 80 + 920 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + (d * 0.65) * i / n, 0.8 + (d * 0.65) * i / n));
+        const x = 80 + 800 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + (d * 0.65) * i / n, 0.8 + (d * 0.65) * i / n));
         if (k <= 0) return;
         const up = i % 2 === 0;
         st += `<circle cx="${x}" cy="427" r="${18 * k}" fill="#FF8A1F" stroke="${INK}" stroke-width="5"/>`;

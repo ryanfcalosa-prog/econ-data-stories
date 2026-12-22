@@ -89,8 +89,10 @@
     if (k <= 0) return '';
     const dec = (String(to).split('.')[1] || '').length;
     const v = MK.num(lerp(Number(from), Number(to), eo(k)), dec);
-    return card(x - w / 2, y, w, 144, `<text x="${x}" y="${y + 44}" text-anchor="middle" font-weight="700" font-size="28" fill="#7A6A60" data-k="widget">${esc(label)}</text>
-      <text x="${x}" y="${y + 120}" text-anchor="middle" font-weight="900" font-size="54" fill="${color}" data-k="widget">${v}${MK.unitSep(unit)}${esc(unit)}</text>`);
+    const vt = `${v}${MK.unitSep(unit)}${unit}`, fs = Math.min(54, Math.floor(54 * (w - 36) / Math.max(1, textW(vt, 54))));
+    const ls = Math.min(28, Math.floor(28 * (w - 30) / Math.max(1, textW(label, 28))));
+    return card(x - w / 2, y, w, 144, `<text x="${x}" y="${y + 44}" text-anchor="middle" font-weight="700" font-size="${ls}" fill="#7A6A60" data-k="widget">${esc(label)}</text>
+      <text x="${x}" y="${y + 120}" text-anchor="middle" font-weight="900" font-size="${fs}" fill="${color}" data-k="widget">${esc(vt)}</text>`);
   }
   function badgeText(x, y, txt, k, fill = '#FF5F6D') {
     if (k <= 0) return '';

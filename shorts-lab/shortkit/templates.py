@@ -184,7 +184,7 @@ def scenes_from_spec(spec, clips_dir=None):
                 draw = draw_moli_scene(v)
         else:
             draw = DRAWERS.get(typ, draw_list)(v)
-        if typ not in ("question", "moli") and not clip:
+        if typ not in ("question", "moli", "pile", "bed") and not clip and not v.get("launcher"):
             draw = with_moli(draw, s.get("moli", ""))
         out.append(Scene(narration=s["narration"], small=s.get("small", ""),
                          big=s.get("big", ""), draw=draw,
@@ -252,8 +252,16 @@ def draw_seats(v):
     fb, _ = A.get(blocker.get("name"))
     fd, _ = A.get(blocked.get("name"))
 
+    launcher = v.get("launcher") == "moli"
+    moli_state = v.get("moli_state", "happy")
+
     def f(pen, p, t):
         base = 880
+        if launcher:  # Moli is the one who brings the blocker in
+            mx, my, ms = 200, 500, 135
+            A.moli(pen, mx, my, ms, t, moli_state if p > 0.35 else "curious", p)
+            cup_tilt = ease_out(seg(p, 0.3, 0.4))
+            A.coffee_cup(pen, mx + 160, my + 50 - cup_tilt * 30, 70, t, "hot", p)
         # bar and seats sit right of the corner Moli (x<260) and left of the Shorts buttons
         pen.rect((300, base, 930, base + 90), fill=(255, 220, 200), width=8, r=30)
         if v.get("place_label"):
@@ -265,7 +273,7 @@ def draw_seats(v):
             # blocked actor comes in, then gets kicked out by the blocker
             a_in = ease_out(seg(p, 0.05 + i * 0.05, 0.25 + i * 0.05))
             kick = ease_out(seg(p, 0.45 + i * 0.07, 0.6 + i * 0.07))
-            bx = x + kick * (180 if i % 2 else -180)
+            bx = x + kick * (180 if (i % 2 or launcher) else -180)
             by = lerp(200, base - 70, a_in) - kick * 420
             if a_in > 0 and kick < 1:
                 fd(pen, bx, by, 72, t, blocked.get("state", ""), p)
@@ -273,15 +281,21 @@ def draw_seats(v):
                     tag_d = (bx, by)
             b_in = ease_out(seg(p, 0.4 + i * 0.07, 0.6 + i * 0.07))
             if b_in > 0:
-                by2 = lerp(160, base - 70, b_in)
-                fb(pen, x, by2, 72, t, blocker.get("state", ""), p)
-                if i == len(xs) - 1:
-                    tag_b = (x, by2)
+                if launcher:  # arc out of Moli's cup into the seat
+                    sx, sy = 360, 500
+                    bxx = lerp(sx, x, b_in)
+                    by2 = lerp(sy, base - 70, b_in) - math.sin(math.pi * b_in) * 260
+                else:
+                    bxx, by2 = x, lerp(160, base - 70, b_in)
+                fb(pen, bxx, by2, 72, t, blocker.get("state", ""), p)
+                by2 = by2 if b_in < 1 else base - 70
+                if i == 0:
+                    tag_b = (bxx, by2)
         # name tags ride on the molecules themselves, not a legend at the top
         if tag_d:
             pen.label(tag_d[0] + 20, tag_d[1] - 105, str(blocked.get("label", ""))[:20], 38, fill=SKY, t=seg(p, 0.05, 0.2))
         if tag_b:
-            pen.label(tag_b[0] - 40, tag_b[1] - 105, str(blocker.get("label", ""))[:20], 38, fill=PEACH, t=seg(p, 0.4, 0.55))
+            pen.label(tag_b[0] + 30, tag_b[1] - 105, str(blocker.get("label", ""))[:20], 38, fill=PEACH, t=seg(p, 0.4, 0.55))
     return f
 
 
@@ -448,3 +462,76 @@ def clip_to_moli(scene):
     return {"type": "moli", "from": "sleepy" if sleepy else "curious",
             "to": scene.get("moli") if scene.get("moli") in ("wow", "surprised", "happy") else "wow",
             "prop": prop}
+
+
+# ======================================================================
+# Moli as the actor, not the audience
+# ======================================================================
+def draw_pile(v):
+    """{"type":"pile","actor":{...,"label"},"count":6}: molecules drop onto Moli's head
+    one by one and Moli gets heavier-eyed with every one."""
+    act = v.get("actor") or {"name": "molecule", "state": "purple", "label": "adenosine"}
+    fn, _ = A.get(act.get("name"))
+    n = max(3, min(8, int(v.get("count", 6))))
+
+    def f(pen, p, t):
+        cx, cy, s = 540, 760, 210
+        landed = sum(1 for i in range(n) if seg(p, 0.08 + i * 0.09, 0.2 + i * 0.09) >= 1)
+        state = "curious" if landed < 2 else ("thinking" if landed < n - 1 else "sleepy")
+        sink = landed * 6  # head droops under the load
+        A.moli(pen, cx, cy + sink, s, t, state, p)
+        spots = [(-150, -250), (-40, -300), (75, -270), (-100, -360), (20, -390), (-170, -330), (110, -360), (-60, -440)]
+        first = None
+        for i in range(n):
+            k = ease_out(seg(p, 0.08 + i * 0.09, 0.2 + i * 0.09))
+            if k <= 0:
+                continue
+            dx, dy = spots[i]
+            x, y = cx + dx, lerp(-120, cy + sink + dy, k)
+            fn(pen, x, y, 62, t, act.get("state", ""), p)
+            if first is None:
+                first = (x, y)
+        if first and act.get("label"):
+            pen.label(first[0] - 120, first[1] - 40, str(act["label"])[:20], 38, fill=SKY, t=seg(p, 0.12, 0.25))
+        if state == "sleepy":
+            A.zzz(pen, cx + s * 1.1, cy - s * 0.4, 90, t)
+    return f
+
+
+def draw_bed(v):
+    """{"type":"bed","time":"11 PM","tag":"-1 HOUR SLEEP","label":"caffeine"}: Moli in bed,
+    eyes wide open, while caffeine is still sitting in its seats."""
+    blk = v.get("blocker") or {"name": "molecule", "state": "brown", "label": "caffeine"}
+    fb, _ = A.get(blk.get("name"))
+
+    def f(pen, p, t):
+        # night sky strip + moon + clock
+        A.moon(pen, 860, 250, 90, t)
+        A.clock(pen, 200, 250, 80, t)
+        if v.get("time"):
+            pen.label(200, 370, str(v["time"])[:10], 40, fill=WHITE, t=seg(p, 0.05, 0.2))
+        # caffeine still in its seats (small rack above the bed)
+        base = 470
+        pen.rect((330, base, 750, base + 60), fill=(255, 220, 200), width=7, r=22)
+        for i, x in enumerate([385, 485, 585, 685]):
+            pen.line([(x - 42, base - 60), (x - 42, base), (x + 42, base), (x + 42, base - 60)], INK, 10)
+            k = ease_back(seg(p, 0.05 + i * 0.05, 0.2 + i * 0.05))
+            if k > 0.05:
+                fb(pen, x, base - 45, 48 * k, t, blk.get("state", ""), p)
+        if blk.get("label"):
+            pen.label(540, base - 150, (str(blk["label"]) + " still here")[:26], 36, fill=PEACH, t=seg(p, 0.2, 0.35))
+        # bed, Moli tucked in with wide eyes
+        bx, by = 540, 930
+        pen.rect((bx - 360, by - 40, bx + 360, by + 90), fill=BLUE, width=9, r=20)
+        pen.rect((bx - 390, by - 170, bx - 350, by + 150), fill=(150, 100, 70), width=8)
+        A.moli(pen, bx - 200, by - 120, 115, t, "surprised" if p < 0.55 else "wow", p)
+        pen.rect((bx - 90, by - 90, bx + 360, by - 10), fill=PINK, width=8, r=24)
+        # the twist: sleep lost
+        if v.get("tag"):
+            kk = ease_back(seg(p, 0.5, 0.65))
+            if kk > 0.05:
+                pen.label(bx + 150, by - 200, str(v["tag"])[:18], int(56 * min(1, kk)), fill=YELLOW, t=1.0)
+    return f
+
+
+DRAWERS.update({"pile": draw_pile, "bed": draw_bed})

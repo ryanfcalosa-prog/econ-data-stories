@@ -41,6 +41,14 @@ def messages(topic, fmt="short", avoid=""):
            "Choose ONE everyday curious question yourself (food, body, home, weather, animals, gadgets).")
     if avoid:
         ask += f" Do not use these topics: {avoid}."
+    if fmt == "short":
+        # a different suggested shape every run, so scripts do not copy the example's scene order
+        import random
+        mid = ["inside", "action", "process", "journey", "reaction", "compare", "number", "myth", "scale", "timeline", "question"]
+        random.shuffle(mid)
+        shape = ["hook"] + mid[:random.randint(5, 7)] + ["outro"]
+        ask += (" Suggested scene order for THIS video (change it only if the story needs it, and do NOT copy the example's order): "
+                + " -> ".join(shape) + ".")
     ask += f' Use "format": "{fmt}". Answer with the JSON object only.'
     return [{"role": "system", "content": system}, {"role": "user", "content": ask}]
 

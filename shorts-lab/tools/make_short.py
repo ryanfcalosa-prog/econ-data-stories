@@ -356,6 +356,18 @@ def main():
     json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
     total = sum(durs)
     lo, hi = check_video.DUR[a.format]
+    if total > hi and not a.force:
+        # a little too long: speak up to 12% faster instead of throwing the script away
+        fixed = GAP * len(durs) + TAIL
+        need = a.speed * (total - fixed) / (hi - 1.5 - fixed)
+        if need <= 1.12:
+            REPORT["fixes"].append(f"voice was {total:.1f} s; re-voiced at speed {need:.2f}")
+            a.speed = round(need, 3)
+            with stage("voice_refit"):
+                durs, words = tts(spec, out, a)
+            tl = {"durs": durs, "words": words, "tail": TAIL}
+            json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
+            total = sum(durs)
     if not lo <= total <= hi and not a.force:
         REPORT["problems"].append(f"voice is {total:.1f} s, outside {lo}-{hi} s")
         return finish(False, "the narration is too long or too short")

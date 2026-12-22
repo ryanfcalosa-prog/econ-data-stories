@@ -220,7 +220,8 @@
       const k = seg(tl, 0.4, d * 0.6);
       const dec = (String(p.value).split('.')[1] || '').length;
       const v = MK.num(lerp(Number(p.from || 0), Number(p.value), eo(k)), dec);
-      let st = stand(p, 300, 380) + obj(p.hero, 300, 450, 360, { t, mood: mood2(p, tl, d, ['smile', 'wow']) });
+      let st = stand(p, 300, 380) + obj(p.hero, 300 + 14 * Math.sin(t * 1.5), 450 - Math.abs(22 * Math.sin(t * 2.4)), 360, { t, rot: 5 * Math.sin(t * 1.8), mood: mood2(p, tl, d, ['smile', 'wow']) });
+      st += `<circle cx="790" cy="350" r="${250 + 14 * Math.sin(t * 3)}" fill="url(#burst)" opacity="0.7"/>`;
       st += MK.card(560, 170, 460, 360) + `<text x="790" y="250" text-anchor="middle" font-weight="800" font-size="32" fill="#7A6A60" data-k="widget">${esc(p.label || '')}</text>
         <text x="790" y="390" text-anchor="middle" font-weight="900" font-size="${MK.textW(v, 120) > 400 ? Math.floor(120 * 400 / MK.textW(v, 120)) : 120}" fill="#FF8A1F" stroke="${INK}" stroke-width="10" paint-order="stroke" data-k="widget">${esc(v)}</text>
         <text x="790" y="490" text-anchor="middle" font-weight="900" font-size="42" fill="${INK}" data-k="widget">${esc(p.unit || '')}</text>`;
@@ -251,10 +252,10 @@
       const flip = seg(tl, d * 0.45, d * 0.55);
       let st = stand(p, 270, 360) + obj(p.hero, 270 + 18 * Math.sin(t * 1.3), 470 + bob(t, 16, 1.4), 330, { t, rot: 6 * Math.sin(t * 1.9), mood: flip < 1 ? 'sly' : 'wow' });
       const cw = 560, cx = 740;
-      const card1 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="215" text-anchor="middle" font-weight="900" font-size="34" fill="#E0464E" data-k="widget">PEOPLE SAY</text>
-        <text x="${cx}" y="285" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.myth || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.myth || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.myth || '')}</text>`);
-      const card2 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="215" text-anchor="middle" font-weight="900" font-size="34" fill="#2FA36B" data-k="widget">ACTUALLY</text>
-        <text x="${cx}" y="285" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.fact || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.fact || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.fact || '')}</text>`, '#F2FFF6');
+      const card1 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="205" text-anchor="middle" font-weight="900" font-size="34" fill="#E0464E" data-k="widget">PEOPLE SAY</text>
+        <text x="${cx}" y="315" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.myth || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.myth || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.myth || '')}</text>`);
+      const card2 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="205" text-anchor="middle" font-weight="900" font-size="34" fill="#2FA36B" data-k="widget">ACTUALLY</text>
+        <text x="${cx}" y="315" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.fact || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.fact || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.fact || '')}</text>`, '#F2FFF6');
       const sx = 1 - flip * 2;   // card flips over its vertical axis
       st += `<g transform="translate(0 ${bob(t, 10, 1.7, 3)}) rotate(${2.5 * Math.sin(t * 1.2)} ${cx} 270) translate(${cx} 0) scale(${Math.abs(sx) < 0.02 ? 0.02 : Math.abs(sx)} 1) translate(${-cx} 0)">${sx > 0 ? card1 : card2}</g>`;
       const sk = eb(seg(tl, d * 0.22, d * 0.32));

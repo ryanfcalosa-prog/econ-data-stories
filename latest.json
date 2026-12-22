@@ -1,14 +1,113 @@
 {
- "at": "2026-12-22T03:53:41Z",
+ "at": "2026-12-22T06:52:08Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 361,
-  "videos": 22
+  "views": 560,
+  "videos": 33
  },
  "videos": [
+  {
+   "id": "AfvcoWHpr-Q",
+   "title": "Taiwan Was 75th in 1950. Now It Is 8th #Shorts",
+   "published": "2026-12-22T05:46:10Z",
+   "type": "short",
+   "duration_s": 33,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "iuvd3TsR1S4",
+   "title": "Venezuela Was 16th in 1950. Now? #Shorts",
+   "published": "2026-12-22T05:45:18Z",
+   "type": "short",
+   "duration_s": 34,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "SixRnnhjdCk",
+   "title": "The Richest Countries in 2022 #Shorts",
+   "published": "2026-12-22T05:44:15Z",
+   "type": "short",
+   "duration_s": 36,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "zl321bqgCGw",
+   "title": "The Richest Countries in 1950 #Shorts",
+   "published": "2026-12-22T05:42:36Z",
+   "type": "short",
+   "duration_s": 34,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "fi9AeENXZl8",
+   "title": "The Richest Countries in 1950: Where Are They Now?",
+   "published": "2026-12-22T05:08:53Z",
+   "type": "long",
+   "duration_s": 559,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "1-RLPt7tO3k",
+   "title": "Sierra Leone: 11% to 95% renewable #Shorts",
+   "published": "2026-12-22T05:06:45Z",
+   "type": "short",
+   "duration_s": 27,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "v2-ZBwIo0q4",
+   "title": "Renewable electricity by region #Shorts",
+   "published": "2026-12-22T05:06:45Z",
+   "type": "short",
+   "duration_s": 27,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "qMbwDJFOBk0",
+   "title": "Renewable Electricity: Who Went Green, and Who Went the Other Way?",
+   "published": "2026-12-22T05:06:44Z",
+   "type": "long",
+   "duration_s": 513,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "umEHvvagKlc",
+   "title": "The countries that went the other way #Shorts",
+   "published": "2026-12-22T05:06:38Z",
+   "type": "short",
+   "duration_s": 27,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Vm8UPdDNJYI",
    "title": "Countries with the Highest Life Expectancy (1960-2024)",
@@ -16,7 +115,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comments": 1
   },
@@ -60,7 +159,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 154,
+   "views": 155,
    "likes": 0,
    "comments": 0
   },
@@ -277,9 +376,23 @@
  "runs": [
   {
    "workflow": "produce",
+   "started": "2026-12-22T04:44:38Z",
+   "event": "workflow_dispatch",
+   "status": "failure",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50974676082"
+  },
+  {
+   "workflow": "candidates",
+   "started": "2026-12-22T04:16:08Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50970478244"
+  },
+  {
+   "workflow": "produce",
    "started": "2026-12-22T03:52:25Z",
    "event": "workflow_dispatch",
-   "status": "in_progress",
+   "status": "failure",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50966929215"
   },
   {
@@ -470,13 +583,6 @@
    "event": "workflow_dispatch",
    "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50275457371"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T09:51:41Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50270251282"
   }
  ],
  "daily": [],

@@ -254,24 +254,34 @@ def draw_seats(v):
 
     def f(pen, p, t):
         base = 880
-        pen.rect((250, base, 960, base + 90), fill=(255, 220, 200), width=8, r=30)
+        # bar and seats sit right of the corner Moli (x<260) and left of the Shorts buttons
+        pen.rect((300, base, 930, base + 90), fill=(255, 220, 200), width=8, r=30)
         if v.get("place_label"):
-            pen.text(605, base + 45, str(v["place_label"]).upper()[:24], size=36, weight="Black", color=INK)
-        xs = [330, 510, 690, 870]
+            pen.text(615, base + 45, str(v["place_label"]).upper()[:24], size=34, weight="Black", color=INK)
+        xs = [375, 535, 695, 855]
+        tag_d = tag_b = None
         for i, x in enumerate(xs):
-            pen.line([(x - 70, base - 90), (x - 70, base), (x + 70, base), (x + 70, base - 90)], INK, 14)
+            pen.line([(x - 62, base - 90), (x - 62, base), (x + 62, base), (x + 62, base - 90)], INK, 14)
             # blocked actor comes in, then gets kicked out by the blocker
             a_in = ease_out(seg(p, 0.05 + i * 0.05, 0.25 + i * 0.05))
             kick = ease_out(seg(p, 0.45 + i * 0.07, 0.6 + i * 0.07))
             bx = x + kick * (180 if i % 2 else -180)
             by = lerp(200, base - 70, a_in) - kick * 420
             if a_in > 0 and kick < 1:
-                fd(pen, bx, by, 78, t, blocked.get("state", ""), p)
+                fd(pen, bx, by, 72, t, blocked.get("state", ""), p)
+                if i == 0:
+                    tag_d = (bx, by)
             b_in = ease_out(seg(p, 0.4 + i * 0.07, 0.6 + i * 0.07))
             if b_in > 0:
-                fb(pen, x, lerp(160, base - 70, b_in), 78, t, blocker.get("state", ""), p)
-        pen.label(300, 240, str(blocked.get("label", ""))[:20], 40, fill=SKY, t=seg(p, 0.05, 0.2))
-        pen.label(780, 240, str(blocker.get("label", ""))[:20], 40, fill=PEACH, t=seg(p, 0.4, 0.55))
+                by2 = lerp(160, base - 70, b_in)
+                fb(pen, x, by2, 72, t, blocker.get("state", ""), p)
+                if i == len(xs) - 1:
+                    tag_b = (x, by2)
+        # name tags ride on the molecules themselves, not a legend at the top
+        if tag_d:
+            pen.label(tag_d[0] + 20, tag_d[1] - 105, str(blocked.get("label", ""))[:20], 38, fill=SKY, t=seg(p, 0.05, 0.2))
+        if tag_b:
+            pen.label(tag_b[0] - 40, tag_b[1] - 105, str(blocker.get("label", ""))[:20], 38, fill=PEACH, t=seg(p, 0.4, 0.55))
     return f
 
 

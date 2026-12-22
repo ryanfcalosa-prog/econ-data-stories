@@ -48,13 +48,24 @@ use "clip" in exactly 2 or 3 scenes (for emotional/visual moments, never for num
 the last scene uses "question". Clip prompts must never ask for text, letters, logos or numbers."""
 
 
-def call(url, model, messages, temperature):
-    body = json.dumps({"model": model, "messages": messages, "temperature": temperature,
-                       "max_tokens": 6000}).encode()
-    req = urllib.request.Request(url.rstrip("/") + "/chat/completions", data=body,
+def call(url, model, messages, temperature, think, max_tokens):
+    payload = {"model": model, "messages": messages, "temperature": temperature,
+               "max_tokens": max_tokens}
+    if not think:
+        # reasoning models (Muse Glimmer, Qwen3) spend the token budget thinking;
+        # templates that do not know this flag simply ignore it
+        payload["chat_template_kwargs"] = {"enable_thinking": False}
+    req = urllib.request.Request(url.rstrip("/") + "/chat/completions",
+                                 data=json.dumps(payload).encode(),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=600) as r:
-        return json.load(r)["choices"][0]["message"]["content"]
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        data = json.load(r)
+    ch = data["choices"][0]
+    msg = ch["message"]
+    info = {"finish_reason": ch.get("finish_reason"),
+            "usage": data.get("usage"),
+            "reasoning_chars": len(msg.get("reasoning_content") or msg.get("reasoning") or "")}
+    return msg.get("content") or "", info
 
 
 def extract_json(text):
@@ -96,6 +107,9 @@ def main():
     ap.add_argument("--avoid", default="why onions make you cry")
     ap.add_argument("--url", default="http://127.0.0.1:8885/v1")
     ap.add_argument("--model", default="qwen3.8-27b-sglang")
+    ap.add_argument("--think", action="store_true",
+                    help="let the model reason first (slower, needs a big token budget)")
+    ap.add_argument("--max-tokens", type=int, default=0)
     a = ap.parse_args()
 
     ask = (f"Write a Short about: {a.topic}." if a.topic else
@@ -106,15 +120,23 @@ def main():
     log = []
     for attempt in range(1, 4):
         t0 = time.time()
-        reply = call(a.url, a.model, messages, 0.8 if attempt == 1 else 0.5)
+        think = a.think
+        max_tok = a.max_tokens or (20000 if think else 8000)
+        reply, info = call(a.url, a.model, messages, 0.8 if attempt == 1 else 0.5,
+                           think, max_tok)
         dt = time.time() - t0
+        if not reply.strip() and not think:
+            # thinking could not be switched off: retry this attempt with a big budget
+            print("empty content with thinking off; retrying with thinking on")
+            reply, info = call(a.url, a.model, messages, 0.6, True, 20000)
+            dt = time.time() - t0
         try:
             spec = extract_json(reply)
             errs = validate(spec)
         except Exception as e:  # noqa: BLE001
             spec, errs = None, [f"parse error: {e}"]
-        log.append({"attempt": attempt, "seconds": round(dt, 1), "errors": errs})
-        print(f"attempt {attempt}: {dt:.1f}s, errors: {errs or 'none'}")
+        log.append({"attempt": attempt, "seconds": round(dt, 1), "errors": errs, **info})
+        print(f"attempt {attempt}: {dt:.1f}s, {info}, errors: {errs or 'none'}")
         if spec is not None and not errs:
             spec["_generator"] = {"model": a.model, "url": a.url, "attempts": log}
             json.dump(spec, open(a.out, "w"), indent=1, ensure_ascii=False)

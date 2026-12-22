@@ -120,6 +120,7 @@ REVIEW_PROMPT = """You are a strict science fact-checker for a kids-friendly sci
 List every sentence or on-screen text that is false, misleading, uses a scientific word wrongly (e.g. molecules "split" light
 instead of "scatter" it), states a number the claims do not support, or is a fact that does not help answer the video's question. Each claim has "source_says": the real title and start of
 the cited page. Flag a claim whose source_says does not support it (wrong paper, wrong year, wrong institution or authors).
+Also flag a scene that only repeats what an earlier scene already said.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
 Return {"issues": []} if everything is correct.
@@ -435,18 +436,23 @@ def main():
     json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
     total = sum(durs)
     lo, hi = check_video.DUR[a.format]
-    if total > hi and not a.force:
-        # a little too long: speak up to 12% faster instead of throwing the script away
+    base_speed = a.speed
+    for _ in range(3):
+        if total <= hi or a.force:
+            break
+        # a little too long: speak up to 20% faster instead of throwing the script away (Kokoro's speed is not
+        # exactly linear, so measure again and repeat)
         fixed = GAP * len(durs) + TAIL
-        need = a.speed * (total - fixed) / (hi - 1.5 - fixed)
-        if need <= 1.12:
-            REPORT["fixes"].append(f"voice was {total:.1f} s; re-voiced at speed {need:.2f}")
-            a.speed = round(need, 3)
-            with stage("voice_refit"):
-                durs, words = tts(spec, out, a)
-            tl = {"durs": durs, "words": words, "tail": TAIL}
-            json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
-            total = sum(durs)
+        need = a.speed * (total - fixed) / (hi - 2.5 - fixed)
+        if need > base_speed * 1.2 + 1e-6:
+            break
+        REPORT["fixes"].append(f"voice was {total:.1f} s; re-voiced at speed {need:.3f}")
+        a.speed = round(need, 3)
+        with stage("voice_refit"):
+            durs, words = tts(spec, out, a)
+        tl = {"durs": durs, "words": words, "tail": TAIL}
+        json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
+        total = sum(durs)
     if not lo <= total <= hi and not a.force:
         REPORT["problems"].append(f"voice is {total:.1f} s, outside {lo}-{hi} s")
         return finish(False, "the narration is too long or too short")

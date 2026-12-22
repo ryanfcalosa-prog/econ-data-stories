@@ -259,7 +259,7 @@ def check(spec, fmt="short"):
         if s.get("template") == "number":
             vals.append((s.get("value"), s.get("unit")))
         for v, u in vals:
-            if str(u or "").strip().lower() in ("stage", "stages", "step", "steps", "level", "levels", "points", "score"):
+            if str(u or "").strip().lower() in ("stage", "stages", "step", "steps", "level", "levels", "points", "score", "molecules", "molecule", "particles", "atoms", "signals"):
                 errs.append(f"scene {i}: unit '{u}' is a made-up measure; show a real measured number with its source, or use a template without numbers")
         nums = [v for v, _ in vals if isinstance(v, (int, float))]
         if nums and all(v in (0, 1) for v in nums) and len(nums) >= 2:

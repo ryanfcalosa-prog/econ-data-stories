@@ -70,3 +70,4 @@ automatically), hashtags (4-6, last #shorts), tags (8-10 search phrases)}.
 - Use the timeline template only when the history itself answers the question. "Archimedes 250 BC" in an ice video, or "Franklin 1752" in a thunder-delay video, is filler.
 - Every question scene must be answered by a later scene or the outro. Never leave the viewer with "maybe".
 - When science is not settled (fingerprints and grip, why we dream, contagious yawns), say so plainly ("scientists still argue") and give the leading ideas; never state a contested idea as fact, and never use an example the research contradicts (fingerprints actually REDUCE friction on smooth glass).
+- Answer the question most viewers mean ("why do bananas turn brown" = the peel going brown as they ripen, not only cut flesh). Cover the everyday case first.

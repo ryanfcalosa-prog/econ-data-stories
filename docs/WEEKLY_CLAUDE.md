@@ -36,6 +36,7 @@ Work in priority order; stop cleanly if the session runs out.
   numbers only from facts, no computed differences/ratios, year spans allowed in words).
 - Total script length must be within `video.min_words`-`video.max_words` (1200-1400, see `config/channel.yaml`),
   4 shorts per story. Shorter scripts rendered under 8 minutes and were not uploaded (21 Dec 2026).
+- Do the Claude fact check (see guardrails below) and add `claude_review` to each item.
 - Run `python tools/validate_queue.py` until every item is OK, then commit + push to main.
   The produce run still re-checks; if an item fails it falls back to Gemini.
 
@@ -84,11 +85,20 @@ Work in priority order; stop cleanly if the session runs out.
 - Never pick a candidate that involves a country in `topics.avoid_countries` (config/channel.yaml): wars and occupations pull the comments into politics.
 - Prefer divergence and relationship candidates; use country_profile only when no other candidate is strong.
 - No filler sentences ("every record tells part of a larger story", "public numbers give us an objective picture"). Every sentence either sets up a question or delivers a number.
-- The produce run still sends Claude scripts to the Gemini reviewer, which rejects: definitions or explanations
+- **Claude fact check (required since 22 Dec 2026, Ryan).** Claude's scripts are checked by Claude, not Gemini:
+  the daily run has no Claude, so the check happens here, before an item enters queue/ready. For every item:
+  1. Go through the script sentence by sentence (intro, every scene, outro, and every Short) against `story.facts`.
+  2. Each sentence must either restate a fact (rounding allowed; years between two fact years allowed), describe
+     the chart in plain direction words that match the facts (rose, fell, crossed, ended above the median line), or
+     contain no factual claim at all. Rewrite or delete anything else, using the list of rejected patterns below.
+  3. No causes stated as fact, no advice, no political position, no geography read off the map.
+  4. Then add to the item: `"claude_review": {"verdict": "pass", "checked_at": "<ISO time>",
+     "sentences_checked": <N>, "notes": "<what you changed>"}`. `validate_queue.py` fails items without it.
+  The produce run then skips the Gemini review for that item (code checks still run). Items without
+  `claude_review` (and Gemini-written scripts) still go to the Gemini reviewer.
+- Patterns the reviewer has rejected before, so the Claude check must remove them too: definitions or explanations
   not in the facts ("that is the gross rate, which..."), computed ratios ("one in seven", "roughly quadrupled",
   "dozens of places"), and geography read off the map ("bright areas cluster in Europe"). Also rejected (22 Dec): superlatives or rankings the facts do not state ("the biggest regional
   climb", "the only region where it fell", "the lowest median in both years", "the highest of 61 countries"),
   thresholds like "more than fifty points", fractions like "one fifth", and "unusual compared with our other charts".
-  The order of a "Biggest increases" fact may be named ("the biggest increase"), nothing else. A rejected queue script
-  is replaced by a Gemini rewrite, so write strictly inside the facts. (If Gemini is out of quota, the queued
-  script is used as is.)
+  The order of a "Biggest increases" fact may be named ("the biggest increase"), nothing else.

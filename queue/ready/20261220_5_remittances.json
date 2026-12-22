@@ -2550,7 +2550,7 @@
  },
  "script": {
   "title": "Money Sent Home: The Countries Where It Became 30% of the Economy",
-  "intro": "Every month, millions of people working abroad send part of their pay back to their families. That money is called remittances. In 1990, for most countries, it barely registered. By 2025, for a few countries, it had become one of the biggest parts of the whole economy. Today we follow that change across sixty-one countries, from the typical case to the most extreme. Everything here comes from World Bank data, and we only describe what the numbers show. Where the money comes from, and why it grew, is a bigger story than these charts can tell on their own.",
+  "intro": "Many people working abroad send part of their pay back to their families. That money is called remittances. In 1990, for most countries, it barely registered. By 2025, for a few countries, it had become a large share of the whole economy. Today we follow that change across sixty-one countries, from the typical case to the most extreme. Everything here comes from World Bank data, and we only describe what the numbers show. Where the money comes from, and why it grew, is a bigger story than these charts can tell on their own.",
   "scenes": [
    {
     "id": "s1",
@@ -2558,19 +2558,19 @@
    },
    {
     "id": "s2",
-    "narration": "Here is the median line inside a band holding the middle eighty percent of countries. In 1990, that band ran from 0.0 percent to 5.0 percent. In 2025, it ran from 0.1 percent to 10.8 percent. So the bottom barely moved, while the top of the band rose a long way. For most of the world, money sent home is still a small share of the economy. For a growing group at the top, it has become much more important. Watch the top edge of the band as the years pass. It starts at 5.0 percent in 1990 and ends at 10.8 percent in 2025. The bottom edge stays close to zero the whole time."
+    "narration": "Here is the median line inside a band holding the middle eighty percent of countries. In 1990, that band ran from 0.0 percent to 5.0 percent. In 2025, it ran from 0.1 percent to 10.8 percent. So the bottom barely moved, while the top of the band rose a long way. For most of the world, money sent home is still a small share of the economy. For the countries at the top, it has become much more important. Watch the top edge of the band as the years pass. It starts at 5.0 percent in 1990 and ends at 10.8 percent in 2025. The bottom edge starts at 0.0 percent and ends at 0.1 percent."
    },
    {
     "id": "s3",
-    "narration": "Each dot is one country, first in 1990, then in 2025. In 1990, almost all the dots are packed together near the bottom of the scale. By 2025, most of them are still near the bottom, but a handful have climbed far above the rest. That stretched upper tail is the story of this video. A few countries moved into a range that, in 1990, no country in this group occupied at all. This is a good example of why a median alone can mislead. The middle of the distribution moved only a little, while the edge of it moved a long way."
+    "narration": "Each dot is one country, first in 1990, then in 2025. In 1990, almost all the dots are packed together near the bottom of the scale. By 2025, most of them are still near the bottom, but a handful have climbed far above the rest. That stretched upper tail is the story of this video. This is a good example of why a median alone can mislead. The middle of the distribution moved only a little, while the edge of it moved a long way. Compare the two clouds. In 1990, the middle eighty percent of countries ran from 0.0 percent to 5.0 percent. In 2025, it ran from 0.1 percent to 10.8 percent."
    },
    {
     "id": "s4",
-    "narration": "On the map, countries are coloured by their 2025 values, brighter for higher shares and darker for lower ones. Remember the top of the middle band in 2025, 10.8 percent. The brightest countries on this map are above even that, and we will meet some of them next. Keep an eye on Central America as the next chart appears."
+    "narration": "On the map, countries are coloured by their 2025 values, brighter for higher shares and darker for lower ones. Remember the top of the middle band in 2025, 10.8 percent. We will meet the countries at the top next. Keep that number in mind as the next chart appears."
    },
    {
     "id": "s5",
-    "narration": "Here are the biggest increases. Honduras went from 1.7 percent of GDP in 1990 to 30.1 percent in 2025, an increase of 28.4 points. El Salvador rose from 7.6 percent to 27.5 percent. Guatemala went from 1.6 percent to 20.8 percent. Nigeria rose from 0.0 percent to 7.8 percent, Zimbabwe from 0.0 percent to 6.9 percent, and the Philippines from 2.9 percent to 8.5 percent. Three Central American neighbours sit at the top of this list: Honduras, El Salvador and Guatemala. Read the left side of the chart, the 1990 values, and then the right side, the 2025 values. Every line slopes upward. The Honduras line is the steepest, a change of 28.4 points. El Salvador follows with 19.9 points, and Guatemala with 19.3 points."
+    "narration": "Here are the biggest increases. Honduras went from 1.7 percent of GDP in 1990 to 30.1 percent in 2025, an increase of 28.4 points. El Salvador rose from 7.6 percent to 27.5 percent. Guatemala went from 1.6 percent to 20.8 percent. Nigeria rose from 0.0 percent to 7.8 percent, Zimbabwe from 0.0 percent to 6.9 percent, and the Philippines from 2.9 percent to 8.5 percent. Honduras, El Salvador and Guatemala sit at the top of this list. Read the left side of the chart, the 1990 values, and then the right side, the 2025 values. Every line slopes upward. The Honduras line is the steepest, a change of 28.4 points. El Salvador follows with 19.9 points, and Guatemala with 19.3 points."
    },
    {
     "id": "s6",
@@ -2578,11 +2578,11 @@
    },
    {
     "id": "s7",
-    "narration": "By World Bank region, using the median country in each. South Asia rose from 2.5 percent to 7.5 percent. Latin America and the Caribbean went from 0.3 percent to 3.1 percent. Sub-Saharan Africa rose from 0.2 percent to 2.7 percent. The Middle East and North Africa group went from 4.7 percent to 5.4 percent. Europe and Central Asia moved from 0.4 percent to 0.8 percent, and East Asia and the Pacific stayed at 0.8 percent. Very different regional paths. East Asia ended exactly where it began. Follow the regional lines on the chart. The South Asia line ends at 7.5 percent. The Middle East and North Africa line starts at 4.7 percent in 1990 and ends at 5.4 percent. The East Asia and Pacific line starts and ends at 0.8 percent."
+    "narration": "By World Bank region, using the median country in each. South Asia rose from 2.5 percent to 7.5 percent. Latin America and the Caribbean went from 0.3 percent to 3.1 percent. Sub-Saharan Africa rose from 0.2 percent to 2.7 percent. The Middle East and North Africa group went from 4.7 percent to 5.4 percent. Europe and Central Asia moved from 0.4 percent to 0.8 percent, and East Asia and the Pacific stayed at 0.8 percent. Very different regional paths. East Asia ended exactly where it began. Follow the regional lines on the chart. The South Asia line ends at 7.5 percent. The Middle East and North Africa line starts at 4.7 percent in 1990 and ends at 5.4 percent. The East Asia and Pacific line starts and ends at 0.8 percent. Six regions, six medians. In 2025, South Asia at 7.5 percent, the Middle East and North Africa at 5.4 percent, and Latin America and the Caribbean at 3.1 percent."
    },
    {
     "id": "s8",
-    "narration": "Let's spotlight Honduras. In 1990, remittances were 1.7 percent of its GDP, not far from the median line. Then the line starts to climb, and it keeps climbing, all the way to 30.1 percent in 2025. Put simply, money sent home by people working abroad is now a very large part of the economy of Honduras, at 30.1 percent of GDP. Its line ends far above the median line. Compare the two lines on this chart: the median, which ends at 1.6 percent, and Honduras, which ends at 30.1 percent."
+    "narration": "Let's spotlight Honduras. In 1990, remittances were 1.7 percent of its GDP, not far from the median line. Then the line climbs, to 30.1 percent in 2025. Put simply, money sent home by people working abroad is now a very large part of the economy of Honduras, at 30.1 percent of GDP. Its line ends far above the median line. Compare the two lines on this chart: the median, which ends at 1.6 percent, and Honduras, which ends at 30.1 percent."
    },
    {
     "id": "s9",
@@ -2590,10 +2590,10 @@
    },
    {
     "id": "s10",
-    "narration": "The final count. Of 61 countries, 48 rose and 13 fell between 1990 and 2025. So for most countries, money sent home became a bigger share of the economy. The median went from 0.4 percent to 1.6 percent. But the headline is at the very top, where Honduras reached 30.1 percent and El Salvador 27.5 percent. Guatemala, at 20.8 percent, completes the top three. For a few countries, money sent home is no longer a side story. It is a central part of the economy. So, three numbers to remember: 48 countries rose, 13 countries fell, and at the very top, Honduras reached 30.1 percent of GDP."
+    "narration": "The final count. Of 61 countries, 48 rose and 13 fell between 1990 and 2025. So for most countries, money sent home became a bigger share of the economy. The median went from 0.4 percent to 1.6 percent. But the headline is among the biggest increases, where Honduras reached 30.1 percent and El Salvador 27.5 percent. Guatemala reached 20.8 percent. For a few countries, money sent home is no longer a side story. It is a central part of the economy. So, three numbers to remember: 48 countries rose, 13 countries fell, and Honduras reached 30.1 percent of GDP."
    }
   ],
-  "outro": "Money sent home rarely makes the news, but in some countries it rivals entire industries. If you have ever sent money to family in another country, or received it, tell us in the comments where you send it from and to. And subscribe to Median World for more stories told only with public data."
+  "outro": "Money sent home rarely makes the news, but in a few countries it is now a large share of the economy. If you have ever sent money to family in another country, or received it, tell us in the comments where you send it from and to. And subscribe to Median World for more stories told only with public data."
  },
  "meta": {
   "description": "Remittances are the money people working abroad send home. In 1990 the median of 61 large countries received 0.4% of GDP; in 2025, 1.6%.\n\nAt the top: Honduras rose from 1.7% to 30.1% of GDP, El Salvador from 7.6% to 27.5%, Guatemala from 1.6% to 20.8%. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #remittances #economics",
@@ -2615,15 +2615,15 @@
  "shorts": [
   {
    "scene_id": "s8",
-   "hook": "This country runs on money sent home",
+   "hook": "Money sent home: 1990 vs 2025",
    "title": "Honduras: remittances at 30.1% of GDP",
    "narration": "In 1990, money sent home by Hondurans working abroad equalled 1.7 percent of the economy. In 2025, it equalled 30.1 percent. Full story on Median World."
   },
   {
    "scene_id": "s5",
-   "hook": "Three neighbours top the list",
+   "hook": "Three countries top the list",
    "title": "The biggest remittance increases",
-   "narration": "Honduras went from 1.7 percent of GDP in remittances in 1990 to 30.1 percent in 2025. El Salvador went from 7.6 percent to 27.5 percent, and Guatemala from 1.6 percent to 20.8 percent. Three neighbours at the top of the list. Watch the full story on Median World."
+   "narration": "Honduras went from 1.7 percent of GDP in remittances in 1990 to 30.1 percent in 2025. El Salvador went from 7.6 percent to 27.5 percent, and Guatemala from 1.6 percent to 20.8 percent. Three countries at the top of the list. Watch the full story on Median World."
   },
   {
    "scene_id": "s9",
@@ -2637,5 +2637,12 @@
    "title": "Remittances: 1990 vs 2025",
    "narration": "Of 61 large countries, 48 saw remittances rise as a share of GDP between 1990 and 2025, and 13 saw them fall. The median went from 0.4 percent to 1.6 percent. Full story on Median World."
   }
- ]
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-22T05:20:00Z",
+  "sentences_checked": 108,
+  "by": "Claude (thread session, 22 Dec)",
+  "notes": "Removed 'millions of people', 'biggest parts of the economy', 'no country occupied that range', map reading, 'Central American neighbours', 'top three' (levels not ranked in facts), 'rivals entire industries', intermediate-year claims."
+ }
 }

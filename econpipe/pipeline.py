@@ -111,7 +111,9 @@ def full_text(script: dict) -> str:
 
 
 def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offline: bool,
-                         first_draft: dict | None = None) -> dict:
+                         first_draft: dict | None = None, claude_reviewed: bool = False) -> dict:
+    """claude_reviewed: the queued draft was fact-checked by the weekly Claude session (item["claude_review"]),
+    so it skips the Gemini review; the code checks (numbers, policy, length, repetition) still apply."""
     target = cfg["video"]["target_words"]
     openers = [h.get("opener", "") for h in history[-12:] if h.get("opener")]
     sd = story.to_dict()
@@ -146,6 +148,10 @@ def write_checked_script(llm, story: Story, cfg: dict, history: list[dict], offl
         ov = checks.script_overlap(text, history, cfg["anti_repetition"])
         if ov > cfg["anti_repetition"]["script_overlap_max"]:
             problems.append(f"script reuses {ov:.0%} of recent phrasing")
+        if not problems and attempt == 0 and first_draft and claude_reviewed:
+            log(f"[script] {words} words passed code checks; fact-checked by Claude, no Gemini review needed")
+            script["_words"] = words
+            return script
         if not problems:
             log(f"[script] {words} words passed code checks; running Gemini review")
             try:
@@ -243,7 +249,8 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         story = Story(**item["story"])
         log(f"[queue] using queued story '{story.working_title}' ({item['_path'].name})")
         try:
-            script = write_checked_script(llm, story, cfg, state["history"], offline, first_draft=item["script"])
+            script = write_checked_script(llm, story, cfg, state["history"], offline, first_draft=item["script"],
+                                          claude_reviewed=checks.claude_review_ok(item))
             queued_shorts, queued_meta = item.get("shorts"), item.get("meta", {})
         except Abort as exc:
             log(f"[queue] queued story failed checks, falling back to Gemini topics: {exc}")

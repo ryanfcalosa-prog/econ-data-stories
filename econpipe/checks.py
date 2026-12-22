@@ -111,6 +111,12 @@ def story_allowed(story: dict, history: list[dict], cfg: dict) -> tuple[bool, st
     return True, "ok"
 
 
+def claude_review_ok(item: dict) -> bool:
+    """A queued item carries the weekly Claude session's fact check (see docs/WEEKLY_CLAUDE.md)."""
+    r = item.get("claude_review") or {}
+    return r.get("verdict") == "pass" and bool(r.get("checked_at")) and int(r.get("sentences_checked", 0)) > 0
+
+
 def word_range(cfg_video: dict) -> tuple[int, int]:
     """Accepted script length in words (queued and Gemini scripts alike)."""
     t = cfg_video["target_words"]

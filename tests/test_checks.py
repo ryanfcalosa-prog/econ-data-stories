@@ -53,3 +53,11 @@ def test_label_spread_and_countup():
     assert all(b - a >= 0.069 for a, b in zip(sorted(out), sorted(out)[1:]))
     assert count_up("$4,567", 0.5) == "$2,284"
     assert count_up("+2.3%", 1.0) == "+2.3%"
+
+
+def test_claude_review_ok():
+    from econpipe.checks import claude_review_ok
+    assert not claude_review_ok({})
+    assert not claude_review_ok({"claude_review": {"verdict": "fail", "checked_at": "x", "sentences_checked": 3}})
+    assert claude_review_ok({"claude_review": {"verdict": "pass", "checked_at": "2026-12-22T05:00:00Z",
+                                               "sentences_checked": 3}})

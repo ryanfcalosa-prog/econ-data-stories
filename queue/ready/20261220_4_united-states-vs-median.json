@@ -2684,11 +2684,11 @@
    },
    {
     "id": "s2",
-    "narration": "Here is the United States on the world map. We start here only to place it, not to explain anything about it. Everything in this video comes from public statistics from the World Bank and Our World in Data. No forecasts, no opinions about policy, just how the numbers moved since 1990, and where the United States stands against the global middle today. As we go, try to guess before each chart whether the United States will sit above the median, below it, or close to it. The answers are not always the ones you would expect from the richest large economies."
+    "narration": "Here is the United States on the world map. We start here only to place it, not to explain anything about it. Everything in this video comes from public statistics from the World Bank and Our World in Data. No forecasts, no opinions about policy, just how the numbers moved since 1990, and where the United States stands against the global middle today. As we go, try to guess before each chart whether the United States will sit above the median, below it, or close to it. The answers are not always the ones you would expect."
    },
    {
     "id": "s3",
-    "narration": "First, food. The daily calorie supply per person in the United States was 3,509 kilocalories in 1990. By 2024, it reached 3,950. The median country went from 2,418 to 2,931. So both lines rose, but the United States started higher and stayed far above the middle. In 2024, it ranked number 2 of 117 large countries, where number one is the highest. The gap with the typical country is very wide, and it stayed wide over the whole period. Read the two end points again. The United States at 3,950 kilocalories in 2024. The median country at 2,931. On this chart, the orange line stays above the dashed line from the first year to the last."
+    "narration": "First, food. The daily calorie supply per person in the United States was 3,509 kilocalories in 1990. By 2024, it reached 3,950. The median country went from 2,418 to 2,931. So both lines rose, but the United States started higher and stayed far above the middle. In 2024, it ranked number 2 of 117 large countries, where number one is the highest. The gap with the typical country is very wide in both years. Read the two end points again. The United States at 3,950 kilocalories in 2024. The median country at 2,931. On this chart, the orange line is above the dashed line at both ends."
    },
    {
     "id": "s4",
@@ -2696,11 +2696,11 @@
    },
    {
     "id": "s5",
-    "narration": "Now exports, measured as a share of the economy. Here the United States is below the typical country. In 1990, exports were 9.3 percent of its GDP. In 2024, they were 11.0 percent. The median country went from 23.1 percent to 30.8 percent. So the typical country rose faster and further, and the gap widened. Note what this chart measures: exports as a share of GDP, not the total value of exports. On that share, the United States stayed below the typical country in both years. On this chart, the orange line sits below the dashed line from start to finish: 9.3 percent against 23.1 percent in 1990, and 11.0 percent against 30.8 percent in 2024."
+    "narration": "Now exports, measured as a share of the economy. Here the United States is below the typical country. In 1990, exports were 9.3 percent of its GDP. In 2024, they were 11.0 percent. The median country went from 23.1 percent to 30.8 percent. So both rose, and the gap between them widened. Note what this chart measures: exports as a share of GDP, not the total value of exports. On that share, the United States stayed below the typical country in both years. On this chart, the orange line sits below the dashed line at both ends: 9.3 percent against 23.1 percent in 1990, and 11.0 percent against 30.8 percent in 2024."
    },
    {
     "id": "s6",
-    "narration": "Female labor force participation, the share of women aged fifteen and over who are working or looking for work. In the United States it was 56.0 percent in 1990 and 56.3 percent in 2025, almost unchanged over thirty-five years. The American line is close to flat from start to finish. The median country moved from 48.1 percent to 53.7 percent. The two lines are now close together. In 2025, the United States ranked number 51 of 121 large countries. That puts it close to the middle of the list. Follow the dashed line from left to right. It rises from 48.1 percent to 53.7 percent, moving toward the orange line, which stays near 56 percent the whole time."
+    "narration": "Female labor force participation, the share of women aged fifteen and over who are working or looking for work. In the United States it was 56.0 percent in 1990 and 56.3 percent in 2025, almost unchanged over thirty-five years. The American figure barely moved between those two years. The median country moved from 48.1 percent to 53.7 percent. The two lines are now close together. In 2025, the United States ranked number 51 of 121 large countries. That puts it close to the middle of the list. Follow the dashed line from left to right. It rises from 48.1 percent to 53.7 percent, moving toward the orange line, which starts at 56.0 percent and ends at 56.3 percent."
    },
    {
     "id": "s7",
@@ -2741,7 +2741,7 @@
  "shorts": [
   {
    "scene_id": "s8",
-   "hook": "The biggest gap in the video",
+   "hook": "Far above the typical country",
    "title": "US GDP per person vs the median country",
    "narration": "In 1990, GDP per person in the United States was $39,200. In 2025, $67,946. The median country among large countries went from $2,742 to $4,809. The United States ranked number 5 of 120. Full story on Median World."
   },
@@ -2763,5 +2763,12 @@
    "title": "US manufacturing vs the world",
    "narration": "In 1997, manufacturing was 16.0 percent of the US economy, almost level with the median country at 16.3 percent. By 2024, the United States was at 9.9 percent, and the median country at 12.9 percent. Full story on Median World."
   }
- ]
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-22T05:20:00Z",
+  "sentences_checked": 121,
+  "by": "Claude (thread session, 22 Dec)",
+  "notes": "Removed 'richest economies' label, 'rose faster and further', claims about years between the end points ('from start to finish', 'the whole time', 'stays near 56'), and the 'biggest gap' hook."
+ }
 }

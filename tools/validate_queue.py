@@ -43,6 +43,9 @@ def validate(p: Path, cfg: dict, history: list[dict]) -> list[str]:
     sim = checks.title_too_similar(script.get("title", ""), history, cfg["anti_repetition"])
     if sim:
         probs.append(f"title too similar to '{sim}'")
+    if not checks.claude_review_ok(item):
+        probs.append('claude_review missing: fact-check every sentence against the facts, then add '
+                     '"claude_review": {"verdict": "pass", "checked_at": "<ISO time>", "sentences_checked": N, "notes": "..."}')
     meta = item.get("meta", {})
     for k in ("description", "tags", "thumbnail_text", "comment"):
         if not meta.get(k):

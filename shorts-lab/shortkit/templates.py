@@ -361,7 +361,8 @@ def draw_question_moli(v):
 
     def f(pen, p, t):
         base(pen, p, t)
-        A.moli(pen, 860, 1030, 120, t, "curious" if p < 0.5 else "happy", p)
+        # under the bubble, right of its tail; stays left of the Shorts buttons (x>930)
+        A.moli(pen, 770, 1125, 90, t, "curious" if p < 0.5 else "happy", p)
     return f
 
 
@@ -407,7 +408,7 @@ def draw_moli_scene(v):
             dx += math.sin(t * 60) * 18 * (1 - k_flip)
         pop = 1 + 0.18 * math.sin(math.pi * k_flip) if 0 < k_flip < 1 else 1
         # burst behind Moli at the flip
-        if p >= flip:
+        if p >= flip and v.get("burst", True):
             kb = ease_out(seg(p, flip, flip + 0.25))
             for i in range(14):
                 a = i * math.pi / 7 + t * 0.4
@@ -423,14 +424,14 @@ def draw_moli_scene(v):
                 k = ease_in_out(seg(p, 0.12, 0.35)) - ease_in_out(seg(p, flip + 0.05, flip + 0.25))
                 px, py = lerp(830, cx + s * 0.75, k), lerp(900, cy + s * 0.55, k)
                 if 0.35 < p < flip:  # sip
-                    pen.text(cx + s * 1.05, cy - s * 0.55, "sip...", size=64, weight="Black", color=COFFEE_TXT,
+                    pen.text(cx - s * 1.45, cy - s * 0.1, "sip...", size=64, weight="Black", color=COFFEE_TXT,
                              stroke=5, stroke_color=WHITE)
             fn(pen, px, py, ps, t, prop.get("state", ""), p)
         if action == "think" and p < flip:
             for i in range(3):
                 pen.circle(cx + s * (0.9 + i * 0.25), cy - s * (1.0 + i * 0.3), 14 + i * 10,
                            fill=WHITE, width=5)
-        if p >= flip and st_to in ("wow", "surprised"):
+        if p >= flip and st_to in ("wow", "surprised") and v.get("burst", True):
             kk = ease_back(seg(p, flip, flip + 0.15))
             if kk > 0.1:
                 pen.text(cx - s * 1.05, cy - s * 1.15, "!", size=int(150 * kk), weight="Black",

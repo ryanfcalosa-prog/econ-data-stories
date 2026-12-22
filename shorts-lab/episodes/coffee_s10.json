@@ -1,0 +1,138 @@
+{
+ "title": "Why does coffee wake you up?",
+ "scenes": [
+  {
+   "narration": "Why does one cup of coffee wake you up so fast?",
+   "small": "Moli wants to know",
+   "big": "WHY DOES COFFEE WAKE YOU UP?",
+   "visual": {
+    "type": "moli",
+    "from": "sleepy",
+    "to": "wow",
+    "prop": {
+     "name": "coffee_cup",
+     "state": "hot"
+    },
+    "action": "drink"
+   },
+   "moli": "wow",
+   "source_line": ""
+  },
+  {
+   "narration": "All day long, a chemical called adenosine piles up in your brain, and the more it piles up, the sleepier you feel.",
+   "small": "The sleepy chemical",
+   "big": "ADENOSINE PILES UP",
+   "visual": {
+    "type": "pile",
+    "actor": {
+     "name": "molecule",
+     "state": "purple",
+     "label": "adenosine"
+    },
+    "count": 7
+   },
+   "moli": "sleepy",
+   "source_line": "Source: Fredholm et al., Pharmacological Reviews, 1999"
+  },
+  {
+   "narration": "Coffee brings in caffeine, which grabs adenosine's seats in your brain, so the sleepy signal can't get through.",
+   "small": "Seat stolen",
+   "big": "CAFFEINE TAKES THE SEATS",
+   "visual": {
+    "type": "seats",
+    "launcher": "moli",
+    "moli_state": "happy",
+    "blocker": {
+     "name": "molecule",
+     "state": "brown",
+     "label": "caffeine"
+    },
+    "blocked": {
+     "name": "molecule",
+     "state": "purple",
+     "label": "adenosine"
+    },
+    "place_label": "brain receptors"
+   },
+   "moli": "happy",
+   "source_line": "Source: Fredholm et al., Pharmacological Reviews, 1999"
+  },
+  {
+   "narration": "Here's the twist. In one study, a big dose of caffeine taken six hours before bed still cut sleep by more than an hour.",
+   "small": "Six hours later...",
+   "big": "STILL STEALING SLEEP",
+   "visual": {
+    "type": "bed",
+    "time": "11 PM",
+    "tag": "-1 HOUR SLEEP",
+    "blocker": {
+     "name": "molecule",
+     "state": "brown",
+     "label": "caffeine"
+    }
+   },
+   "moli": "surprised",
+   "source_line": "Source: Drake et al., J Clin Sleep Med, 2013"
+  },
+  {
+   "narration": "And people in that study underestimated how much sleep they had lost.",
+   "small": "Easy to miss",
+   "big": "YOU MAY NOT NOTICE",
+   "visual": {
+    "type": "moli",
+    "from": "happy",
+    "to": "happy",
+    "prop": {
+     "name": "clock"
+    },
+    "action": "look",
+    "burst": false
+   },
+   "moli": "happy",
+   "source_line": "Source: Drake et al., J Clin Sleep Med, 2013"
+  },
+  {
+   "narration": "When caffeine finally fades, adenosine takes its seats back and the sleepiness returns.",
+   "small": "Seats taken back",
+   "big": "SLEEPINESS RETURNS",
+   "visual": {
+    "type": "seats",
+    "blocker": {
+     "name": "molecule",
+     "state": "purple",
+     "label": "adenosine"
+    },
+    "blocked": {
+     "name": "molecule",
+     "state": "brown",
+     "label": "caffeine"
+    },
+    "place_label": "brain receptors"
+   },
+   "moli": "sleepy",
+   "source_line": "Source: Fredholm et al., Pharmacological Reviews, 1999"
+  },
+  {
+   "narration": "What time is your last cup of coffee?",
+   "small": "Tell us below",
+   "big": "YOUR LAST CUP?",
+   "visual": {
+    "type": "question",
+    "text": "What time is your last cup of coffee?"
+   },
+   "moli": "curious",
+   "source_line": ""
+  }
+ ],
+ "claims": [
+  {
+   "text": "Adenosine builds up while awake and promotes sleepiness; caffeine blocks adenosine receptors",
+   "url": "https://doi.org/10.1016/s0031-6997(24)01396-6"
+  },
+  {
+   "text": "400 mg caffeine 6 h before bed reduced objectively measured total sleep time by more than one hour (AASM release; Drake 2013); self-reported (diary) loss was smaller, 41 min",
+   "url": "https://doi.org/10.5664/jcsm.3170"
+  }
+ ],
+ "description": "Why does coffee wake you up? Caffeine takes adenosine's seats in your brain. Sources: Fredholm et al., Pharmacological Reviews 1999; Drake et al., Journal of Clinical Sleep Medicine 2013 (doi:10.5664/jcsm.3170)."
+}

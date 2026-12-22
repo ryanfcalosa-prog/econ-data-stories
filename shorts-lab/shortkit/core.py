@@ -193,11 +193,13 @@ def draw_caption(pen: Pen, small: str, big: str, color, t_local: float,
         pen.text(W / 2, y - 20 * (1 - k1), small, size=50, color=WHITE,
                  weight="Bold", stroke=5, stroke_color=INK)
     if k2 > 0:
-        size = 104
-        lines = wrap(pen, big, size, 900)
-        while len(lines) > 2 and size > 60:
-            size -= 8
-            lines = wrap(pen, big, size, 900)
+        # centred at x=540, so 760 px keeps it left of the Shorts buttons (x>930)
+        size, max_w = 104, 760
+        lines = wrap(pen, big, size, max_w)
+        while size > 60 and (len(lines) > 2 or
+                             max(pen.text_width(ln, size, "Black") for ln in lines) > max_w):
+            size -= 6
+            lines = wrap(pen, big, size, max_w)
         s = int(size * (0.6 + 0.4 * k2))
         for i, ln in enumerate(lines):
             pen.text(W / 2, y + 95 + i * (size + 8), ln, size=s, color=color,

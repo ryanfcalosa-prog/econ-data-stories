@@ -238,10 +238,21 @@ def load_timings(scenes, timing_json: Optional[str]):
 class ClipReader:
     """Streams frames of a background clip, cover-cropped to W x H."""
 
-    def __init__(self, path):
+    def __init__(self, path, fit=None):
+        # fit: scene length; a longer clip is sped up so its ending (the payoff) is shown
+        speed = ""
+        if fit:
+            try:
+                dur = float(subprocess.run(
+                    ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                     "csv=p=0", path], capture_output=True, text=True).stdout.strip())
+                if dur > fit + 0.1:
+                    speed = f"setpts=PTS*{fit / dur:.4f},"
+            except ValueError:
+                pass
         self.proc = subprocess.Popen(
             ["ffmpeg", "-v", "error", "-i", path, "-vf",
-             f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+             f"{speed}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
             stdout=subprocess.PIPE)
         self.last = None
@@ -282,7 +293,7 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
     fi = 0
     for sc in scenes:
         n = int(round(sc.duration * FPS))
-        reader = ClipReader(sc.clip) if sc.clip else None
+        reader = ClipReader(sc.clip, fit=sc.duration) if sc.clip else None
         for i in range(n):
             t = i / FPS
             p = i / max(1, n - 1)

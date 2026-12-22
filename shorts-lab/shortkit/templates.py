@@ -214,12 +214,12 @@ def draw_actors(v):
 
     def f(pen, p, t):
         if n == 1:
-            _actor(pen, acts[0], 540, 640, 250, t, p, 0.0)
+            _actor(pen, acts[0], 540, 600, 320, t, p, 0.0)
             return
         if n == 2:
-            pos, s = [(290, 640), (790, 640)], 170
+            pos, s = [(255, 680), (825, 680)], 200
         else:
-            pos, s = [(250, 520), (790, 520), (520, 920)], 140
+            pos, s = [(255, 470), (825, 470), (540, 900)], 175
         for i, a in enumerate(acts):
             _actor(pen, a, pos[i][0], pos[i][1], s, t, p, i * 0.22)
         if n >= 2 and link != "none":
@@ -233,7 +233,7 @@ def draw_actors(v):
                 if k > 0.6:
                     pen.text(mid_x, mid_y, sym, size=48, weight="Black")
             if n == 3 and link == "arrow":
-                pen.arrow(520, 640, 520, 760, t=ease_out(seg(p, 0.45, 0.65)), width=12, head=26)
+                pen.arrow(540, 600, 540, 680, t=ease_out(seg(p, 0.45, 0.65)), width=12, head=26)
     return f
 
 

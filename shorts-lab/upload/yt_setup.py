@@ -54,7 +54,9 @@ def pkce():
 
 def step1(msg=""):
     return f"""{msg}<p><b>Langkah 1.</b> Pilih file JSON klien OAuth (Desktop app) yang tadi diunduh.</p>
-<form method=post enctype=multipart/form-data action="client"><input type=file name=f accept=".json,application/json">
+<form method=post enctype=multipart/form-data action="client"><input type=file name=f>
+<p><small>Kalau file tidak bisa dipilih: buka file JSON itu, salin seluruh isinya, tempel di sini.</small></p>
+<textarea name=t rows=4 placeholder='{"installed":{"client_id":...}}'></textarea>
 <button class=b>Lanjut</button></form>"""
 
 
@@ -97,12 +99,16 @@ def save(creds: dict):
 
 
 def parse_multipart_json(body: bytes, ctype: str) -> dict:
+    """The uploaded file if it holds JSON, else the pasted text field."""
     boundary = ctype.split("boundary=")[1].strip('"').encode()
     for part in body.split(b"--" + boundary):
-        if b"\r\n\r\n" in part and b"filename=" in part.split(b"\r\n\r\n", 1)[0]:
-            data = part.split(b"\r\n\r\n", 1)[1].rsplit(b"\r\n", 1)[0]
-            return json.loads(data.decode("utf-8"))
-    raise ValueError("no file")
+        if b"\r\n\r\n" not in part:
+            continue
+        head, data = part.split(b"\r\n\r\n", 1)
+        data = data.rsplit(b"\r\n", 1)[0].strip()
+        if data.startswith(b"{"):
+            return json.loads(data.decode("utf-8-sig"))
+    raise ValueError("no json")
 
 
 def make_handler(path_token: str):
@@ -176,8 +182,9 @@ def main():
     ap.add_argument("--host", default="100.68.207.9", help="bind address (Tailscale IP by default)")
     ap.add_argument("--port", type=int, default=8797)
     ap.add_argument("--minutes", type=int, default=30)
+    ap.add_argument("--token", default="", help="fixed link path (default: random)")
     a = ap.parse_args()
-    tok = secrets.token_urlsafe(9)
+    tok = a.token or secrets.token_urlsafe(9)
     srv = ThreadingHTTPServer((a.host, a.port), make_handler(tok))
     threading.Timer(a.minutes * 60, srv.shutdown).start()
     print(f"Open on the phone (Tailscale on): http://{a.host}:{a.port}/{tok}/", flush=True)

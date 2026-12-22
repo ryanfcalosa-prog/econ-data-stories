@@ -109,6 +109,34 @@ def check(claim):
                 pass
             _, body2 = fetch(url)
             text += " " + strip_html(body2)[:20000]
+    elif re.search(r"\.pdf($|\?)", url, re.I):
+        r = {"url": url}
+        req = urllib.request.Request(url, headers=UA)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                code, raw = resp.status, resp.read(20_000_000)
+        except urllib.error.HTTPError as e:
+            code, raw = e.code, b""
+        except Exception:  # noqa: BLE001
+            code, raw = 0, b""
+        if raw:
+            import shutil
+            import subprocess
+            import tempfile
+            if shutil.which("pdftotext"):
+                with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+                    f.write(raw)
+                    f.flush()
+                    text = subprocess.run(["pdftotext", "-l", "20", f.name, "-"], capture_output=True, text=True).stdout
+            else:
+                try:
+                    from pypdf import PdfReader
+                    import io
+                    text = " ".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(raw)).pages[:20])
+                except Exception:  # noqa: BLE001
+                    text = ""
+            text = re.sub(r"\s+", " ", text)
+            title = text[:120]
     elif url.startswith("http"):
         code, body = fetch(url)
         r = {"url": url}

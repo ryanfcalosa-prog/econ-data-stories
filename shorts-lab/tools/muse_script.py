@@ -121,7 +121,7 @@ def main():
     for attempt in range(1, 4):
         t0 = time.time()
         think = a.think
-        max_tok = a.max_tokens or (20000 if think else 8000)
+        max_tok = a.max_tokens or 16000  # Muse keeps thinking even when asked not to (~5-7k tokens)
         reply, info = call(a.url, a.model, messages, 0.8 if attempt == 1 else 0.5,
                            think, max_tok)
         dt = time.time() - t0

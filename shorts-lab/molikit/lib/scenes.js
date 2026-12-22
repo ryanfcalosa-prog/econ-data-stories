@@ -239,10 +239,72 @@
       return { stage: st, over, noText: tl > voice - 0.2 };
     },
   };
+
+  // ---------------------------------------------------------------- myth
+  T.myth = {
+    desc: 'Myth-buster: the hero shows a popular belief, it gets a red MYTH stamp, then the FACT card replaces it.',
+    fields: { bg: 'bg', chapter: 'text', title: 'lines', hero: 'object', myth: 'text', fact: 'text' },
+    draw(p, tl, d, t, L) {
+      const flip = seg(tl, d * 0.45, d * 0.55);
+      let st = stand(p, 270, 360) + obj(p.hero, 270, 470, 330, { t, mood: flip < 1 ? 'sly' : 'wow' });
+      const cw = 560, cx = 740;
+      const card1 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="215" text-anchor="middle" font-weight="900" font-size="34" fill="#E0464E" data-k="widget">PEOPLE SAY</text>
+        <text x="${cx}" y="285" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.myth || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.myth || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.myth || '')}</text>`);
+      const card2 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="215" text-anchor="middle" font-weight="900" font-size="34" fill="#2FA36B" data-k="widget">ACTUALLY</text>
+        <text x="${cx}" y="285" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.fact || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.fact || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.fact || '')}</text>`, '#F2FFF6');
+      const sx = 1 - flip * 2;   // card flips over its vertical axis
+      st += `<g transform="translate(${cx} 0) scale(${Math.abs(sx) < 0.02 ? 0.02 : Math.abs(sx)} 1) translate(${-cx} 0)">${sx > 0 ? card1 : card2}</g>`;
+      const sk = eb(seg(tl, d * 0.22, d * 0.32));
+      if (sk > 0 && flip < 0.5) st += `<g transform="translate(${cx + 120} 450) rotate(-10) scale(${2 - sk})" opacity="${clamp(sk)}"><rect x="-110" y="-40" width="220" height="80" rx="14" fill="none" stroke="#E0464E" stroke-width="10"/><text y="22" text-anchor="middle" font-weight="900" font-size="58" fill="#E0464E">MYTH</text></g>`;
+      if (flip >= 1) st += MK.sparkle(cx - 250, 140, 1.2, t, 0) + MK.sparkle(cx + 260, 420, 1, t, 2);
+      for (let i = 0; i < 3; i++) st += MK.qmarks(t, [[100 + i * 90, 160 - 20 * i, flip < 1 ? 60 : 0]]);
+      return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };
+    },
+  };
+  // ---------------------------------------------------------------- scale
+  T.scale = {
+    desc: 'Size or amount comparison: 2-3 objects drawn at relative sizes on a ruler, each with a value.',
+    fields: { bg: 'bg', chapter: 'text', title: 'lines', items: 'items' },
+    draw(p, tl, d, t, L) {
+      const I = (p.items || []).slice(0, 3), n = I.length || 1;
+      const vals = I.map(it => Math.max(0.0001, Number(it.value) || 1)), vmax = Math.max(...vals);
+      let st = `<rect x="80" y="640" width="920" height="16" rx="8" fill="#FFF" stroke="${INK}" stroke-width="5"/>`;
+      for (let k = 0; k <= 10; k++) st += `<rect x="${90 + k * 90}" y="${k % 5 ? 620 : 604}" width="6" height="${k % 5 ? 20 : 36}" fill="#FFF" stroke="${INK}" stroke-width="3"/>`;
+      I.forEach((it, i) => {
+        const x = 1080 * (i + 0.5) / n, k = eb(seg(tl, 0.3 + i * d * 0.2, 0.8 + i * d * 0.2));
+        const size = Math.max(70, 420 * Math.sqrt(vals[i] / vmax)) * k;
+        if (k <= 0) return;
+        st += obj(it.object, x, 630 - size / 2 - 10 + bob(t, 6, 2, i), size, { t, ph: i, mood: vals[i] === vmax ? 'proud' : 'wow' });
+        st += `<text x="${x}" y="${720}" text-anchor="middle" font-weight="900" font-size="44" fill="#FF8A1F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget">${esc(String(it.value ?? ''))}${esc(it.unit || '')}</text>`;
+        if (it.label) st += `<text x="${x}" y="772" text-anchor="middle" font-weight="900" font-size="36" fill="#FFF" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="label">${esc(it.label)}</text>`;
+      });
+      return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };
+    },
+  };
+  // ---------------------------------------------------------------- timeline
+  T.timeline = {
+    desc: 'History: 2-4 dated moments pop up along a line, each with an object and a short label (year in "value").',
+    fields: { bg: 'bg', chapter: 'text', title: 'lines', items: 'items' },
+    draw(p, tl, d, t, L) {
+      const I = (p.items || []).slice(0, 4), n = I.length || 1;
+      const prog = eo(seg(tl, 0.2, d * 0.85));
+      let st = `<rect x="80" y="420" width="920" height="14" rx="7" fill="#FFF" stroke="${INK}" stroke-width="5"/><rect x="80" y="420" width="${920 * prog}" height="14" rx="7" fill="#FF8A1F"/>`;
+      I.forEach((it, i) => {
+        const x = 80 + 920 * (i + 0.5) / n, k = eb(seg(tl, 0.2 + (d * 0.8) * (i + 0.5) / n - 0.3, 0.2 + (d * 0.8) * (i + 0.5) / n + 0.2));
+        if (k <= 0) return;
+        const up = i % 2 === 0;
+        st += `<circle cx="${x}" cy="427" r="${18 * k}" fill="#FF8A1F" stroke="${INK}" stroke-width="5"/>`;
+        st += `<g transform="translate(${x} ${up ? 250 : 600}) scale(${k})">${obj(it.object, 0, bob(t, 6, 2, i), 170, { t, ph: i, mood: 'happy' })}</g>`;
+        st += `<text x="${x}" y="${up ? 400 : 485}" text-anchor="middle" font-weight="900" font-size="40" fill="#FFD23F" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="widget" opacity="${clamp(k)}">${esc(String(it.value ?? ''))}</text>`;
+        if (it.label) st += `<text x="${x}" y="${up ? 120 : 735}" text-anchor="middle" font-weight="900" font-size="34" fill="#FFF" stroke="${INK}" stroke-width="8" paint-order="stroke" data-k="label" opacity="${clamp(k)}">${esc(it.label)}</text>`;
+      });
+      return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };
+    },
+  };
   // field types the checker understands
   const FIELD_TYPES = {
     bg: 'background name', object: 'object name from the catalog', moods: 'mood or [from, to]', lines: '1-2 short UPPERCASE lines',
-    text: 'short text', bool: 'true/false', groups: '[{object, label, count 1-8}] 1-2 groups', items: '[{object, label}]',
+    text: 'short text', bool: 'true/false', groups: '[{object, label, count 1-8}] 1-2 groups', items: '[{object, label, value, unit}] (value/unit used by scale and timeline)',
     counter: '{label, from, to, unit}', timer: '{type: stopwatch|count, from, to, unit, label, badge}', move: Object.keys(MOVES).join('|'),
     reaction: 'tears|zap|sweat|glow|shiver|sparkle', side: '{object, label, value, unit, good, particle (optional object shown as a swarm that grows with value)}', note: '{object, text, sub}', num: 'number',
   };

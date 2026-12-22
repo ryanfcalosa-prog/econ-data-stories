@@ -108,6 +108,35 @@
     "hero": "object",
     "title": "lines"
    }
+  },
+  "myth": {
+   "desc": "Myth-buster: the hero shows a popular belief, it gets a red MYTH stamp, then the FACT card replaces it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "hero": "object",
+    "myth": "text",
+    "fact": "text"
+   }
+  },
+  "scale": {
+   "desc": "Size or amount comparison: 2-3 objects drawn at relative sizes on a ruler, each with a value.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items"
+   }
+  },
+  "timeline": {
+   "desc": "History: 2-4 dated moments pop up along a line, each with an object and a short label (year in \"value\").",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items"
+   }
   }
  },
  "field_types": {
@@ -118,7 +147,7 @@
   "text": "short text",
   "bool": "true/false",
   "groups": "[{object, label, count 1-8}] 1-2 groups",
-  "items": "[{object, label}]",
+  "items": "[{object, label, value, unit}] (value/unit used by scale and timeline)",
   "counter": "{label, from, to, unit}",
   "timer": "{type: stopwatch|count, from, to, unit, label, badge}",
   "move": "chop|pour|heat|tap|orbit|shake",

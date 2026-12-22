@@ -174,6 +174,11 @@ def check(spec, fmt="short"):
             text_field(f"{w}.chapter", s.get("chapter"), CHAPTER_CHARS)
         if tp == "process" and not 2 <= len(s.get("steps") or []) <= 3:
             errs.append(f"{w}: process needs 2-3 steps")
+        if tp in ("scale", "timeline") and not 2 <= len(s.get("items") or []) <= (3 if tp == "scale" else 4):
+            errs.append(f"{w}: {tp} needs 2-{3 if tp == 'scale' else 4} items")
+        if tp == "myth":
+            text_field(f"{w}.myth", s.get("myth"), 26)
+            text_field(f"{w}.fact", s.get("fact"), 26)
         if tp == "inside" and not 1 <= len(s.get("groups") or []) <= 2:
             errs.append(f"{w}: inside needs 1-2 groups")
     secs = total_words / WORDS_PER_SEC + 3.5
@@ -189,10 +194,12 @@ def check(spec, fmt="short"):
         if not (c.get("url") or "").startswith("http") and not re.search(r"10\.\d{4,9}/", c.get("url") or ""):
             errs.append(f"claim '{c.get('claim', '')[:40]}' needs a url or DOI of the source")
     for i, s in enumerate(sc, 1):
-        shown = [s.get("value"), (s.get("counter") or {}).get("to"), (s.get("timer") or {}).get("to"),
-                 (s.get("left") or {}).get("value"), (s.get("right") or {}).get("value")]   # 'from' is only animation
-        screen = " ".join(s.get("title") or []) + " " + json.dumps({k: v for k, v in s.items() if k in ("groups", "steps", "helpers", "note", "left", "right")})
-        screen = re.sub(r'"(object|count|good|from)": [^,}]+', "", screen)   # names and animation values are not claims
+        shown = [s.get("value")] + [it.get("value") for it in (s.get("items") or []) if s.get("template") == "scale"] + [ (s.get("counter") or {}).get("to"), (s.get("timer") or {}).get("to"),
+                 (s.get("left") or {}).get("value"), (s.get("right") or {}).get("value")]
+        if s.get("template") == "timeline":
+            shown += [it.get("value") for it in (s.get("items") or [])]   # 'from' is only animation
+        screen = " ".join(s.get("title") or []) + " " + json.dumps({k: v for k, v in s.items() if k in ("groups", "steps", "helpers", "note", "left", "right", "myth", "fact")})
+        screen = re.sub(r'"(object|count|good|from|value|unit)": [^,}]+', "", screen)   # names and animation values are not claims
         said = numbers_in(s.get("narration", "")) | numbers_in(screen) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
         said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
         unbacked = sorted(n for n in said if n not in claim_nums)

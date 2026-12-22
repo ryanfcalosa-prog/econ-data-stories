@@ -149,8 +149,6 @@ def validate(p: dict) -> list[str]:
             errs.append(f"{label} contains < or > (YouTube rejects them)")
     if sum(len(t) + (2 if " " in t else 0) for t in p["tags"]) + max(len(p["tags"]) - 1, 0) > 500:
         errs.append("tags are over 500 characters together")
-    if "en" not in p["captions"]:
-        errs.append("en.srt is missing")
     for lang in p["captions"]:
         if lang not in LANG_NAMES:
             errs.append(f"{lang}.srt: unknown language code")
@@ -355,9 +353,14 @@ def video_body(p: dict, privacy: str, synthetic: bool) -> dict:
     return body
 
 
+def wanted_captions(p: dict, mode: str) -> list[str]:
+    return {"none": [], "en": [l for l in p["captions"] if l == "en"], "all": list(p["captions"])}[mode]
+
+
 def push_captions(yt, p: dict, st: dict, dry: bool) -> list[str]:
     """Upload pending tracks while the daily budget allows. Returns the languages still pending."""
-    pending = [l for l in p["captions"] if l not in st.get("captions", {})]
+    want = st.get("subtitles_wanted", list(p["captions"]))
+    pending = [l for l in want if l not in st.get("captions", {})]
     for lang in list(pending):
         if not dry and spent_today() + COST["captions.insert"] > DAILY_BUDGET:
             print(f"  budget: {spent_today()}/{DAILY_BUDGET} units used today, {lang} and later wait for `resume`")
@@ -380,9 +383,8 @@ def cmd_check(a) -> int:
     print(f"  title: {p['title']}")
     print(f"  tags: {len(p['tags'])}, translated titles: {sorted(p['localizations']) or 'none'}")
     print(f"  subtitles: {list(p['captions'])}")
-    units = 1 + COST["captions.insert"] * len(p["captions"])
-    print(f"  quota: video 1 of 100 uploads/day + {units} of 10,000 units "
-          f"(1 channel check + {len(p['captions'])} x 400 subtitles)")
+    print("  quota: video 1 of 100 uploads/day + 1 unit (channel check); translated titles are free. "
+          f"Subtitle files (only with --subtitles en/all): 400 units each, {len(p['captions'])} here")
     for e in errs:
         print(f"  PROBLEM: {e}")
     print("  OK" if not errs else f"  {len(errs)} problem(s)")
@@ -407,6 +409,8 @@ def cmd_upload(a) -> int:
     st = {} if a.dry_run else read_state(p["name"])
     if st.get("video_id"):
         print(f"Already uploaded as https://youtu.be/{st['video_id']}; only pending subtitles are retried.")
+        extra = [l for l in wanted_captions(p, a.subtitles) if l not in st.get("subtitles_wanted", [])]
+        st["subtitles_wanted"] = st.get("subtitles_wanted", []) + extra
     yt = DryRun() if a.dry_run else YouTube(load_creds())
     ch = guard(yt)
     print(f"Channel: {ch['title']} ({ch['id']})")
@@ -414,7 +418,8 @@ def cmd_upload(a) -> int:
         if not st.get("video_id"):
             vid = yt.insert_video(p["video"], video_body(p, a.privacy, a.synthetic))
             st = {"video_id": vid, "privacy": a.privacy, "uploaded_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-                  "package": str(p["dir"]), "captions": {}}
+                  "package": str(p["dir"]), "captions": {},
+                  "subtitles_wanted": wanted_captions(p, a.subtitles)}
             if not a.dry_run:
                 write_state(p["name"], st)
             print(f"  video ok: https://youtu.be/{vid} ({a.privacy})")
@@ -435,7 +440,7 @@ def cmd_resume(a) -> int:
             continue
         st = json.loads(f.read_text())
         p = load_package(Path(st["package"]))
-        if all(l in st.get("captions", {}) for l in p["captions"]):
+        if all(l in st.get("captions", {}) for l in st.get("subtitles_wanted", p["captions"])):
             continue
         if yt is None:
             yt = YouTube(load_creds()); guard(yt)
@@ -467,6 +472,9 @@ def main(argv=None) -> int:
     u.add_argument("--privacy", required=True, choices=["public", "unlisted", "private"])
     u.add_argument("--approved", action="store_true", help="Ryan approved this video")
     u.add_argument("--dry-run", action="store_true")
+    u.add_argument("--subtitles", choices=["none", "en", "all"], default="none",
+                   help="subtitle files to upload (default none: English text is burned into the video and "
+                        "Median World data showed almost no CC use; translated titles are always sent)")
     u.add_argument("--no-synthetic", dest="synthetic", action="store_false",
                    help="leave YouTube's altered/synthetic flag off. On by default: AI script + synthetic voice; for "
                         "animation YouTube shows it only in the expanded description, not as an overlay")

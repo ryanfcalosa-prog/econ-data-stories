@@ -18,7 +18,7 @@ Never copy that file into the repo, the chat or the project files.
 
     python upload/molipedia_upload.py check  PACKAGE
     python upload/molipedia_upload.py upload PACKAGE --privacy public --dry-run
-    python upload/molipedia_upload.py upload PACKAGE --privacy public --approved
+    python upload/molipedia_upload.py upload PACKAGE --privacy public --approved [--subtitles none|en|all]
     python upload/molipedia_upload.py resume          # subtitles that waited for quota
     python upload/molipedia_upload.py status
 
@@ -29,8 +29,9 @@ Languages: es pt hi de id fr ja ar (same as Median World).
 ## Quota (checked 22 Dec 2026, developers.google.com/youtube/v3/determine_quota_cost)
 
 - `videos.insert`: 1 unit in its own bucket (100 uploads/day). Translated titles ride in the same call.
-- `captions.insert`: 400 units of the shared 10,000/day. 9 tracks = 3,600.
-- One Short with English + 8 languages = about 3,601 units.
+- Subtitle files are OFF by default (`--subtitles none`): the English text is burned into the video and
+  Median World showed ~1.7% CC use. `--subtitles en` or `all` uploads them at 400 units per track.
+- One Short with translated titles and no subtitle files = about 2 units.
 - This tool keeps its own ledger and stops at `MOLIPEDIA_YT_BUDGET` (default 4,000) per quota day
   (resets 15:00 WIB). quotaExceeded stops the run; `resume` finishes the rest the next day.
 

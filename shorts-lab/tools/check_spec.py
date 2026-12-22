@@ -273,6 +273,11 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: the timer counts from {tm.get('from')} to the same value; a counter must show a real change, or drop it")
         if isinstance(tm, dict) and tm.get("type") == "stopwatch" and str(tm.get("unit", "sec")).strip().lower() not in ("s", "sec", "secs", "second", "seconds", "min", "mins", "minute", "minutes"):
             errs.append(f"scene {i}: a stopwatch can only count time, not '{tm.get('unit')}'; use type 'count' for other units")
+    for i, s in enumerate(sc, 1):
+        if s.get("template") == "scale":
+            v = [abs(float(it.get("value"))) for it in (s.get("items") or []) if isinstance(it, dict) and isinstance(it.get("value"), (int, float)) and it.get("value")]
+            if len(v) >= 2 and max(v) / min(v) > 50:
+                errs.append(f"scene {i}: scale values differ more than 50x ({min(v):g} vs {max(v):g}), the small ones become invisible; use number or compare instead")
     # sensitive comparisons: no ranking of ethnic groups, nationalities or sexes
     ETH = r"\b(asian|african|european|caucasian|black people|white people|hispanic|latino|arab|indian people|chinese people|ethnic|ancestry|race|races)\b"
     for i, s in enumerate(sc, 1):

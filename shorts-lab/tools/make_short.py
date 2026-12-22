@@ -166,7 +166,7 @@ def match_words(text, toks, d):
 
 
 # ------------------------------------------------------------------ assembly
-def audio_track(out, durs, n, bell_at):
+def audio_track(out, durs, n, bell_at, music_seed=None):
     total = int(sum(durs) * SR) + SR
     mix = np.zeros(total, dtype=np.float32)
     acc = 0.0
@@ -177,6 +177,15 @@ def audio_track(out, durs, n, bell_at):
         s = int((acc + 0.05) * SR)
         mix[s:s + len(w)] += w[: total - s]
         acc += durs[i]
+    import sfx
+    wh, acc2 = sfx.whoosh(), 0.0
+    for d in durs[:-1]:                    # a soft whoosh on every iris transition
+        acc2 += d
+        s = int((acc2 - 0.15) * SR)
+        mix[s:s + len(wh)] += wh[: total - s] * 0.5
+    if music_seed is not None:             # quiet plucked bed under the voice, different per video
+        m = sfx.music(sum(durs), music_seed)
+        mix[:len(m)] += m * 0.13
     bell = os.path.join(out, "bell.wav")
     subprocess.run([sys.executable, os.path.join(HERE, "bell_sfx.py"), bell, str(SR)], check=True)
     b, _ = sf.read(bell, dtype="float32")
@@ -302,6 +311,7 @@ def main():
     ap.add_argument("--kokoro-model")
     ap.add_argument("--tries", type=int, default=4)
     ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--no-music", action="store_true", help="no music bed (whoosh + bell stay)")
     ap.add_argument("--no-sources", action="store_true")
     ap.add_argument("--no-translate", action="store_true", help="skip the 8 translated titles/descriptions")
     ap.add_argument("--srt", action="store_true", help="also write en.srt (off: Shorts carry their own captions)")
@@ -366,7 +376,9 @@ def main():
                         frames, "--format", a.format, "--fps", str(a.fps)], check=True)
     with stage("encode"):
         bell_at = sum(durs[:-1]) + durs[-1] - TAIL + 1.4
-        mix = audio_track(out, durs, len(durs), bell_at)
+        import zlib
+        seed = None if a.no_music else zlib.crc32((spec.get("title") or "").encode()) % 100000
+        mix = audio_track(out, durs, len(durs), bell_at, seed)
         mp4 = os.path.join(out, "video.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(a.fps), "-i", os.path.join(frames, "frame_%05d.jpg"),
                         "-i", mix, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "20",

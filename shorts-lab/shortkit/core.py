@@ -251,6 +251,17 @@ class ClipReader:
         return self.last  # hold last frame if the clip is shorter
 
 
+def caption_panel(img, y0=1250, y1=1790, alpha=0.55):
+    """darken a rounded band behind the caption so it reads over AI clips."""
+    box = (40 * SS, y0 * SS, (W - 40) * SS, y1 * SS)
+    region = img.crop(box)
+    dark = Image.new("RGB", region.size, INK)
+    mask = Image.new("L", region.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, *region.size), radius=60 * SS,
+                                           fill=int(255 * alpha))
+    img.paste(Image.composite(dark, region, mask), box[:2])
+
+
 def progress_bar(pen: Pen, frac: float):
     pen.rect((0, 0, W, 14), fill=(255, 255, 255), outline=None)
     pen.rect((0, 0, W * frac, 14), fill=YELLOW, outline=None)
@@ -278,6 +289,8 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
                 img = base.resize((W * SS, H * SS)) if base else Image.new("RGB", (W * SS, H * SS), sc.bg)
             else:
                 img = Image.new("RGB", (W * SS, H * SS), sc.bg)
+            if reader:
+                caption_panel(img)
             pen = Pen(img)
             sc.draw(pen, p, t)
             draw_caption(pen, sc.small, sc.big, sc.color, t / 1.0)

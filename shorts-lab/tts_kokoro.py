@@ -17,7 +17,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("episode")
 ap.add_argument("outdir")
 ap.add_argument("--voice", default="af_heart")
-ap.add_argument("--speed", type=float, default=1.0)
+ap.add_argument("--speed", type=float, default=1.1)
 a = ap.parse_args()
 
 if a.episode.endswith(".json"):
@@ -26,11 +26,22 @@ if a.episode.endswith(".json"):
 else:
     scenes = importlib.import_module(a.episode).SCENES
 os.makedirs(a.outdir, exist_ok=True)
+
+
+def trim(wav, thresh=0.01, keep=0.04, sr=24000):
+    """cut leading/trailing silence, keep a few ms so words are not clipped"""
+    idx = np.where(np.abs(wav) > thresh)[0]
+    if len(idx) == 0:
+        return wav
+    k = int(keep * sr)
+    return wav[max(0, idx[0] - k): min(len(wav), idx[-1] + k)]
+
+
 pipe = KPipeline(lang_code="a")
 out, t0 = [], time.time()
 for i, sc in enumerate(scenes, 1):
     chunks = [np.asarray(audio) for _, _, audio in pipe(sc.narration, voice=a.voice, speed=a.speed)]
-    wav = np.concatenate(chunks)
+    wav = trim(np.concatenate(chunks))
     path = os.path.abspath(os.path.join(a.outdir, f"scene{i:02d}.wav"))
     sf.write(path, wav, 24000)
     out.append({"wav": path, "duration": len(wav) / 24000})

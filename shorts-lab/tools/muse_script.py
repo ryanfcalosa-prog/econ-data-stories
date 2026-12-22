@@ -24,28 +24,42 @@ Answer with ONE JSON object and nothing else."""
 
 SCHEMA = """JSON shape:
 {
- "title": "Why ...?  (max 60 chars)",
+ "title": "Why ...?  (max 60 chars, natural English)",
  "topic": "short topic name",
  "scenes": [
-   {"narration": "one spoken sentence, max 22 words",
-    "small": "small on-screen line, max 5 words",
+   {"narration": "one spoken sentence, max 20 words",
+    "small": "small on-screen line, max 5 words, must NOT repeat the big line",
     "big": "BIG KEYWORD LINE, MAX 4 WORDS",
-    "visual": <one of the visual objects below>,
+    "visual": <one visual object below>,
+    "moli": "how Moli the cat mascot reacts: curious | surprised | sleepy | happy | thinking | wow",
     "source_line": "Source: <publication, year>  (only on scenes that state a fact, else empty)"}
  ],
- "claims": [{"claim": "exact factual claim used", "scene": 3, "source": "publication/institution, year"}],
+ "claims": [{"claim": "exact factual claim used", "scene": 3, "source": "publication/institution, year",
+             "url": "best known URL for the source, or empty"}],
+ "surprise": {"scene": 4, "fact": "the one surprising fact with a number"},
  "description": "2-3 sentence YouTube description, then a 'Sources:' list"
 }
-visual objects (pick what explains the sentence best):
- {"type": "clip", "prompt": "flat vector illustration, clean 2D cartoon, solid pastel colors, thick dark outlines, no text: <concrete scene with people/objects/motion>"}
- {"type": "number", "value": "30", "unit": "seconds", "label": "short label"}
- {"type": "steps", "items": ["2-4 short steps", "..."]}
- {"type": "compare", "left": {"title": "...", "value": "..."}, "right": {"title": "...", "value": "..."}}
- {"type": "list", "items": ["2-4 short points"]}
+ANIMATED OBJECT LIBRARY (actors). Use these names exactly; each one moves on its own:
+""" + "{CATALOG}" + """
+Every actor is {"name": "<library name>", "state": "<optional state>", "label": "<optional 1-3 word label>"}.
+visual objects:
+ {"type": "actors", "actors": [1-3 actors], "link": "arrow | plus | vs | equals | none"}   <- default choice
+ {"type": "seats", "blocker": actor, "blocked": actor, "place_label": "..."}   (X takes the place of Y)
+ {"type": "steps", "items": [{"text": "short step", "actor": actor}, ... 2-4 items]}
+ {"type": "compare", "left": {"title": "...", "value": "...", "actor": actor}, "right": {...}}
+ {"type": "number", "value": "5", "unit": "hours", "label": "short label", "actor": actor}
+ {"type": "clip", "prompt": "flat vector illustration, clean 2D cartoon, solid pastel colors, thick dark outlines, no text: <concrete scene where the key action is ALREADY happening in the first second>"}
  {"type": "question", "text": "closing question"}
-Rules: 8-10 scenes; total narration 120-160 words; scene 1 is a hook question with a "clip";
-use "clip" in exactly 2 or 3 scenes (for emotional/visual moments, never for numbers or labels);
-the last scene uses "question". Clip prompts must never ask for text, letters, logos or numbers."""
+Rules:
+- 6-7 scenes; total narration 90-130 words. Every scene must show the THING being talked about
+  with actors from the library; plain text lists are not allowed.
+- Scene 1 is a hook: start with the most surprising or funny moment, not "Ever wonder".
+- Include exactly one surprising, checkable fact with a number ("surprise").
+- Never repeat an idea from an earlier scene. small and big must say different things.
+- Use "clip" in 1-2 scenes at most (people/emotion moments); never for numbers or labels.
+- If you need an object that is not in the library, still use it by a simple name: it will be
+  drawn as a placeholder and added to the library later. Prefer library objects.
+- The last scene uses "question"."""
 
 
 def call(url, model, messages, temperature, think, max_tokens):
@@ -79,16 +93,21 @@ def extract_json(text):
 def validate(spec):
     errs = []
     sc = spec.get("scenes", [])
-    if not 8 <= len(sc) <= 10:
-        errs.append(f"need 8-10 scenes, got {len(sc)}")
+    if not 6 <= len(sc) <= 7:
+        errs.append(f"need 6-7 scenes, got {len(sc)}")
     words = sum(len(s.get("narration", "").split()) for s in sc)
-    if not 110 <= words <= 175:
-        errs.append(f"narration has {words} words, need 120-160")
+    if not 85 <= words <= 140:
+        errs.append(f"narration has {words} words, need 90-130")
     clips = [s for s in sc if (s.get("visual") or {}).get("type") == "clip"]
-    if not 2 <= len(clips) <= 3:
-        errs.append(f"need 2-3 clip scenes, got {len(clips)}")
-    if sc and (sc[0].get("visual") or {}).get("type") != "clip":
-        errs.append("scene 1 must be a clip")
+    if len(clips) > 2:
+        errs.append(f"at most 2 clip scenes, got {len(clips)}")
+    for i, s in enumerate(sc, 1):
+        if s.get("small", "").strip().lower() == s.get("big", "").strip().lower():
+            errs.append(f"scene {i}: small repeats big")
+        if (s.get("visual") or {}).get("type") == "list":
+            errs.append(f"scene {i}: plain text lists are not allowed, use actors")
+    if not (spec.get("surprise") or {}).get("fact"):
+        errs.append("missing the surprising fact")
     if sc and (sc[-1].get("visual") or {}).get("type") != "question":
         errs.append("last scene must be a question")
     for i, s in enumerate(sc, 1):
@@ -115,7 +134,10 @@ def main():
     ask = (f"Write a Short about: {a.topic}." if a.topic else
            "Choose ONE everyday curious-science topic yourself (something people notice "
            "in daily life, e.g. food, body, home, weather, animals).")
-    ask += f" Do not use these topics: {a.avoid}.\n\n{SCHEMA}"
+    sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.dirname(
+        __import__("os").path.abspath(__file__))))
+    from shortkit.actors import catalog_text
+    ask += f" Do not use these topics: {a.avoid}.\n\n" + SCHEMA.replace("{CATALOG}", catalog_text())
     messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": ask}]
     log = []
     for attempt in range(1, 4):

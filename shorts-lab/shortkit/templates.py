@@ -176,9 +176,177 @@ def scenes_from_spec(spec, clips_dir=None):
             draw = draw_none if clip else draw_list({"items": [s.get("big", "")]})
         else:
             draw = DRAWERS.get(typ, draw_list)(v)
+        if typ not in ("question",) and not clip:
+            draw = with_moli(draw, s.get("moli", ""))
         out.append(Scene(narration=s["narration"], small=s.get("small", ""),
                          big=s.get("big", ""), draw=draw,
                          bg=BGS[(i - 1) % len(BGS)],
                          color=ACCENTS[(i * 3) % len(ACCENTS)],
                          source=s.get("source_line", ""), clip=clip))
     return out
+
+
+# ======================================================================
+# actor-driven scenes (animated props from shortkit.actors)
+# ======================================================================
+from . import actors as A  # noqa: E402
+
+MOLI_POS = (105, 1150, 60)
+
+
+def _actor(pen, spec, x, y, s, t, p, appear=0.0):
+    """draw one actor dict {"name","state","label"} popping in at progress `appear`."""
+    if not spec:
+        return
+    k = ease_back(seg(p, appear, appear + 0.18))
+    if k <= 0.02:
+        return
+    fn, _ = A.get(spec.get("name", ""))
+    fn(pen, x, y, s * k, t, spec.get("state", "") or "", p)
+    if spec.get("label") and k > 0.8:
+        pen.label(x, y + s * 1.35, str(spec["label"])[:22], 38, fill=WHITE, t=seg(p, appear + 0.1, appear + 0.3))
+
+
+def draw_actors(v):
+    acts = [a for a in (v.get("actors") or []) if a][:3]
+    link = v.get("link", "arrow")
+    n = len(acts) or 1
+
+    def f(pen, p, t):
+        if n == 1:
+            _actor(pen, acts[0], 540, 640, 250, t, p, 0.0)
+            return
+        if n == 2:
+            pos, s = [(290, 640), (790, 640)], 170
+        else:
+            pos, s = [(250, 520), (790, 520), (520, 920)], 140
+        for i, a in enumerate(acts):
+            _actor(pen, a, pos[i][0], pos[i][1], s, t, p, i * 0.22)
+        if n >= 2 and link != "none":
+            mid_x, mid_y = (pos[0][0] + pos[1][0]) / 2, pos[0][1]
+            k = seg(p, 0.2, 0.4)
+            if link == "arrow":
+                pen.arrow(mid_x - 60, mid_y, mid_x + 60, mid_y, t=ease_out(k), width=12, head=26)
+            elif k > 0:
+                sym = {"plus": "+", "vs": "VS", "equals": "="}.get(link, "+")
+                pen.circle(mid_x, mid_y, 58 * ease_back(k) + 1, fill=YELLOW, width=8)
+                if k > 0.6:
+                    pen.text(mid_x, mid_y, sym, size=48, weight="Black")
+            if n == 3 and link == "arrow":
+                pen.arrow(520, 640, 520, 760, t=ease_out(seg(p, 0.45, 0.65)), width=12, head=26)
+    return f
+
+
+def draw_seats(v):
+    """X takes the place of Y: blocked actors sit first, then blockers push them out."""
+    blocker = v.get("blocker") or {"name": "molecule", "state": "brown", "label": "blocker"}
+    blocked = v.get("blocked") or {"name": "molecule", "state": "blue", "label": "blocked"}
+    fb, _ = A.get(blocker.get("name"))
+    fd, _ = A.get(blocked.get("name"))
+
+    def f(pen, p, t):
+        base = 900
+        pen.rect((80, base, 1000, base + 90), fill=(255, 220, 200), width=8, r=30)
+        if v.get("place_label"):
+            pen.text(540, base + 45, str(v["place_label"]).upper()[:24], size=36, weight="Black", color=INK)
+        xs = [200, 420, 660, 880]
+        for i, x in enumerate(xs):
+            pen.line([(x - 70, base - 90), (x - 70, base), (x + 70, base), (x + 70, base - 90)], INK, 14)
+            # blocked actor comes in, then gets kicked out by the blocker
+            a_in = ease_out(seg(p, 0.05 + i * 0.05, 0.25 + i * 0.05))
+            kick = ease_out(seg(p, 0.45 + i * 0.07, 0.6 + i * 0.07))
+            bx = x + kick * (180 if i % 2 else -180)
+            by = lerp(200, base - 70, a_in) - kick * 420
+            if a_in > 0 and kick < 1:
+                fd(pen, bx, by, 78, t, blocked.get("state", ""), p)
+            b_in = ease_out(seg(p, 0.4 + i * 0.07, 0.6 + i * 0.07))
+            if b_in > 0:
+                fb(pen, x, lerp(160, base - 70, b_in), 78, t, blocker.get("state", ""), p)
+        pen.label(300, 240, str(blocked.get("label", ""))[:20], 40, fill=SKY, t=seg(p, 0.05, 0.2))
+        pen.label(780, 240, str(blocker.get("label", ""))[:20], 40, fill=PEACH, t=seg(p, 0.4, 0.55))
+    return f
+
+
+def _with_actor_icons(fn, v):
+    """decorate steps/compare/number with actor icons when the spec names them"""
+    base = fn(v)
+    icon = v.get("actor")
+
+    def f(pen, p, t):
+        base(pen, p, t)
+        if icon and v.get("type") == "number":
+            _actor(pen, icon, 830, 330, 110, t, p, 0.1)
+    return f
+
+
+def draw_steps_icons(v):
+    items = list(v.get("items", []))[:4] or ["?"]
+    texts = [i["text"] if isinstance(i, dict) else str(i) for i in items]
+    icons = [i.get("actor") if isinstance(i, dict) else None for i in items]
+    n = len(items)
+
+    def f(pen, p, t):
+        top, bottom = 260, 1040
+        gap = (bottom - top) / n
+        h = min(170, gap - 70)
+        for i in range(n):
+            cy = top + gap * (i + 0.5)
+            a, b = i / n * 0.8, i / n * 0.8 + 0.25
+            has = icons[i] is not None
+            _card(pen, 600 if has else 540, cy, 640 if has else 720, h, BOX[i % 4], texts[i], seg(p, a, b))
+            if has:
+                _actor(pen, icons[i], 175, cy, h * 0.42, t, p, a)
+            if i < n - 1:
+                pen.arrow(600 if has else 540, cy + h / 2 + 8, 600 if has else 540,
+                          cy + gap - h / 2 - 30, t=ease_out(seg(p, b - 0.05, b + 0.15)), width=10, head=24)
+    return f
+
+
+def draw_compare_icons(v):
+    L, R = v.get("left", {}), v.get("right", {})
+    if not (L.get("actor") or R.get("actor")):
+        return draw_compare(v)
+
+    def f(pen, p, t):
+        pen.line([(540, 280), (540, 1120)], GREY, 6)
+        for side, d, col, a in ((270, L, RED, 0.0), (810, R, GREEN, 0.3)):
+            if seg(p, a, a + 0.2) <= 0:
+                continue
+            lines, s = _fit_lines(pen, str(d.get("title", "")).upper(), 54, 440, 2)
+            for i, ln in enumerate(lines):
+                pen.text(side, 320 + i * (s + 6), ln, size=s, weight="Black", color=col)
+            _actor(pen, d.get("actor"), side, 640, 150, t, p, a)
+            if d.get("value"):
+                pen.label(side, 900, str(d["value"])[:22], 40, fill=WHITE, t=seg(p, a + 0.15, a + 0.35))
+        pen.circle(540, 640, 58 * ease_back(seg(p, 0.5, 0.7)) + 1, fill=YELLOW, width=8)
+        if p > 0.6:
+            pen.text(540, 640, "VS", size=44, weight="Black")
+    return f
+
+
+def draw_question_moli(v):
+    base = draw_question(v)
+
+    def f(pen, p, t):
+        base(pen, p, t)
+        A.moli(pen, 860, 1030, 120, t, "curious" if p < 0.5 else "happy", p)
+    return f
+
+
+DRAWERS.update({"actors": draw_actors, "seats": draw_seats, "steps": draw_steps_icons,
+                "compare": draw_compare_icons, "number": lambda v: _with_actor_icons(draw_number, v),
+                "question": draw_question_moli})
+
+
+def with_moli(draw, state):
+    """small Moli in the lower-left of the picture area, reacting to the scene."""
+    if not state or state == "none":
+        return draw
+
+    def f(pen, p, t):
+        draw(pen, p, t)
+        x, y, s = MOLI_POS
+        k = ease_back(seg(p, 0.15, 0.35))
+        if k > 0.05:
+            A.moli(pen, x, y, s * k, t, state, p)
+    return f

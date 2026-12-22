@@ -21,6 +21,11 @@ def main():
     timings = args[2] if len(args) > 2 else None
     total = render(scenes_from_spec(spec, clips), out, timings)
     print(f"rendered {out}: {total:.1f}s")
+    from . import actors
+    if actors.MISSING:
+        miss = sorted(set(actors.MISSING))
+        json.dump(miss, open(out + ".missing_actors.json", "w"))
+        print("objects not in the library (drawn as placeholders):", miss)
 
 
 if __name__ == "__main__":

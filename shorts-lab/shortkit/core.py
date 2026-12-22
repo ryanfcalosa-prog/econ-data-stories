@@ -19,6 +19,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 SS = 2  # supersampling factor
 FPS = 30
+GAP = 0.22  # pause after each spoken line (TTS silence is trimmed)
+LOUDNESS = -14  # LUFS target, YouTube only turns loud videos down
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(HERE, "fonts")
 
@@ -183,7 +185,7 @@ def wrap(pen: Pen, s: str, size: int, max_w: float, weight="Black"):
 
 
 def draw_caption(pen: Pen, small: str, big: str, color, t_local: float,
-                 y=1330):
+                 y=1290):
     """small white line + big coloured keyword line, popping in."""
     k1 = ease_out(seg(t_local, 0.0, 0.25))
     k2 = ease_back(seg(t_local, 0.12, 0.45))
@@ -226,7 +228,7 @@ def load_timings(scenes, timing_json: Optional[str]):
     if timing_json and os.path.exists(timing_json):
         data = json.load(open(timing_json))
         for sc, tm in zip(scenes, data):
-            sc.duration = float(tm["duration"]) + 0.25
+            sc.duration = float(tm["duration"]) + GAP
             sc.audio = tm.get("wav")
     for sc in scenes:
         if not sc.duration:
@@ -251,7 +253,7 @@ class ClipReader:
         return self.last  # hold last frame if the clip is shorter
 
 
-def caption_panel(img, y0=1250, y1=1790, alpha=0.55):
+def caption_panel(img, y0=1150, y1=1630, alpha=0.55):
     """darken a rounded band behind the caption so it reads over AI clips."""
     box = (40 * SS, y0 * SS, (W - 40) * SS, y1 * SS)
     region = img.crop(box)
@@ -297,7 +299,7 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
             cap = mix(sc.color, WHITE, 0.45) if reader and sum(sc.color) < 520 else sc.color
             draw_caption(pen, sc.small, sc.big, cap, t / 1.0)
             if sc.source:
-                pen.text(W / 2, 1745, sc.source, size=26, color=INK,
+                pen.text(W / 2, 1205, sc.source, size=28, color=INK,
                          weight="SemiBold", stroke=4, stroke_color=WHITE)
             progress_bar(pen, (fi + 1) / n_total)
             ff.stdin.write(img.reduce(SS).tobytes())
@@ -315,7 +317,7 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
             inputs += ["-i", s.audio]
             filt.append(f"[{k}:a]aresample=48000,apad=whole_dur={s.duration:.3f}[a{k}]")
         filt.append("".join(f"[a{k}]" for k in range(len(scenes))) +
-                    f"concat=n={len(scenes)}:v=0:a=1[voice]")
+                    f"concat=n={len(scenes)}:v=0:a=1,loudnorm=I={LOUDNESS}:TP=-1.5:LRA=11[voice]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex",
                         ";".join(filt), "-map", "[voice]", out_path + ".voice.wav"],
                        check=True)

@@ -47,7 +47,24 @@ def compare(a, b):
         "phrases": len(na & nb) / max(1, len(na | nb)),
         "title": difflib.SequenceMatcher(None, (a.get("title") or "").lower(), (b.get("title") or "").lower()).ratio(),
         "same_hero": bool(hero(a)) and hero(a) == hero(b),
+        "main_source": main_source(a, b),
     }
+
+
+def _url(c):
+    u = (c.get("url") or "").lower().split("#")[0].rstrip("/")
+    return u.replace("http://", "https://").replace("en.m.wikipedia", "en.wikipedia")
+
+
+def main_source(a, b):
+    """The page most of A's claims rely on, if B relied on it too: same topic told again in other words
+    (both browning videos built on 'Enzymatic browning', both thunder videos on 'Thunder')."""
+    ua = [_url(c) for c in a.get("claims", []) if _url(c)]
+    ub = {_url(c) for c in b.get("claims", []) if _url(c)}
+    if not ua or not ub:
+        return ""
+    top = max(set(ua), key=ua.count)
+    return top if ua.count(top) >= max(2, len(ua) / 2) and top in ub else ""
 
 
 def check(spec, dirs=None):
@@ -64,6 +81,8 @@ def check(spec, dirs=None):
             c = compare(spec, old)
             if c["same_hero"]:
                 probs.append(f"the hero '{hero(spec)}' was already the hero of '{name}'; use a different hero object (a cause, tool or place from this topic), keep the topic")
+            if c["main_source"]:
+                probs.append(f"this is the same topic as '{name}' (both rest on {c['main_source']}); choose a different question")
             if c["title"] > MAX_TITLE:
                 probs.append(f"the title is too close to '{name}'")
             if c["templates"] > MAX_TEMPLATE_SEQ:

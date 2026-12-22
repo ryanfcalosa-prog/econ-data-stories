@@ -1,0 +1,230 @@
+"""Pre-render checks for a molikit spec (the JSON Muse writes). Fixes what is safe to fix, reports the rest.
+
+usage: python tools/check_spec.py SPEC.json [--format short|long] [--write FIXED.json]
+exit 0 = ready to render, 1 = problems (printed and returned as a list for the Muse retry loop).
+
+Checks: templates and fields, every object/background exists (unknown names are matched to a
+catalog object by keyword when the match is unambiguous; otherwise the spec is held and the
+missing names go to *.missing_objects.json - no picture is ever invented), text lengths that fit
+on screen, narration length per scene and in total, opening/closing scenes, chapters, and that
+every number spoken in the narration is backed by a claim with a source.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "molikit")
+WORDS_PER_SEC = 2.8           # Kokoro af_heart at speed 1.0: onion Short, 149 words in 52.9 s of speech
+LIMITS = {"short": {"secs": (40, 59), "scenes": (6, 10)}, "long": {"secs": (300, 720), "scenes": (20, 90)}}
+TITLE_CHARS, CHAPTER_CHARS, LABEL_CHARS = 16, 22, 18
+NUM_WORDS = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
+             "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30,
+             "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90,
+             "hundred": 100, "thousand": 1000, "million": 1e6, "billion": 1e9, "half": 0.5}
+
+
+def load_catalog():
+    cat = json.load(open(os.path.join(ROOT, "catalog.json")))
+    idx_path = os.path.join(ROOT, "assets", "fluent_index.json")
+    fluent = json.load(open(idx_path))["items"] if os.path.exists(idx_path) else {}
+    objects = set(cat["native_objects"]) | set(fluent)
+    global ALIASES
+    ALIASES = json.load(open(os.path.join(ROOT, "aliases.json")))
+    return cat, fluent, objects
+
+
+ALIASES = {}
+
+
+def suggest(name, fluent, objects, n=5):
+    """Catalog names that share a word or keyword with name (for the Muse retry message)."""
+    words = set(re.sub(r"[^a-z0-9]+", " ", str(name).lower()).split())
+    hits = [k for k in objects if words & set(k.split("_"))]
+    hits += [k for k, v in fluent.items() if words & set(" ".join(v["keywords"]).split())]
+    seen = []
+    for h in sorted(hits, key=len):
+        if h not in seen:
+            seen.append(h)
+    return seen[:n]
+
+
+def resolve(name, fluent, objects):
+    """Exact name, else a unique keyword / word match in the catalog. Returns (name or None, how)."""
+    if not isinstance(name, str):
+        return None, "not a name"
+    n = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+    if n in objects:
+        return n, "exact" if n == name else "normalised"
+    if n in ALIASES:
+        return ALIASES[n], "alias"
+    if n.rstrip("s") in ALIASES:
+        return ALIASES[n.rstrip("s")], "alias"
+    words = set(n.split("_"))
+    exact_kw = [k for k, v in fluent.items() if n.replace("_", " ") in v["keywords"]]
+    if len(exact_kw) == 1:
+        return exact_kw[0], "keyword"
+    by_word = [k for k in objects if words and words <= set(k.split("_"))]
+    if len(by_word) == 1:
+        return by_word[0], "word"
+    return None, "unknown"   # ambiguous or unknown: never guess, ask Muse to choose
+
+
+def numbers_in(text):
+    out = set()
+    for m in re.finditer(r"\d+(?:[.,]\d+)?", text):
+        out.add(float(m.group(0).replace(",", "")))
+    for w in re.findall(r"[a-z]+", text.lower()):
+        if w in NUM_WORDS and w not in ("one", "half"):
+            out.add(float(NUM_WORDS[w]))
+    for m in re.finditer(r"\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[- ](one|two|three|four|five|six|seven|eight|nine)\b", text.lower()):
+        out.add(float(NUM_WORDS[m.group(1)] + NUM_WORDS[m.group(2)]))
+    return out
+
+
+def check(spec, fmt="short"):
+    cat, fluent, objects = load_catalog()
+    T, FT = cat["templates"], cat["field_types"]
+    errs, fixes, missing = [], [], []
+    sc = spec.get("scenes") or []
+    lim = LIMITS[fmt]
+
+    def obj_field(where, holder, key):
+        v = holder.get(key)
+        if v in (None, ""):
+            return
+        r, how = resolve(v, fluent, objects)
+        if r is None:
+            missing.append(v)
+            sg = suggest(v, fluent, objects)
+            errs.append(f"{where}: object '{v}' is not in the library; use a library name"
+                        + (f" such as {', '.join(sg)}" if sg else " (or a blob_<colour> with a label)"))
+        elif r != v:
+            holder[key] = r
+            fixes.append(f"{where}: '{v}' -> '{r}' ({how})")
+
+    def text_field(where, v, n):
+        if isinstance(v, str) and len(v) > n:
+            errs.append(f"{where}: '{v}' is {len(v)} characters, max {n}")
+
+    if not lim["scenes"][0] <= len(sc) <= lim["scenes"][1]:
+        errs.append(f"need {lim['scenes'][0]}-{lim['scenes'][1]} scenes, got {len(sc)}")
+    if sc and sc[0].get("template") != "hook":
+        errs.append("scene 1 must use the hook template")
+    if sc and sc[-1].get("template") != "outro":
+        errs.append("the last scene must use the outro template")
+    total_words = 0
+    for i, s in enumerate(sc, 1):
+        w = f"scene {i}"
+        tp = s.get("template")
+        if tp not in T:
+            errs.append(f"{w}: unknown template '{tp}' (use one of {', '.join(T)})")
+            continue
+        nar = s.get("narration", "")
+        nw = len(nar.split())
+        total_words += nw
+        if not nar:
+            errs.append(f"{w}: narration is empty")
+        if nw > 34:
+            errs.append(f"{w}: narration has {nw} words, max 34 per scene (split the scene)")
+        fields = T[tp]["fields"]
+        for k in s:
+            if k not in fields and k not in ("template", "narration", "source", "chapter", "notes"):
+                errs.append(f"{w}: field '{k}' is not used by template {tp}")
+        for k, typ in fields.items():
+            v = s.get(k)
+            if typ == "object":
+                obj_field(f"{w}.{k}", s, k)
+            elif typ == "bg" and v and v not in cat["backgrounds"]:
+                errs.append(f"{w}: background '{v}' unknown (use one of {', '.join(cat['backgrounds'])})")
+            elif typ == "lines":
+                if not v or not isinstance(v, list) or len(v) > 2:
+                    errs.append(f"{w}: {k} must be 1-2 short lines")
+                else:
+                    for ln in v:
+                        text_field(f"{w}.{k}", ln, TITLE_CHARS)
+            elif typ == "moods" and v:
+                for m in (v if isinstance(v, list) else [v]):
+                    if m not in cat["moods"]:
+                        errs.append(f"{w}: mood '{m}' unknown (use {', '.join(cat['moods'])})")
+            elif typ == "move" and v and v not in cat["moves"]:
+                errs.append(f"{w}: move '{v}' unknown (use {', '.join(cat['moves'])})")
+            elif typ == "reaction" and v and v not in cat["reactions"]:
+                errs.append(f"{w}: reaction '{v}' unknown (use {', '.join(cat['reactions'])})")
+            elif typ in ("groups", "items") and v:
+                for j, g in enumerate(v):
+                    obj_field(f"{w}.{k}[{j}]", g, "object")
+                    text_field(f"{w}.{k}[{j}].label", g.get("label"), LABEL_CHARS)
+            elif typ in ("side", "note") and v:
+                obj_field(f"{w}.{k}", v, "object")
+                obj_field(f"{w}.{k}.particle", v, "particle")
+                text_field(f"{w}.{k}.label", v.get("label"), 12)
+                text_field(f"{w}.{k}.text", v.get("text"), 20)
+                text_field(f"{w}.{k}.sub", v.get("sub"), 30)
+            elif typ == "text" and v:
+                text_field(f"{w}.{k}", v, LABEL_CHARS + 4)
+        needs = [k for k, typ in fields.items() if typ in ("object", "lines") and k not in ("to",)]
+        for k in needs:
+            if not s.get(k):
+                errs.append(f"{w}: template {tp} needs '{k}'")
+        if tp not in ("hook", "question", "outro"):
+            if not s.get("chapter"):
+                errs.append(f"{w}: add a chapter name (max {CHAPTER_CHARS} chars, UPPERCASE)")
+            text_field(f"{w}.chapter", s.get("chapter"), CHAPTER_CHARS)
+        if tp == "process" and not 2 <= len(s.get("steps") or []) <= 3:
+            errs.append(f"{w}: process needs 2-3 steps")
+        if tp == "inside" and not 1 <= len(s.get("groups") or []) <= 2:
+            errs.append(f"{w}: inside needs 1-2 groups")
+    secs = total_words / WORDS_PER_SEC + 3.5
+    if not lim["secs"][0] <= secs <= lim["secs"][1]:
+        errs.append(f"narration is {total_words} words (~{secs:.0f} s); aim for {int((lim['secs'][0] - 3.5) * WORDS_PER_SEC)}-{int((lim['secs'][1] - 3.5) * WORDS_PER_SEC)} words")
+    # every number that is said must come from a claim with a source
+    claims = spec.get("claims") or []
+    claim_nums = set()
+    for c in claims:
+        claim_nums |= numbers_in(c.get("claim", ""))
+        if not c.get("source"):
+            errs.append(f"claim '{c.get('claim', '')[:40]}' has no source")
+        if not (c.get("url") or "").startswith("http") and not re.search(r"10\.\d{4,9}/", c.get("url") or ""):
+            errs.append(f"claim '{c.get('claim', '')[:40]}' needs a url or DOI of the source")
+    for i, s in enumerate(sc, 1):
+        shown = [s.get("value"), (s.get("counter") or {}).get("to"), (s.get("timer") or {}).get("to"),
+                 (s.get("left") or {}).get("value"), (s.get("right") or {}).get("value")]   # 'from' is only animation
+        said = numbers_in(s.get("narration", "")) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
+        said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
+        unbacked = sorted(n for n in said if n not in claim_nums)
+        if unbacked:
+            errs.append(f"scene {i}: number(s) {', '.join(f'{n:g}' for n in unbacked)} not in any claim; add the claim with its source or drop the number")
+        if said and not s.get("source") and s.get("template") not in ("hook", "outro", "question"):
+            errs.append(f"scene {i}: states a number, so it needs a short on-screen 'source' (e.g. 'Nature, 2002')")
+    yt = spec.get("youtube") or {}
+    if not yt.get("title") or len(yt.get("title", "")) > 90:
+        errs.append("youtube.title missing or over 90 characters")
+    if not yt.get("description"):
+        errs.append("youtube.description missing")
+    return errs, fixes, sorted(set(missing)), {"words": total_words, "est_seconds": round(secs, 1)}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("spec")
+    ap.add_argument("--format", default=None)
+    ap.add_argument("--write")
+    a = ap.parse_args()
+    spec = json.load(open(a.spec))
+    errs, fixes, missing, info = check(spec, a.format or spec.get("format", "short"))
+    for f in fixes:
+        print("FIXED ", f)
+    for e in errs:
+        print("PROBLEM", e)
+    if missing:
+        json.dump(missing, open(a.spec.replace(".json", ".missing_objects.json"), "w"), indent=1)
+    print(f"{info['words']} words, about {info['est_seconds']} s; {len(errs)} problem(s), {len(fixes)} auto-fix(es)")
+    if a.write:
+        json.dump(spec, open(a.write, "w"), indent=1, ensure_ascii=False)
+    return 1 if errs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

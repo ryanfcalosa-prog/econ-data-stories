@@ -1,0 +1,199 @@
+{
+ "templates": {
+  "hook": {
+   "desc": "Opening. The topic object (hero) reacts, the big question appears, Moli wonders.",
+   "fields": {
+    "bg": "bg",
+    "hero": "object",
+    "mood": "moods",
+    "title": "lines"
+   }
+  },
+  "inside": {
+   "desc": "Zoom inside something: one or two groups of particles (molecules, cells, germs) inside a container. apart=true shows a wall that keeps them apart.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "groups": "groups",
+    "apart": "bool"
+   }
+  },
+  "action": {
+   "desc": "Something happens to the hero: a tool (any object) moves (chop, pour, heat, tap, orbit, shake) and the effect object bursts out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "hero": "object",
+    "mood": "moods",
+    "tool": "object",
+    "move": "move",
+    "effect": "object",
+    "effect_label": "text"
+   }
+  },
+  "process": {
+   "desc": "A chain of change: step objects turn into each other (2-3 steps), optional helper objects (enzymes, heat...) cause each change, optional number/year counter.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "steps": "items",
+    "helpers": "items",
+    "counter": "counter"
+   }
+  },
+  "question": {
+   "desc": "Mid-video second question that opens the next half. Big object, Moli asks.",
+   "fields": {
+    "bg": "bg",
+    "title": "lines",
+    "object": "object"
+   }
+  },
+  "journey": {
+   "desc": "Travel / spread: copies of the traveler move from the source object to the target object while a timer or counter runs.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "from": "object",
+    "traveler": "object",
+    "to": "object",
+    "timer": "timer"
+   }
+  },
+  "reaction": {
+   "desc": "A big body part or object reacts to what arrives: reaction tears, zap (nerves), sweat, glow, shiver, sparkle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "part": "object",
+    "incoming": "object",
+    "reaction": "reaction",
+    "mood": "moods"
+   }
+  },
+  "compare": {
+   "desc": "Two options side by side with numbers that count up; good one gets a check, bad one a cross. Optional note card below for a myth or twist.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "left": "side",
+    "right": "side",
+    "note": "note"
+   }
+  },
+  "number": {
+   "desc": "One big number that counts up next to the hero (amounts, distances, speeds, years).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "hero": "object",
+    "from": "num",
+    "value": "num",
+    "unit": "text",
+    "label": "text",
+    "mood": "moods"
+   }
+  },
+  "outro": {
+   "desc": "Ending: hero is happy, closing question to the viewer, Moli smiles, then the Molipedia SUBSCRIBE card with the bell.",
+   "fields": {
+    "bg": "bg",
+    "hero": "object",
+    "title": "lines"
+   }
+  }
+ },
+ "field_types": {
+  "bg": "background name",
+  "object": "object name from the catalog",
+  "moods": "mood or [from, to]",
+  "lines": "1-2 short UPPERCASE lines",
+  "text": "short text",
+  "bool": "true/false",
+  "groups": "[{object, label, count 1-8}] 1-2 groups",
+  "items": "[{object, label}]",
+  "counter": "{label, from, to, unit}",
+  "timer": "{type: stopwatch|count, from, to, unit, label, badge}",
+  "move": "chop|pour|heat|tap|orbit|shake",
+  "reaction": "tears|zap|sweat|glow|shiver|sparkle",
+  "side": "{object, label, value, unit, good, particle (optional object shown as a swarm that grows with value)}",
+  "note": "{object, text, sub}",
+  "num": "number"
+ },
+ "backgrounds": {
+  "kitchen": "warm kitchen wall + wooden counter (food, cooking)",
+  "bathroom": "blue tiled bathroom + white counter (soap, teeth, water, hygiene)",
+  "bedroom": "cosy night bedroom, purple wall (sleep, dreams, night)",
+  "lab": "bright science lab, mint wall + white bench (experiments, chemistry)",
+  "living_room": "living room, peach wall + wooden floor (home objects, phone, TV, pets)",
+  "outdoors": "sunny park: sky, hills, grass (nature, weather, animals, plants)",
+  "sky": "open blue sky with light dots (questions, big ideas, flying, air)",
+  "space": "night sky / outer space with stars (planets, moon, sun, light, time)",
+  "underwater": "sea underwater, blue with bubbles (ocean, fish, water, salt, swimming)",
+  "micro": "zoomed-in microscope view, warm cells (inside food, inside the body, molecules)",
+  "body": "soft skin-pink close-up (inside the body: eyes, nose, tongue, brain, stomach)",
+  "city": "city street skyline (cars, traffic, buildings, money, work)"
+ },
+ "native_objects": {
+  "onion": "yellow onion (hand drawn hero)",
+  "gas": "puff of gas / smell / vapour (green)",
+  "steam": "puff of steam / cloud of vapour (white)",
+  "knife": "sharp kitchen knife (tip points left)",
+  "dull_knife": "dull, chipped knife",
+  "blob_yellow": "round yellow particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_pink": "round pink particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_blue": "round blue particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_orange": "round orange particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_green": "round green particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_purple": "round purple particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_red": "round red particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_white": "round white particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_brown": "round brown particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)"
+ },
+ "moods": [
+  "smile",
+  "happy",
+  "worried",
+  "cry",
+  "wow",
+  "sly",
+  "sleepy",
+  "angry",
+  "think",
+  "proud"
+ ],
+ "moves": [
+  "chop",
+  "pour",
+  "heat",
+  "tap",
+  "orbit",
+  "shake"
+ ],
+ "reactions": [
+  "tears",
+  "zap",
+  "sweat",
+  "glow",
+  "shiver",
+  "sparkle"
+ ],
+ "layouts": {
+  "short": {
+   "W": 1080,
+   "H": 1920
+  },
+  "long": {
+   "W": 1920,
+   "H": 1080
+  }
+ }
+}

@@ -1,0 +1,55 @@
+// Frame composer: background + stage (placed by the layout) + chapter pill + overlay + source + caption.
+(function (MK) {
+  const { seg, eio, clamp } = MK;
+  const NO_CHAPTER = new Set(['hook', 'question', 'outro']);
+  function setup(spec, tl, format) {
+    const L = MK.LAYOUTS[format || 'short'];
+    const svg = document.getElementById('s');
+    svg.setAttribute('width', L.W); svg.setAttribute('height', L.H); svg.setAttribute('viewBox', `0 0 ${L.W} ${L.H}`);
+    let n = 0;
+    const chapters = spec.scenes.map(s => (!NO_CHAPTER.has(s.template) && s.chapter) ? ++n : 0);
+    return { L, spec, tl, chapters, defsN: -1 };
+  }
+  function sceneFrame(S, i, tl, t) {
+    const { L, spec, tl: TL } = S, p = spec.scenes[i], d = TL.durs[i];
+    const tpl = MK.TEMPLATES[p.template];
+    const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
+    const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
+    const bgName = p.bg || r.bg || 'kitchen';
+    const bg = (MK.BG[bgName] || MK.BG.kitchen).draw(L, t, p);
+    const st = L.stage;
+    let s = bg + `<g transform="translate(${st.x} ${st.y}) scale(${st.s})">${r.stage}</g>`;
+    s += MK.pill(L, S.chapters[i], p.chapter, seg(tl, 0, 0.3)) + (r.over || '');
+    return { s, noText: r.noText };
+  }
+  function render(S, t) {
+    const durs = S.tl.durs;
+    let acc = 0, i = 0;
+    while (i < durs.length - 1 && t >= acc + durs[i]) { acc += durs[i]; i++; }
+    const tl = t - acc;
+    const cur = sceneFrame(S, i, tl, t);
+    let s = cur.s;
+    const IR = 0.4, L = S.L;
+    if (i > 0 && tl < IR) {
+      const prev = sceneFrame(S, i - 1, durs[i - 1], t).s;
+      const r = Math.hypot(L.W, L.H) * 0.62 * eio(tl / IR);
+      s = `${prev}<clipPath id="iris"><circle cx="${L.W / 2}" cy="${L.irisY}" r="${r}"/></clipPath><g clip-path="url(#iris)">${s}</g><circle cx="${L.W / 2}" cy="${L.irisY}" r="${r}" fill="none" stroke="#FFF" stroke-width="16"/>`;
+    }
+    if (!cur.noText) {
+      s += MK.source(L, S.spec.scenes[i].source, seg(tl, 0.3, 0.6));
+      s += MK.caption(L, (S.tl.words || [])[i], tl);
+    }
+    const total = durs.reduce((a, b) => a + b, 0);
+    s += `<rect x="0" y="0" width="${L.W}" height="10" fill="#FFF" opacity="0.6"/><rect x="0" y="0" width="${L.W * clamp(t / total)}" height="10" fill="#FF8A1F"/>`;
+    document.getElementById('dyn').innerHTML = s;
+    const n = Object.keys(MK.DEFS).length;
+    if (n !== S.defsN) { document.getElementById('defs').innerHTML = MK.STATIC_DEFS + Object.values(MK.DEFS).join('') + (window.SYMBOLS || ''); S.defsN = n; }
+    return i;
+  }
+  // boxes of every text element + the scene index, for the layout checker
+  function measure() {
+    return [...document.querySelectorAll('[data-k]')].map(e => { const b = e.getBoundingClientRect(); return { k: e.dataset.k, text: e.textContent, x: b.x, y: b.y, w: b.width, h: b.height }; })
+      .filter(b => b.w > 0 && b.h > 0);
+  }
+  Object.assign(MK, { setup, render, measure });
+})(MK);

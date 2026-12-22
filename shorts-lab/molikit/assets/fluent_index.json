@@ -1,0 +1,9682 @@
+{
+"commit": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+"items": {
+"1st_place_medal": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"first",
+"gold",
+"medal"
+]
+},
+"2nd_place_medal": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"medal",
+"second",
+"silver"
+]
+},
+"3rd_place_medal": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"bronze",
+"medal",
+"third"
+]
+},
+"a_button_blood_type": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"a",
+"blood type"
+]
+},
+"ab_button_blood_type": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ab",
+"blood type"
+]
+},
+"abacus": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"calculation"
+]
+},
+"accordion": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"concertina",
+"squeeze box"
+]
+},
+"adhesive_bandage": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bandage"
+]
+},
+"admission_tickets": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"admission",
+"ticket"
+]
+},
+"aerial_tramway": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"aerial",
+"cable",
+"car",
+"gondola",
+"tramway"
+]
+},
+"airplane": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"aeroplane"
+]
+},
+"airplane_arrival": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"aeroplane",
+"airplane",
+"arrivals",
+"arriving",
+"landing"
+]
+},
+"airplane_departure": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"aeroplane",
+"airplane",
+"check-in",
+"departure",
+"departures"
+]
+},
+"alarm_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"alarm",
+"clock"
+]
+},
+"alembic": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chemistry",
+"tool"
+]
+},
+"alien": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"creature",
+"extraterrestrial",
+"face",
+"fantasy",
+"ufo"
+]
+},
+"ambulance": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"american_football": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"american",
+"ball",
+"football"
+]
+},
+"amphora": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"aquarius",
+"cooking",
+"drink",
+"jug",
+"zodiac"
+]
+},
+"anatomical_heart": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"anatomical",
+"cardiology",
+"heart",
+"organ",
+"pulse"
+]
+},
+"anchor": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"ship",
+"tool"
+]
+},
+"anger_symbol": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"angry",
+"comic",
+"mad"
+]
+},
+"ant": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"insect"
+]
+},
+"antenna_bars": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"antenna",
+"bar",
+"cell",
+"mobile",
+"phone"
+]
+},
+"aquarius": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bearer",
+"water",
+"zodiac"
+]
+},
+"aries": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ram",
+"zodiac"
+]
+},
+"articulated_lorry": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"lorry",
+"semi",
+"truck"
+]
+},
+"artist_palette": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"art",
+"museum",
+"painting",
+"palette"
+]
+},
+"astonished_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"astonished",
+"face",
+"shocked",
+"totally"
+]
+},
+"atm_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"atm",
+"automated",
+"bank",
+"teller"
+]
+},
+"atom_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"atheist",
+"atom"
+]
+},
+"auto_rickshaw": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"tuk tuk"
+]
+},
+"automobile": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car"
+]
+},
+"avocado": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"fruit"
+]
+},
+"axe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chop",
+"hatchet",
+"split",
+"wood"
+]
+},
+"b_button_blood_type": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"b",
+"blood type"
+]
+},
+"baby": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"young"
+]
+},
+"baby_bottle": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"baby",
+"bottle",
+"drink",
+"milk"
+]
+},
+"baby_chick": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"baby",
+"bird",
+"chick"
+]
+},
+"baby_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"baby",
+"changing"
+]
+},
+"back_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"back"
+]
+},
+"backpack": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bag",
+"rucksack",
+"satchel",
+"school"
+]
+},
+"bacon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"food",
+"meat"
+]
+},
+"badger": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"honey badger",
+"pester"
+]
+},
+"badminton": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"birdie",
+"game",
+"racquet",
+"shuttlecock"
+]
+},
+"bagel": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bakery",
+"breakfast",
+"schmear"
+]
+},
+"baggage_claim": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"baggage",
+"claim"
+]
+},
+"baguette_bread": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"baguette",
+"bread",
+"food",
+"french"
+]
+},
+"balance_scale": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"balance",
+"justice",
+"libra",
+"scale",
+"zodiac"
+]
+},
+"ballet_shoes": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ballet",
+"dance"
+]
+},
+"balloon": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration"
+]
+},
+"ballot_box_with_ballot": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ballot",
+"box"
+]
+},
+"banana": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"banjo": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"music",
+"stringed"
+]
+},
+"bank": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"building"
+]
+},
+"bar_chart": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bar",
+"chart",
+"graph"
+]
+},
+"barber_pole": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"barber",
+"haircut",
+"pole"
+]
+},
+"baseball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball"
+]
+},
+"basket": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"farming",
+"laundry",
+"picnic"
+]
+},
+"basketball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"hoop"
+]
+},
+"bat": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"vampire"
+]
+},
+"bathtub": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bath"
+]
+},
+"battery": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"beach_with_umbrella": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"beach",
+"umbrella"
+]
+},
+"beans": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"kidney",
+"legume"
+]
+},
+"bear": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"beaver": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"dam"
+]
+},
+"bed": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"hotel",
+"sleep"
+]
+},
+"beer_mug": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"beer",
+"drink",
+"mug"
+]
+},
+"beetle": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bug",
+"insect"
+]
+},
+"bell": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"bell_pepper": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"capsicum",
+"pepper",
+"vegetable"
+]
+},
+"bell_with_slash": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bell",
+"forbidden",
+"mute",
+"quiet",
+"silent"
+]
+},
+"bellhop_bell": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bell",
+"bellhop",
+"hotel"
+]
+},
+"bento_box": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bento",
+"box"
+]
+},
+"beverage_box": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"beverage",
+"box",
+"juice",
+"straw",
+"sweet"
+]
+},
+"bicycle": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bike"
+]
+},
+"bikini": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"swim"
+]
+},
+"billed_cap": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"baseball cap"
+]
+},
+"biohazard": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"sign"
+]
+},
+"bird": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"birthday_cake": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"birthday",
+"cake",
+"celebration",
+"dessert",
+"pastry",
+"sweet"
+]
+},
+"bison": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"buffalo",
+"herd",
+"wisent"
+]
+},
+"biting_lip": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"anxious",
+"fear",
+"flirting",
+"nervous",
+"uncomfortable",
+"worried"
+]
+},
+"black_bird": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"black",
+"crow",
+"raven",
+"rook"
+]
+},
+"black_cat": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"black",
+"cat",
+"unlucky"
+]
+},
+"black_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"geometric"
+]
+},
+"black_large_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"black_medium_small_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"black_medium_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"black_nib": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"nib",
+"pen"
+]
+},
+"black_small_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"black_square_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"button",
+"geometric",
+"square"
+]
+},
+"blossom": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"blowfish": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fish"
+]
+},
+"blue_book": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"blue",
+"book"
+]
+},
+"blue_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"blue",
+"circle",
+"geometric"
+]
+},
+"blue_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"blue",
+"square"
+]
+},
+"blueberries": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"berry",
+"bilberry",
+"blue",
+"blueberry"
+]
+},
+"boar": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"pig"
+]
+},
+"bone": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"skeleton"
+]
+},
+"bookmark": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"mark"
+]
+},
+"bookmark_tabs": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bookmark",
+"mark",
+"marker",
+"tabs"
+]
+},
+"books": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book"
+]
+},
+"boomerang": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"australia",
+"rebound",
+"repercussion"
+]
+},
+"bottle_with_popping_cork": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"bottle",
+"cork",
+"drink",
+"popping"
+]
+},
+"bouquet": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"bow_and_arrow": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"archer",
+"arrow",
+"bow",
+"sagittarius",
+"zodiac"
+]
+},
+"bowl_with_spoon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"cereal",
+"congee"
+]
+},
+"bowling": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"game"
+]
+},
+"boxing_glove": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"boxing",
+"glove"
+]
+},
+"brain": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"intelligent"
+]
+},
+"bread": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"loaf"
+]
+},
+"brick": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bricks",
+"clay",
+"mortar",
+"wall"
+]
+},
+"bridge_at_night": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bridge",
+"night"
+]
+},
+"briefcase": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"briefs": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bathing suit",
+"one-piece",
+"swimsuit",
+"underwear"
+]
+},
+"bright_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bright",
+"brightness"
+]
+},
+"broccoli": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"wild cabbage"
+]
+},
+"broken_chain": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"break",
+"breaking",
+"chain",
+"cuffs",
+"freedom"
+]
+},
+"broken_heart": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"break",
+"broken"
+]
+},
+"broom": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cleaning",
+"sweeping",
+"witch"
+]
+},
+"brown_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"brown",
+"circle"
+]
+},
+"brown_mushroom": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"fungus",
+"nature",
+"vegetable"
+]
+},
+"brown_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"brown",
+"square"
+]
+},
+"bubble_tea": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bubble",
+"milk",
+"pearl",
+"tea"
+]
+},
+"bubbles": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"burp",
+"clean",
+"soap",
+"underwater"
+]
+},
+"bucket": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cask",
+"pail",
+"vat"
+]
+},
+"bug": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"insect"
+]
+},
+"building_construction": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"construction"
+]
+},
+"bullet_train": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bullet",
+"railway",
+"shinkansen",
+"speed",
+"train"
+]
+},
+"bullseye": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"dart",
+"direct hit",
+"game",
+"hit",
+"target"
+]
+},
+"burrito": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"mexican",
+"wrap"
+]
+},
+"bus": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"bus_stop": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bus",
+"stop"
+]
+},
+"butter": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dairy"
+]
+},
+"butterfly": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"insect",
+"pretty"
+]
+},
+"cactus": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"plant"
+]
+},
+"calendar": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"date"
+]
+},
+"camel": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"dromedary",
+"hump"
+]
+},
+"camera": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"video"
+]
+},
+"camera_with_flash": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"camera",
+"flash",
+"video"
+]
+},
+"camping": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"cancer": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"crab",
+"zodiac"
+]
+},
+"candle": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"light"
+]
+},
+"candy": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dessert",
+"sweet"
+]
+},
+"canned_food": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"can"
+]
+},
+"canoe": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat"
+]
+},
+"capricorn": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"goat",
+"zodiac"
+]
+},
+"card_file_box": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"box",
+"card",
+"file"
+]
+},
+"card_index": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"card",
+"index",
+"rolodex"
+]
+},
+"card_index_dividers": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"card",
+"dividers",
+"index"
+]
+},
+"carousel_horse": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"carousel",
+"horse"
+]
+},
+"carp_streamer": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"carp",
+"celebration",
+"streamer"
+]
+},
+"carpentry_saw": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"carpenter",
+"lumber",
+"saw",
+"tool"
+]
+},
+"carrot": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"vegetable"
+]
+},
+"castle": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"european"
+]
+},
+"cat": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"pet"
+]
+},
+"cat_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"cat",
+"face",
+"pet"
+]
+},
+"chains": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chain"
+]
+},
+"chair": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"seat",
+"sit"
+]
+},
+"chart_decreasing": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chart",
+"down",
+"graph",
+"trend"
+]
+},
+"chart_increasing": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chart",
+"graph",
+"growth",
+"trend",
+"upward"
+]
+},
+"chart_increasing_with_yen": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chart",
+"graph",
+"growth",
+"money",
+"yen"
+]
+},
+"check_box_with_check": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"box",
+"check",
+"\u2713"
+]
+},
+"check_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"check",
+"mark",
+"\u2713"
+]
+},
+"check_mark_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"button",
+"check",
+"mark",
+"\u2713"
+]
+},
+"cheese_wedge": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cheese"
+]
+},
+"cherries": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"berries",
+"cherry",
+"fruit",
+"red"
+]
+},
+"cherry_blossom": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"blossom",
+"cherry",
+"flower"
+]
+},
+"chess_pawn": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"chess",
+"dupe",
+"expendable"
+]
+},
+"chestnut": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"plant"
+]
+},
+"chicken": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"children_crossing": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"child",
+"crossing",
+"pedestrian",
+"traffic"
+]
+},
+"chipmunk": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"squirrel"
+]
+},
+"chocolate_bar": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"chocolate",
+"dessert",
+"sweet"
+]
+},
+"chopsticks": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"hashi"
+]
+},
+"christmas_tree": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"christmas",
+"tree"
+]
+},
+"church": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"christian",
+"cross",
+"religion"
+]
+},
+"cigarette": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"smoking"
+]
+},
+"cinema": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"camera",
+"film",
+"movie"
+]
+},
+"circled_m": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"m"
+]
+},
+"circus_tent": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"circus",
+"tent"
+]
+},
+"cityscape": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"city"
+]
+},
+"cityscape_at_dusk": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"city",
+"dusk",
+"evening",
+"landscape",
+"sunset"
+]
+},
+"cl_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cl"
+]
+},
+"clamp": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"compress",
+"tool",
+"vice"
+]
+},
+"clapper_board": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clapper",
+"movie"
+]
+},
+"classical_building": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"classical"
+]
+},
+"clinking_beer_mugs": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"beer",
+"clink",
+"drink",
+"mug"
+]
+},
+"clinking_glasses": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"celebrate",
+"clink",
+"drink",
+"glass"
+]
+},
+"clipboard": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"clockwise_vertical_arrows": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"clockwise",
+"reload"
+]
+},
+"closed_book": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book",
+"closed"
+]
+},
+"closed_umbrella": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clothing",
+"rain",
+"umbrella"
+]
+},
+"cloud": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"weather"
+]
+},
+"cloud_with_lightning": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"lightning"
+]
+},
+"cloud_with_lightning_and_rain": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"rain",
+"thunder"
+]
+},
+"cloud_with_rain": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"rain"
+]
+},
+"cloud_with_snow": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"cold",
+"snow"
+]
+},
+"club_suit": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"game"
+]
+},
+"clutch_bag": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bag",
+"clothing",
+"pouch"
+]
+},
+"coat": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"jacket"
+]
+},
+"cockroach": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"insect",
+"pest",
+"roach"
+]
+},
+"cocktail_glass": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"cocktail",
+"drink",
+"glass"
+]
+},
+"coconut": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"palm",
+"pi\u00f1a colada"
+]
+},
+"coffin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"death"
+]
+},
+"coin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"gold",
+"metal",
+"money",
+"silver",
+"treasure"
+]
+},
+"cold_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"blue-faced",
+"cold",
+"freezing",
+"frostbite",
+"icicles"
+]
+},
+"collision": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"boom",
+"comic"
+]
+},
+"comet": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"space"
+]
+},
+"compass": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"magnetic",
+"navigation",
+"orienteering"
+]
+},
+"computer_disk": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer",
+"disk",
+"minidisk",
+"optical"
+]
+},
+"computer_mouse": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer"
+]
+},
+"confetti_ball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"celebration",
+"confetti"
+]
+},
+"construction": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"barrier"
+]
+},
+"control_knobs": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"control",
+"knobs",
+"music"
+]
+},
+"convenience_store": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"convenience",
+"store"
+]
+},
+"cooked_rice": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cooked",
+"rice"
+]
+},
+"cookie": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dessert",
+"sweet"
+]
+},
+"cooking": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"egg",
+"frying",
+"pan"
+]
+},
+"cool_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cool"
+]
+},
+"copyright": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"c"
+]
+},
+"coral": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"ocean",
+"reef"
+]
+},
+"couch_and_lamp": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"couch",
+"hotel",
+"lamp"
+]
+},
+"counterclockwise_arrows_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"anticlockwise",
+"arrow",
+"counterclockwise",
+"withershins"
+]
+},
+"cow": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"cow_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"cow",
+"face"
+]
+},
+"crab": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cancer",
+"zodiac"
+]
+},
+"crayon": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"credit_card": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"card",
+"credit",
+"money"
+]
+},
+"crescent_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"crescent",
+"moon"
+]
+},
+"cricket": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"grasshopper"
+]
+},
+"cricket_game": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"bat",
+"game"
+]
+},
+"crocodile": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"croissant": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bread",
+"breakfast",
+"food",
+"french",
+"roll"
+]
+},
+"cross_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cancel",
+"cross",
+"mark",
+"multiplication",
+"multiply",
+"x",
+"\u00d7"
+]
+},
+"cross_mark_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"mark",
+"square",
+"x",
+"\u00d7"
+]
+},
+"crossed_swords": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"crossed",
+"swords",
+"weapon"
+]
+},
+"crown": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"king",
+"queen"
+]
+},
+"crutch": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cane",
+"disability",
+"hurt",
+"mobility aid",
+"stick"
+]
+},
+"crystal_ball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"crystal",
+"fairy tale",
+"fantasy",
+"fortune",
+"tool"
+]
+},
+"cucumber": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"pickle",
+"vegetable"
+]
+},
+"cup_with_straw": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"juice",
+"soda"
+]
+},
+"cupcake": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bakery",
+"sweet"
+]
+},
+"curling_stone": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"game",
+"rock"
+]
+},
+"curly_loop": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"curl",
+"loop"
+]
+},
+"currency_exchange": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bank",
+"currency",
+"exchange",
+"money"
+]
+},
+"curry_rice": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"curry",
+"rice"
+]
+},
+"custard": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dessert",
+"pudding",
+"sweet"
+]
+},
+"customs": {
+"face": false,
+"group": "Symbols",
+"keywords": []
+},
+"cut_of_meat": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"chop",
+"lambchop",
+"porkchop",
+"steak"
+]
+},
+"cyclone": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"dizzy",
+"hurricane",
+"twister",
+"typhoon"
+]
+},
+"dagger": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"knife",
+"weapon"
+]
+},
+"dango": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dessert",
+"japanese",
+"skewer",
+"stick",
+"sweet"
+]
+},
+"dashing_away": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"comic",
+"dash",
+"running"
+]
+},
+"deciduous_tree": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"deciduous",
+"shedding",
+"tree"
+]
+},
+"deer": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"delivery_truck": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"delivery",
+"truck"
+]
+},
+"department_store": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"department",
+"store"
+]
+},
+"derelict_house": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"derelict",
+"house"
+]
+},
+"desert": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"desert_island": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"desert",
+"island"
+]
+},
+"desktop_computer": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer",
+"desktop"
+]
+},
+"diamond_suit": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"game"
+]
+},
+"diamond_with_a_dot": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"comic",
+"diamond",
+"geometric",
+"inside"
+]
+},
+"dim_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"brightness",
+"dim",
+"low"
+]
+},
+"divide": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"division",
+"math",
+"sign",
+"\u00f7"
+]
+},
+"diving_mask": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"diving",
+"scuba",
+"snorkeling"
+]
+},
+"diya_lamp": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"diya",
+"lamp",
+"oil"
+]
+},
+"dizzy": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"comic",
+"star"
+]
+},
+"dna": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"biologist",
+"evolution",
+"gene",
+"genetics",
+"life"
+]
+},
+"dodo": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"extinction",
+"large",
+"mauritius"
+]
+},
+"dog": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"pet"
+]
+},
+"dog_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"dog",
+"face",
+"pet"
+]
+},
+"dollar_banknote": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"banknote",
+"bill",
+"currency",
+"dollar",
+"money",
+"note"
+]
+},
+"dolphin": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"flipper"
+]
+},
+"donkey": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"animal",
+"ass",
+"burro",
+"mammal",
+"mule",
+"stubborn"
+]
+},
+"door": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"dotted_six_pointed_star": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"fortune",
+"star"
+]
+},
+"double_curly_loop": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"curl",
+"double",
+"loop"
+]
+},
+"double_exclamation_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"!",
+"!!",
+"bangbang",
+"exclamation",
+"mark"
+]
+},
+"doughnut": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"dessert",
+"donut",
+"sweet"
+]
+},
+"dove": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"fly",
+"peace"
+]
+},
+"down_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"cardinal",
+"direction",
+"down",
+"south"
+]
+},
+"down_left_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"direction",
+"intercardinal",
+"southwest"
+]
+},
+"down_right_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"direction",
+"intercardinal",
+"southeast"
+]
+},
+"downwards_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"button",
+"down",
+"red"
+]
+},
+"dragon": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fairy tale"
+]
+},
+"dragon_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"dragon",
+"face",
+"fairy tale"
+]
+},
+"dress": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing"
+]
+},
+"drop_of_blood": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bleed",
+"blood donation",
+"injury",
+"medicine",
+"menstruation"
+]
+},
+"droplet": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cold",
+"comic",
+"drop",
+"sweat"
+]
+},
+"drum": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"drumsticks",
+"music"
+]
+},
+"duck": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"dumpling": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"empanada",
+"gy\u014dza",
+"jiaozi",
+"pierogi",
+"potsticker"
+]
+},
+"dvd": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"blu-ray",
+"computer",
+"disk",
+"optical"
+]
+},
+"e_mail": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"email",
+"letter",
+"mail"
+]
+},
+"eagle": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"ear": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"body"
+]
+},
+"ear_of_corn": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"corn",
+"ear",
+"maize",
+"maze"
+]
+},
+"egg": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"food"
+]
+},
+"eggplant": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"aubergine",
+"vegetable"
+]
+},
+"eight_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"8",
+"8:00",
+"clock",
+"eight",
+"o\u2019clock"
+]
+},
+"eight_pointed_star": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"*",
+"star"
+]
+},
+"eight_spoked_asterisk": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"*",
+"asterisk"
+]
+},
+"eight_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"8",
+"8:30",
+"clock",
+"eight",
+"thirty"
+]
+},
+"eject_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"eject"
+]
+},
+"electric_plug": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"electric",
+"electricity",
+"plug"
+]
+},
+"elephant": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"elevator": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"accessibility",
+"hoist",
+"lift"
+]
+},
+"eleven_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"11",
+"11:00",
+"clock",
+"eleven",
+"o\u2019clock"
+]
+},
+"eleven_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"11",
+"11:30",
+"clock",
+"eleven",
+"thirty"
+]
+},
+"empty_nest": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"nesting"
+]
+},
+"end_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"end"
+]
+},
+"envelope": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"email",
+"letter"
+]
+},
+"envelope_with_arrow": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"arrow",
+"e-mail",
+"email",
+"envelope",
+"outgoing"
+]
+},
+"euro_banknote": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"banknote",
+"bill",
+"currency",
+"euro",
+"money",
+"note"
+]
+},
+"evergreen_tree": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"tree"
+]
+},
+"ewe": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"female",
+"sheep"
+]
+},
+"exclamation_question_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"!",
+"!?",
+"?",
+"exclamation",
+"interrobang",
+"mark",
+"punctuation",
+"question"
+]
+},
+"exploding_head": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"mind blown",
+"shocked"
+]
+},
+"eye": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"body"
+]
+},
+"eyes": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"eye",
+"face"
+]
+},
+"face_with_open_mouth": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"mouth",
+"open",
+"sympathy"
+]
+},
+"factory": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"building"
+]
+},
+"falafel": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"chickpea",
+"meatball"
+]
+},
+"fallen_leaf": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"falling",
+"leaf"
+]
+},
+"fast_down_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"double",
+"down"
+]
+},
+"fast_forward_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"double",
+"fast",
+"forward"
+]
+},
+"fast_reverse_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"double",
+"rewind"
+]
+},
+"fast_up_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"double"
+]
+},
+"fax_machine": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"fax"
+]
+},
+"feather": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"flight",
+"light",
+"plumage"
+]
+},
+"female_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"woman"
+]
+},
+"ferris_wheel": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"amusement park",
+"ferris",
+"wheel"
+]
+},
+"ferry": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat",
+"passenger"
+]
+},
+"field_hockey": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"field",
+"game",
+"hockey",
+"stick"
+]
+},
+"file_cabinet": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cabinet",
+"file",
+"filing"
+]
+},
+"file_folder": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"file",
+"folder"
+]
+},
+"film_frames": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cinema",
+"film",
+"frames",
+"movie"
+]
+},
+"film_projector": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cinema",
+"film",
+"movie",
+"projector",
+"video"
+]
+},
+"fire": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"flame",
+"tool"
+]
+},
+"fire_engine": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"engine",
+"fire",
+"truck"
+]
+},
+"fire_extinguisher": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"extinguish",
+"fire",
+"quench"
+]
+},
+"firecracker": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"dynamite",
+"explosive",
+"fireworks"
+]
+},
+"fireworks": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration"
+]
+},
+"first_quarter_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"moon",
+"quarter"
+]
+},
+"first_quarter_moon_face": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"face",
+"moon",
+"quarter"
+]
+},
+"fish": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"pisces",
+"zodiac"
+]
+},
+"fish_cake_with_swirl": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cake",
+"fish",
+"pastry",
+"swirl"
+]
+},
+"fishing_pole": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"fish",
+"pole"
+]
+},
+"five_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"5",
+"5:00",
+"clock",
+"five",
+"o\u2019clock"
+]
+},
+"five_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"5",
+"5:30",
+"clock",
+"five",
+"thirty"
+]
+},
+"flamingo": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"flamboyant",
+"tropical"
+]
+},
+"flashlight": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"electric",
+"light",
+"tool",
+"torch"
+]
+},
+"flat_shoe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ballet flat",
+"slip-on",
+"slipper"
+]
+},
+"flatbread": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"arepa",
+"lavash",
+"naan",
+"pita"
+]
+},
+"fleur_de_lis": {
+"face": false,
+"group": "Symbols",
+"keywords": []
+},
+"flexed_biceps": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"biceps",
+"comic",
+"flex",
+"muscle"
+]
+},
+"floppy_disk": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer",
+"disk",
+"floppy"
+]
+},
+"flower_playing_cards": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"flower",
+"game",
+"japanese",
+"playing"
+]
+},
+"flute": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"fife",
+"music",
+"pipe",
+"recorder",
+"woodwind"
+]
+},
+"fly": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"disease",
+"maggot",
+"pest",
+"rotting"
+]
+},
+"flying_disc": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ultimate"
+]
+},
+"flying_saucer": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"ufo"
+]
+},
+"fog": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud"
+]
+},
+"foggy": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"fog"
+]
+},
+"folding_hand_fan": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cooling",
+"dance",
+"fan",
+"flutter",
+"hot",
+"shy"
+]
+},
+"fondue": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cheese",
+"chocolate",
+"melted",
+"pot",
+"swiss"
+]
+},
+"foot": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"kick",
+"stomp"
+]
+},
+"footprints": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"clothing",
+"footprint",
+"print"
+]
+},
+"fork_and_knife": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cooking",
+"cutlery",
+"fork",
+"knife"
+]
+},
+"fork_and_knife_with_plate": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cooking",
+"fork",
+"knife",
+"plate"
+]
+},
+"fortune_cookie": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"prophecy"
+]
+},
+"fountain": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"fountain_pen": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"fountain",
+"pen"
+]
+},
+"four_leaf_clover": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"4",
+"clover",
+"four",
+"four-leaf clover",
+"leaf"
+]
+},
+"four_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"4",
+"4:00",
+"clock",
+"four",
+"o\u2019clock"
+]
+},
+"four_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"4",
+"4:30",
+"clock",
+"four",
+"thirty"
+]
+},
+"fox": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"framed_picture": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"art",
+"frame",
+"museum",
+"painting",
+"picture"
+]
+},
+"free_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"free"
+]
+},
+"french_fries": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"french",
+"fries"
+]
+},
+"fried_shrimp": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fried",
+"prawn",
+"shrimp",
+"tempura"
+]
+},
+"frog": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"front_facing_baby_chick": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"baby",
+"bird",
+"chick"
+]
+},
+"fuel_pump": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"diesel",
+"fuel",
+"fuelpump",
+"gas",
+"pump",
+"station"
+]
+},
+"full_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"full",
+"moon"
+]
+},
+"full_moon_face": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bright",
+"face",
+"full",
+"moon"
+]
+},
+"funeral_urn": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ashes",
+"death",
+"funeral",
+"urn"
+]
+},
+"game_die": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"dice",
+"die",
+"game"
+]
+},
+"garlic": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"flavoring"
+]
+},
+"gear": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cog",
+"cogwheel",
+"tool"
+]
+},
+"gem_stone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"diamond",
+"gem",
+"jewel"
+]
+},
+"gemini": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"twins",
+"zodiac"
+]
+},
+"ghost": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"creature",
+"face",
+"fairy tale",
+"fantasy",
+"monster"
+]
+},
+"ginger_root": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"beer",
+"root",
+"spice"
+]
+},
+"giraffe": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"spots"
+]
+},
+"glass_of_milk": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"drink",
+"glass",
+"milk"
+]
+},
+"glasses": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"eye",
+"eyeglasses",
+"eyewear"
+]
+},
+"globe_showing_americas": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"americas",
+"earth",
+"globe",
+"world"
+]
+},
+"globe_showing_asia_australia": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"asia",
+"australia",
+"earth",
+"globe",
+"world"
+]
+},
+"globe_showing_europe_africa": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"africa",
+"earth",
+"europe",
+"globe",
+"world"
+]
+},
+"globe_with_meridians": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"earth",
+"globe",
+"meridians",
+"world"
+]
+},
+"gloves": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"hand"
+]
+},
+"glowing_star": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"glittery",
+"glow",
+"shining",
+"sparkle",
+"star"
+]
+},
+"goal_net": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"goal",
+"net"
+]
+},
+"goat": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"capricorn",
+"zodiac"
+]
+},
+"goggles": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"eye protection",
+"swimming",
+"welding"
+]
+},
+"goose": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"fowl",
+"honk",
+"silly"
+]
+},
+"gorilla": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"graduation_cap": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cap",
+"celebration",
+"clothing",
+"graduation",
+"hat"
+]
+},
+"grapes": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit",
+"grape"
+]
+},
+"green_apple": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"apple",
+"fruit",
+"green"
+]
+},
+"green_book": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book",
+"green"
+]
+},
+"green_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"green"
+]
+},
+"green_salad": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"green",
+"salad"
+]
+},
+"green_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"green",
+"square"
+]
+},
+"guide_dog": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"accessibility",
+"blind",
+"guide"
+]
+},
+"guitar": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"music"
+]
+},
+"hair_pick": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"afro",
+"comb",
+"hair",
+"pick"
+]
+},
+"hamburger": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"burger"
+]
+},
+"hammer": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"tool"
+]
+},
+"hammer_and_pick": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"hammer",
+"pick",
+"tool"
+]
+},
+"hammer_and_wrench": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"hammer",
+"spanner",
+"tool",
+"wrench"
+]
+},
+"hamsa": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"amulet",
+"fatima",
+"hand",
+"mary",
+"miriam",
+"protection"
+]
+},
+"hamster": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"pet"
+]
+},
+"handbag": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bag",
+"clothing",
+"purse"
+]
+},
+"hatching_chick": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"baby",
+"bird",
+"chick",
+"hatching"
+]
+},
+"headphone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"earbud"
+]
+},
+"headstone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cemetery",
+"grave",
+"graveyard",
+"tombstone"
+]
+},
+"heart_suit": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"game"
+]
+},
+"heavy_dollar_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"currency",
+"dollar",
+"money"
+]
+},
+"heavy_equals_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"equality",
+"math"
+]
+},
+"hedgehog": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"spiny"
+]
+},
+"helicopter": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"herb": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"leaf"
+]
+},
+"hibiscus": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"high_heeled_shoe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"heel",
+"shoe",
+"woman"
+]
+},
+"high_speed_train": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway",
+"shinkansen",
+"speed",
+"train"
+]
+},
+"high_voltage": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"danger",
+"electric",
+"lightning",
+"voltage",
+"zap"
+]
+},
+"hiking_boot": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"backpacking",
+"boot",
+"camping",
+"hiking"
+]
+},
+"hindu_temple": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"hindu",
+"temple"
+]
+},
+"hippopotamus": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"hippo"
+]
+},
+"hole": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": []
+},
+"hollow_red_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"large",
+"o",
+"red"
+]
+},
+"honey_pot": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"honey",
+"honeypot",
+"pot",
+"sweet"
+]
+},
+"honeybee": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"bee",
+"insect"
+]
+},
+"hook": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"catch",
+"crook",
+"curve",
+"ensnare",
+"selling point"
+]
+},
+"horizontal_traffic_light": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"light",
+"signal",
+"traffic"
+]
+},
+"horse": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"equestrian",
+"racehorse",
+"racing"
+]
+},
+"horse_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"horse"
+]
+},
+"hospital": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"doctor",
+"medicine"
+]
+},
+"hot_beverage": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"beverage",
+"coffee",
+"drink",
+"hot",
+"steaming",
+"tea"
+]
+},
+"hot_dog": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"frankfurter",
+"hotdog",
+"sausage"
+]
+},
+"hot_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"feverish",
+"heat stroke",
+"hot",
+"red-faced",
+"sweating"
+]
+},
+"hot_pepper": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"hot",
+"pepper"
+]
+},
+"hot_springs": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"hot",
+"hotsprings",
+"springs",
+"steaming"
+]
+},
+"hotel": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"building"
+]
+},
+"hourglass_done": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"sand",
+"timer"
+]
+},
+"hourglass_not_done": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"hourglass",
+"sand",
+"timer"
+]
+},
+"house": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"home"
+]
+},
+"house_with_garden": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"garden",
+"home",
+"house"
+]
+},
+"houses": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"hundred_points": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"100",
+"full",
+"hundred",
+"score"
+]
+},
+"hut": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"house",
+"roundhouse",
+"yurt"
+]
+},
+"hyacinth": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bluebonnet",
+"flower",
+"lavender",
+"lupine",
+"snapdragon"
+]
+},
+"ice": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cold",
+"ice cube",
+"iceberg"
+]
+},
+"ice_cream": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cream",
+"dessert",
+"ice",
+"sweet"
+]
+},
+"ice_hockey": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"game",
+"hockey",
+"ice",
+"puck",
+"stick"
+]
+},
+"ice_skate": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ice",
+"skate"
+]
+},
+"id_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"id",
+"identity"
+]
+},
+"identification_card": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"credentials",
+"id",
+"license",
+"security"
+]
+},
+"inbox_tray": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"box",
+"inbox",
+"letter",
+"mail",
+"receive",
+"tray"
+]
+},
+"incoming_envelope": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"e-mail",
+"email",
+"envelope",
+"incoming",
+"letter",
+"receive"
+]
+},
+"index_pointing_up": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"finger",
+"hand",
+"index",
+"point",
+"up"
+]
+},
+"infinity": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"forever",
+"unbounded",
+"universal"
+]
+},
+"information": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"i"
+]
+},
+"input_latin_letters": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"abc",
+"alphabet",
+"input",
+"latin",
+"letters"
+]
+},
+"input_latin_lowercase": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"abcd",
+"input",
+"latin",
+"letters",
+"lowercase"
+]
+},
+"input_latin_uppercase": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"abcd",
+"input",
+"latin",
+"letters",
+"uppercase"
+]
+},
+"input_numbers": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"1234",
+"input",
+"numbers"
+]
+},
+"input_symbols": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"input",
+"\u3012\u266a&%"
+]
+},
+"jack_o_lantern": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"halloween",
+"jack",
+"lantern"
+]
+},
+"japanese_acceptable_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cacceptable\u201d",
+"\u53ef"
+]
+},
+"japanese_application_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201capplication\u201d",
+"\u7533"
+]
+},
+"japanese_bargain_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cbargain\u201d",
+"\u5f97"
+]
+},
+"japanese_castle": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"castle",
+"japanese"
+]
+},
+"japanese_congratulations_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201ccongratulations\u201d",
+"\u795d"
+]
+},
+"japanese_discount_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cdiscount\u201d",
+"\u5272"
+]
+},
+"japanese_dolls": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"doll",
+"festival",
+"japanese"
+]
+},
+"japanese_free_of_charge_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cfree of charge\u201d",
+"\u7121"
+]
+},
+"japanese_here_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"japanese",
+"katakana",
+"\u201chere\u201d",
+"\u30b3\u30b3"
+]
+},
+"japanese_monthly_amount_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cmonthly amount\u201d",
+"\u6708"
+]
+},
+"japanese_no_vacancy_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cno vacancy\u201d",
+"\u6e80"
+]
+},
+"japanese_not_free_of_charge_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cnot free of charge\u201d",
+"\u6709"
+]
+},
+"japanese_open_for_business_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201copen for business\u201d",
+"\u55b6"
+]
+},
+"japanese_passing_grade_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cpassing grade\u201d",
+"\u5408"
+]
+},
+"japanese_post_office": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"japanese",
+"post"
+]
+},
+"japanese_prohibited_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cprohibited\u201d",
+"\u7981"
+]
+},
+"japanese_reserved_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201creserved\u201d",
+"\u6307"
+]
+},
+"japanese_secret_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201csecret\u201d",
+"\u79d8"
+]
+},
+"japanese_service_charge_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"japanese",
+"katakana",
+"\u201cservice charge\u201d",
+"\u30b5"
+]
+},
+"japanese_symbol_for_beginner": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"beginner",
+"chevron",
+"japanese",
+"leaf"
+]
+},
+"japanese_vacancy_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ideograph",
+"japanese",
+"\u201cvacancy\u201d",
+"\u7a7a"
+]
+},
+"jar": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"condiment",
+"container",
+"empty",
+"sauce",
+"store"
+]
+},
+"jeans": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"pants",
+"trousers"
+]
+},
+"jellyfish": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"burn",
+"invertebrate",
+"jelly",
+"marine",
+"ouch",
+"stinger"
+]
+},
+"joker": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"game",
+"wildcard"
+]
+},
+"joystick": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"game",
+"video game"
+]
+},
+"kaaba": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"islam",
+"muslim",
+"religion"
+]
+},
+"kangaroo": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"australia",
+"joey",
+"jump",
+"marsupial"
+]
+},
+"key": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"lock",
+"password"
+]
+},
+"keyboard": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer"
+]
+},
+"khanda": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"religion",
+"sikh"
+]
+},
+"kick_scooter": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"kick",
+"scooter"
+]
+},
+"kimono": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing"
+]
+},
+"kitchen_knife": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cooking",
+"hocho",
+"knife",
+"tool",
+"weapon"
+]
+},
+"kite": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"fly",
+"soar"
+]
+},
+"kiwi_fruit": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"fruit",
+"kiwi"
+]
+},
+"knot": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"rope",
+"tangled",
+"tie",
+"twine",
+"twist"
+]
+},
+"koala": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"marsupial"
+]
+},
+"lab_coat": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"doctor",
+"experiment",
+"scientist"
+]
+},
+"label": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"lacrosse": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"goal",
+"stick"
+]
+},
+"ladder": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"climb",
+"rung",
+"step"
+]
+},
+"lady_beetle": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"beetle",
+"insect",
+"ladybird",
+"ladybug"
+]
+},
+"laptop": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer",
+"pc",
+"personal"
+]
+},
+"large_blue_diamond": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"blue",
+"diamond",
+"geometric"
+]
+},
+"large_orange_diamond": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"diamond",
+"geometric",
+"orange"
+]
+},
+"last_quarter_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"moon",
+"quarter"
+]
+},
+"last_quarter_moon_face": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"face",
+"moon",
+"quarter"
+]
+},
+"last_track_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"previous scene",
+"previous track",
+"triangle"
+]
+},
+"latin_cross": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"christian",
+"cross",
+"religion"
+]
+},
+"leaf_fluttering_in_wind": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"blow",
+"flutter",
+"leaf",
+"wind"
+]
+},
+"leafy_green": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bok choy",
+"cabbage",
+"kale",
+"lettuce"
+]
+},
+"ledger": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"notebook"
+]
+},
+"left_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"cardinal",
+"direction",
+"west"
+]
+},
+"left_arrow_curving_right": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow"
+]
+},
+"left_luggage": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"baggage",
+"locker",
+"luggage"
+]
+},
+"left_right_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow"
+]
+},
+"leg": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"kick",
+"limb"
+]
+},
+"lemon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"citrus",
+"fruit"
+]
+},
+"leo": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"lion",
+"zodiac"
+]
+},
+"leopard": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"level_slider": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"level",
+"music",
+"slider"
+]
+},
+"libra": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"balance",
+"justice",
+"scales",
+"zodiac"
+]
+},
+"light_bulb": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bulb",
+"comic",
+"electric",
+"idea",
+"light"
+]
+},
+"light_rail": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway"
+]
+},
+"lime": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"citrus",
+"fruit",
+"tropical"
+]
+},
+"link": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"linked_paperclips": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"link",
+"paperclip"
+]
+},
+"lion": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"leo",
+"zodiac"
+]
+},
+"lipstick": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cosmetics",
+"makeup"
+]
+},
+"litter_in_bin_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"litter",
+"litter bin"
+]
+},
+"lizard": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"reptile"
+]
+},
+"llama": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"alpaca",
+"guanaco",
+"vicu\u00f1a",
+"wool"
+]
+},
+"lobster": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bisque",
+"claws",
+"seafood"
+]
+},
+"locked": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"closed"
+]
+},
+"locked_with_key": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"closed",
+"key",
+"lock",
+"secure"
+]
+},
+"locked_with_pen": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ink",
+"lock",
+"nib",
+"pen",
+"privacy"
+]
+},
+"locomotive": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"engine",
+"railway",
+"steam",
+"train"
+]
+},
+"lollipop": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"candy",
+"dessert",
+"sweet"
+]
+},
+"long_drum": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"beat",
+"conga",
+"drum",
+"rhythm"
+]
+},
+"lotion_bottle": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"lotion",
+"moisturizer",
+"shampoo",
+"sunscreen"
+]
+},
+"lotus": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"buddhism",
+"flower",
+"hinduism",
+"india",
+"purity",
+"vietnam"
+]
+},
+"loudly_crying_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"cry",
+"face",
+"sad",
+"sob",
+"tear"
+]
+},
+"loudspeaker": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"loud",
+"public address"
+]
+},
+"love_hotel": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"hotel",
+"love"
+]
+},
+"low_battery": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"electronic",
+"low energy"
+]
+},
+"luggage": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"packing",
+"travel"
+]
+},
+"lungs": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"breath",
+"exhalation",
+"inhalation",
+"organ",
+"respiration"
+]
+},
+"magic_wand": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"magic",
+"witch",
+"wizard"
+]
+},
+"magnet": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"attraction",
+"horseshoe",
+"magnetic"
+]
+},
+"magnifying_glass_tilted_left": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"glass",
+"magnifying",
+"search",
+"tool"
+]
+},
+"magnifying_glass_tilted_right": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"glass",
+"magnifying",
+"search",
+"tool"
+]
+},
+"mahjong_red_dragon": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"game",
+"mahjong",
+"red"
+]
+},
+"male_sign": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"man"
+]
+},
+"mammoth": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"extinction",
+"large",
+"tusk",
+"woolly"
+]
+},
+"man": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"adult"
+]
+},
+"man_s_shoe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"man",
+"shoe"
+]
+},
+"mango": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit",
+"tropical"
+]
+},
+"mantelpiece_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clock"
+]
+},
+"manual_wheelchair": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"accessibility"
+]
+},
+"map_of_japan": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"japan",
+"map"
+]
+},
+"maple_leaf": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"falling",
+"leaf",
+"maple"
+]
+},
+"maracas": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"music",
+"percussion",
+"rattle",
+"shake"
+]
+},
+"martial_arts_uniform": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"judo",
+"karate",
+"martial arts",
+"taekwondo",
+"uniform"
+]
+},
+"mate": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"drink"
+]
+},
+"meat_on_bone": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bone",
+"meat"
+]
+},
+"medical_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"aesculapius",
+"medicine",
+"staff"
+]
+},
+"megaphone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cheering"
+]
+},
+"melon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"memo": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"pencil"
+]
+},
+"men_s_room": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"lavatory",
+"man",
+"restroom",
+"wc"
+]
+},
+"menorah": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"candelabrum",
+"candlestick",
+"religion"
+]
+},
+"metro": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"subway"
+]
+},
+"microbe": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"amoeba",
+"bacteria",
+"virus"
+]
+},
+"microphone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"karaoke",
+"mic"
+]
+},
+"microscope": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"science",
+"tool"
+]
+},
+"military_helmet": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"army",
+"helmet",
+"military",
+"soldier",
+"warrior"
+]
+},
+"military_medal": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"medal",
+"military"
+]
+},
+"milky_way": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"space"
+]
+},
+"minibus": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bus"
+]
+},
+"minus": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"-",
+"math",
+"sign",
+"\u2212"
+]
+},
+"mirror": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"reflection",
+"reflector",
+"speculum"
+]
+},
+"mirror_ball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"dance",
+"disco",
+"glitter",
+"party"
+]
+},
+"moai": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"face",
+"moyai",
+"statue"
+]
+},
+"mobile_phone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cell",
+"mobile",
+"phone",
+"telephone"
+]
+},
+"mobile_phone_off": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cell",
+"mobile",
+"off",
+"phone",
+"telephone"
+]
+},
+"mobile_phone_with_arrow": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"arrow",
+"cell",
+"mobile",
+"phone",
+"receive"
+]
+},
+"money_bag": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bag",
+"dollar",
+"money",
+"moneybag"
+]
+},
+"money_with_wings": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"banknote",
+"bill",
+"fly",
+"money",
+"wings"
+]
+},
+"monkey": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"monkey_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"monkey"
+]
+},
+"monorail": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"moon_cake": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"autumn",
+"festival",
+"yu\u00e8b\u01d0ng"
+]
+},
+"moon_viewing_ceremony": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"ceremony",
+"moon"
+]
+},
+"moose": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"animal",
+"antlers",
+"elk",
+"mammal"
+]
+},
+"mosque": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"islam",
+"muslim",
+"religion"
+]
+},
+"mosquito": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"disease",
+"fever",
+"malaria",
+"pest",
+"virus"
+]
+},
+"motor_boat": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat",
+"motorboat"
+]
+},
+"motor_scooter": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"motor",
+"scooter"
+]
+},
+"motorcycle": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"racing"
+]
+},
+"motorized_wheelchair": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"accessibility"
+]
+},
+"motorway": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"highway",
+"road"
+]
+},
+"mount_fuji": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"fuji",
+"mountain"
+]
+},
+"mountain": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"mountain_cableway": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cable",
+"gondola",
+"mountain"
+]
+},
+"mountain_railway": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"mountain",
+"railway"
+]
+},
+"mouse": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"mouse_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"mouse"
+]
+},
+"mouse_trap": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bait",
+"mousetrap",
+"snare",
+"trap"
+]
+},
+"mouth": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"lips"
+]
+},
+"movie_camera": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"camera",
+"cinema",
+"movie"
+]
+},
+"multiply": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cancel",
+"multiplication",
+"sign",
+"x",
+"\u00d7"
+]
+},
+"mushroom": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"toadstool"
+]
+},
+"musical_keyboard": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"keyboard",
+"music",
+"piano"
+]
+},
+"musical_note": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"music",
+"note"
+]
+},
+"musical_notes": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"music",
+"note",
+"notes"
+]
+},
+"musical_score": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"music",
+"score"
+]
+},
+"muted_speaker": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"mute",
+"quiet",
+"silent",
+"speaker"
+]
+},
+"name_badge": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"badge",
+"name"
+]
+},
+"national_park": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"park"
+]
+},
+"nauseated_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"nauseated",
+"vomit"
+]
+},
+"nazar_amulet": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"bead",
+"charm",
+"evil-eye",
+"nazar",
+"talisman"
+]
+},
+"necktie": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"tie"
+]
+},
+"nest_with_eggs": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"nesting"
+]
+},
+"nesting_dolls": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"doll",
+"nesting",
+"russia"
+]
+},
+"new_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"new"
+]
+},
+"new_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"dark",
+"moon"
+]
+},
+"new_moon_face": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"face",
+"moon"
+]
+},
+"newspaper": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"news",
+"paper"
+]
+},
+"next_track_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"next scene",
+"next track",
+"triangle"
+]
+},
+"ng_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ng"
+]
+},
+"night_with_stars": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"night",
+"star"
+]
+},
+"nine_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"9",
+"9:00",
+"clock",
+"nine",
+"o\u2019clock"
+]
+},
+"nine_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"9",
+"9:30",
+"clock",
+"nine",
+"thirty"
+]
+},
+"no_bicycles": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bicycle",
+"bike",
+"forbidden",
+"no",
+"prohibited"
+]
+},
+"no_entry": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"entry",
+"forbidden",
+"no",
+"not",
+"prohibited",
+"traffic"
+]
+},
+"no_littering": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"forbidden",
+"litter",
+"no",
+"not",
+"prohibited"
+]
+},
+"no_mobile_phones": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cell",
+"forbidden",
+"mobile",
+"no",
+"phone"
+]
+},
+"no_one_under_eighteen": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"18",
+"age restriction",
+"eighteen",
+"prohibited",
+"underage"
+]
+},
+"no_pedestrians": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"forbidden",
+"no",
+"not",
+"pedestrian",
+"prohibited"
+]
+},
+"no_smoking": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"forbidden",
+"no",
+"not",
+"prohibited",
+"smoking"
+]
+},
+"non_potable_water": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"non-drinking",
+"non-potable",
+"water"
+]
+},
+"nose": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"body"
+]
+},
+"notebook": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"notebook_with_decorative_cover": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book",
+"cover",
+"decorated",
+"notebook"
+]
+},
+"nut_and_bolt": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bolt",
+"nut",
+"tool"
+]
+},
+"o_button_blood_type": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"blood type",
+"o"
+]
+},
+"octopus": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"oden": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"kebab",
+"seafood",
+"skewer",
+"stick"
+]
+},
+"office_building": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"building"
+]
+},
+"oil_drum": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"drum",
+"oil"
+]
+},
+"ok_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"ok"
+]
+},
+"old_key": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clue",
+"key",
+"lock",
+"old"
+]
+},
+"olive": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food"
+]
+},
+"om": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"hindu",
+"religion"
+]
+},
+"on_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"mark",
+"on"
+]
+},
+"oncoming_automobile": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"automobile",
+"car",
+"oncoming"
+]
+},
+"oncoming_bus": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bus",
+"oncoming"
+]
+},
+"oncoming_fist": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"clenched",
+"fist",
+"hand",
+"punch"
+]
+},
+"oncoming_police_car": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"oncoming",
+"police"
+]
+},
+"oncoming_taxi": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"oncoming",
+"taxi"
+]
+},
+"one_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"1",
+"1:00",
+"clock",
+"one",
+"o\u2019clock"
+]
+},
+"one_piece_swimsuit": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bathing suit"
+]
+},
+"one_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"1",
+"1:30",
+"clock",
+"one",
+"thirty"
+]
+},
+"onion": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"flavoring"
+]
+},
+"open_book": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book",
+"open"
+]
+},
+"open_file_folder": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"file",
+"folder",
+"open"
+]
+},
+"open_hands": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"hand",
+"open"
+]
+},
+"ophiuchus": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bearer",
+"serpent",
+"snake",
+"zodiac"
+]
+},
+"optical_disk": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cd",
+"computer",
+"disk",
+"optical"
+]
+},
+"orange_book": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"book",
+"orange"
+]
+},
+"orange_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"orange"
+]
+},
+"orange_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"orange",
+"square"
+]
+},
+"orangutan": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"ape"
+]
+},
+"orthodox_cross": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"christian",
+"cross",
+"religion"
+]
+},
+"otter": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fishing",
+"playful"
+]
+},
+"outbox_tray": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"box",
+"letter",
+"mail",
+"outbox",
+"sent",
+"tray"
+]
+},
+"owl": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"wise"
+]
+},
+"ox": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bull",
+"taurus",
+"zodiac"
+]
+},
+"oyster": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"diving",
+"pearl"
+]
+},
+"p_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"parking"
+]
+},
+"package": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"box",
+"parcel"
+]
+},
+"page_facing_up": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"document",
+"page"
+]
+},
+"page_with_curl": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"curl",
+"document",
+"page"
+]
+},
+"pager": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"paintbrush": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"painting"
+]
+},
+"palm_tree": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"palm",
+"tree"
+]
+},
+"palms_up_together": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"prayer"
+]
+},
+"pancakes": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"cr\u00eape",
+"food",
+"hotcake",
+"pancake"
+]
+},
+"panda": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"paperclip": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"parachute": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"hang-glide",
+"parasail",
+"skydive"
+]
+},
+"parrot": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"pirate",
+"talk"
+]
+},
+"part_alternation_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"mark",
+"part"
+]
+},
+"party_popper": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"party",
+"popper",
+"tada"
+]
+},
+"passenger_ship": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"passenger",
+"ship"
+]
+},
+"passport_control": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"control",
+"passport"
+]
+},
+"pause_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bar",
+"double",
+"pause",
+"vertical"
+]
+},
+"paw_prints": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"feet",
+"paw",
+"print"
+]
+},
+"pea_pod": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"beans",
+"edamame",
+"legume",
+"pea",
+"pod",
+"vegetable"
+]
+},
+"peace_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"peace"
+]
+},
+"peach": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"peacock": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"ostentatious",
+"peahen",
+"proud"
+]
+},
+"peanuts": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"nut",
+"peanut",
+"vegetable"
+]
+},
+"pear": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"pen": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ballpoint"
+]
+},
+"pencil": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"penguin": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"performing_arts": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"art",
+"mask",
+"performing",
+"theater",
+"theatre"
+]
+},
+"person": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"adult",
+"gender-neutral",
+"unspecified gender"
+]
+},
+"petri_dish": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bacteria",
+"biologist",
+"biology",
+"culture",
+"lab"
+]
+},
+"phoenix": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fantasy",
+"firebird",
+"rebirth",
+"reincarnation"
+]
+},
+"pi_ata": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"party"
+]
+},
+"pick": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"mining",
+"tool"
+]
+},
+"pickup_truck": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"pick-up",
+"pickup",
+"truck"
+]
+},
+"pie": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"filling",
+"pastry"
+]
+},
+"pig": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"sow"
+]
+},
+"pig_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"pig"
+]
+},
+"pig_nose": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"nose",
+"pig"
+]
+},
+"pile_of_poo": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"dung",
+"face",
+"monster",
+"poo",
+"poop"
+]
+},
+"pill": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"doctor",
+"medicine",
+"sick"
+]
+},
+"pine_decoration": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"bamboo",
+"celebration",
+"japanese",
+"pine"
+]
+},
+"pineapple": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"ping_pong": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"bat",
+"game",
+"paddle",
+"table tennis"
+]
+},
+"pisces": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"fish",
+"zodiac"
+]
+},
+"pizza": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cheese",
+"slice"
+]
+},
+"placard": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"demonstration",
+"picket",
+"protest",
+"sign"
+]
+},
+"place_of_worship": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"religion",
+"worship"
+]
+},
+"play_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"play",
+"right",
+"triangle"
+]
+},
+"play_or_pause_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"pause",
+"play",
+"right",
+"triangle"
+]
+},
+"playground_slide": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"amusement park",
+"play"
+]
+},
+"plunger": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"force cup",
+"plumber",
+"suction",
+"toilet"
+]
+},
+"plus": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"+",
+"math",
+"sign"
+]
+},
+"polar_bear": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"arctic",
+"bear",
+"white"
+]
+},
+"police_car": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"patrol",
+"police"
+]
+},
+"police_car_light": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"beacon",
+"car",
+"light",
+"police",
+"revolving"
+]
+},
+"poodle": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"dog"
+]
+},
+"pool_8_ball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"8",
+"ball",
+"billiard",
+"eight",
+"game"
+]
+},
+"popcorn": {
+"face": false,
+"group": "Food & Drink",
+"keywords": []
+},
+"post_office": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"european",
+"post"
+]
+},
+"postal_horn": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"horn",
+"post",
+"postal"
+]
+},
+"postbox": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"mail",
+"mailbox"
+]
+},
+"pot_of_food": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"pot",
+"stew"
+]
+},
+"potable_water": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"drinking",
+"potable",
+"water"
+]
+},
+"potato": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"vegetable"
+]
+},
+"potted_plant": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"boring",
+"grow",
+"house",
+"nurturing",
+"plant",
+"useless"
+]
+},
+"poultry_leg": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bone",
+"chicken",
+"drumstick",
+"leg",
+"poultry"
+]
+},
+"pound_banknote": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"banknote",
+"bill",
+"currency",
+"money",
+"note",
+"pound"
+]
+},
+"pouring_liquid": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"drink",
+"empty",
+"glass",
+"spill"
+]
+},
+"prayer_beads": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"beads",
+"clothing",
+"necklace",
+"prayer",
+"religion"
+]
+},
+"pretzel": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"twisted"
+]
+},
+"printer": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer"
+]
+},
+"prohibited": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"entry",
+"forbidden",
+"no",
+"not"
+]
+},
+"purple_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"purple"
+]
+},
+"purple_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"purple",
+"square"
+]
+},
+"purse": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"coin"
+]
+},
+"pushpin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"pin"
+]
+},
+"puzzle_piece": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"clue",
+"interlocking",
+"jigsaw",
+"piece",
+"puzzle"
+]
+},
+"rabbit": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bunny",
+"pet"
+]
+},
+"rabbit_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bunny",
+"face",
+"pet",
+"rabbit"
+]
+},
+"raccoon": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"curious",
+"sly"
+]
+},
+"racing_car": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"racing"
+]
+},
+"radio": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"video"
+]
+},
+"radio_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"button",
+"geometric",
+"radio"
+]
+},
+"radioactive": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"sign"
+]
+},
+"railway_car": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"electric",
+"railway",
+"train",
+"tram",
+"trolleybus"
+]
+},
+"railway_track": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway",
+"train"
+]
+},
+"rainbow": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"rain"
+]
+},
+"raised_hand": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"hand",
+"high 5",
+"high five"
+]
+},
+"ram": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"aries",
+"male",
+"sheep",
+"zodiac"
+]
+},
+"rat": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"razor": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"sharp",
+"shave"
+]
+},
+"receipt": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"accounting",
+"bookkeeping",
+"evidence",
+"proof"
+]
+},
+"record_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"record"
+]
+},
+"recycling_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"recycle"
+]
+},
+"red_apple": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"apple",
+"fruit",
+"red"
+]
+},
+"red_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"geometric",
+"red"
+]
+},
+"red_envelope": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"gift",
+"good luck",
+"h\u00f3ngb\u0101o",
+"lai see",
+"money"
+]
+},
+"red_exclamation_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"!",
+"exclamation",
+"mark",
+"punctuation"
+]
+},
+"red_heart": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"heart"
+]
+},
+"red_paper_lantern": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bar",
+"lantern",
+"light",
+"red"
+]
+},
+"red_question_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"?",
+"mark",
+"punctuation",
+"question"
+]
+},
+"red_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"red",
+"square"
+]
+},
+"red_triangle_pointed_down": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"down",
+"geometric",
+"red"
+]
+},
+"red_triangle_pointed_up": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"red"
+]
+},
+"registered": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"r"
+]
+},
+"reminder_ribbon": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"reminder",
+"ribbon"
+]
+},
+"repeat_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"clockwise",
+"repeat"
+]
+},
+"repeat_single_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"clockwise",
+"once"
+]
+},
+"rescue_worker_s_helmet": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"aid",
+"cross",
+"face",
+"hat",
+"helmet"
+]
+},
+"restroom": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"lavatory",
+"wc"
+]
+},
+"reverse_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"left",
+"reverse",
+"triangle"
+]
+},
+"rhinoceros": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"ribbon": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration"
+]
+},
+"rice_ball": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"ball",
+"japanese",
+"rice"
+]
+},
+"rice_cracker": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cracker",
+"rice"
+]
+},
+"right_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"cardinal",
+"direction",
+"east"
+]
+},
+"right_arrow_curving_down": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"down"
+]
+},
+"right_arrow_curving_left": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow"
+]
+},
+"right_arrow_curving_up": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow"
+]
+},
+"ring": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"diamond"
+]
+},
+"ring_buoy": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"float",
+"life preserver",
+"life saver",
+"rescue",
+"safety"
+]
+},
+"ringed_planet": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"saturn",
+"saturnine"
+]
+},
+"roasted_sweet_potato": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"potato",
+"roasted",
+"sweet"
+]
+},
+"robot": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"monster"
+]
+},
+"rock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boulder",
+"heavy",
+"solid",
+"stone"
+]
+},
+"rocket": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"space"
+]
+},
+"roll_of_paper": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"paper towels",
+"toilet paper"
+]
+},
+"rolled_up_newspaper": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"news",
+"newspaper",
+"paper",
+"rolled"
+]
+},
+"roller_coaster": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"amusement park",
+"coaster",
+"roller"
+]
+},
+"roller_skate": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"roller",
+"skate"
+]
+},
+"rooster": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"rose": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"rosette": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"plant"
+]
+},
+"round_pushpin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"pin",
+"pushpin"
+]
+},
+"rugby_football": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"football",
+"rugby"
+]
+},
+"running_shirt": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"athletics",
+"running",
+"sash",
+"shirt"
+]
+},
+"running_shoe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"athletic",
+"clothing",
+"shoe",
+"sneaker"
+]
+},
+"safety_pin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"diaper",
+"punk rock"
+]
+},
+"safety_vest": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"emergency",
+"safety",
+"vest"
+]
+},
+"sagittarius": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"archer",
+"zodiac"
+]
+},
+"sailboat": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat",
+"resort",
+"sea",
+"yacht"
+]
+},
+"sake": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"beverage",
+"bottle",
+"cup",
+"drink"
+]
+},
+"salt": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"condiment",
+"shaker"
+]
+},
+"sandwich": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bread"
+]
+},
+"sari": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"dress"
+]
+},
+"satellite": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"space"
+]
+},
+"satellite_antenna": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"antenna",
+"dish",
+"satellite"
+]
+},
+"sauropod": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"brachiosaurus",
+"brontosaurus",
+"diplodocus"
+]
+},
+"saxophone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"music",
+"sax"
+]
+},
+"scarf": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"neck"
+]
+},
+"school": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"building"
+]
+},
+"scissors": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cutting",
+"tool"
+]
+},
+"scorpio": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"scorpion",
+"scorpius",
+"zodiac"
+]
+},
+"scorpion": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"scorpio",
+"zodiac"
+]
+},
+"screwdriver": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"screw",
+"tool"
+]
+},
+"scroll": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"paper"
+]
+},
+"seal": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"sea lion"
+]
+},
+"seat": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"chair"
+]
+},
+"seedling": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"young"
+]
+},
+"service_dog": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"accessibility",
+"assistance",
+"dog",
+"service"
+]
+},
+"seven_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"7",
+"7:00",
+"clock",
+"o\u2019clock",
+"seven"
+]
+},
+"seven_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"7",
+"7:30",
+"clock",
+"seven",
+"thirty"
+]
+},
+"sewing_needle": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"embroidery",
+"needle",
+"sewing",
+"stitches",
+"sutures",
+"tailoring"
+]
+},
+"shallow_pan_of_food": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"casserole",
+"food",
+"paella",
+"pan",
+"shallow"
+]
+},
+"shamrock": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"plant"
+]
+},
+"shark": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fish"
+]
+},
+"shaved_ice": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"dessert",
+"ice",
+"shaved",
+"sweet"
+]
+},
+"sheaf_of_rice": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"ear",
+"grain",
+"rice"
+]
+},
+"shield": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"weapon"
+]
+},
+"shinto_shrine": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"religion",
+"shinto",
+"shrine"
+]
+},
+"ship": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat",
+"passenger"
+]
+},
+"shooting_star": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"falling",
+"shooting",
+"star"
+]
+},
+"shopping_bags": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bag",
+"hotel",
+"shopping"
+]
+},
+"shopping_cart": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"cart",
+"shopping",
+"trolley"
+]
+},
+"shortcake": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cake",
+"dessert",
+"pastry",
+"slice",
+"sweet"
+]
+},
+"shorts": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bathing suit",
+"pants",
+"underwear"
+]
+},
+"shower": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"water"
+]
+},
+"shrimp": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"shellfish",
+"small"
+]
+},
+"shuffle_tracks_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"crossed"
+]
+},
+"six_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"6",
+"6:00",
+"clock",
+"o\u2019clock",
+"six"
+]
+},
+"six_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"6",
+"6:30",
+"clock",
+"six",
+"thirty"
+]
+},
+"skateboard": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"board"
+]
+},
+"skis": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ski",
+"snow"
+]
+},
+"skull": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"death",
+"face",
+"fairy tale",
+"monster"
+]
+},
+"skunk": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"stink"
+]
+},
+"sled": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"sledge",
+"sleigh"
+]
+},
+"sleeping_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"sleep",
+"zzz"
+]
+},
+"slot_machine": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"game",
+"slot"
+]
+},
+"sloth": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"lazy",
+"slow"
+]
+},
+"small_airplane": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"aeroplane",
+"airplane"
+]
+},
+"small_blue_diamond": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"blue",
+"diamond",
+"geometric"
+]
+},
+"small_orange_diamond": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"diamond",
+"geometric",
+"orange"
+]
+},
+"smiling_face_with_sunglasses": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"bright",
+"cool",
+"face",
+"sun",
+"sunglasses"
+]
+},
+"snail": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": []
+},
+"snake": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bearer",
+"ophiuchus",
+"serpent",
+"zodiac"
+]
+},
+"sneezing_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"gesundheit",
+"sneeze"
+]
+},
+"snow_capped_mountain": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cold",
+"mountain",
+"snow"
+]
+},
+"snowflake": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cold",
+"snow"
+]
+},
+"snowman": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cold",
+"snow"
+]
+},
+"snowman_without_snow": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cold",
+"snow",
+"snowman"
+]
+},
+"soap": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bar",
+"bathing",
+"cleaning",
+"lather",
+"soapdish"
+]
+},
+"soccer_ball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"football",
+"soccer"
+]
+},
+"socks": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"stocking"
+]
+},
+"soft_ice_cream": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"cream",
+"dessert",
+"ice",
+"icecream",
+"soft",
+"sweet"
+]
+},
+"softball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"glove",
+"underarm"
+]
+},
+"soon_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"soon"
+]
+},
+"sos_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"help",
+"sos"
+]
+},
+"spade_suit": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"card",
+"game"
+]
+},
+"spaghetti": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"pasta"
+]
+},
+"sparkle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"*"
+]
+},
+"sparkler": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"celebration",
+"fireworks",
+"sparkle"
+]
+},
+"sparkles": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"*",
+"sparkle",
+"star"
+]
+},
+"speaker_high_volume": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"loud"
+]
+},
+"speaker_low_volume": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"soft"
+]
+},
+"speaker_medium_volume": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"medium"
+]
+},
+"speech_balloon": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"balloon",
+"bubble",
+"comic",
+"dialog",
+"speech"
+]
+},
+"speedboat": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"boat"
+]
+},
+"spider": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"insect"
+]
+},
+"spider_web": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"spider",
+"web"
+]
+},
+"spiral_calendar": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"calendar",
+"pad",
+"spiral"
+]
+},
+"spiral_notepad": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"note",
+"pad",
+"spiral"
+]
+},
+"spiral_shell": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"shell",
+"spiral"
+]
+},
+"sponge": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"absorbing",
+"cleaning",
+"porous"
+]
+},
+"spoon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"tableware"
+]
+},
+"sport_utility_vehicle": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"recreational",
+"sport utility"
+]
+},
+"sports_medal": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"medal"
+]
+},
+"spouting_whale": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"spouting",
+"whale"
+]
+},
+"squid": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"food",
+"molusc"
+]
+},
+"stadium": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"star": {
+"face": false,
+"group": "Travel & Places",
+"keywords": []
+},
+"star_and_crescent": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"islam",
+"muslim",
+"religion"
+]
+},
+"star_of_david": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"david",
+"jew",
+"jewish",
+"religion",
+"star"
+]
+},
+"station": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway",
+"train"
+]
+},
+"statue_of_liberty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"liberty",
+"statue"
+]
+},
+"steaming_bowl": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bowl",
+"noodle",
+"ramen",
+"steaming"
+]
+},
+"stethoscope": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"doctor",
+"heart",
+"medicine"
+]
+},
+"stop_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"square",
+"stop"
+]
+},
+"stop_sign": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"octagonal",
+"sign",
+"stop"
+]
+},
+"stopwatch": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clock"
+]
+},
+"straight_ruler": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ruler",
+"straight edge"
+]
+},
+"strawberry": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"berry",
+"fruit"
+]
+},
+"studio_microphone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"mic",
+"microphone",
+"music",
+"studio"
+]
+},
+"stuffed_flatbread": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"falafel",
+"flatbread",
+"food",
+"gyro",
+"kebab",
+"stuffed"
+]
+},
+"sun": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bright",
+"rays",
+"sunny"
+]
+},
+"sun_behind_cloud": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"sun"
+]
+},
+"sun_behind_large_cloud": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"sun"
+]
+},
+"sun_behind_rain_cloud": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"rain",
+"sun"
+]
+},
+"sun_behind_small_cloud": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"sun"
+]
+},
+"sun_with_face": {
+"face": true,
+"group": "Travel & Places",
+"keywords": [
+"bright",
+"face",
+"sun"
+]
+},
+"sunflower": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower",
+"sun"
+]
+},
+"sunglasses": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"dark",
+"eye",
+"eyewear",
+"glasses"
+]
+},
+"sunrise": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"morning",
+"sun"
+]
+},
+"sunrise_over_mountains": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"morning",
+"mountain",
+"sun",
+"sunrise"
+]
+},
+"sunset": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"dusk",
+"sun"
+]
+},
+"sushi": {
+"face": false,
+"group": "Food & Drink",
+"keywords": []
+},
+"suspension_railway": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway",
+"suspension"
+]
+},
+"swan": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird",
+"cygnet",
+"ugly duckling"
+]
+},
+"sweat_droplets": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"comic",
+"splashing",
+"sweat"
+]
+},
+"synagogue": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"jew",
+"jewish",
+"religion",
+"temple"
+]
+},
+"syringe": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"medicine",
+"needle",
+"shot",
+"sick"
+]
+},
+"t_rex": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"tyrannosaurus rex"
+]
+},
+"t_shirt": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"shirt",
+"tshirt"
+]
+},
+"taco": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"mexican"
+]
+},
+"takeout_box": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"oyster pail"
+]
+},
+"tamale": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"mexican",
+"wrapped"
+]
+},
+"tanabata_tree": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"banner",
+"celebration",
+"japanese",
+"tree"
+]
+},
+"tangerine": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit",
+"orange"
+]
+},
+"taurus": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"bull",
+"ox",
+"zodiac"
+]
+},
+"taxi": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"teacup_without_handle": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"beverage",
+"cup",
+"drink",
+"tea",
+"teacup"
+]
+},
+"teapot": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"drink",
+"pot",
+"tea"
+]
+},
+"tear_off_calendar": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"calendar"
+]
+},
+"teddy_bear": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"plaything",
+"plush",
+"stuffed",
+"toy"
+]
+},
+"telephone": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"phone"
+]
+},
+"telephone_receiver": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"phone",
+"receiver",
+"telephone"
+]
+},
+"telescope": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"science",
+"tool"
+]
+},
+"television": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"tv",
+"video"
+]
+},
+"ten_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"10",
+"10:00",
+"clock",
+"o\u2019clock",
+"ten"
+]
+},
+"ten_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"10",
+"10:30",
+"clock",
+"ten",
+"thirty"
+]
+},
+"tennis": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"racquet"
+]
+},
+"tent": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"camping"
+]
+},
+"test_tube": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chemist",
+"chemistry",
+"experiment",
+"lab",
+"science"
+]
+},
+"thermometer": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"weather"
+]
+},
+"thinking_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"face",
+"thinking"
+]
+},
+"thong_sandal": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"beach sandals",
+"sandals",
+"thong sandals",
+"thongs",
+"z\u014dri"
+]
+},
+"thought_balloon": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"balloon",
+"bubble",
+"comic",
+"thought"
+]
+},
+"thread": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"needle",
+"sewing",
+"spool",
+"string"
+]
+},
+"three_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"3",
+"3:00",
+"clock",
+"o\u2019clock",
+"three"
+]
+},
+"three_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"3",
+"3:30",
+"clock",
+"thirty",
+"three"
+]
+},
+"thumbs_up": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"+1",
+"hand",
+"thumb",
+"up"
+]
+},
+"ticket": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"admission"
+]
+},
+"tiger": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"tiger_face": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face",
+"tiger"
+]
+},
+"timer_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clock",
+"timer"
+]
+},
+"toilet": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"tokyo_tower": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"tokyo",
+"tower"
+]
+},
+"tomato": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit",
+"vegetable"
+]
+},
+"tongue": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"body"
+]
+},
+"toolbox": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"chest",
+"mechanic",
+"tool"
+]
+},
+"tooth": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"dentist"
+]
+},
+"toothbrush": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bathroom",
+"brush",
+"clean",
+"dental",
+"hygiene",
+"teeth"
+]
+},
+"top_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"top",
+"up"
+]
+},
+"top_hat": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"hat",
+"top",
+"tophat"
+]
+},
+"tornado": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"cloud",
+"whirlwind"
+]
+},
+"trackball": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"computer"
+]
+},
+"tractor": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"vehicle"
+]
+},
+"trade_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"mark",
+"tm",
+"trademark"
+]
+},
+"train": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"railway"
+]
+},
+"tram": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"trolleybus"
+]
+},
+"tram_car": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"car",
+"tram",
+"trolleybus"
+]
+},
+"transgender_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"transgender"
+]
+},
+"triangular_ruler": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"ruler",
+"set",
+"triangle"
+]
+},
+"trident_emblem": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"anchor",
+"emblem",
+"ship",
+"tool",
+"trident"
+]
+},
+"trolleybus": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"bus",
+"tram",
+"trolley"
+]
+},
+"trophy": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"prize"
+]
+},
+"tropical_drink": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"drink",
+"tropical"
+]
+},
+"tropical_fish": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"fish",
+"tropical"
+]
+},
+"trumpet": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"music"
+]
+},
+"tulip": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"tumbler_glass": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"glass",
+"liquor",
+"shot",
+"tumbler",
+"whisky"
+]
+},
+"turkey": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bird"
+]
+},
+"turtle": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"terrapin",
+"tortoise"
+]
+},
+"twelve_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"12",
+"12:00",
+"clock",
+"o\u2019clock",
+"twelve"
+]
+},
+"twelve_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"12",
+"12:30",
+"clock",
+"thirty",
+"twelve"
+]
+},
+"two_hump_camel": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"bactrian",
+"camel",
+"hump"
+]
+},
+"two_o_clock": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"00",
+"2",
+"2:00",
+"clock",
+"o\u2019clock",
+"two"
+]
+},
+"two_thirty": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"2",
+"2:30",
+"clock",
+"thirty",
+"two"
+]
+},
+"umbrella": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clothing",
+"rain"
+]
+},
+"umbrella_on_ground": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"rain",
+"sun",
+"umbrella"
+]
+},
+"umbrella_with_rain_drops": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clothing",
+"drop",
+"rain",
+"umbrella"
+]
+},
+"unicorn": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"unlocked": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"lock",
+"open",
+"unlock"
+]
+},
+"up_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"cardinal",
+"direction",
+"north"
+]
+},
+"up_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"mark",
+"up"
+]
+},
+"up_down_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow"
+]
+},
+"up_left_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"direction",
+"intercardinal",
+"northwest"
+]
+},
+"up_right_arrow": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"direction",
+"intercardinal",
+"northeast"
+]
+},
+"upwards_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"arrow",
+"button",
+"red"
+]
+},
+"vertical_traffic_light": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"light",
+"signal",
+"traffic"
+]
+},
+"vibration_mode": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"cell",
+"mobile",
+"mode",
+"phone",
+"telephone",
+"vibration"
+]
+},
+"video_camera": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"camera",
+"video"
+]
+},
+"video_game": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"controller",
+"game"
+]
+},
+"videocassette": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"tape",
+"vhs",
+"video"
+]
+},
+"violin": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"instrument",
+"music"
+]
+},
+"virgo": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"zodiac"
+]
+},
+"volcano": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"eruption",
+"mountain"
+]
+},
+"volleyball": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"game"
+]
+},
+"vs_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"versus",
+"vs"
+]
+},
+"waffle": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"breakfast",
+"indecisive",
+"iron"
+]
+},
+"waning_crescent_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"crescent",
+"moon",
+"waning"
+]
+},
+"waning_gibbous_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"gibbous",
+"moon",
+"waning"
+]
+},
+"warning": {
+"face": false,
+"group": "Symbols",
+"keywords": []
+},
+"wastebasket": {
+"face": false,
+"group": "Objects",
+"keywords": []
+},
+"watch": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"clock"
+]
+},
+"water_buffalo": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"buffalo",
+"water"
+]
+},
+"water_closet": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"closet",
+"lavatory",
+"restroom",
+"water",
+"wc"
+]
+},
+"water_pistol": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"gun",
+"handgun",
+"pistol",
+"revolver",
+"tool",
+"water",
+"weapon"
+]
+},
+"water_wave": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"ocean",
+"water",
+"wave"
+]
+},
+"watermelon": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"fruit"
+]
+},
+"waving_hand": {
+"face": false,
+"group": "People & Body",
+"keywords": [
+"hand",
+"wave",
+"waving"
+]
+},
+"wavy_dash": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"dash",
+"punctuation",
+"wavy"
+]
+},
+"waxing_crescent_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"crescent",
+"moon",
+"waxing"
+]
+},
+"waxing_gibbous_moon": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"gibbous",
+"moon",
+"waxing"
+]
+},
+"wedding": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"chapel",
+"romance"
+]
+},
+"whale": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": []
+},
+"wheel": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"circle",
+"tire",
+"turn"
+]
+},
+"wheel_of_dharma": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"buddhist",
+"dharma",
+"religion",
+"wheel"
+]
+},
+"wheelchair_symbol": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"access"
+]
+},
+"white_cane": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"accessibility",
+"blind"
+]
+},
+"white_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"geometric"
+]
+},
+"white_exclamation_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"!",
+"exclamation",
+"mark",
+"outlined",
+"punctuation"
+]
+},
+"white_flower": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower"
+]
+},
+"white_large_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"white_medium_small_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"white_medium_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"white_question_mark": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"?",
+"mark",
+"outlined",
+"punctuation",
+"question"
+]
+},
+"white_small_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"geometric",
+"square"
+]
+},
+"white_square_button": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"button",
+"geometric",
+"outlined",
+"square"
+]
+},
+"wilted_flower": {
+"face": false,
+"group": "Animals & Nature",
+"keywords": [
+"flower",
+"wilted"
+]
+},
+"wind_chime": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"bell",
+"celebration",
+"chime",
+"wind"
+]
+},
+"wind_face": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"blow",
+"cloud",
+"face",
+"wind"
+]
+},
+"window": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"frame",
+"fresh air",
+"opening",
+"transparent",
+"view"
+]
+},
+"wine_glass": {
+"face": false,
+"group": "Food & Drink",
+"keywords": [
+"bar",
+"beverage",
+"drink",
+"glass",
+"wine"
+]
+},
+"wing": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"angelic",
+"aviation",
+"bird",
+"flying",
+"mythology"
+]
+},
+"wireless": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"computer",
+"internet",
+"network"
+]
+},
+"wolf": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"face"
+]
+},
+"woman": {
+"face": true,
+"group": "People & Body",
+"keywords": [
+"adult"
+]
+},
+"woman_s_boot": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"boot",
+"clothing",
+"shoe",
+"woman"
+]
+},
+"woman_s_clothes": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"woman"
+]
+},
+"woman_s_hat": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"hat",
+"woman"
+]
+},
+"woman_s_sandal": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"clothing",
+"sandal",
+"shoe",
+"woman"
+]
+},
+"women_s_room": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"lavatory",
+"restroom",
+"wc",
+"woman"
+]
+},
+"wood": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"log",
+"lumber",
+"timber"
+]
+},
+"world_map": {
+"face": false,
+"group": "Travel & Places",
+"keywords": [
+"map",
+"world"
+]
+},
+"worm": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"annelid",
+"earthworm",
+"parasite"
+]
+},
+"wrapped_gift": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"box",
+"celebration",
+"gift",
+"present",
+"wrapped"
+]
+},
+"wrench": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"spanner",
+"tool"
+]
+},
+"x_ray": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"bones",
+"doctor",
+"medical",
+"skeleton"
+]
+},
+"yarn": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"ball",
+"crochet",
+"knit"
+]
+},
+"yawning_face": {
+"face": true,
+"group": "Smileys & Emotion",
+"keywords": [
+"bored",
+"tired",
+"yawn"
+]
+},
+"yellow_circle": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"circle",
+"yellow"
+]
+},
+"yellow_square": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"square",
+"yellow"
+]
+},
+"yen_banknote": {
+"face": false,
+"group": "Objects",
+"keywords": [
+"banknote",
+"bill",
+"currency",
+"money",
+"note",
+"yen"
+]
+},
+"yin_yang": {
+"face": false,
+"group": "Symbols",
+"keywords": [
+"religion",
+"tao",
+"taoist",
+"yang",
+"yin"
+]
+},
+"yo_yo": {
+"face": false,
+"group": "Activities",
+"keywords": [
+"fluctuate",
+"toy"
+]
+},
+"zebra": {
+"face": true,
+"group": "Animals & Nature",
+"keywords": [
+"stripe"
+]
+},
+"zzz": {
+"face": false,
+"group": "Smileys & Emotion",
+"keywords": [
+"comic",
+"sleep"
+]
+}
+},
+"source": "Microsoft Fluent Emoji (MIT)"
+}

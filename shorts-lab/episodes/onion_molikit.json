@@ -1,0 +1,220 @@
+{
+ "title": "Why do onions make you cry?",
+ "format": "short",
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "onion",
+   "mood": [
+    "smile",
+    "cry"
+   ],
+   "title": [
+    "WHY DO ONIONS",
+    "MAKE YOU CRY?"
+   ],
+   "narration": "An onion has no tear gas inside it. So why does cutting one make you cry?"
+  },
+  {
+   "template": "inside",
+   "chapter": "INSIDE THE ONION",
+   "title": [
+    "KEPT APART"
+   ],
+   "apart": true,
+   "groups": [
+    {
+     "object": "blob_yellow",
+     "label": "sulfur compounds",
+     "count": 6
+    },
+    {
+     "object": "blob_pink",
+     "label": "enzyme",
+     "count": 3
+    }
+   ],
+   "narration": "Our trip starts inside one onion cell, where two ingredients are kept apart: sulfur compounds and an enzyme."
+  },
+  {
+   "template": "action",
+   "bg": "kitchen",
+   "chapter": "THE KNIFE STRIKES",
+   "title": [
+    "CELLS BURST!"
+   ],
+   "hero": "onion",
+   "mood": [
+    "worried",
+    "cry"
+   ],
+   "tool": "knife",
+   "move": "chop",
+   "effect": "gas",
+   "effect_label": "tear gas!",
+   "narration": "Then the knife strikes. It breaks the cells open, and the two finally mix."
+  },
+  {
+   "template": "process",
+   "chapter": "TEAR GAS IS BORN",
+   "title": [
+    "TWO-STEP RECIPE"
+   ],
+   "steps": [
+    {
+     "object": "blob_yellow",
+     "label": "sulfur"
+    },
+    {
+     "object": "blob_orange",
+     "label": "acid"
+    },
+    {
+     "object": "gas",
+     "label": "tear gas"
+    }
+   ],
+   "helpers": [
+    {
+     "object": "blob_pink",
+     "label": "enzyme"
+    },
+    {
+     "object": "blob_blue",
+     "label": "2nd enzyme"
+    }
+   ],
+   "counter": {
+    "label": "second enzyme found in",
+    "from": 1950,
+    "to": 2002
+   },
+   "source": "Imai et al., Nature, 2002",
+   "narration": "The enzyme turns the sulfur into an acid. Then a second enzyme, discovered only in 2002, turns that acid into a gas."
+  },
+  {
+   "template": "question",
+   "object": "gas",
+   "title": [
+    "BUT HOW DOES",
+    "GAS MAKE TEARS?"
+   ],
+   "narration": "But how does a gas make you cry?"
+  },
+  {
+   "template": "journey",
+   "bg": "kitchen",
+   "chapter": "UP TO YOUR EYES",
+   "title": [
+    "RISING UP"
+   ],
+   "from": "onion",
+   "traveler": "gas",
+   "to": "eye",
+   "timer": {
+    "type": "stopwatch",
+    "to": 30,
+    "unit": "sec",
+    "badge": "PEAK!"
+   },
+   "source": "Compound Interest, 2024",
+   "narration": "The gas peaks about thirty seconds after you cut, and drifts up toward your face."
+  },
+  {
+   "template": "reaction",
+   "chapter": "YOUR EYES FIGHT BACK",
+   "title": [
+    "TEARS TO",
+    "THE RESCUE"
+   ],
+   "part": "eye",
+   "incoming": "gas",
+   "reaction": "tears",
+   "source": "Compound Interest, 2024",
+   "narration": "Nerves in your eyes feel the sting, so your tear glands flood it away."
+  },
+  {
+   "template": "compare",
+   "bg": "kitchen",
+   "chapter": "THE FIX",
+   "title": [
+    "SHARP KNIFE WINS"
+   ],
+   "left": {
+    "object": "knife",
+    "label": "sharp",
+    "value": "1",
+    "unit": "x",
+    "good": true
+   },
+   "right": {
+    "object": "dull_knife",
+    "label": "dull",
+    "value": "40",
+    "unit": "x",
+    "good": false
+   },
+   "note": {
+    "object": "ice",
+    "text": "chilled onion?",
+    "sub": "more spray than room temp"
+   },
+   "source": "Smithsonian / PNAS, 2025",
+   "narration": "The fix? A sharp knife. In a 2025 study, dull blades sprayed up to forty times more droplets than sharp ones. And chilled onions sprayed more than room-temperature ones."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "onion",
+   "title": [
+    "WHAT'S YOUR",
+    "ONION TRICK?"
+   ],
+   "narration": "So every onion tear is a thirty-second chemistry trip. What's your onion trick?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A second enzyme, lachrymatory-factor synthase, that turns the acid into tear gas was discovered in 2002.",
+   "scene": 4,
+   "source": "Imai et al., Nature, 2002",
+   "url": "https://doi.org/10.1038/419685a"
+  },
+  {
+   "claim": "The tear gas reaches its peak about 30 seconds after cutting.",
+   "scene": 6,
+   "source": "Compound Interest, 2024",
+   "url": "https://www.compoundchem.com/2014/03/18/onions/"
+  },
+  {
+   "claim": "In a 2025 study, dull blades sprayed up to 40 times more droplets than sharp ones, and chilled onions sprayed more than room-temperature ones.",
+   "scene": 8,
+   "source": "Smithsonian Magazine, 2025 (Cornell study, PNAS)",
+   "url": "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/"
+  }
+ ],
+ "youtube": {
+  "title": "Why Do Onions Make You Cry? The 30-Second Chemistry Trip",
+  "description": "An onion has no tear gas inside it. So why does cutting one make you cry? Follow the gas on its trip from the knife to your eyes, and learn the simple fix.",
+  "hashtags": [
+   "#onion",
+   "#science",
+   "#chemistry",
+   "#kitchenhacks",
+   "#shorts"
+  ],
+  "tags": [
+   "onion",
+   "why do onions make you cry",
+   "onion tears",
+   "cutting onions",
+   "kitchen science",
+   "chemistry",
+   "food science",
+   "sharp knife",
+   "molipedia",
+   "science shorts"
+  ]
+ }
+}

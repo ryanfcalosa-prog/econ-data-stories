@@ -1,0 +1,378 @@
+"""One command: topic -> Muse script -> checks -> voice -> frames -> mp4 -> upload package (title, description, 8 languages).
+
+usage (on the Spark, inside ~/shorts-lab):
+  python tools/make_short.py --topic "Why do cats purr?" OUT_DIR
+  python tools/make_short.py --spec episodes/onion_molikit.json OUT_DIR     (skip Muse)
+options: --format short|long  --url http://127.0.0.1:8885/v1  --model <id>  --voice af_heart
+         --kokoro-model DIR (kokoro-onnx files; default: the kokoro python package)  --tries 4
+         --no-sources (skip the online source check)  --force (render even if a check fails)
+
+Every stage writes into OUT_DIR, so a failed run can be inspected; report.json lists what
+happened, how long each stage took, and every problem found. Nothing is uploaded anywhere.
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+import numpy as np
+import soundfile as sf
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LAB = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import check_spec      # noqa: E402
+import check_layout    # noqa: E402
+import check_video     # noqa: E402
+import muse_prompt     # noqa: E402
+
+SR = 24000
+GAP = 0.45         # pause after each scene's narration
+TAIL = 2.8         # end card after the last word (subscribe + bell)
+REPORT = {"stages": {}, "problems": [], "fixes": []}
+
+
+def stage(name):
+    class S:
+        def __enter__(self):
+            self.t = time.time()
+            print(f"== {name}", flush=True)
+
+        def __exit__(self, *a):
+            REPORT["stages"][name] = round(time.time() - self.t, 1)
+    return S()
+
+
+# ------------------------------------------------------------------ script
+def write_script(a, out):
+    from muse_script import call, extract_json
+    messages = muse_prompt.messages(a.topic, a.format, a.avoid)
+    log = []
+    for attempt in range(1, a.tries + 1):
+        t0 = time.time()
+        reply, info = call(a.url, a.model, messages, 0.7 if attempt == 1 else 0.4, False, 16000)
+        if not reply.strip():
+            reply, info = call(a.url, a.model, messages, 0.5, True, 24000)
+        try:
+            spec = extract_json(reply)
+            errs, fixes, missing, meta = check_spec.check(spec, a.format)
+        except Exception as e:  # noqa: BLE001
+            spec, errs, fixes, missing, meta = None, [f"reply was not valid JSON: {e}"], [], [], {}
+        if spec is not None and not errs and not a.no_sources:
+            errs += source_problems(spec)
+        log.append({"attempt": attempt, "seconds": round(time.time() - t0, 1), "problems": errs, "fixes": fixes, **(info or {})})
+        print(f"attempt {attempt}: {time.time() - t0:.0f}s, {len(errs)} problem(s), {len(fixes)} fix(es)", flush=True)
+        for e in errs:
+            print("   -", e)
+        json.dump(log, open(os.path.join(out, "muse_attempts.json"), "w"), indent=1)
+        if spec is not None and not errs:
+            REPORT["fixes"] += fixes
+            spec["_generator"] = {"model": a.model, "attempts": log}
+            return spec
+        messages += [{"role": "assistant", "content": reply},
+                     {"role": "user", "content": "Fix these problems and answer with the full corrected JSON only:\n- " + "\n- ".join(errs)}]
+    REPORT["problems"] += log[-1]["problems"]
+    return None
+
+
+def source_problems(spec):
+    from check_sources import check as check_one
+    probs = []
+    for c in spec.get("claims", []):
+        r = check_one(c)
+        c["_check"] = r
+        if not r["ok"] and not r.get("review"):
+            probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
+                         "give a real, checkable source or drop the claim and its number")
+    return probs
+
+
+# ------------------------------------------------------------------ voice
+def tts(spec, out, a):
+    texts = [s["narration"] for s in spec["scenes"]]
+    words = []
+    wavs = []
+    if a.kokoro_model:
+        from kokoro_onnx import Kokoro
+        k = Kokoro(os.path.join(a.kokoro_model, "kokoro-v1.0.onnx"), os.path.join(a.kokoro_model, "voices-v1.0.bin"))
+        for tx in texts:
+            w, sr = k.create(tx, voice=a.voice, speed=a.speed, lang="en-us")
+            wavs.append((trim(np.asarray(w, dtype=np.float32)), None))
+    else:
+        from kokoro import KPipeline
+        pipe = KPipeline(lang_code="a")
+        for tx in texts:
+            chunks, toks, off = [], [], 0.0
+            for r in pipe(tx, voice=a.voice, speed=a.speed):
+                au = r.audio if hasattr(r, "audio") else r[2]
+                au = np.asarray(au.detach().cpu().numpy() if hasattr(au, "detach") else au, dtype=np.float32)
+                for tk in (getattr(r, "tokens", None) or []):
+                    if getattr(tk, "start_ts", None) is not None and tk.text.strip() and re.search(r"\w", tk.text):
+                        toks.append((tk.text, off + tk.start_ts))
+                chunks.append(au)
+                off += len(au) / SR
+            wavs.append((np.concatenate(chunks), toks or None))
+    durs = []
+    for i, ((w, toks), tx) in enumerate(zip(wavs, texts)):
+        lead = 0.0
+        if toks is None:
+            w = trim(w)
+        sf.write(os.path.join(out, f"scene{i + 1:02d}.wav"), w, SR)
+        d = len(w) / SR
+        words.append(match_words(tx, toks, d) if toks else spread_words(tx, d))
+        durs.append(round(d + GAP + (TAIL if i == len(texts) - 1 else 0), 3))
+    return durs, words
+
+
+def trim(w, thresh=0.01, keep=0.04):
+    idx = np.where(np.abs(w) > thresh)[0]
+    if len(idx) == 0:
+        return w
+    k = int(keep * SR)
+    return w[max(0, idx[0] - k): min(len(w), idx[-1] + k)]
+
+
+def spread_words(text, d):
+    """word start times spread by length (syllable proxy) when the TTS gives no timestamps"""
+    ws = text.split()
+    wt = [max(2, len(re.sub(r"\W", "", x))) + (3 if re.search(r"[,.;:?!]$", x) else 0) for x in ws]
+    tot, acc, res = sum(wt), 0.0, []
+    for x, k in zip(ws, wt):
+        res.append([x, round(acc / tot * (d - 0.1), 3)])
+        acc += k
+    return res
+
+
+def match_words(text, toks, d):
+    ws, res, j = text.split(), [], 0
+    for x in ws:
+        core = re.sub(r"\W", "", x).lower()
+        t = None
+        while j < len(toks):
+            tk, ts = toks[j]
+            j += 1
+            if re.sub(r"\W", "", tk).lower() and (core.startswith(re.sub(r"\W", "", tk).lower()) or re.sub(r"\W", "", tk).lower().startswith(core[:3])):
+                t = ts
+                break
+        res.append([x, round(t if t is not None else (res[-1][1] + 0.25 if res else 0), 3)])
+    return res
+
+
+# ------------------------------------------------------------------ assembly
+def audio_track(out, durs, n, bell_at):
+    total = int(sum(durs) * SR) + SR
+    mix = np.zeros(total, dtype=np.float32)
+    acc = 0.0
+    for i in range(n):
+        w, _ = sf.read(os.path.join(out, f"scene{i + 1:02d}.wav"), dtype="float32")
+        if w.ndim > 1:
+            w = w.mean(1)
+        s = int((acc + 0.05) * SR)
+        mix[s:s + len(w)] += w[: total - s]
+        acc += durs[i]
+    bell = os.path.join(out, "bell.wav")
+    subprocess.run([sys.executable, os.path.join(HERE, "bell_sfx.py"), bell, str(SR)], check=True)
+    b, _ = sf.read(bell, dtype="float32")
+    b = b.mean(1) * 0.55
+    s = int(bell_at * SR)
+    mix[s:s + len(b)] += b[: total - s]
+    path = os.path.join(out, "voice_mix.wav")
+    sf.write(path, mix[: int(sum(durs) * SR)], SR)
+    return path
+
+
+def srt(words, durs, path):
+    def ts(x):
+        h, r = divmod(x, 3600)
+        m, s = divmod(r, 60)
+        return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}"
+    units, acc = [], 0.0
+    for wl, d in zip(words, durs):
+        cur = []
+        for k, (w, t) in enumerate(wl):
+            cur.append((w, acc + 0.05 + t))
+            if re.search(r"[.?!]$", w) or (re.search(r"[,;:]$", w) and len(cur) > 6) or len(cur) >= 12:
+                units.append(cur)
+                cur = []
+        if cur:
+            units.append(cur)
+        acc += d
+    lines = []
+    for i, u in enumerate(units):
+        end = units[i + 1][0][1] - 0.05 if i + 1 < len(units) else u[-1][1] + 0.8
+        end = min(end, u[-1][1] + 1.2)
+        lines.append(f"{i + 1}\n{ts(u[0][1])} --> {ts(end)}\n{' '.join(w for w, _ in u)}\n")
+    open(path, "w").write("\n".join(lines))
+
+
+def preview(frames, durs, fps, fmt, path):
+    """one frame per scene (at 70 %) on one sheet, to judge the video from a phone"""
+    from PIL import Image
+    tw, th = (270, 480) if fmt == "short" else (480, 270)
+    cols = 5 if fmt == "short" else 3
+    pics, acc = [], 0.0
+    for d in durs:
+        f = os.path.join(frames, f"frame_{int((acc + d * 0.7) * fps) + 1:05d}.jpg")
+        if os.path.exists(f):
+            pics.append(Image.open(f).resize((tw, th)))
+        acc += d
+    rows = (len(pics) + cols - 1) // cols
+    sheet = Image.new("RGB", (tw * cols, th * rows), "white")
+    for i, im in enumerate(pics):
+        sheet.paste(im, ((i % cols) * tw, (i // cols) * th))
+    sheet.save(path, quality=85)
+
+
+LANGS = ["es", "pt", "hi", "de", "id", "fr", "ja", "ar"]
+
+
+def description_tail(spec):
+    """Sources + credits + hashtags: kept identical in every language"""
+    yt = spec.get("youtube", {})
+    src = []
+    for c in spec.get("claims", []):
+        line = f"\u2022 {c.get('source', '')}" + (f": {c['url']}" if c.get("url") else "")
+        if line not in src:
+            src.append(line)
+    return (("Sources:\n" + "\n".join(src) + "\n\n" if src else "")
+            + "Illustrations include Microsoft Fluent Emoji (MIT License).\n\n" + " ".join(yt.get("hashtags", [])))
+
+
+def clean_title(t):
+    return re.sub(r"[<>]", "", t).strip()[:100]
+
+
+def package(spec, out, mp4, a, durs, words):
+    """Folder read by upload/molipedia_upload.py: one mp4, en-judul-deskripsi.txt (TITLE / DESCRIPTION /
+    TAGS), <lang>.json {title, description} for 8 languages, en.srt only with --srt."""
+    pk = os.path.join(out, "package")
+    shutil.rmtree(pk, ignore_errors=True)
+    os.makedirs(pk)
+    yt = spec.get("youtube", {})
+    slug = re.sub(r"[^a-z0-9]+", "-", (spec.get("title") or "short").lower()).strip("-")[:50] or "short"
+    shutil.copy(mp4, os.path.join(pk, slug + ".mp4"))
+    title = clean_title(yt.get("title") or spec.get("title", ""))
+    tail = description_tail(spec)
+    tags = yt.get("tags") or [h.lstrip("#") for h in yt.get("hashtags", []) if h.lower() != "#shorts"]
+    open(os.path.join(pk, "en-judul-deskripsi.txt"), "w").write(
+        f"TITLE\n{title}\n\nDESCRIPTION\n{yt.get('description', '').strip()}\n\n{tail}\n\nTAGS\n{', '.join(tags)}\n")
+    if a.srt:
+        srt(words, durs, os.path.join(pk, "en.srt"))
+    if a.no_translate:
+        return pk
+    from muse_script import call, extract_json
+    for lang in LANGS:
+        name = {"es": "Spanish", "pt": "Brazilian Portuguese", "hi": "Hindi", "de": "German", "id": "Indonesian",
+                "fr": "French", "ja": "Japanese", "ar": "Arabic"}[lang]
+        msg = [{"role": "user", "content": f"Translate this YouTube Short title and description from English into natural, simple {name}. "
+                "Keep numbers and years exactly, keep the meaning exact, title under 90 characters, no < or >. "
+                'Reply with JSON only: {"title": "...", "description": "..."}\n\n'
+                + json.dumps({"title": title, "description": yt.get("description", "")}, ensure_ascii=False)}]
+        for _ in range(2):
+            try:
+                r, _ = call(a.url, a.model, msg, 0.2, False, 8000)
+                j = extract_json(r)
+                if j.get("title") and j.get("description"):
+                    json.dump({"title": clean_title(j["title"]), "description": j["description"].strip() + "\n\n" + tail},
+                              open(os.path.join(pk, f"{lang}.json"), "w"), ensure_ascii=False, indent=1)
+                    break
+            except Exception as e:  # noqa: BLE001
+                REPORT["problems"].append(f"translation {lang}: {e}")
+    return pk
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("out")
+    ap.add_argument("--topic", default="")
+    ap.add_argument("--spec")
+    ap.add_argument("--format", default="short", choices=["short", "long"])
+    ap.add_argument("--avoid", default="onions and tears, coffee and sleep")
+    ap.add_argument("--url", default="http://127.0.0.1:8885/v1")
+    ap.add_argument("--model", default="qwen3.8-27b-sglang")
+    ap.add_argument("--voice", default="af_heart")
+    ap.add_argument("--speed", type=float, default=1.0)
+    ap.add_argument("--kokoro-model")
+    ap.add_argument("--tries", type=int, default=4)
+    ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--no-sources", action="store_true")
+    ap.add_argument("--no-translate", action="store_true", help="skip the 8 translated titles/descriptions")
+    ap.add_argument("--srt", action="store_true", help="also write en.srt (off: Shorts carry their own captions)")
+    ap.add_argument("--force", action="store_true")
+    a = ap.parse_args()
+    out = os.path.abspath(a.out)
+    os.makedirs(out, exist_ok=True)
+    t_all = time.time()
+
+    def finish(ok, why=""):
+        REPORT.update({"ok": ok, "held_because": why, "total_seconds": round(time.time() - t_all, 1)})
+        json.dump(REPORT, open(os.path.join(out, "report.json"), "w"), indent=1)
+        print(("DONE " if ok else "HELD ") + (why or out))
+        return 0 if ok else 1
+
+    # 1 script
+    with stage("script"):
+        if a.spec:
+            spec = json.load(open(a.spec))
+            errs, fixes, missing, meta = check_spec.check(spec, a.format)
+            REPORT["fixes"] += fixes
+            if errs and not a.force:
+                REPORT["problems"] += errs
+                return finish(False, "the script has problems (see report.json)")
+        else:
+            spec = write_script(a, out)
+            if spec is None:
+                return finish(False, f"Muse could not write a valid script in {a.tries} tries")
+    spec["format"] = a.format
+    json.dump(spec, open(os.path.join(out, "spec.json"), "w"), indent=1, ensure_ascii=False)
+    # 2 voice
+    with stage("voice"):
+        durs, words = tts(spec, out, a)
+    tl = {"durs": durs, "words": words, "tail": TAIL}
+    json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
+    total = sum(durs)
+    lo, hi = check_video.DUR[a.format]
+    if not lo <= total <= hi and not a.force:
+        REPORT["problems"].append(f"voice is {total:.1f} s, outside {lo}-{hi} s")
+        return finish(False, "the narration is too long or too short")
+    # 3 layout check (text boxes measured in the real page)
+    with stage("layout_check"):
+        node = shutil.which("node")
+        subprocess.run([node, os.path.join(LAB, "molikit", "render.js"), os.path.join(out, "spec.json"), os.path.join(out, "timeline.json"),
+                        out, "--format", a.format, "--check"], check=True)
+        lp = check_layout.check(json.load(open(os.path.join(out, f"layout_{a.format}.json"))))
+    if lp:
+        REPORT["problems"] += lp
+        if not a.force:
+            return finish(False, "layout problems (see report.json)")
+    # 4 frames + mp4
+    frames = os.path.join(out, "frames")
+    with stage("render"):
+        shutil.rmtree(frames, ignore_errors=True)
+        subprocess.run([node, os.path.join(LAB, "molikit", "render.js"), os.path.join(out, "spec.json"), os.path.join(out, "timeline.json"),
+                        frames, "--format", a.format, "--fps", str(a.fps)], check=True)
+    with stage("encode"):
+        bell_at = sum(durs[:-1]) + durs[-1] - TAIL + 1.4
+        mix = audio_track(out, durs, len(durs), bell_at)
+        mp4 = os.path.join(out, "video.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(a.fps), "-i", os.path.join(frames, "frame_%05d.jpg"),
+                        "-i", mix, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", mp4], check=True)
+    # 5 checks on the finished file
+    with stage("video_check"):
+        vp, info = check_video.check(mp4, a.format, frames, durs)
+        REPORT["video"] = info
+        REPORT["problems"] += vp
+    preview(frames, durs, a.fps, a.format, os.path.join(out, "preview.jpg"))
+    with stage("package"):
+        REPORT["package"] = package(spec, out, mp4, a, durs, words)
+    shutil.rmtree(frames, ignore_errors=True)
+    return finish(not vp, "; ".join(vp))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

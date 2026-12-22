@@ -48,15 +48,17 @@ visual objects:
  {"type": "steps", "items": [{"text": "short step", "actor": actor}, ... 2-4 items]}
  {"type": "compare", "left": {"title": "...", "value": "...", "actor": actor}, "right": {...}}
  {"type": "number", "value": "5", "unit": "hours", "label": "short label", "actor": actor}
- {"type": "clip", "prompt": "flat vector illustration, clean 2D cartoon, solid pastel colors, thick dark outlines, no text: <concrete scene where the key action is ALREADY happening in the first second>"}
+ {"type": "moli", "from": "<moli state>", "to": "<moli state>", "prop": actor, "action": "drink | look | think | none"}
+     (Moli the cat acts out a moment: starts in "from", does the action with the prop, then flips to "to")
  {"type": "question", "text": "closing question"}
 Rules:
 - 6-7 scenes; total narration 90-130 words. Every scene must show the THING being talked about
   with actors from the library; plain text lists are not allowed.
-- Scene 1 is a hook: start with the most surprising or funny moment, not "Ever wonder".
+- Scene 1 is a hook and uses "moli": Moli reacts to the topic in a funny way (e.g. sleepy -> wow after
+  a sip of coffee). Start with the most surprising or funny moment, not "Ever wonder".
 - Include exactly one surprising, checkable fact with a number ("surprise").
 - Never repeat an idea from an earlier scene. small and big must say different things.
-- Use "clip" in 1-2 scenes at most (people/emotion moments); never for numbers or labels.
+- Use "moli" in 1-2 scenes for emotional moments. Do not use "clip".
 - If you need an object that is not in the library, still use it by a simple name: it will be
   drawn as a placeholder and added to the library later. Prefer library objects.
 - The last scene uses "question"."""
@@ -99,8 +101,8 @@ def validate(spec):
     if not 85 <= words <= 140:
         errs.append(f"narration has {words} words, need 90-130")
     clips = [s for s in sc if (s.get("visual") or {}).get("type") == "clip"]
-    if len(clips) > 2:
-        errs.append(f"at most 2 clip scenes, got {len(clips)}")
+    if clips:
+        errs.append("do not use clip scenes; use a moli scene instead")
     for i, s in enumerate(sc, 1):
         if s.get("small", "").strip().lower() == s.get("big", "").strip().lower():
             errs.append(f"scene {i}: small repeats big")

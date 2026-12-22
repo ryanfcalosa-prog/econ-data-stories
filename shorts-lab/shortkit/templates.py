@@ -175,10 +175,15 @@ def scenes_from_spec(spec, clips_dir=None):
         if typ == "clip":
             f = os.path.join(clips_dir or "", f"scene{i:02d}.mp4")
             clip = f if clips_dir and os.path.exists(f) else None
-            draw = draw_none if clip else draw_list({"items": [s.get("big", "")]})
+            if clip:
+                draw = draw_none
+            else:  # no AI clip: Moli acts the moment out instead
+                v = clip_to_moli(s)
+                typ = "moli"
+                draw = draw_moli_scene(v)
         else:
             draw = DRAWERS.get(typ, draw_list)(v)
-        if typ not in ("question",) and not clip:
+        if typ not in ("question", "moli") and not clip:
             draw = with_moli(draw, s.get("moli", ""))
         out.append(Scene(narration=s["narration"], small=s.get("small", ""),
                          big=s.get("big", ""), draw=draw,
@@ -231,7 +236,7 @@ def draw_actors(v):
                 pen.arrow(mid_x - 60, mid_y, mid_x + 60, mid_y, t=ease_out(k), width=12, head=26)
             elif k > 0:
                 sym = {"plus": "+", "vs": "VS", "equals": "="}.get(link, "+")
-                pen.circle(mid_x, mid_y, 58 * ease_back(k) + 1, fill=YELLOW, width=8)
+                pen.circle(mid_x, mid_y, 46 * ease_back(k) + 1, fill=YELLOW, width=8)
                 if k > 0.6:
                     pen.text(mid_x, mid_y, sym, size=48, weight="Black")
             if n == 3 and link == "arrow":
@@ -352,3 +357,82 @@ def with_moli(draw, state):
         if k > 0.05:
             A.moli(pen, x, y, s * k, t, state, p)
     return f
+
+
+# ======================================================================
+# Moli hero scenes (replace AI clips): Moli reacts big, with a prop
+# ======================================================================
+def draw_moli_scene(v):
+    """{"type": "moli", "from": "sleepy", "to": "wow", "prop": actor, "action": "drink|look|think|none"}
+    Moli starts in `from`, the action happens, then a burst flips Moli to `to`."""
+    st_from = v.get("from", "curious")
+    st_to = v.get("to", "wow")
+    prop = v.get("prop")
+    action = v.get("action") or ("drink" if prop and "cup" in str(prop.get("name", "")) else "look")
+    flip = 0.55 if action != "none" else 0.35
+
+    def f(pen, p, t):
+        cx, cy, s = 540, 680, 220
+        k_flip = seg(p, flip, flip + 0.12)
+        state = st_from if p < flip else st_to
+        # sway while sleepy, shake + pop at the flip
+        dx = math.sin(t * 1.6) * 14 if state == "sleepy" else 0
+        if 0 < k_flip < 1:
+            dx += math.sin(t * 60) * 18 * (1 - k_flip)
+        pop = 1 + 0.18 * math.sin(math.pi * k_flip) if 0 < k_flip < 1 else 1
+        # burst behind Moli at the flip
+        if p >= flip:
+            kb = ease_out(seg(p, flip, flip + 0.25))
+            for i in range(14):
+                a = i * math.pi / 7 + t * 0.4
+                r0, r1 = s * (1.1 + 0.2 * kb), s * (1.3 + 0.9 * kb)
+                pen.line([(cx + math.cos(a) * r0, cy + math.sin(a) * r0),
+                          (cx + math.cos(a) * r1, cy + math.sin(a) * r1)],
+                         (YELLOW, ORANGE)[i % 2], 16)
+        A.moli(pen, cx + dx, cy, s * pop, t, state, p)
+        if prop:
+            fn, _ = A.get(prop.get("name"))
+            px, py, ps = 830, 900, 110
+            if action == "drink":
+                k = ease_in_out(seg(p, 0.12, 0.35)) - ease_in_out(seg(p, flip + 0.05, flip + 0.25))
+                px, py = lerp(830, cx + s * 0.75, k), lerp(900, cy + s * 0.55, k)
+                if 0.35 < p < flip:  # sip
+                    pen.text(px + 40, py - 170, "sip...", size=64, weight="Black", color=COFFEE_TXT,
+                             stroke=5, stroke_color=WHITE)
+            fn(pen, px, py, ps, t, prop.get("state", ""), p)
+        if action == "think" and p < flip:
+            for i in range(3):
+                pen.circle(cx + s * (0.9 + i * 0.25), cy - s * (1.0 + i * 0.3), 14 + i * 10,
+                           fill=WHITE, width=5)
+        if p >= flip and st_to in ("wow", "surprised"):
+            kk = ease_back(seg(p, flip, flip + 0.15))
+            if kk > 0.1:
+                pen.text(cx - s * 1.05, cy - s * 1.15, "!", size=int(150 * kk), weight="Black",
+                         color=RED, stroke=8, stroke_color=INK)
+    return f
+
+
+COFFEE_TXT = (111, 70, 45)
+from .core import ease_in_out  # noqa: E402
+DRAWERS["moli"] = draw_moli_scene
+
+
+def clip_to_moli(scene):
+    """turn an AI-clip scene into a Moli scene using words in its prompt."""
+    v = scene.get("visual") or {}
+    prompt = (v.get("prompt", "") + " " + scene.get("narration", "")).lower()
+    words = [w.strip(".,:;!?") for w in prompt.replace("-", " ").split()]
+    prop = None
+    for i, w in enumerate(words):
+        cand = [f"{w}_{words[i + 1]}"] if i + 1 < len(words) else []
+        for c in cand + [w]:
+            key = A.ALIASES.get(c, c)
+            if key in A.CATALOG and key not in ("moli", "person", "zzz"):
+                prop = {"name": key}
+                break
+        if prop:
+            break
+    sleepy = any(x in prompt for x in ("sleep", "yawn", "tired", "drows"))
+    return {"type": "moli", "from": "sleepy" if sleepy else "curious",
+            "to": scene.get("moli") if scene.get("moli") in ("wow", "surprised", "happy") else "wow",
+            "prop": prop}

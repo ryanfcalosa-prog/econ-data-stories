@@ -275,6 +275,34 @@ def caption_panel(img, y0=1150, y1=1630, alpha=0.55):
     img.paste(Image.composite(dark, region, mask), box[:2])
 
 
+TRANSITION = 0.28  # seconds of whip-slide between scenes
+ZOOM = 0.07        # slow push-in per scene ("camera" move)
+
+
+def camera(img, p, idx):
+    """slow push-in (alternating left/right drift) on the picture."""
+    z = 1 + ZOOM * ease_in_out(p)
+    w, h = img.size
+    cw, ch = w / z, h / z
+    drift = (1 if idx % 2 else -1) * (w - cw) * 0.3 * p
+    cx = w / 2 + drift
+    cy = h * 0.36  # zoom toward the illustration, not the captions
+    left = min(max(0, cx - cw / 2), w - cw)
+    top = min(max(0, cy - ch * 0.36), h - ch)
+    return img.resize((w, h), Image.BILINEAR, box=(left, top, left + cw, top + ch))
+
+
+def slide_in(prev, new, k):
+    """new scene whips in from the right while the old one leaves to the left."""
+    e = ease_out(k)
+    w, h = new.size
+    off = int(w * (1 - e))
+    out = Image.new("RGB", (w, h))
+    out.paste(prev, (off - w, 0))
+    out.paste(new, (off, 0))
+    return out
+
+
 def progress_bar(pen: Pen, frac: float):
     pen.rect((0, 0, W, 14), fill=(255, 255, 255), outline=None)
     pen.rect((0, 0, W * frac, 14), fill=YELLOW, outline=None)
@@ -291,6 +319,7 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
          "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", tmp_video],
         stdin=subprocess.PIPE)
     fi = 0
+    prev_last = None
     for sc in scenes:
         n = int(round(sc.duration * FPS))
         reader = ClipReader(sc.clip, fit=sc.duration) if sc.clip else None
@@ -306,6 +335,15 @@ def render(scenes, out_path, timing_json=None, music=None, footer=""):
                 caption_panel(img)
             pen = Pen(img)
             sc.draw(pen, p, t)
+            if not reader:
+                img = camera(img, p, scenes.index(sc))
+                if prev_last is not None and t < TRANSITION:
+                    img = slide_in(prev_last, img, t / TRANSITION)
+                if i == n - 1:
+                    prev_last = img.copy()
+                pen = Pen(img)
+            else:
+                prev_last = None
             # dark accents (blue/purple) fade on the dark panel: lighten them over clips
             cap = mix(sc.color, WHITE, 0.45) if reader and sum(sc.color) < 520 else sc.color
             draw_caption(pen, sc.small, sc.big, cap, t / 1.0)

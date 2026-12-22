@@ -208,8 +208,8 @@ def heart(pen, x, y, s, t, state="", p=0.0):
 def coffee_cup(pen, x, y, s, t, state="hot", p=0.0):
     """mug with animated steam. states: hot, empty"""
     w, h = s * 1.3, s * 1.2
-    pen.arc((x + w * 0.35, y - h * 0.25, x + w * 0.95, y + h * 0.35), 270, 90, INK, s * 0.22)
-    pen.arc((x + w * 0.35, y - h * 0.25, x + w * 0.95, y + h * 0.35), 270, 90, CUP, s * 0.1)
+    pen.arc((x + w * 0.3, y - h * 0.22, x + w * 0.8, y + h * 0.3), 270, 90, INK, s * 0.2)
+    pen.arc((x + w * 0.3, y - h * 0.22, x + w * 0.8, y + h * 0.3), 270, 90, CUP, s * 0.09)
     pen.poly([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w * 0.42, y + h / 2),
               (x - w * 0.42, y + h / 2)], fill=CUP, width=s * 0.08)
     if state != "empty":

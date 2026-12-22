@@ -86,6 +86,9 @@ Work in priority order; stop cleanly if the session runs out.
 - No filler sentences ("every record tells part of a larger story", "public numbers give us an objective picture"). Every sentence either sets up a question or delivers a number.
 - The produce run still sends Claude scripts to the Gemini reviewer, which rejects: definitions or explanations
   not in the facts ("that is the gross rate, which..."), computed ratios ("one in seven", "roughly quadrupled",
-  "dozens of places"), and geography read off the map ("bright areas cluster in Europe"). A rejected queue script
+  "dozens of places"), and geography read off the map ("bright areas cluster in Europe"). Also rejected (22 Dec): superlatives or rankings the facts do not state ("the biggest regional
+  climb", "the only region where it fell", "the lowest median in both years", "the highest of 61 countries"),
+  thresholds like "more than fifty points", fractions like "one fifth", and "unusual compared with our other charts".
+  The order of a "Biggest increases" fact may be named ("the biggest increase"), nothing else. A rejected queue script
   is replaced by a Gemini rewrite, so write strictly inside the facts. (If Gemini is out of quota, the queued
   script is used as is.)

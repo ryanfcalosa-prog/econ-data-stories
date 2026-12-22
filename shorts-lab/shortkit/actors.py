@@ -31,10 +31,18 @@ def bob(t, amp=8, speed=2.2, phase=0.0):
 
 
 # ---------------------------------------------------------------- mascot
-def moli(pen, x, y, s, t, state="curious", p=0.0):
+def moli(pen, x, y, s, t, state="curious", p=0.0, tail=True, still=False):
     """Moli the calico cat: head + question-mark tail. states: curious,
-    surprised, sleepy, happy, thinking, wow"""
-    y += bob(t, 6, 2.4)
+    surprised, sleepy, happy, thinking, wow. tail=False/still=True is used by
+    the full-body rig (shortkit.moli_rig), which owns the tail and motion."""
+    if not still:
+        y += bob(t, 6, 2.4)
+    if tail:
+        _moli_tail(pen, x, y, s, t)
+    _moli_head(pen, x, y, s, t, state)
+
+
+def _moli_tail(pen, x, y, s, t):
     # tail as a waving question mark behind the head (as in the channel logo)
     sw = math.sin(t * 2.0) * 0.15
     hx, hy, hr = x + s * 0.78, y - s * 1.45, s * 0.42
@@ -46,6 +54,9 @@ def moli(pen, x, y, s, t, state="curious", p=0.0):
     for k in (5, 10, 15):
         pen.circle(pts[k][0], pts[k][1], s * 0.07, fill=FUR_DARK, outline=None)
     pen.circle(pts[0][0], pts[0][1], s * 0.14, fill=FUR_DARK, width=s * 0.05)
+
+
+def _moli_head(pen, x, y, s, t, state):
     # ears
     for sx in (-1, 1):
         ex = x + sx * s * 0.62
@@ -62,7 +73,7 @@ def moli(pen, x, y, s, t, state="curious", p=0.0):
     for k in (-0.12, 0, 0.12):
         pen.line([(x + k * s, y - s * 0.95), (x + k * s * 1.2, y - s * 0.65)], FUR_DARK, s * 0.06)
     # eyes
-    blink = (t % 3.2) < 0.12
+    blink = (t % 3.2) < 0.12 and state not in ("surprised", "wow")
     er = s * 0.2
     for sx in (-1, 1):
         ex, ey = x + sx * s * 0.36, y - s * 0.05

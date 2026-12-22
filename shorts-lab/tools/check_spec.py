@@ -229,7 +229,10 @@ def check(spec, fmt="short"):
         screen = re.sub(r'"(object|count|good|from|value|unit)": [^,}]+', "", screen)   # names and animation values are not claims
         said = numbers_in(s.get("narration", "")) | numbers_in(screen) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
         said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
-        unbacked = sorted(n for n in said if n not in claim_nums)
+        def backed(n):
+            # a rounded figure is fine ("19 g" for 19.35 g, "1.3" for 1.29), within 5% of a claimed number
+            return n in claim_nums or any(c and abs(n - c) <= 0.05 * abs(c) and len(f"{n:g}".replace(".", "")) <= len(f"{c:g}".replace(".", "")) for c in claim_nums)
+        unbacked = sorted(n for n in said if not backed(n))
         if unbacked:
             errs.append(f"scene {i}: number(s) {', '.join(f'{n:g}' for n in unbacked)} not in any claim; add the claim with its source or drop the number")
         if said and not s.get("source") and s.get("template") not in ("hook", "outro", "question"):

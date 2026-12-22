@@ -119,7 +119,9 @@ def write_script(a, out):
 REVIEW_PROMPT = """You are a strict science fact-checker for a kids-friendly science Short. Read the script below.
 List every sentence or on-screen text that is false, misleading, uses a scientific word wrongly (e.g. molecules "split" light
 instead of "scatter" it), states a number the claims do not support, or is a fact that does not help answer the video's question. Each claim has "source_says": the real title and start of
-the cited page. Flag a claim whose source_says does not support it (wrong paper, wrong year, wrong institution or authors).
+the cited page. source_says holds the sentences of the cited page that best match the claim (an excerpt, not the whole page).
+Flag a claim as "error" only when source_says CONTRADICTS it or is clearly about something else (wrong paper, wrong year,
+wrong institution or authors). If the excerpt simply does not mention a detail, do not flag it.
 Also flag a scene that only repeats what an earlier scene already said.
 Ignore style. Be precise; do not invent problems. Answer with JSON only:
 {"issues": [{"scene": <number>, "kind": "error|repeat|off_topic", "text": "<exact words>", "why": "<short reason>", "better": "<corrected wording>"}]}
@@ -136,7 +138,7 @@ def fact_review(spec, a):
     from muse_script import call, extract_json
     plain = {"title": spec.get("title"), "scenes": [{k: v for k, v in sc.items() if k in ("title", "narration", "groups", "steps", "items", "left", "right", "note", "myth", "fact", "timer", "value", "label")}
                                                    for sc in spec.get("scenes", [])], "claims": [{**{k: c.get(k) for k in ("claim", "source", "url")},
-                         "source_says": ((c.get("_check") or {}).get("title", "") + " :: " + (c.get("_check") or {}).get("snippet", ""))[:700]}
+                         "source_says": ((c.get("_check") or {}).get("title", "") + " :: " + ((c.get("_check") or {}).get("evidence") or (c.get("_check") or {}).get("snippet", "")))[:2600]}
                         for c in spec.get("claims", [])]}
     t0 = time.time()
     msg = [{"role": "user", "content": REVIEW_PROMPT + json.dumps(plain, ensure_ascii=False, indent=1)}]
@@ -174,6 +176,9 @@ def source_problems(spec):
         if r["ok"] and r.get("relevance") is not None and r["relevance"] < 0.25:
             probs.append(f"source {r.get('doi') or r.get('url')} is about \"{r.get('title', '')[:90]}\", which does not support "
                          f"'{c.get('claim', '')[:60]}'; cite a source that actually says this, or drop the claim")
+        if r.get("numbers_missing"):
+            probs.append(f"source {r.get('url') or r.get('doi')} never states {', '.join(f'{n:g}' for n in r['numbers_missing'])} "
+                         f"(claim: '{c.get('claim', '')[:60]}'); cite the page that gives this number, or drop the number")
         if not r["ok"] and not r.get("review"):
             probs.append(f"source for '{c.get('claim', '')[:50]}' does not exist ({r.get('doi') or r.get('url')} -> HTTP {r.get('http')}); "
                          "give a real, checkable source or drop the claim and its number")

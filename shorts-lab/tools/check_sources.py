@@ -25,7 +25,7 @@ def fetch(url, accept=None):
     req = urllib.request.Request(url, headers=h, method="GET")
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            return r.status, r.read(400000).decode("utf-8", "replace")
+            return r.status, r.read(3_000_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, ""
     except Exception:  # noqa: BLE001
@@ -108,7 +108,7 @@ def check(claim):
             except Exception:  # noqa: BLE001
                 pass
             _, body2 = fetch(url)
-            text += " " + strip_html(body2)[:20000]
+            text += " " + strip_html(body2)[:400000]
     elif re.search(r"\.pdf($|\?)", url, re.I):
         r = {"url": url}
         req = urllib.request.Request(url, headers=UA)
@@ -142,7 +142,7 @@ def check(claim):
         r = {"url": url}
         t = re.search(r"(?is)<title[^>]*>(.*?)</title>", body)
         title = strip_html(t.group(1)) if t else ""
-        text = strip_html(body)[:20000]
+        text = strip_html(body)[:400000]
     else:
         return {"ok": False, "http": None, "note": "no url given"}
     r.update({"ok": 200 <= code < 400, "http": code, "title": title[:200]})
@@ -151,7 +151,55 @@ def check(claim):
     if r["ok"] and (title or text):
         r["relevance"] = relevance(ctext, title, text)
         r["snippet"] = text[:600]
+        r["evidence"] = evidence(ctext, title + ". " + text)
+        miss = missing_numbers(ctext, title + " " + text)
+        if miss and len(text) > 300:   # only judge pages we could actually read
+            r["numbers_missing"] = miss
     return r
+
+
+def nums(text):
+    out = []
+    for m in re.finditer(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w])", text or ""):
+        try:
+            out.append(float(m.group(1).replace(",", "")))
+        except ValueError:
+            pass
+    return out
+
+
+def missing_numbers(claim_text, page):
+    """Numbers in the claim that the page never states (a rounded value within 5% counts as stated)."""
+    have = nums(page)
+    miss = []
+    for n in nums(claim_text):
+        if n <= 10 and n == int(n):
+            continue   # small counting numbers ("two", "3 steps") are not checked
+        if not any(abs(n - h) <= 0.05 * max(abs(h), 1e-9) for h in have):
+            miss.append(n)
+    return miss
+
+
+def evidence(claim_text, page, limit=2500):
+    """The page's sentences that share numbers or key words with the claim, best first."""
+    kw = words(claim_text)
+    ns = {f"{n:g}" for n in nums(claim_text)}
+    scored = []
+    for sent in re.split(r"(?<=[.!?])\s+", page):
+        if len(sent) < 20 or len(sent) > 600:
+            continue
+        sw = words(sent)
+        score = len(kw & sw) + 3 * len(ns & {f"{n:g}" for n in nums(sent)})
+        if score:
+            scored.append((score, sent))
+    scored.sort(key=lambda x: -x[0])
+    out, total = [], 0
+    for _, sent in scored:
+        if total + len(sent) > limit:
+            break
+        out.append(sent)
+        total += len(sent)
+    return " ... ".join(out)
 
 
 def main():

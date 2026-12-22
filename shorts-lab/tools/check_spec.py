@@ -268,7 +268,8 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: a stopwatch can only count time, not '{tm.get('unit')}'; use type 'count' for other units")
     # variety: one picture should not be the main character of almost every scene
     from collections import Counter
-    common = Counter(ALL_OBJ).most_common(1)
+    lead = next((x.get("hero") for x in sc if x.get("template") == "hook"), None)
+    common = Counter(o for o in ALL_OBJ if o != lead).most_common(1)   # the topic's own hero may appear often
     if common and common[0][1] >= max(6, 0.45 * len(ALL_OBJ)) and not common[0][0].startswith("blob_"):
         errs.append(f"'{common[0][0]}' appears {common[0][1]} times; show other things too (tools, places, causes, comparisons)")
     blobs = [o for o in ALL_OBJ if o.startswith("blob_")]

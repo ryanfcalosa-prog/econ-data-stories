@@ -390,9 +390,13 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
             when = publish_at + timedelta(hours=cfg["schedule"]["shorts_spacing_hours"] * (i + 1))
             sdesc = (f"{sh['title']}\nFull video: https://youtu.be/{vid}\n\n"
                      f"{segments[0]['chart']['source']}\n{cfg['channel']['disclaimer'].strip()}\n#Shorts")
-            sid = youtube.upload(yt, Path(sh["path"]), f"{sh['title'][:90]} #Shorts", sdesc, meta.get("tags", []),
-                                 "" if now_mode else when.isoformat().replace("+00:00", "Z"), cfg["upload"],
-                                 cfg["channel"]["default_category_id"], privacy=privacy)
+            try:
+                sid = youtube.upload(yt, Path(sh["path"]), f"{sh['title'][:90]} #Shorts", sdesc, meta.get("tags", []),
+                                     "" if now_mode else when.isoformat().replace("+00:00", "Z"), cfg["upload"],
+                                     cfg["channel"]["default_category_id"], privacy=privacy)
+            except Exception as exc:  # e.g. uploadLimitExceeded: the long video is up, so still save state
+                log(f"[upload] short {i + 1} failed, skipping the rest (file kept in the run artifact): {exc}")
+                break
             state["pending"].append({"video_id": sid, "kind": "short", "title": sh["title"], "publish_at": when.isoformat(),
                                      "parent": vid})
             log(f"[upload] short {sid} " + ("public now" if now_mode else f"scheduled {when.isoformat()}"))

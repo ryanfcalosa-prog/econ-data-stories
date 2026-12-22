@@ -19,16 +19,16 @@ from shortkit import moli_rig as R  # noqa: E402
 BG = (255, 228, 210)
 FLOOR = (245, 200, 170)
 WOOD = (190, 130, 85)
-U = 200                    # head radius
-GROUND = 1250
-REST_H = 1.0 * U           # hip height above ground when standing
-X0, X1 = -120, 360          # walks in from off-screen
+U = 230                    # head radius (Moli ~830 px tall)
+GROUND = 1330
+REST_H = R.HIP_H * U       # hip height above ground when standing
+X0, X1 = 250, 430          # already on screen in the first frame
 T_END = 8.6
 
-gait = R.Gait(X0, X1, 0.35, 3.1, U)
+gait = R.Gait(X0, X1, 0.0, 2.6, U)
 XS = gait.x1               # where the walk really ends (snapped to a stance)
-TABLE_X = XS + 1.75 * U    # table clear of Moli's body
-MUG_TABLE = (XS + 1.3 * U, GROUND - 0.98 * U - 0.35 * U)
+TABLE_X = XS + 1.6 * U    # table clear of Moli's body
+MUG_TABLE = (XS + 1.2 * U, GROUND - 0.98 * U - 0.35 * U)
 TABLE_TOP = GROUND - 0.98 * U
 
 
@@ -59,7 +59,7 @@ def pose_at(t):
 
     # ---- arms swing while walking
     c = gait.cycle(t)
-    sh_y = hip_y - 0.82 * U
+    sh_y = hip_y - R.SHOULDER_Y * U
     swing = 0.22 * U * min(1.0, abs(vel) * 2.5)
     hands = [(hip_x - 0.42 * U + swing * math.sin(2 * math.pi * c), sh_y + 0.72 * U),
              (hip_x + 0.42 * U - swing * math.sin(2 * math.pi * c), sh_y + 0.72 * U)]
@@ -79,7 +79,7 @@ def pose_at(t):
         lean += 0.12 * reach
 
     # ---- lifts the mug to the mouth and sips
-    head_y = hip_y - 1.05 * U - 0.82 * U
+    head_y = hip_y - (R.NECK_Y + R.HEAD_UP) * U
     mouth_mug = (hip_x + 0.62 * U, head_y + 0.42 * U)
     if t >= 3.95:
         lift = smooth(t, 3.95, 4.45)
@@ -107,13 +107,13 @@ def pose_at(t):
         squash = 1 + 0.12 * math.sin(math.pi * min(1, air_k * 1.6))
         state = "wow"
         tuck = math.sin(math.pi * air_k)
-        feet = [(XS + side[0] - 0.05 * U, hip_y + (0.95 - 0.25 * tuck) * U),
-                (XS + side[1] + 0.05 * U, hip_y + (0.95 - 0.25 * tuck) * U)]
+        feet = [(XS + side[0] - 0.05 * U, hip_y + (0.8 - 0.2 * tuck) * U),
+                (XS + side[1] + 0.05 * U, hip_y + (0.8 - 0.2 * tuck) * U)]
         head_lag[1] = 0.12 * (1 - 2 * air_k)        # head lags behind the rise, then the fall
     if t >= 6.1:
         state = "wow" if t < 7.6 else "happy"
         up = smooth(t, 6.05, 6.25) * (1 - smooth(t, 7.0, 7.5))
-        sh_y = hip_y - 0.82 * U * squash
+        sh_y = hip_y - R.SHOULDER_Y * U * squash
         # back paw punches the air; the front paw keeps the mug, raised
         hands[0] = (lerp(hands[0][0], hip_x - 0.75 * U, up), lerp(sh_y + 0.7 * U, sh_y - 0.75 * U, up))
         cheer = (hip_x + 0.72 * U, lerp(sh_y + 0.35 * U, sh_y - 0.55 * U, up))

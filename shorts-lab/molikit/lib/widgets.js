@@ -59,7 +59,7 @@
   function source(L, txt, k) {
     if (!txt || k <= 0) return '';
     const C = L.caption;
-    return `<text x="${C.x + C.w / 2}" y="${L.sourceY}" text-anchor="middle" font-weight="700" font-size="26" fill="${INK}" opacity="${0.75 * clamp(k * 3)}" paint-order="stroke" stroke="#FFF" stroke-width="6" stroke-opacity="0.6" data-k="source">Source: ${esc(txt)}</text>`;
+    return `<text x="${C.x + C.w / 2}" y="${L.sourceY}" text-anchor="middle" font-weight="700" font-size="26" fill="#FFF" opacity="${0.92 * clamp(k * 3)}" paint-order="stroke" stroke="${INK}" stroke-width="6" stroke-opacity="0.85" data-k="source">Source: ${esc(txt)}</text>`;
   }
   function card(x, y, w, h, inner = '', fill = '#FFF') {
     return `<g filter="url(#shadow)"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="34" fill="${fill}" stroke="${INK}" stroke-width="6"/>${inner}</g>`;

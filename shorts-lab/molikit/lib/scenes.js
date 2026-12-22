@@ -159,7 +159,7 @@
     draw(p, tl, d, t, L) {
       const r = p.reaction || 'zap', wash = seg(tl, d * 0.5, d * 0.95);
       const shiver = r === 'shiver' ? 6 * Math.sin(t * 40) : 0;
-      let st = `<circle cx="540" cy="370" r="${330 + 10 * Math.sin(t * 2)}" fill="url(#burst)"/>` + obj(p.part, 540 + shiver, 370, 520, { t, mood: mood2(p, tl, d, ['worried', r === 'glow' ? 'happy' : 'cry']) });
+      let st = `<circle cx="540" cy="370" r="${330 + 10 * Math.sin(t * 2)}" fill="url(#burst)"/>` + obj(p.part, 540 + shiver, 370, 520, { t, mood: mood2(p, tl, d, { tears: ['worried', 'cry'], zap: ['worried', 'wow'], sweat: ['smile', 'worried'], glow: ['smile', 'happy'], sparkle: ['wow', 'happy'], shiver: ['worried', 'worried'] }[r] || ['worried', 'wow']) });
       for (let i = 0; i < 3; i++) {
         const k = seg(tl, i * 0.25, 1.0 + i * 0.25);
         st += `<g opacity="${1 - wash}">${obj(p.incoming, lerp(1150, 820 - i * 40, eo(k)), 130 + i * 150 + eio(wash) * 400, 120, { t, ph: i, mood: 'sly' })}</g>`;
@@ -188,7 +188,7 @@
         st += obj(s.object, cx, 220 + bob(t, 10, 2.6, i * 2), 240, { t, ph: i, mood: s.good ? 'happy' : 'worried' });
         // a swarm that grows with the value (droplets, germs...), so the bigger number is also visible
         const vals = [p.left, p.right].map(q => Math.abs(Number(q && q.value) || 0)), vmax = Math.max(1, ...vals);
-        const cnt = Math.round(2 + 14 * (vals[i] / vmax) * eo(seg(tl, d * 0.2, d * 0.6)));
+        const cnt = vals[0] + vals[1] > 0 ? Math.round(2 + 14 * (vals[i] / vmax) * eo(seg(tl, d * 0.2, d * 0.6))) : 0;
         for (let j = 0; j < cnt; j++) {
           const px = x + 40 + rnd(j * 7 + i) * 320, py = 300 + rnd(j * 3 + i * 5) * 60 + bob(t, 12, 3 + rnd(j) * 2, j);
           st += s.particle ? obj(s.particle, px, py, 46, { t, ph: j, face: false })

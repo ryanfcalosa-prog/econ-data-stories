@@ -191,7 +191,9 @@ def check(spec, fmt="short"):
     for i, s in enumerate(sc, 1):
         shown = [s.get("value"), (s.get("counter") or {}).get("to"), (s.get("timer") or {}).get("to"),
                  (s.get("left") or {}).get("value"), (s.get("right") or {}).get("value")]   # 'from' is only animation
-        said = numbers_in(s.get("narration", "")) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
+        screen = " ".join(s.get("title") or []) + " " + json.dumps({k: v for k, v in s.items() if k in ("groups", "steps", "helpers", "note", "left", "right")})
+        screen = re.sub(r'"(object|count|good|from)": [^,}]+', "", screen)   # names and animation values are not claims
+        said = numbers_in(s.get("narration", "")) | numbers_in(screen) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
         said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
         unbacked = sorted(n for n in said if n not in claim_nums)
         if unbacked:

@@ -1,10 +1,10 @@
 [Unit]
-Description=Molipedia: upload the next approved Short from ~/shorts-lab/upload/queue/ready
+Description=Molipedia: upload the next approved %i package from ~/shorts-lab/upload/queue/ready
 After=network-online.target
 
 [Service]
 Type=oneshot
 WorkingDirectory=%h/shorts-lab
-ExecStart=/usr/bin/python3 %h/shorts-lab/upload/molipedia_upload.py publish-next
+ExecStart=/usr/bin/python3 %h/shorts-lab/upload/molipedia_upload.py publish-next --kind %i
 StandardOutput=append:%h/shorts-lab/upload/publish.log
 StandardError=append:%h/shorts-lab/upload/publish.log

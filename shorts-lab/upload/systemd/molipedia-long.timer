@@ -1,0 +1,10 @@
+[Unit]
+Description=Molipedia long video: 05:00 WIB (5 pm New York, 2 pm Los Angeles)
+
+[Timer]
+OnCalendar=*-*-* 05:00:00 Asia/Jakarta
+RandomizedDelaySec=300
+Unit=molipedia-upload@long.service
+
+[Install]
+WantedBy=timers.target

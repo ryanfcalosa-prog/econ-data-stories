@@ -38,12 +38,24 @@ Languages: es pt hi de id fr ja ar (same as Median World).
 Synthetic/altered flag is ON by default (AI-written script, synthetic voice). For animation YouTube shows
 it only in the expanded description. `--no-synthetic` turns it off.
 
-## Schedule (2 Shorts/day, 05:00 and 19:00 WIB)
+## Schedule (1 long + 2 Shorts per day, times for a US audience)
 
     sh upload/schedule.sh on | off | pause | resume | status
 
-Each slot runs `molipedia_upload.py publish-next`: takes the oldest folder in `upload/queue/ready/` that has
-`approved.txt`, runs `check`, uploads it Public (no subtitle files), moves it to `queue/done/`.
-A package that fails `check` goes to `queue/failed/`. An empty queue uploads nothing. `pause` keeps the
-timer but makes every slot a no-op. Log: `upload/publish.log`. The timer is a systemd user timer
-(`~/.config/systemd/user/`), installed only by `schedule.sh on`.
+- 05:00 WIB long video (5 pm New York / 2 pm Los Angeles): `publish-next --kind long`
+- 08:00 WIB Short (8 pm New York) and 23:00 WIB Short (11 am New York): `publish-next --kind short`
+
+Each slot takes the oldest folder of its kind (horizontal = long, vertical = Short, or `"kind"` in
+upload.json) in `upload/queue/ready/` that has `approved.txt`, runs `check`, uploads it Public
+(no subtitle files), moves it to `queue/done/`. A package that fails `check` goes to `queue/failed/`.
+An empty queue uploads nothing. `pause` keeps the timers but makes every slot a no-op.
+Log: `upload/publish.log`. Timers live in `~/.config/systemd/user/`, installed only by `schedule.sh on`.
+
+Long videos need `thumb.jpg`/`thumb.png` (sent with thumbnails.set, 50 units; custom thumbnails need a
+phone-verified channel, a failure is logged and retried by `resume`, the video stays up).
+
+Shorts → long video: write `{LONG_URL}` in a Short's description (and translations). It becomes the
+link to the long video named in the package's `long.txt` (its folder name), else the newest public long
+video. Lines with `{LONG_URL}` are dropped while no long video exists. When a link exists the Short also
+gets the comment "Watch the full video 👉 <link>" (50 units). The Studio "Related video" field and
+pinning a comment are not in the Data API, so those stay manual.

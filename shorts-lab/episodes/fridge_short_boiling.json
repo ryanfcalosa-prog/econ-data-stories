@@ -64,7 +64,7 @@
    "label": "low pressure: boils",
    "note": "colder than freezer",
    "narration": "Fridges use a refrigerant like isobutane. At normal air pressure it boils at about 11 degrees Fahrenheit. In the low pressure coils, it boils colder than your freezer.",
-   "source": "ChemEurope, Isobutane"
+   "source": "Wikipedia, Isobutane"
   },
   {
    "template": "fr_loop",
@@ -107,10 +107,10 @@
    "source": "Pew Research Center, 2015"
   },
   {
-   "claim": "Isobutane, used in domestic refrigerators, boils at 11 F at normal atmospheric pressure.",
+   "claim": "Isobutane, used as a refrigerant (R-600a), boils at -11.78 C (10.80 F, about 11 F) at normal atmospheric pressure.",
    "scene": 3,
-   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
-   "source": "ChemEurope, Isobutane"
+   "url": "https://en.wikipedia.org/wiki/Isobutane",
+   "source": "Wikipedia, Isobutane"
   },
   {
    "claim": "Past the expansion valve the refrigerant is at low pressure and evaporates in the coils.",

@@ -319,7 +319,7 @@
    "bg": "kitchen",
    "chapter": "PUT IT TOGETHER",
    "title": [
-    "TWO TRICKS"
+    "BOTH TRICKS"
    ],
    "steps": [
     {
@@ -345,7 +345,7 @@
      "label": "boils cooler"
     }
    ],
-   "narration": "Put the two tricks together. Evaporation steals heat, and low pressure makes a liquid boil cooler. Combine them, and you've built a refrigerator. Let's follow the loop."
+   "narration": "Put both tricks together. Evaporation steals heat, and low pressure makes a liquid boil cooler. Combine them, and you've built a refrigerator. Let's follow the loop."
   },
   {
    "template": "fr_loop",
@@ -358,7 +358,7 @@
    "label": "sealed loop",
    "note": "refrigerant inside",
    "narration": "Inside your fridge is a sealed loop of tubing filled with a refrigerant. In many newer home fridges and freezers, that refrigerant is a gas called isobutane.",
-   "source": "ChemEurope, Isobutane"
+   "source": "EPA, Low-GWP domestic refrigeration"
   },
   {
    "template": "fr_loop",
@@ -385,7 +385,7 @@
    "label": "low pressure: boils",
    "note": "colder than freezer",
    "narration": "At normal air pressure, isobutane already boils at about 11 degrees Fahrenheit. Past the valve the pressure is much lower, so it boils colder still, colder than the freezer around it.",
-   "source": "ChemEurope, Isobutane"
+   "source": "Wikipedia, Isobutane"
   },
   {
    "template": "fr_loop",
@@ -528,12 +528,12 @@
    "bg": "outdoors",
    "chapter": "THE COUSIN",
    "title": [
-    "UP TO 3×"
+    "2 TO 4 TIMES"
    ],
    "mode": "ratio",
    "a": "moves heat indoors",
    "b": "electricity",
-   "narration": "Because it moves heat instead of making it, the Department of Energy says a heat pump can deliver up to three times more heat energy than the electricity it uses.",
+   "narration": "Because it moves heat instead of making it, the Department of Energy says a heat pump can deliver two to four times more heat energy to a home than the electricity it uses.",
    "source": "US Dept. of Energy, Air-Source Heat Pumps"
   },
   {
@@ -703,10 +703,10 @@
    "source": "Pew Research Center, 2015"
   },
   {
-   "claim": "Isobutane (R-600a) is increasingly used as a refrigerant in domestic refrigerators and freezers.",
+   "claim": "Isobutane (R-600a) is acceptable for domestic refrigerators and freezers; hydrocarbon refrigerants entered the US market in 2010 and their share has grown.",
    "scene": 22,
-   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
-   "source": "ChemEurope, Isobutane"
+   "url": "https://www.epa.gov/sites/default/files/2016-12/documents/transitioning_to_low-gwp_alternatives_in_domestic_refrigeration.pdf",
+   "source": "EPA, Low-GWP domestic refrigeration"
   },
   {
    "claim": "High-pressure liquid refrigerant squeezes through the expansion valve and expands into a low-pressure zone.",
@@ -715,16 +715,16 @@
    "source": "Penn State EGEE 102, Refrigerators"
   },
   {
-   "claim": "Isobutane boils at -11.7 C, which is 11 F, at normal atmospheric pressure.",
+   "claim": "Isobutane boils at -11.78 C (10.80 F, about 11 F) at normal atmospheric pressure; it is used as a refrigerant (R-600a).",
    "scene": 24,
-   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
-   "source": "ChemEurope, Isobutane"
+   "url": "https://en.wikipedia.org/wiki/Isobutane",
+   "source": "Wikipedia, Isobutane"
   },
   {
-   "claim": "Heat only flows on its own from hotter to colder, so the coils must be colder than the freezer for heat to flow into them.",
+   "claim": "Clausius statement: heat can never pass from a colder to a warmer body without some other change, so heat flows into the coils only if they are colder.",
    "scene": 24,
-   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics",
-   "source": "OpenStax University Physics 2, 4.4"
+   "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics",
+   "source": "Wikipedia, Second law of thermodynamics"
   },
   {
    "claim": "The cold, low-pressure refrigerant evaporates in the evaporator coils and carries heat away from the inside.",
@@ -765,13 +765,13 @@
   {
    "claim": "An air-source heat pump moves heat into or out of a home.",
    "scene": 35,
-   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "url": "https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
    "source": "US Dept. of Energy, Air-Source Heat Pumps"
   },
   {
-   "claim": "An air-source heat pump can deliver up to three times more heat energy to a home than the electrical energy it consumes.",
+   "claim": "An air-source heat pump can deliver up to two to four times more heat energy to a home than the electrical energy it consumes.",
    "scene": 36,
-   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "url": "https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
    "source": "US Dept. of Energy, Air-Source Heat Pumps"
   },
   {

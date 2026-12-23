@@ -522,7 +522,7 @@
         s += `<path d="M1160,120 l26,-40 l-8,30 l24,0 l-32,46 l8,-30 z" fill="#FFD23F" stroke="${INK}" stroke-width="4"/>` + small(1180, 200, p.b || 'electricity', 28, INK);
         s += `<path d="M1260,120 L1340,120" stroke="${INK}" stroke-width="8" marker-end=""/><path d="M1340,104 L1370,120 L1340,136 Z" fill="${INK}"/>`;
         for (let i = 0; i < 3; i++) s += flame(1450 + i * 80, 120, 1.2, seg(k, i / 3, i / 3 + 0.3), t);
-        s += big(1385, 320, 'up to 3×', 72) + small(1530, 200, 'heat', 28, INK);
+        s += big(1385, 320, p.ratio || '2–4×', 72) + small(1530, 200, 'heat', 28, INK);
       }
       return out(p, s, tl, L, 'outdoors');
     },

@@ -1,0 +1,125 @@
+{
+ "title": "Why a Cotton Rag Can Make Super Glue Smoke",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why a Cotton Rag Can Make Super Glue Smoke #shorts",
+  "description": "Cotton is covered in hydroxyl groups, so it sets off super glue's chain reaction everywhere at once, and the heat adds up.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#chemistry",
+   "#superglue"
+  ],
+  "tags": [
+   "super glue cotton",
+   "super glue smoke",
+   "cyanoacrylate heat",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "droplet",
+   "mood": "smile",
+   "title": [
+    "GLUE CAN",
+    "SMOKE?"
+   ],
+   "narration": "Wipe up a super glue spill with a cotton rag, and it can start to smoke. Here's why.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "CHAIN REACTION",
+   "title": [
+    "THE CHAIN"
+   ],
+   "a": "one grabs the next",
+   "narration": "Super glue hardens in a chain reaction. A trigger, like the hydroxide ions in water, gets one molecule to grab the next, and the next.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "A LITTLE HEAT",
+   "title": [
+    "A LITTLE HEAT"
+   ],
+   "a": "each link: heat",
+   "narration": "Every new link gives off a little heat. In a thin bond, you'd barely notice.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_rag",
+   "bg": "lab",
+   "chapter": "COTTON",
+   "title": [
+    "ALL AT ONCE"
+   ],
+   "narration": "Cotton is made of sugar units covered in hydroxyl groups, so a rag hands the glue a huge surface full of triggers all at once.",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "template": "gl_rag",
+   "bg": "lab",
+   "chapter": "THE WARNING",
+   "title": [
+    "HEAT AND SMOKE"
+   ],
+   "a": "heat, smoke, vapors",
+   "narration": "Safety sheets warn this can throw off heat, smoke and harsh vapors, and doctors have reported burns from glue that soaked into clothing.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "droplet",
+   "title": [
+    "USE A",
+    "SCRAPER"
+   ],
+   "narration": "So should Moli use the rag, or a tail? Neither. A plastic scraper. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Contact with cotton can cause rapid polymerization generating heat and smoke.",
+   "scene": 1,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Initiators such as hydroxide start a chain polymerization.",
+   "scene": 2,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "Cyanoacrylates generate heat as they polymerize.",
+   "scene": 3,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Cotton contains hydroxyl groups that react with cyanoacrylate, generating heat.",
+   "scene": 4,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "claim": "Contact with cotton, paper or wool can cause rapid polymerization generating heat, smoke and strong irritating vapors.",
+   "scene": 5,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Burn injury due to cyanoacrylate glue soaking into clothing.",
+   "scene": 5,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/",
+   "source": "Burn injury case report, PMC"
+  }
+ ]
+}

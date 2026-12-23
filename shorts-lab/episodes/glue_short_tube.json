@@ -1,0 +1,117 @@
+{
+ "title": "Why Super Glue Doesn't Harden in the Tube",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Doesn't Super Glue Harden in the Tube? #shorts",
+  "description": "Super glue sets when it meets water. The tube keeps moisture out, and a trace of weak acid mops up any that sneaks in.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#chemistry",
+   "#superglue"
+  ],
+  "tags": [
+   "super glue",
+   "cyanoacrylate",
+   "why glue stays liquid",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "droplet",
+   "mood": "smile",
+   "title": [
+    "STILL LIQUID?"
+   ],
+   "narration": "This glue can stick your fingers together in seconds. So why hasn't it turned solid inside its own tube?",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "THE TRIGGER",
+   "title": [
+    "WATER TRIGGERS"
+   ],
+   "a": "chain reaction",
+   "narration": "Super glue hardens when it meets water. Even the faint film of moisture on a surface is enough to start a chain reaction.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "THE TUBE",
+   "title": [
+    "A WEAK ACID"
+   ],
+   "narration": "So the tube is sealed to keep moisture out, and makers add a trace of weak acid that mops up any stray trigger that sneaks in.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "SQUEEZED OUT",
+   "title": [
+    "WATER WINS"
+   ],
+   "mode": "spill",
+   "narration": "Squeeze it out, and the moisture on the surface overwhelms that acid.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "CAP OFF",
+   "title": [
+    "SLOWLY"
+   ],
+   "mode": "open",
+   "narration": "Leave the cap off, and humid air does the same thing, just slowly.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "droplet",
+   "title": [
+    "CAP IT"
+   ],
+   "narration": "So the cap is the only thing between Moli and a plastic stick? The cap, and a little acid. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Bonds skin in seconds.",
+   "scene": 1,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "The monomer rapidly polymerizes in the presence of water.",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "The adhesive contains an acidic stabilizer.",
+   "scene": 3,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "claim": "Trace amounts of water on the surface neutralize the acidic stabilizer.",
+   "scene": 4,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "claim": "Shelf life is about one month once opened.",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  }
+ ]
+}

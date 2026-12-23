@@ -1,0 +1,782 @@
+{
+ "title": "Super Glue Is Just Waiting for Water",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Super Glue Is Just Waiting for Water (The Chemistry of Instant Glue)",
+  "description": "Super glue doesn't dry. It's a liquid full of loaded molecular springs, and the faint film of water on almost every surface (your fingers included) sets off a chain reaction that turns it solid. Why it doesn't set in the tube, why it loves fingers, why a cotton rag can make it smoke, how crime labs use it, and how to store it.",
+  "hashtags": [
+   "#science",
+   "#chemistry",
+   "#superglue",
+   "#diy"
+  ],
+  "tags": [
+   "how does super glue work",
+   "cyanoacrylate",
+   "why super glue sticks fingers",
+   "super glue cotton smoke",
+   "super glue fingerprints",
+   "how to store super glue",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "droplet",
+   "mood": "smile",
+   "title": [
+    "IT'S BEEN",
+    "WAITING"
+   ],
+   "narration": "This drop of super glue sat in a sealed tube for months, doing absolutely nothing. It's about to do something very fast, and it won't ask permission."
+  },
+  {
+   "template": "gl_drop",
+   "bg": "lab",
+   "chapter": "THE DROP",
+   "title": [
+    "PAUSED"
+   ],
+   "pos": 0.35,
+   "a": "distance left",
+   "narration": "So let's pause it right here, halfway to your finger. Before it lands, you should know what it's been waiting for."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WAITING FOR",
+    "WATER?"
+   ],
+   "object": "droplet",
+   "narration": "Spoiler: it's been waiting for water. Not a puddle. Just the faint, invisible film of moisture that sits on almost everything. Including you.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_spring",
+   "bg": "micro",
+   "chapter": "LOADED SPRINGS",
+   "title": [
+    "A CROWD"
+   ],
+   "narration": "Zoom in, and the drop is a crowd of small molecules called cyanoacrylates. The one in standard super glue is ethyl 2-cyanoacrylate.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_spring",
+   "bg": "micro",
+   "chapter": "LOADED SPRINGS",
+   "title": [
+    "A COCKED SPRING"
+   ],
+   "mode": "one",
+   "narration": "Each molecule carries a double bond. Picture it as a spring that's cocked and ready to snap.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_spring",
+   "bg": "micro",
+   "chapter": "LOADED SPRINGS",
+   "title": [
+    "ELECTRON-POOR"
+   ],
+   "mode": "one",
+   "a": "cyano + ester pull",
+   "b": "electron-poor carbon",
+   "narration": "Right next to that spring sit a cyano group and an ester. Both pull electrons toward themselves, which leaves one carbon short on electrons and eager for company.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_spring",
+   "bg": "micro",
+   "chapter": "LOADED SPRINGS",
+   "title": [
+    "READY TO FIRE"
+   ],
+   "a": "all of them, loaded",
+   "narration": "Chemists put it bluntly: that double bond is extremely vulnerable to attack. Every molecule in the tube is loaded, twitchy, and waiting for a trigger.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "THE TRIGGER",
+   "title": [
+    "THE TRIGGER"
+   ],
+   "a": "spring snaps",
+   "narration": "Here's the trigger. Water contains hydroxide ions, and each carries a spare pair of electrons. When one bumps into that hungry carbon, it hands the pair over.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "THE TRIGGER",
+   "title": [
+    "AND THE NEXT"
+   ],
+   "a": "charge passes on",
+   "narration": "The spring snaps open, and the other end now carries a negative charge. That charge does the exact same thing to the next molecule. And the next. And the next.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "THE TRIGGER",
+   "title": [
+    "CAPPED"
+   ],
+   "mode": "cap",
+   "a": "chain grows",
+   "b": "acid caps it",
+   "narration": "One tiny nudge links a huge number of molecules into long chains, and a tangle of long chains is a solid plastic. It keeps growing until something acidic caps the end.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_drop",
+   "bg": "lab",
+   "chapter": "NOT DRYING",
+   "title": [
+    "IT DOESN'T DRY"
+   ],
+   "pos": 0.45,
+   "a": "still falling",
+   "narration": "So super glue doesn't really dry. The liquid itself turns into the solid. And water isn't the only trigger: amino acids can start it too. Remember those.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "ONE DROP?"
+   ],
+   "object": "droplet",
+   "narration": "Moli has a question. So one drop of water starts the whole thing? One trace of it, Moli. The glue isn't picky. It's just impatient."
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "INSIDE THE TUBE",
+   "title": [
+    "A WEAK ACID"
+   ],
+   "narration": "So why doesn't it set inside the tube? Two reasons. The tube is sealed, so moisture stays out. And makers add a trace of weak acid as a stabilizer.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "INSIDE THE TUBE",
+   "title": [
+    "WATER WINS"
+   ],
+   "mode": "spill",
+   "a": "stabilizer swamped",
+   "narration": "That acid mops up stray hydroxide ions before they can start a chain. Squeeze the glue onto a surface, and the water there overwhelms the stabilizer.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "CAP OFF",
+   "title": [
+    "A PLASTIC STICK"
+   ],
+   "mode": "open",
+   "narration": "Leave the cap off, and humid air slowly wins the same fight. That's how an old open tube turns into a sad little plastic stick.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_tube",
+   "bg": "lab",
+   "chapter": "CAP OFF",
+   "title": [
+    "WIPE THE NOZZLE"
+   ],
+   "mode": "open",
+   "a": "a thin smear sets",
+   "narration": "It's also why the cap glues itself to the nozzle: a thin smear, moist air, done. Glue makers suggest wiping the nozzle before you put the cap back on.",
+   "source": "Permabond, usable life of super glue"
+  },
+  {
+   "template": "gl_surfaces",
+   "bg": "lab",
+   "chapter": "FUSSY GLUE",
+   "title": [
+    "BELOW 30%"
+   ],
+   "narration": "It also explains why super glue is fussy. One industry guide says that if relative humidity falls below 30 percent, the cure rate drops dramatically.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_surfaces",
+   "bg": "lab",
+   "chapter": "FUSSY GLUE",
+   "title": [
+    "WOOD IS SLOW"
+   ],
+   "a": "steel: fast",
+   "b": "wood: slow",
+   "c": "primer: amine",
+   "narration": "Acidic surfaces like wood fight the reaction the same way the stabilizer does, so bonds there set slowly. Primers for tricky plastics often contain an amine, another electron donor.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_stuck",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "A GUNSIGHT"
+   ],
+   "a": "too sticky",
+   "narration": "Super glue started as a nuisance. During World War Two, a chemist named Harry Coover was on a team trying to make clear plastic for precision gunsights.",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "template": "gl_stuck",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "REJECTED"
+   ],
+   "mode": "rejected",
+   "narration": "One chemical they tested was a cyanoacrylate, and it stuck to everything. Moisture kept setting it off, so the team rejected it and moved on.",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "template": "gl_stuck",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "IT'S A GLUE"
+   ],
+   "mode": "box",
+   "a": "EASTMAN 910",
+   "year": "1958",
+   "narration": "Years later, Coover saw the obvious. A liquid that turns solid the moment it touches a surface isn't a failed plastic. It's a glue. It went on sale in 1958.",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "template": "gl_skin",
+   "bg": "body",
+   "chapter": "WHY FINGERS",
+   "title": [
+    "MADE OF TRIGGERS"
+   ],
+   "narration": "Now you can see why fingers are the glue's favorite target. Skin carries a thin film of moisture, and sweat adds amino acids. Your fingertips are practically made of triggers.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "gl_skin",
+   "bg": "micro",
+   "chapter": "WHY FINGERS",
+   "title": [
+    "PRESSED TOGETHER"
+   ],
+   "mode": "press",
+   "a": "both walls cure",
+   "narration": "Then you do the worst possible thing: you press two fingers together. That squeezes the glue into a very thin layer with triggers on both sides.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_skin",
+   "bg": "micro",
+   "chapter": "WHY FINGERS",
+   "title": [
+    "SECONDS"
+   ],
+   "mode": "press",
+   "narration": "The reaction starts at the surfaces and works inward. In a thin layer, every molecule is close to a trigger, so the whole thing sets in seconds.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_skin",
+   "bg": "lab",
+   "chapter": "THICK BLOBS",
+   "title": [
+    "STILL GOOEY"
+   ],
+   "mode": "blob",
+   "narration": "Thick blobs are the opposite. A puddle can stay gooey for a long time, because the glue in the middle is too far from any surface.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_skin",
+   "bg": "micro",
+   "chapter": "MIND THE GAP",
+   "title": [
+    "TINY GAPS ONLY"
+   ],
+   "mode": "press",
+   "a": "keep it thin",
+   "narration": "That's why gaps matter. One industry guide says thin, runny grades flow right out of gaps wider than a thousandth or two of an inch. Even thicker grades work best under a hundredth.",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "template": "gl_shear",
+   "bg": "lab",
+   "chapter": "HOW STRONG",
+   "title": [
+    "3,200 PSI"
+   ],
+   "value": 3200,
+   "metal": "clean steel",
+   "narration": "Get the layer right, and the strength is ridiculous. On a standard test of two overlapping strips of clean steel, one industrial ethyl cyanoacrylate is rated at about 3,200 pounds per square inch.",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "template": "gl_shear",
+   "bg": "lab",
+   "chapter": "HOW STRONG",
+   "title": [
+    "ALUMINUM: 1,200"
+   ],
+   "value": 1200,
+   "metal": "aluminum",
+   "narration": "That same glue scores about 1,200 on aluminum, so the surface matters. On steel, it can be handled in about 15 seconds, though full strength takes a day.",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "template": "gl_drop",
+   "bg": "lab",
+   "chapter": "CLOSER",
+   "title": [
+    "GETTING CLOSER"
+   ],
+   "pos": 0.6,
+   "a": "closer",
+   "narration": "Your fingers, unfortunately, make a very good joint. And the drop is getting closer."
+  },
+  {
+   "template": "gl_chain",
+   "bg": "micro",
+   "chapter": "HEAT",
+   "title": [
+    "A LITTLE HEAT"
+   ],
+   "a": "each link: heat",
+   "narration": "One more thing about that reaction. Every new link in the chain releases a little heat. In a thin bond, you'd barely notice it.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_rag",
+   "bg": "lab",
+   "chapter": "THE RAG",
+   "title": [
+    "DON'T USE COTTON"
+   ],
+   "narration": "But don't wipe up a spill with a cotton rag. Cotton is built from sugar units covered in hydroxyl groups, so it hands the glue a huge surface of triggers at once.",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "template": "gl_rag",
+   "bg": "lab",
+   "chapter": "THE RAG",
+   "title": [
+    "HEAT AND SMOKE"
+   ],
+   "a": "heat, smoke, vapors",
+   "narration": "Safety sheets warn that cotton, paper and wool can set off rapid polymerization that throws off heat, smoke and irritating vapors.",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "template": "gl_rag",
+   "bg": "lab",
+   "chapter": "THE RAG",
+   "title": [
+    "USE A SCRAPER"
+   ],
+   "a": "plastic scraper",
+   "narration": "Doctors have reported burns where glue soaked into clothing and the heat built up fast. So use a plastic scraper, and maybe skip your favorite jeans.",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "template": "gl_print",
+   "bg": "lab",
+   "chapter": "CRIME LAB",
+   "title": [
+    "GLUE VAPOR"
+   ],
+   "a": "",
+   "b": "",
+   "narration": "That habit of reacting with almost anything turns out to be useful. Crime labs warm super glue into a vapor and let it drift over evidence.",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "template": "gl_print",
+   "bg": "lab",
+   "chapter": "CRIME LAB",
+   "title": [
+    "LACTATE, ALANINE"
+   ],
+   "narration": "Researchers found that two main ingredients of fingerprint sweat, lactate and the amino acid alanine, start the chain. Here, water isn't even the main trigger.",
+   "source": "US Office of Justice Programs"
+  },
+  {
+   "template": "gl_print",
+   "bg": "lab",
+   "chapter": "CRIME LAB",
+   "title": [
+    "2 MINUTES"
+   ],
+   "narration": "Plastic grows right on the ridges, and a hidden print turns white in about two minutes. No dusting brush required.",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "A SNITCH?"
+   ],
+   "object": "magnifying_glass_tilted_left",
+   "narration": "Moli, staring at the print: so the glue is a snitch. A very sticky one, Moli."
+  },
+  {
+   "template": "gl_tail",
+   "bg": "lab",
+   "chapter": "MEDICINE",
+   "title": [
+    "A WARTIME SPRAY"
+   ],
+   "narration": "Medicine borrowed it too. During the Vietnam War, a cyanoacrylate spray was used to slow bleeding until soldiers reached a hospital.",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "template": "gl_tail",
+   "bg": "lab",
+   "chapter": "MEDICINE",
+   "title": [
+    "A LONGER TAIL"
+   ],
+   "narration": "Today's skin glues often use a cousin, octyl cyanoacrylate. Its longer tail makes the cured film more flexible, and it breaks down more slowly. The FDA approved it in 1998.",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "template": "myth",
+   "bg": "lab",
+   "chapter": "NOT A BANDAGE",
+   "title": [
+    "DRAWER GLUE?"
+   ],
+   "hero": "adhesive_bandage",
+   "myth": "Any glue will do",
+   "fact": "Medical grade only",
+   "narration": "Those are medical-grade products. Because of toxicity concerns with the ethyl version, doctors prefer octyl, so the tube in your drawer is not a bandage.",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "template": "gl_drop",
+   "bg": "lab",
+   "chapter": "THE LANDING",
+   "title": [
+    "AND... IT LANDS"
+   ],
+   "mode": "land",
+   "narration": "And it lands. Right on your finger. Then your thumb helps, because thumbs are like that."
+  },
+  {
+   "template": "gl_soak",
+   "bg": "lab",
+   "chapter": "UNSTICKING",
+   "title": [
+    "DON'T PULL"
+   ],
+   "b": "don't pull",
+   "narration": "Don't pull your skin apart. Soak it in warm, soapy water, or try acetone, found in some nail polish removers, and be patient. Poison Control says it can take hours.",
+   "source": "Poison Control, Super Glue"
+  },
+  {
+   "template": "gl_soak",
+   "bg": "lab",
+   "chapter": "UNSTICKING",
+   "title": [
+    "EYES: RINSE"
+   ],
+   "a": "up to 4 days",
+   "b": "don't force eyes",
+   "narration": "Eyes are different: don't force them open. Rinse with water and call Poison Control. Left alone, glued skin can take up to four days to let go.",
+   "source": "Poison Control, Super Glue"
+  },
+  {
+   "template": "gl_fridge",
+   "bg": "kitchen",
+   "chapter": "BONUS TIP",
+   "title": [
+    "KEEP IT COOL"
+   ],
+   "narration": "Bonus tip. Typical super glue lasts about a year unopened and a month once opened. One maker recommends storing it between 35 and 45 degrees Fahrenheit.",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "template": "gl_fridge",
+   "bg": "kitchen",
+   "chapter": "BONUS TIP",
+   "title": [
+    "WARM IT FIRST"
+   ],
+   "narration": "But let the bottle warm up before you open it. A cold bottle collects condensation, and condensation is water. You know what the glue has been waiting for.",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "droplet",
+   "title": [
+    "IT WAITS FOR",
+    "WATER"
+   ],
+   "narration": "Moli, one paw now stuck to the fridge door: how warm is the soapy water? Warm, Moli. And bring snacks."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The cyanoacrylate monomer rapidly polymerizes in the presence of water.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Standard superglue is 100% ethyl 2-cyanoacrylate.",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "The cyanoacrylate molecule has a carbon-carbon double bond.",
+   "scene": 5,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "The two electron-withdrawing groups (the cyano group and the ester group) make the double bond extremely vulnerable to attack.",
+   "scene": 6,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "The two electron-withdrawing groups make the double-bond extremely vulnerable to nucleophilic attack.",
+   "scene": 7,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "Possible initiators are amino acids, water (hydroxyl anion) and sodium lactate.",
+   "scene": 8,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "The monomer rapidly polymerizes in the presence of water (hydroxide ions) to form long, strong chains.",
+   "scene": 9,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Weak acids inhibit and slow polymerisation, whereas strong acids stop polymerisation completely.",
+   "scene": 10,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "The initiators in this reaction are the amino acids found in the skin.",
+   "scene": 11,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "Superglue contains stabilizers; air moisture cures glue in an opened container.",
+   "scene": 13,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Trace amounts of water present on the surface neutralize the acidic stabilizer in the adhesive.",
+   "scene": 14,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "claim": "Shelf life is about one month once opened.",
+   "scene": 15,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Generally, if the relative humidity falls below 30%, the cure rate will drop dramatically.",
+   "scene": 17,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "claim": "On acidic surfaces such as wood, long fixture times; primers are typically a tertiary amine dispersed in solvent.",
+   "scene": 18,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  },
+  {
+   "claim": "During World War II, Coover's team studied cyanoacrylates hoping to make a clear plastic for precision gunsights.",
+   "scene": 19,
+   "url": "https://lemelson.mit.edu/resources/harry-coover",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "claim": "Moisture on nearly every surface made cyanoacrylates bond during testing, so the team dropped them as unworkable.",
+   "scene": 20,
+   "url": "https://lemelson.mit.edu/resources/harry-coover",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "claim": "Coover's company sold the adhesive as Eastman 910 starting in 1958.",
+   "scene": 21,
+   "url": "https://lemelson.mit.edu/resources/harry-coover",
+   "source": "Lemelson-MIT, Harry Coover"
+  },
+  {
+   "claim": "The initiators in this reaction are the amino acids found in the skin.",
+   "scene": 22,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "Thin layers bond effectively, thick layers much less so.",
+   "scene": 23,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Bonds skin in seconds.",
+   "scene": 24,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Thin layers bond effectively, thick layers much less so.",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Shear strength (ISO 4587) on steel 22 N/mm2 (3200 psi).",
+   "scene": 27,
+   "url": "https://permabond.com/pt-br/tds/200_tds-en/?pdf=1",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "claim": "Shear strength on aluminium 8 N/mm2 (1200 psi); fixture time 15 seconds on steel; full strength 24 hours.",
+   "scene": 28,
+   "url": "https://permabond.com/pt-br/tds/200_tds-en/?pdf=1",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "claim": "Cyanoacrylates generate heat as they polymerize.",
+   "scene": 30,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Cotton contains hydroxyl groups that react with cyanoacrylate, generating heat.",
+   "scene": 31,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "claim": "Contact with cotton, paper or wool can cause rapid polymerization generating heat, smoke and strong irritating vapors.",
+   "scene": 32,
+   "url": "https://www.ncbe.reading.ac.uk/wp-content/uploads/sites/16/2021/09/Superglue.pdf",
+   "source": "NCBE safety data sheet"
+  },
+  {
+   "claim": "Burn injury due to cyanoacrylate glue soaking into clothing.",
+   "scene": 33,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/",
+   "source": "Burn injury case report, PMC"
+  },
+  {
+   "claim": "Cyanoacrylate is warmed to produce fumes that react with the invisible fingerprint residues.",
+   "scene": 34,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "The primary components of sweat (lactate and alanine) are capable of initiating polymerization; water cannot be the primary initiator in this technique.",
+   "scene": 35,
+   "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/understanding-chemistry-development-latent-fingerprints-superglue",
+   "source": "US Office of Justice Programs"
+  },
+  {
+   "claim": "It takes about two minutes to form a polymeric layer over the ridges.",
+   "scene": 36,
+   "url": "https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm",
+   "source": "University of Bristol, Molecule of the Month"
+  },
+  {
+   "claim": "A cyanoacrylate spray was used in the Vietnam War to reduce bleeding in wounded soldiers until they could be taken to a hospital.",
+   "scene": 38,
+   "url": "https://en.wikipedia.org/wiki/Cyanoacrylate",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "claim": "2-octyl cyanoacrylate degrades much more slowly; longer side chains give higher flexibility; the FDA approved it as a medical adhesive in 1998 (Dermabond).",
+   "scene": 39,
+   "url": "https://en.wikipedia.org/wiki/Cyanoacrylate",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "claim": "Due to the toxicity issues of ethyl cyanoacrylate, the use of 2-octyl cyanoacrylate for sutures is preferred.",
+   "scene": 40,
+   "url": "https://en.wikipedia.org/wiki/Cyanoacrylate",
+   "source": "Wikipedia, Cyanoacrylate"
+  },
+  {
+   "claim": "Do not pull bonded areas apart; acetone or warm soapy water can be used; it can take hours for these treatments to work.",
+   "scene": 42,
+   "url": "https://www.poison.org/articles/super-glue",
+   "source": "Poison Control, Super Glue"
+  },
+  {
+   "claim": "Do not force the eye open; rinse the eye with water.",
+   "scene": 43,
+   "url": "https://www.poison.org/articles/super-glue",
+   "source": "Poison Control, Super Glue"
+  },
+  {
+   "claim": "Without force, the glue will spontaneously separate from the skin over time (up to four days).",
+   "scene": 43,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Shelf life is about one year from manufacture if unopened, and one month once opened.",
+   "scene": 44,
+   "url": "https://en.wikipedia.org/wiki/Superglue",
+   "source": "Wikipedia, Superglue"
+  },
+  {
+   "claim": "Storage 2 to 7 C (35 to 45 F).",
+   "scene": 44,
+   "url": "https://permabond.com/pt-br/tds/200_tds-en/?pdf=1",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "claim": "Allow the product to reach room temperature before opening to avoid condensation.",
+   "scene": 45,
+   "url": "https://permabond.com/pt-br/tds/200_tds-en/?pdf=1",
+   "source": "Permabond 200 technical datasheet"
+  },
+  {
+   "claim": "Wipe the nozzle so the lid does not glue shut; air moisture cures glue in an open bottle.",
+   "scene": 16,
+   "url": "https://permabond.com/increase-usable-life-super-glue/",
+   "source": "Permabond, usable life of super glue"
+  },
+  {
+   "claim": "Wicking-grade products run out of any gap larger than 0.001-0.002 in; best to keep joint gaps no larger than 0.010 in.",
+   "scene": 26,
+   "url": "https://www.mddionline.com/new-technologies/advances-in-cyanoacrylate-technology-for-device-assembly",
+   "source": "MD+DI, Advances in Cyanoacrylate Technology"
+  }
+ ]
+}

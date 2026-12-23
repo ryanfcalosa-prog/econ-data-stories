@@ -431,6 +431,160 @@
    },
    "custom": true
   },
+  "gl_drop": {
+   "desc": "Glue: one drop frozen mid-fall between a nozzle and a fingertip (pos 0..1); mode land: it lands and two fingers press.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "pos": "num",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "gl_spring": {
+   "desc": "Glue: the drop as a crowd of cocked-spring molecules (mode crowd) or one molecule with CN and ester magnets (mode one).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "c": "text"
+   },
+   "custom": true
+  },
+  "gl_chain": {
+   "desc": "Glue: a hydroxide ion hands over electrons, the spring snaps and the charge passes along a growing chain (mode cap: an acid caps it).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "trigger": "text"
+   },
+   "custom": true
+  },
+  "gl_tube": {
+   "desc": "Glue: inside the sealed tube yellow stabilizer acids tackle stray water ions (mode spill: on a plate the water swamps them; mode open: an uncapped nozzle crusts).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_surfaces": {
+   "desc": "Glue: three plates side by side, steel (fast), wood (slow, acidic), dry air (barely); chains grow at different rates.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text",
+    "c": "text",
+    "rh": "text"
+   },
+   "custom": true
+  },
+  "gl_stuck": {
+   "desc": "Glue: a chemist's gunsight disc sticks to his fingers and drags a chain of lab objects (mode rejected: stamp; mode box: product box with a label).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "year": "text"
+   },
+   "custom": true
+  },
+  "gl_skin": {
+   "desc": "Glue: skin ridges under a moisture film full of triggers (mode press: thin layer between two fingers cures from both walls; mode blob: a thick blob cures only at its base).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_shear": {
+   "desc": "Glue: a lap-shear test pulls two overlapping glued strips; a readout counts up (value, metal label).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "num",
+    "metal": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "gl_rag": {
+   "desc": "Glue: a cotton fiber bristling with hydroxyl groups sets off chains everywhere; shimmer, glow and smoke (no number).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_print": {
+   "desc": "Glue: fuming chamber; vapor drifts over a glass and invisible fingerprint ridges turn white (labels on ridges).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_tail": {
+   "desc": "Glue: short-tail ethyl vs long-tail octyl molecule; a film on a bending knee stays flexible with the long tail.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_fridge": {
+   "desc": "Glue: a capped tube stored cold, taken out, condensation beads form and fade as it warms; only then the cap comes off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gl_soak": {
+   "desc": "Glue: stuck fingers soaking in a bowl of warm soapy water while a clock spins (patience).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "mw_plate": {
    "desc": "Microwave: a plate of leftovers seen through a thermal camera (hot edges, frozen middle).",
    "fields": {

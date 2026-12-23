@@ -710,8 +710,8 @@
   {
    "claim": "Trim foliage back at least 2 feet from the condenser.",
    "scene": 30,
-   "url": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
-   "source": "US DOE, Air Conditioner Maintenance"
+   "url": "https://web.archive.org/web/2024/https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
+   "source": "US DOE, Air Conditioner Maintenance (archived)"
   },
   {
    "claim": "Room air conditioners commonly send condensate to the condenser side.",
@@ -752,8 +752,8 @@
   {
    "claim": "Clogged drain channels prevent a unit from reducing humidity; excess moisture may discolor walls or carpet.",
    "scene": 39,
-   "url": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
-   "source": "US DOE, Air Conditioner Maintenance"
+   "url": "https://web.archive.org/web/2024/https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
+   "source": "US DOE, Air Conditioner Maintenance (archived)"
   },
   {
    "claim": "An oversized unit will cool your home too quickly to remove moisture effectively.",
@@ -776,20 +776,20 @@
   {
    "claim": "Heat pumps can reverse refrigerant flow.",
    "scene": 43,
-   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
-   "source": "US DOE, Air-Source Heat Pumps"
+   "url": "https://web.archive.org/web/2024/https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps (archived)"
   },
   {
    "claim": "A reversing valve near the compressor changes the direction of refrigerant flow; in heating mode the outdoor coil absorbs heat from outside air.",
    "scene": 44,
-   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
-   "source": "US DOE, Air-Source Heat Pumps"
+   "url": "https://web.archive.org/web/2024/https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps (archived)"
   },
   {
    "claim": "The reversing valve is used for defrosting the outdoor coils in winter.",
    "scene": 45,
-   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
-   "source": "US DOE, Air-Source Heat Pumps"
+   "url": "https://web.archive.org/web/2024/https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps (archived)"
   },
   {
    "claim": "Water evaporates back into the air.",

@@ -298,7 +298,7 @@
       "probe": "protein",
       "a": "protein",
       "b": "rod-like chain",
-      "narration": "Big molecules like proteins have it even worse. They can't lie flat against those stiff, rod-like chains, so they barely make contact at all.",
+      "narration": "Big molecules like proteins have it even worse. They aren't rod-like, so they can't line up along those stiff chains, and they barely make contact at all.",
       "source": "Chemguide"
     },
     {
@@ -849,7 +849,7 @@
       "source": "Explain that Stuff"
     },
     {
-      "claim": "The surface PTFE molecules are completely encased in fluorine atoms.",
+      "claim": "The PTFE molecules on its surface are completely encased in fluorine atoms.",
       "scene": 18,
       "url": "https://chemguide.co.uk/qandc/ptfe.html",
       "source": "Chemguide"
@@ -861,7 +861,13 @@
       "source": "Scientific American"
     },
     {
-      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective. Larger molecules such as proteins cannot lie flat against the rod-like chains.",
+      "claim": "A large molecule (like a protein, for example) isn't going to be rod-like",
+      "scene": 20,
+      "url": "https://chemguide.co.uk/qandc/ptfe.html",
+      "source": "Chemguide"
+    },
+    {
+      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective.",
       "scene": 20,
       "url": "https://chemguide.co.uk/qandc/ptfe.html",
       "source": "Chemguide"
@@ -869,12 +875,6 @@
     {
       "claim": "The dominant mechanism behind the gecko’s ability to stick is van der Waals forces.",
       "scene": 23,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "Proc Natl Acad Sci U S A. 2013 Apr 1;110(16):6340–6345.",
-      "scene": 24,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
       "source": "Stark et al., PNAS 2013"
     },

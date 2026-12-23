@@ -122,13 +122,19 @@
       "source": "The Washington Post (Becky Krystal), 2019"
     },
     {
-      "claim": "The surface PTFE molecules are completely encased in fluorine atoms.",
+      "claim": "The PTFE molecules on its surface are completely encased in fluorine atoms.",
       "scene": 3,
       "url": "https://chemguide.co.uk/qandc/ptfe.html",
       "source": "Chemguide"
     },
     {
-      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective. Larger molecules such as proteins cannot lie flat against the rod-like chains.",
+      "claim": "A large molecule (like a protein, for example) isn't going to be rod-like",
+      "scene": 4,
+      "url": "https://chemguide.co.uk/qandc/ptfe.html",
+      "source": "Chemguide"
+    },
+    {
+      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective.",
       "scene": 4,
       "url": "https://chemguide.co.uk/qandc/ptfe.html",
       "source": "Chemguide"

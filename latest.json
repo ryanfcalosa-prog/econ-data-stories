@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T23:20:43Z",
+ "at": "2026-12-23T06:17:45Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 622,
+  "views": 631,
   "videos": 38
  },
  "videos": [
@@ -49,7 +49,7 @@
    "type": "short",
    "duration_s": 26,
    "privacy": "public",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "type": "long",
    "duration_s": 523,
    "privacy": "public",
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -115,7 +115,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 12,
+   "views": 24,
    "likes": 0,
    "comments": 0
   },
@@ -170,7 +170,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 16,
+   "views": 18,
    "likes": 0,
    "comments": 1
   },
@@ -357,7 +357,7 @@
    "type": "short",
    "duration_s": 43,
    "privacy": "public",
-   "views": 22,
+   "views": 21,
    "likes": 0,
    "comments": 0
   },

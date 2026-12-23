@@ -1142,6 +1142,147 @@
    },
    "custom": true
   },
+  "ns_slide": {
+   "desc": "Non-stick: pans rock on burners; on steel the egg stays put, on the non-stick pan it slides (mode both or one).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_case": {
+   "desc": "Non-stick: detective board with case folders (items) joined by red string; mode solved stamps each SOLVED. A desk lamp sweeps the board.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "mode": "text"
+   },
+   "custom": true
+  },
+  "ns_stick": {
+   "desc": "Non-stick: a steel pan with a stuck egg and a scraping spatula, plus a zoomed window where proteins unravel and bond to the metal (mode fold, bond, pits, fat).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_lab": {
+   "desc": "Non-stick: 1938 lab (mode weigh: open valve, nothing comes out, scale holds; open: cylinder cut open, white flakes pour; seal: valve with a white seal and gas flowing; pan: spraying a pan).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_chain": {
+   "desc": "Non-stick: a PTFE chain scrolls and twists, carbon zigzag wrapped in fluorine (mode armor adds a pulsing shell and a probe that bounces off: probe protein or drop).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "probe": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_bounce": {
+   "desc": "Non-stick: side by side, protein strands land on steel and latch on with bond sparks, while on PTFE they land and slide away.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_gecko": {
+   "desc": "Non-stick: geckos cling to test plates (items: label, val, kind glass/ptfe/wet); bars grow to each grip force in newtons; weak grips slip.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ns_blast": {
+   "desc": "Non-stick: a nozzle blasts iron grit at an aluminum plate; its surface turns jagged, shown again in a zoom circle with a sweeping light.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_layers": {
+   "desc": "Non-stick: cross-section of rough metal; mode primer fills the valleys, coats sprays PTFE layers on top, lock tugs the coating and it holds.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_bake": {
+   "desc": "Non-stick: pans ride a conveyor through a glowing oven; coating dots fuse into a smooth film; a thermometer shows the bake temperature (temp).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "temp": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_scratch": {
+   "desc": "Non-stick: a fork drags across the coating, carving a groove into the rough layers below; egg crumbs drift in and lodge there.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ns_heat": {
+   "desc": "Non-stick: a pan on a growing flame and a tall temperature bar with marked rungs (items: label, f in °F); the bar climbs to the highest rung and wavers there. oil = label: oil shimmers in the pan and grey smoke rises from it (use whenever the narration talks about smoke).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text",
+    "oil": "text"
+   },
+   "custom": true
+  },
   "kernel_cutaway": {
    "desc": "Popcorn: a kernel splits open; labels point at the hard hull, the starch and the water drops.",
    "fields": {

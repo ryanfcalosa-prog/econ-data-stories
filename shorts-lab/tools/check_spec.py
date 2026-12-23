@@ -228,7 +228,8 @@ def check(spec, fmt="short"):
         screen = " ".join(s.get("title") or []) + " " + json.dumps({k: v for k, v in s.items() if k in ("groups", "steps", "helpers", "note", "left", "right", "myth", "fact")})
         screen = re.sub(r'"(object|count|good|from|value|unit)": [^,}]+', "", screen)   # names and animation values are not claims
         said = numbers_in(s.get("narration", "")) | numbers_in(screen) | set().union(*[numbers_in(str(v)) for v in shown if v not in (None, "")])
-        said -= {float(i) for i in range(0, 11)} - claim_nums   # small counting words are fine
+        scene_nums = set().union(*[numbers_in(c.get("claim", "")) for c in claims if c.get("scene") == i]) if claims else set()
+        said -= {float(n) for n in range(0, 11)} - scene_nums   # small counting words ("two pans") are fine unless this scene's claim uses them
         def backed(n):
             # a rounded figure is fine ("19 g" for 19.35 g, "1.3" for 1.29), within 5% of a claimed number
             if any(abs(abs(x - y) - n) < 1e-9 for x in claim_nums for y in claim_nums if x != y):

@@ -1,0 +1,143 @@
+{
+  "title": "Why an Egg Will Not Stick to a Non-Stick Pan",
+  "format": "short",
+  "faces": false,
+  "youtube": {
+    "title": "Why Won't an Egg Stick to This Pan? #shorts",
+    "description": "On steel, heated egg proteins bond to the metal. On PTFE, the surface is wrapped in fluorine, so there is nothing to grab.\n\nFull video: {LONG_URL}",
+    "hashtags": [
+      "#shorts",
+      "#cooking",
+      "#science"
+    ],
+    "tags": [
+      "non-stick pan",
+      "why food sticks",
+      "ptfe",
+      "molipedia"
+    ]
+  },
+  "scenes": [
+    {
+      "template": "hook",
+      "bg": "kitchen",
+      "hero": "egg",
+      "title": [
+        "WHY WON'T IT",
+        "STICK?"
+      ],
+      "narration": "Same egg, same heat. On a steel pan it welds itself down. On this pan it skates like it owns the place. So what's different?"
+    },
+    {
+      "template": "ns_stick",
+      "bg": "kitchen",
+      "chapter": "STEEL GRABS",
+      "title": [
+        "STEEL GRABS"
+      ],
+      "mode": "bond",
+      "a": "proteins unravel",
+      "b": "bonds to the metal",
+      "narration": "On steel, heat unravels the egg's proteins. They form chemical bonds with the metal and grab tiny pits in its surface.",
+      "source": "America's Test Kitchen / Washington Post"
+    },
+    {
+      "template": "ns_chain",
+      "bg": "micro",
+      "chapter": "FLUORINE ARMOR",
+      "title": [
+        "FLUORINE",
+        "ARMOR"
+      ],
+      "mode": "armor",
+      "probe": "protein",
+      "a": "carbon inside",
+      "b": "fluorine outside",
+      "narration": "A non-stick coating is PTFE, a chain of carbon atoms completely wrapped in fluorine. So the egg only ever touches fluorine.",
+      "source": "Chemguide"
+    },
+    {
+      "template": "ns_bounce",
+      "bg": "micro",
+      "chapter": "NO HANDLES",
+      "title": [
+        "NO HANDLES"
+      ],
+      "a": "steel: grabs",
+      "b": "PTFE: slides off",
+      "narration": "Fluorine has no spare way to bond, and the weak pulls that are left stay tiny. The egg never finds a handle.",
+      "source": "Chemguide"
+    },
+    {
+      "template": "ns_gecko",
+      "bg": "lab",
+      "chapter": "EVEN GECKOS",
+      "title": [
+        "EVEN GECKOS"
+      ],
+      "items": [
+        {
+          "label": "dry glass",
+          "val": 17.1,
+          "kind": "glass"
+        },
+        {
+          "label": "dry PTFE",
+          "val": 1.6,
+          "kind": "ptfe"
+        }
+      ],
+      "a": "lab pull test (N)",
+      "narration": "It's so hard to grip that geckos on dry PTFE held about 1.6 newtons. On dry glass, about 17. Roughly a tenth.",
+      "source": "Stark et al., PNAS 2013"
+    },
+    {
+      "template": "outro",
+      "bg": "kitchen",
+      "hero": "bacon",
+      "title": [
+        "FULL VIDEO",
+        "BELOW"
+      ],
+      "narration": "So Moli wants to know if the bacon slides too. It does, Moli. Full video below."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "the heat unravels (or denatures) the muscle proteins, exposing a lot of their surface to the metal. The proteins then start to form chemical bonds with the metal, causing them to stick.",
+      "scene": 2,
+      "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
+      "source": "America's Test Kitchen"
+    },
+    {
+      "claim": "At the same time, the microscopic pits and cracks in the surface of the metal help proteins grip the pan.",
+      "scene": 2,
+      "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
+      "source": "America's Test Kitchen"
+    },
+    {
+      "scene": 2,
+      "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
+      "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
+      "source": "The Washington Post (Becky Krystal), 2019"
+    },
+    {
+      "claim": "The surface PTFE molecules are completely encased in fluorine atoms.",
+      "scene": 3,
+      "url": "https://chemguide.co.uk/qandc/ptfe.html",
+      "source": "Chemguide"
+    },
+    {
+      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective. Larger molecules such as proteins cannot lie flat against the rod-like chains.",
+      "scene": 4,
+      "url": "https://chemguide.co.uk/qandc/ptfe.html",
+      "source": "Chemguide"
+    },
+    {
+      "claim": "compared with a dry hydrophilic surface (17.1 ± 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 ± 1.09 N) than dry PTFE (1.6 ± 0.66 N).",
+      "scene": 5,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+      "source": "Stark et al., PNAS 2013"
+    }
+  ]
+}

@@ -1,14 +1,25 @@
 {
- "at": "2026-12-23T14:04:38Z",
+ "at": "2026-12-23T20:47:27Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 631,
-  "videos": 39
+  "views": 673,
+  "videos": 40
  },
  "videos": [
+  {
+   "id": "X74ZImylvE8",
+   "title": "US GDP per person vs the median country #Shorts",
+   "published": "2026-12-23T19:42:33Z",
+   "type": "short",
+   "duration_s": 28,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Vyr8maLxyHY",
    "title": "The United States vs the Typical Country: 8 Charts Since 1990",
@@ -16,7 +27,7 @@
    "type": "long",
    "duration_s": 533,
    "privacy": "public",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -26,17 +37,6 @@
    "published": "2026-12-23T07:42:03Z",
    "type": "short",
    "duration_s": 24,
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "X74ZImylvE8",
-   "title": "US GDP per person vs the median country #Shorts",
-   "published": "2026-12-23T07:42:01Z",
-   "type": "short",
-   "duration_s": 28,
    "privacy": "private",
    "views": 0,
    "likes": 0,
@@ -93,7 +93,7 @@
    "type": "long",
    "duration_s": 523,
    "privacy": "public",
-   "views": 17,
+   "views": 19,
    "likes": 0,
    "comments": 1
   },
@@ -104,7 +104,7 @@
    "type": "short",
    "duration_s": 33,
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -148,7 +148,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 33,
+   "views": 53,
    "likes": 0,
    "comments": 0
   },
@@ -181,7 +181,7 @@
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -203,7 +203,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 20,
+   "views": 29,
    "likes": 0,
    "comments": 1
   },
@@ -463,6 +463,13 @@
  ],
  "runs": [
   {
+   "workflow": "localize",
+   "started": "2026-12-23T15:58:42Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51375493276"
+  },
+  {
    "workflow": "produce",
    "started": "2026-12-23T11:48:37Z",
    "event": "schedule",
@@ -664,13 +671,6 @@
    "event": "workflow_dispatch",
    "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50431518101"
-  },
-  {
-   "workflow": "localize",
-   "started": "2026-12-19T02:14:24Z",
-   "event": "push",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50430329271"
   }
  ],
  "daily": [],

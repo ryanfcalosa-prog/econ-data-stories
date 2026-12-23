@@ -1,4 +1,5 @@
 workflow,started,event,status,url
+localize,2026-12-23T15:58:42Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51375493276
 produce,2026-12-23T11:48:37Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51324755338
 produce,2026-12-23T07:22:09Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51275172396
 localize,2026-12-22T16:08:06Z,schedule,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51105058888
@@ -28,4 +29,3 @@ produce,2026-12-19T08:16:29Z,workflow_dispatch,cancelled,https://github.com/ryan
 produce,2026-12-19T07:05:09Z,workflow_dispatch,failure,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50457811508
 produce,2026-12-19T03:40:47Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50438963816
 candidates,2026-12-19T02:25:37Z,workflow_dispatch,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50431518101
-localize,2026-12-19T02:14:24Z,push,success,https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50430329271

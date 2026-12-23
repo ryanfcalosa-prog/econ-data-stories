@@ -1,0 +1,146 @@
+{
+ "title": "Why Cooking Takes Longer in the Mountains",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does Cooking Take Longer in the Mountains? #shorts",
+  "description": "At 7,500 feet, boiling water is only about 198°F. Less air on top of the pot means a lower boiling point, and a pressure cooker puts it back.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#cooking",
+   "#science"
+  ],
+  "tags": [
+   "high altitude cooking",
+   "boiling point altitude",
+   "pressure cooker",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "outdoors",
+   "hero": "pot_of_food",
+   "mood": "smile",
+   "title": [
+    "BOILING AT",
+    "198°F"
+   ],
+   "narration": "This water is boiling, and it's only 198 degrees. Welcome to 7,500 feet.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_sky",
+   "bg": "outdoors",
+   "chapter": "LESS AIR",
+   "title": [
+    "LESS AIR"
+   ],
+   "from": 185,
+   "to": 198,
+   "air": "thinner air",
+   "short_air": true,
+   "narration": "Boiling happens when water's vapor pushes back as hard as the air pressing down on it. Up high, there's less air pressing down, so water boils cooler.",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "THE CLIMB",
+   "title": [
+    "212 TO 198"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "7,500 ft",
+     "value": 198
+    }
+   ],
+   "unit": "F",
+   "note": "",
+   "narration": "The USDA says you lose just under one degree for every 500 feet you climb. From 212 at sea level to about 198 at 7,500 feet.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_limit",
+   "bg": "outdoors",
+   "chapter": "NO SHORTCUT",
+   "title": [
+    "STUCK AT 198"
+   ],
+   "temp": "198°F",
+   "a": "hotter flame, same 198",
+   "narration": "And boiling water can't get hotter than its boiling point, so cranking the burner won't help. Your food just cooks cooler, and slower.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "outdoors",
+   "chapter": "THE FIX",
+   "title": [
+    "ADD PRESSURE"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 198
+    },
+    {
+     "psi": 10,
+     "temp": 234
+    }
+   ],
+   "note": "at 7,500 ft",
+   "nonum": true,
+   "narration": "The fix is to add pressure back. A pressure cooker traps steam, so the water must get hotter before it boils. The USDA calls it an essential tool at high altitude.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "outro",
+   "bg": "outdoors",
+   "hero": "pot_of_food",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So do mountain cats get dinner late? Only if their humans skip the pressure cooker. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "At 7,500 feet, water boils at about 198 °F.",
+   "scene": 1,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "A liquid boils when its vapor pressure equals the surrounding pressure; at 7,500 feet water boils at about 198 °F.",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Boiling_point",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "claim": "With each 500-feet increase in elevation, the boiling point is lowered by just under 1 °F; 212 °F at sea level; about 198 °F at 7,500 feet.",
+   "scene": 3,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "Boiling water cannot get hotter than its boiling point; at 7,500 feet that is about 198 °F.",
+   "scene": 4,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "At high altitudes, the pressure cooker is an essential kitchen tool; it raises the boiling temperature of water; 198 °F at 7,500 feet.",
+   "scene": 5,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  }
+ ]
+}

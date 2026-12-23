@@ -721,6 +721,118 @@
     "size_text": "text"
    },
    "custom": true
+  },
+  "pc_race": {
+   "desc": "Pressure cooker: open pot vs pressure cooker on twin burners with a stopwatch (mode end: the open pot is still at 212).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "temp": "text"
+   },
+   "custom": true
+  },
+  "pc_limit": {
+   "desc": "Pressure cooker: crank the burner under an open pot; the thermometer stays at 212 while heat leaves with the steam.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "temp": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "pc_sky": {
+   "desc": "Pressure cooker: the air column presses on the pot; a vapour bubble forms when its push matches (boiling point).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "air": "text",
+    "from": "num",
+    "to": "num",
+    "unit": "text",
+    "short_air": "bool"
+   },
+   "custom": true
+  },
+  "pc_lock": {
+   "desc": "Pressure cooker: lid locks, steam crowds above the water, gauge climbs and the boiling point rises (e.g. 10 psi 240°F, 15 psi 250°F).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "stops": "items",
+    "note": "text",
+    "nonum": "bool"
+   },
+   "custom": true
+  },
+  "pc_weight": {
+   "desc": "Pressure cooker: regulator weight on the vent pipe lifts and hisses whenever pressure passes the set line.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "set": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "pc_vent": {
+   "desc": "Pressure cooker: venting a canner pushes air out so only steam remains (mode condense: steam gives its heat to a jar).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "pc_speed": {
+   "desc": "Pressure cooker: two hourglasses at 212°F and 250°F; the hotter one drains faster (rule-of-thumb label).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text",
+    "note": "text",
+    "ratio": "num"
+   },
+   "custom": true
+  },
+  "pc_times": {
+   "desc": "Pressure cooker: a cooking-time bar shrinks by about 70%, with rice and bean timers.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "pct": "num",
+    "items": "items"
+   },
+   "custom": true
+  },
+  "pc_papin": {
+   "desc": "Pressure cooker: Papin digester with a weighted lever valve; the lever motion morphs into a steam piston.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "year": "text",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
   }
  },
  "field_types": {

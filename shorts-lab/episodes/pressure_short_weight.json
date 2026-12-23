@@ -1,0 +1,127 @@
+{
+ "title": "What the Rattling Weight on a Pressure Cooker Does",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "What Is That Rattling Weight on a Pressure Cooker Doing? #shorts",
+  "description": "The weight on a stovetop pressure cooker holds the pressure at one setting, which holds the temperature at about 250°F (15 psi, sea level).\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#cooking",
+   "#physics"
+  ],
+  "tags": [
+   "pressure cooker weight",
+   "how pressure cookers work",
+   "denis papin",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "pot_of_food",
+   "mood": "smile",
+   "title": [
+    "IT'S DOING",
+    "MATH"
+   ],
+   "narration": "That little weight rattling on your pressure cooker? It's doing math."
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "THE WEIGHT",
+   "title": [
+    "10 OR 15 PSI"
+   ],
+   "set": "15 psi",
+   "a": "set pressure",
+   "narration": "Inside, trapped steam pushes up on it. The weight is just heavy enough to hold back a set pressure, like 10 or 15 pounds per square inch.",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "ROCK, HISS",
+   "title": [
+    "LIFT, PUFF, DROP"
+   ],
+   "set": "15 psi",
+   "a": "steady pressure",
+   "narration": "Go past that, and it lifts, lets a puff out, and drops back down. That keeps the pressure steady, which keeps the temperature steady."
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "THE PAYOFF",
+   "title": [
+    "250°F"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 15,
+     "temp": 250
+    }
+   ],
+   "note": "at sea level",
+   "narration": "At 15 pounds at sea level, that's about 250 degrees, instead of boiling water's usual 212.",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "template": "pc_papin",
+   "bg": "kitchen",
+   "chapter": "SINCE 1679",
+   "title": [
+    "A STEAM PISTON"
+   ],
+   "mode": "piston",
+   "year": "1679",
+   "a": "valve",
+   "b": "steam piston",
+   "narration": "The idea goes back to 1679, when Denis Papin showed off a sealed pot he called a digester. Watching its weighted valve move gave him the idea for a steam piston.",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "pot_of_food",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So can Moli play with it? That steam is 250 degrees, Moli. Watch from the shelf. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "With a weighted gauge, food is processed at 10 or 15 pounds pressure depending on altitude.",
+   "scene": 2,
+   "url": "https://extension.psu.edu/time-temperature-and-pressure-in-canning-foods",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "claim": "At sea level 15 pounds pressure gives 250 F; water boils at 212 F at sea level.",
+   "scene": 4,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "In 1679 Papin demonstrated his digester; its weighted piston valve gave him the idea for a steam-driven piston engine.",
+   "scene": 5,
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "claim": "At sea level 15 pounds pressure gives 250 F.",
+   "scene": 6,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  }
+ ]
+}

@@ -1,0 +1,844 @@
+{
+ "title": "The Kitchen Pot That Cheats the Boiling Point",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "The Kitchen Pot That Cheats the Boiling Point (How Pressure Cookers Work)",
+  "description": "Boiling water has a speed limit: 212°F at sea level. Crank the burner and it won't get hotter. A pressure cooker gets around the rule by trapping steam, raising the pressure, and pushing the boiling point up to about 250°F. Here's how boiling really works, what that rattling weight does, why canners vent first, and why it all matters more in the mountains.",
+  "hashtags": [
+   "#science",
+   "#cooking",
+   "#physics",
+   "#kitchen"
+  ],
+  "tags": [
+   "how pressure cookers work",
+   "why does water boil at 212",
+   "boiling point altitude",
+   "pressure canning",
+   "instant pot vs stovetop",
+   "denis papin",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "pot_of_food",
+   "mood": "smile",
+   "title": [
+    "SAME STOVE,",
+    "TWO SPEEDS"
+   ],
+   "narration": "Two pots of beans on the same stove. One will be done before you finish this coffee. The other one, honestly, might never be. It's not magic, and it's not a microwave."
+  },
+  {
+   "template": "pc_race",
+   "bg": "kitchen",
+   "chapter": "SIDE BY SIDE",
+   "title": [
+    "SAME BEANS"
+   ],
+   "narration": "Same beans. Same water. Same flame. One pot finishes in about half an hour. The other one is going to keep us company for the rest of this video.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_race",
+   "bg": "kitchen",
+   "chapter": "SIDE BY SIDE",
+   "title": [
+    "A LOOPHOLE"
+   ],
+   "mode": "end",
+   "a": "still simmering",
+   "temp": "212°F",
+   "narration": "The difference isn't a secret ingredient or a fancier burner. One of these pots found a loophole in a rule your kitchen has enforced since the day you moved in."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "CHEATING",
+    "212?"
+   ],
+   "object": "thermometer",
+   "narration": "The rule is a number: 212. And the loophole is a lid that refuses to let go. So what's the rule, and how do you cheat it?",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "pc_limit",
+   "bg": "kitchen",
+   "chapter": "THE SPEED LIMIT",
+   "title": [
+    "212°F, TOPS"
+   ],
+   "narration": "In an open pot at sea level, water boils at 212 degrees Fahrenheit. And once it's boiling, that's as hot as it gets. Your stove enforces that rule every single day.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_limit",
+   "bg": "kitchen",
+   "chapter": "THE SPEED LIMIT",
+   "title": [
+    "FLOOR IT"
+   ],
+   "a": "more steam, same 212",
+   "narration": "Crank the burner all the way up. You'll get bigger bubbles, more steam and a louder pot, but not a hotter one. It's like flooring a car stuck in first gear.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_limit",
+   "bg": "kitchen",
+   "chapter": "THE SPEED LIMIT",
+   "title": [
+    "HEAT LEAVES"
+   ],
+   "a": "heat leaves in steam",
+   "narration": "The extra heat goes into turning water into steam, and the steam floats away with it. So anything cooked in boiling water cooks at 212, however impatient you are. That's the speed limit.",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "template": "pc_sky",
+   "bg": "kitchen",
+   "chapter": "WHAT BOILING IS",
+   "title": [
+    "WHAT IS",
+    "BOILING?"
+   ],
+   "from": 200,
+   "to": 200,
+   "air": "",
+   "narration": "To cook faster, you need hotter water. And to get hotter water, you'd have to change what boiling even means. So what is boiling, really?"
+  },
+  {
+   "template": "pc_sky",
+   "bg": "kitchen",
+   "chapter": "WHAT BOILING IS",
+   "title": [
+    "ARM WRESTLING"
+   ],
+   "from": 190,
+   "to": 205,
+   "air": "",
+   "narration": "It's an arm-wrestling match between your water and the sky. Water always tries to escape as vapor, and the hotter it gets, the harder that vapor pushes.",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "pc_sky",
+   "bg": "kitchen",
+   "chapter": "WHAT BOILING IS",
+   "title": [
+    "14.7 PSI"
+   ],
+   "from": 195,
+   "to": 205,
+   "air": "about 14.7 psi of air",
+   "narration": "But the whole atmosphere sits on top of your pot. At sea level, that's about 14.7 pounds on every square inch.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_sky",
+   "bg": "kitchen",
+   "chapter": "WHAT BOILING IS",
+   "title": [
+    "PUSH = PUSH"
+   ],
+   "from": 190,
+   "to": 212,
+   "air": "about 14.7 psi of air",
+   "narration": "A bubble of steam can only form when the water's vapor pushes back as hard as the air pushes down. At sea level, that happens at 212 degrees. That's all a boiling point is.",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "PUSH",
+    "HARDER?"
+   ],
+   "object": "cloud",
+   "narration": "Moli has a concern. So the sky is sitting on my soup? Sitting on it, and keeping it from getting hotter. So what if you pushed down even harder?"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "LOCK THE LID",
+   "title": [
+    "LID LOCKED"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 4,
+     "temp": 224
+    }
+   ],
+   "note": "",
+   "nonum": true,
+   "narration": "That's exactly what a pressure cooker does. Its lid locks onto the pot, so when the water heats up, the steam it makes can't leave."
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "LOCK THE LID",
+   "title": [
+    "HEAVIER BLANKET"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 10,
+     "temp": 240
+    }
+   ],
+   "note": "at sea level",
+   "narration": "The steam piles up above the water, and the pressure inside climbs. Now the water pushes against a heavier blanket of steam, so it must get hotter before it can boil."
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "LOCK THE LID",
+   "title": [
+    "240°F, 250°F"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 10,
+     "temp": 240
+    },
+    {
+     "psi": 15,
+     "temp": 250
+    }
+   ],
+   "note": "at sea level",
+   "narration": "The gauge on top reads pressure above the air outside. At sea level, 10 pounds gets you about 240 degrees, and 15 gets you about 250.",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "LOCK THE LID",
+   "title": [
+    "+38°F"
+   ],
+   "stops": [
+    {
+     "psi": 15,
+     "temp": 250
+    },
+    {
+     "psi": 15,
+     "temp": 250
+    }
+   ],
+   "note": "still liquid",
+   "narration": "That's 38 degrees past the old speed limit, and the water is still liquid. At 15 pounds, the pot holds roughly twice the pressure of your kitchen.",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "THE WEIGHT",
+   "title": [
+    "THE WEIGHT"
+   ],
+   "set": "set pressure",
+   "a": "heavy enough",
+   "narration": "So what keeps the pressure from climbing forever? That little weight on top. It sits over a vent pipe, heavy enough to hold back the pressure it's set for.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "THE WEIGHT",
+   "title": [
+    "ROCK, HISS"
+   ],
+   "set": "set pressure",
+   "narration": "When the steam pushes harder than that, the weight lifts just enough to let a puff escape, then settles back down. Rock, hiss, settle. Over and over, like a tiny steam-powered metronome."
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "THE WEIGHT",
+   "title": [
+    "ONE PRESSURE"
+   ],
+   "set": "15 psi",
+   "a": "one temperature",
+   "narration": "All that rocking and hissing is the cooker holding itself at one pressure, and so at one temperature."
+  },
+  {
+   "template": "pc_race",
+   "bg": "kitchen",
+   "chapter": "THE BACKUP",
+   "title": [
+    "EXTRA VALVES"
+   ],
+   "a": "lid locks",
+   "b": "extra valves",
+   "narration": "Modern cookers back it up with extra valves and a lid that locks in place. That lock isn't there to annoy you. A lid flying off boiling-hot soup makes for a very bad Tuesday.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_vent",
+   "bg": "kitchen",
+   "chapter": "AIR OUT FIRST",
+   "title": [
+    "10 MINUTES"
+   ],
+   "narration": "The big pressure canners used for low-acid foods like meat come with an odd instruction. Before the weight goes on, let steam pour out of the open vent for ten minutes.",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "template": "pc_vent",
+   "bg": "kitchen",
+   "chapter": "AIR OUT FIRST",
+   "title": [
+    "CHASE THE AIR"
+   ],
+   "a": "air out, steam in",
+   "narration": "The point is to chase out the air. Air left inside means the jars may not reach the temperature they need in time, even when the gauge looks right.",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "template": "pc_vent",
+   "bg": "kitchen",
+   "chapter": "STEAM DELIVERS",
+   "title": [
+    "HANDS OVER HEAT"
+   ],
+   "mode": "condense",
+   "narration": "And steam carries heat better than air. When steam touches something cooler, like a jar, it condenses back into water and hands over the heat it took to make it.",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "template": "pc_vent",
+   "bg": "kitchen",
+   "chapter": "STEAM DELIVERS",
+   "title": [
+    "540 CALORIES"
+   ],
+   "mode": "condense",
+   "value": 540,
+   "unit": "calories per gram",
+   "narration": "At the normal boiling point, that's about 540 calories for every gram of steam. That's why steam cooks so fast, and why it burns so badly.",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "THE WAITER?"
+   ],
+   "object": "pot_of_food",
+   "narration": "Moli, ears flat at the hiss: so the steam is the waiter, and the air is the guy blocking the aisle? Pretty much, Moli."
+  },
+  {
+   "template": "pc_speed",
+   "bg": "kitchen",
+   "chapter": "WHAT 38° BUYS",
+   "title": [
+    "HOTTER = FASTER"
+   ],
+   "a": "212°F",
+   "b": "250°F",
+   "note": "faster",
+   "ratio": 3,
+   "narration": "So why do 38 degrees matter so much? Because cooking is chemistry, and chemical reactions typically run faster when it's hotter.",
+   "source": "Wikipedia, Arrhenius equation"
+  },
+  {
+   "template": "pc_speed",
+   "bg": "kitchen",
+   "chapter": "WHAT 38° BUYS",
+   "title": [
+    "2 TO 3 TIMES"
+   ],
+   "a": "212°F",
+   "b": "250°F",
+   "note": "per 10°C: 2 to 3×",
+   "ratio": 3,
+   "narration": "A chemistry rule of thumb says every 10 Celsius degrees makes many reactions about two to three times faster. Our 38 Fahrenheit degrees are about 21 Celsius.",
+   "source": "Wikipedia, Arrhenius equation"
+  },
+  {
+   "template": "pc_times",
+   "bg": "kitchen",
+   "chapter": "IN THE KITCHEN",
+   "title": [
+    "ABOUT 70% LESS"
+   ],
+   "pct": 70,
+   "narration": "Real food is messier than a textbook. But University of Florida extension experts say pressure cooking cuts most cooking times by about 70 percent.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_times",
+   "bg": "kitchen",
+   "chapter": "IN THE KITCHEN",
+   "title": [
+    "5 AND 30 MIN"
+   ],
+   "pct": 70,
+   "items": [
+    {
+     "label": "rice: 5 min"
+    },
+    {
+     "label": "beans: ~30 min"
+    }
+   ],
+   "narration": "Rice and pasta can be done in as little as five minutes, dried beans in about half an hour. And a Sunday pot roast becomes a Tuesday pot roast.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "ONE CATCH",
+   "title": [
+    "ELECTRIC: SLOWER"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 9,
+     "temp": 234
+    }
+   ],
+   "note": "electric: a bit lower",
+   "nonum": true,
+   "narration": "One catch: electric pressure cookers reach lower pressures and temperatures than stovetop ones, so they cook a little more slowly. Still faster than the open pot.",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "template": "pc_race",
+   "bg": "kitchen",
+   "chapter": "MEANWHILE",
+   "title": [
+    "STILL GOING"
+   ],
+   "mode": "end",
+   "a": "still not done",
+   "temp": "212°F",
+   "narration": "Which, by the way, is still going. Still bubbling, still at 212, still very much not dinner.",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "MOUNTAIN MODE",
+   "title": [
+    "LESS AIR"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "7,500 ft",
+     "value": 198
+    }
+   ],
+   "unit": "F",
+   "note": "",
+   "narration": "This loophole matters even more up high. With less air on top of the pot, water boils cooler. The USDA says it drops just under one degree for every 500 feet.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "MOUNTAIN MODE",
+   "title": [
+    "198°F"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "7,500 ft",
+     "value": 198
+    }
+   ],
+   "start": 1,
+   "unit": "F",
+   "note": "",
+   "narration": "At 7,500 feet, water boils at about 198 degrees, 14 degrees cooler than at the beach. So everything takes longer. Ever been let down by a pasta box in the mountains? This is why.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "outdoors",
+   "chapter": "MOUNTAIN MODE",
+   "title": [
+    "ESSENTIAL"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 198
+    },
+    {
+     "psi": 15,
+     "temp": 246
+    }
+   ],
+   "note": "7,500 ft: bit cooler",
+   "nonum": true,
+   "narration": "The USDA calls the pressure cooker an essential tool at high altitude. But the gauge reads pressure above the outside air, and up there the outside air is thinner.",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "template": "pc_weight",
+   "bg": "outdoors",
+   "chapter": "THE FINE PRINT",
+   "title": [
+    "15, NOT 10"
+   ],
+   "set": "15 psi",
+   "a": "above 1,000 ft",
+   "narration": "Same reading, slightly cooler pot. That's why canning guides tell people above 1,000 feet with weighted-gauge canners to use 15 pounds instead of 10.",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "template": "myth",
+   "bg": "kitchen",
+   "chapter": "THE FINE PRINT",
+   "title": [
+    "CANNING BUTTON?"
+   ],
+   "hero": "pot_of_food",
+   "myth": "Pressure is enough",
+   "fact": "Temperature matters",
+   "narration": "And it's why the national home canning center doesn't back the canning buttons on electric multicookers. In its words, what matters is temperature, not pressure.",
+   "source": "NCHFP, Electric Cookers"
+  },
+  {
+   "template": "pc_papin",
+   "bg": "kitchen",
+   "chapter": "DINNER FIRST",
+   "title": [
+    "THE DIGESTER"
+   ],
+   "year": "1679",
+   "a": "steam digester",
+   "narration": "None of this is new. In 1679, a French physicist named Denis Papin showed off a sealed pot where steam under pressure could cook food and even soften bones.",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "template": "pc_papin",
+   "bg": "kitchen",
+   "chapter": "DINNER FIRST",
+   "title": [
+    "A WEIGHTED VALVE"
+   ],
+   "a": "weighted valve",
+   "b": "lifts, lets steam out",
+   "narration": "Some early versions exploded, so later ones got a valve held down by a weight that lifted to let steam out.",
+   "source": "Wikipedia, Steam digester"
+  },
+  {
+   "template": "pc_papin",
+   "bg": "kitchen",
+   "chapter": "ENGINES LATER",
+   "title": [
+    "A STEAM PISTON"
+   ],
+   "mode": "piston",
+   "a": "valve",
+   "b": "steam piston",
+   "narration": "Watching that valve move gave Papin the idea for a piston driven by steam. So your cooker's safety valve has a famous cousin: the steam engine. Dinner first, engines later.",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "THE WHOLE TRICK",
+   "title": [
+    "SEAL AND TRAP"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 10,
+     "temp": 240
+    },
+    {
+     "psi": 15,
+     "temp": 250
+    }
+   ],
+   "note": "at sea level",
+   "narration": "So here's the whole trick. You can't make boiling water hotter by trying harder. Seal the pot, trap the steam, raise the pressure, and the boiling point moves up with it.",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "template": "pc_weight",
+   "bg": "kitchen",
+   "chapter": "THE WHOLE TRICK",
+   "title": [
+    "A BETTER DEAL"
+   ],
+   "set": "15 psi",
+   "a": "+38°F",
+   "narration": "The pressure cooker doesn't break physics. It just negotiates a better deal. Next time you hear that weight rocking, that's the sound of 38 degrees you weren't supposed to have.",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "template": "pc_race",
+   "bg": "kitchen",
+   "chapter": "THE OTHER POT",
+   "title": [
+    "DOING THEIR BEST"
+   ],
+   "mode": "end",
+   "a": "still not done",
+   "temp": "212°F",
+   "narration": "Meanwhile, back in the open pot, it is still exactly 212 degrees, and those beans are not done. They'd like you to know they're doing their best.",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "pot_of_food",
+   "title": [
+    "TRAP THE",
+    "STEAM"
+   ],
+   "narration": "Have you ever cooked at altitude, or been scared of a rattling pressure cooker? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Pressure cookers can cook beans in about 30 minutes.",
+   "scene": 2,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "At sea level water boils at 212 °F (100 °C).",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Boiling_point",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "claim": "At sea level, water boils at 212 °F.",
+   "scene": 5,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "Water boils at 212 °F at sea level; turning up the heat does not make boiling water hotter.",
+   "scene": 6,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "During boiling, added heat goes into the phase change to vapor while the temperature stays at 212 °F.",
+   "scene": 7,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/phase.html",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "claim": "The boiling point is the temperature at which the vapor pressure of a liquid equals the pressure surrounding the liquid.",
+   "scene": 9,
+   "url": "https://en.wikipedia.org/wiki/Boiling_point",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "claim": "At sea level, the air presses on a square inch of surface with 14.7 pounds pressure.",
+   "scene": 10,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "A liquid boils when its vapor pressure equals the surrounding pressure; at sea level water boils at 212 °F (100 °C).",
+   "scene": 11,
+   "url": "https://en.wikipedia.org/wiki/Boiling_point",
+   "source": "Wikipedia, Boiling point"
+  },
+  {
+   "claim": "Home processing recommendations start at a sea level base of 10 pounds pressure / 240 F.",
+   "scene": 14,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "At sea level 10 pounds pressure gives 240 F, and 15 pounds pressure gives 250 F.",
+   "scene": 15,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "15 pounds pressure gives 250 F; 250 minus 212 is 38 degrees.",
+   "scene": 16,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "At sea level, the air presses on a square inch of surface with 14.7 pounds pressure (15 + 14.7 is roughly twice 14.7).",
+   "scene": 16,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "Do not block the venting valve; pressure cookers hold a set pressure.",
+   "scene": 17,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "At 15 psi steam reaches around 250 degrees Fahrenheit.",
+   "scene": 19,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "Modern pressure cookers have fail-safe mechanisms such as multiple valves, dual pressure regulators and spring-loaded locks.",
+   "scene": 20,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "It is necessary to vent the canner for 10 minutes to drive the air out of the canner.",
+   "scene": 21,
+   "url": "https://extension.psu.edu/time-temperature-and-pressure-in-canning-foods",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "claim": "If air is not removed from the canner, the jars may not reach the required temperature in the allotted time.",
+   "scene": 22,
+   "url": "https://extension.psu.edu/time-temperature-and-pressure-in-canning-foods",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "claim": "Condensing vapor releases the heat of vaporization.",
+   "scene": 23,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/phase.html",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "claim": "The heat of vaporization of water is about 540 calories per gram at the normal boiling point.",
+   "scene": 24,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/phase.html",
+   "source": "HyperPhysics, Phase Changes"
+  },
+  {
+   "claim": "Reaction rates increase with temperature.",
+   "scene": 26,
+   "url": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+   "source": "Wikipedia, Arrhenius equation"
+  },
+  {
+   "claim": "The rate of reaction increases by a factor of about 2 to 3 for every 10 °C rise in temperature (38 °F is about 21 °C).",
+   "scene": 27,
+   "url": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+   "source": "Wikipedia, Arrhenius equation"
+  },
+  {
+   "claim": "Pressure cooking reduces most cooking times by about 70%.",
+   "scene": 28,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "They can cook rice and pasta in as little as 5 minutes, and beans in about 30 minutes.",
+   "scene": 29,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "Stovetop pressure cookers reach higher temperatures and pressures than electric ones; electric pressure cookers cook food a little more slowly.",
+   "scene": 30,
+   "url": "https://ask.ifas.ufl.edu/publication/FS446",
+   "source": "UF/IFAS Extension FS446, Pressure Cookers"
+  },
+  {
+   "claim": "With each 500-feet increase in elevation, the boiling point of water is lowered by just under 1 °F; at sea level water boils at 212 °F.",
+   "scene": 32,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "At 7,500 feet water boils at about 198 °F (212 minus 198 is 14).",
+   "scene": 33,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "At high altitudes, the pressure cooker is an essential kitchen tool.",
+   "scene": 34,
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+   "source": "USDA FSIS, High Altitude Cooking"
+  },
+  {
+   "claim": "With a weighted gauge, food is processed at 15 pounds pressure at altitudes above 1,000 feet.",
+   "scene": 35,
+   "url": "https://extension.psu.edu/time-temperature-and-pressure-in-canning-foods",
+   "source": "Penn State Extension, Canning Foods"
+  },
+  {
+   "claim": "NCHFP does not support the use of USDA canning processes in electric multi-cooker appliances; what matters is temperature, not pressure.",
+   "scene": 36,
+   "url": "https://nchfp.uga.edu/publications/nchfp/factsheets/electric_cookers.html",
+   "source": "NCHFP, Electric Cookers"
+  },
+  {
+   "claim": "In 1679 Papin showed a digesting engine in which steam under pressure was used to cook food and soften bones.",
+   "scene": 37,
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "claim": "Earlier models of the steam digester exploded; later designs added a steam release valve with a weight.",
+   "scene": 38,
+   "url": "https://en.wikipedia.org/wiki/Steam_digester",
+   "source": "Wikipedia, Steam digester"
+  },
+  {
+   "claim": "The weighted piston valve gave Papin the idea for a steam-driven piston engine.",
+   "scene": 39,
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin",
+   "source": "Linda Hall Library, Denis Papin"
+  },
+  {
+   "claim": "At sea level 10 pounds pressure gives 240 F and 15 pounds gives 250 F.",
+   "scene": 40,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "15 pounds pressure gives 250 F, 38 degrees above 212 F.",
+   "scene": 41,
+   "url": "https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/",
+   "source": "Healthy Canning, 10 vs 15 pounds"
+  },
+  {
+   "claim": "At sea level water boils at 212 °F.",
+   "scene": 42,
+   "url": "https://en.wikipedia.org/wiki/Boiling_point",
+   "source": "Wikipedia, Boiling point"
+  }
+ ]
+}

@@ -250,5 +250,47 @@
   "text": "upload_text/wm-short-circle",
   "kind": "short",
   "long_folder": "20270105-01-washing-machine"
+ },
+ {
+  "folder": "20270106-01-toilet",
+  "build": "tl-long",
+  "text": "upload_text/tl-long",
+  "kind": "long",
+  "long_folder": "20270106-01-toilet"
+ },
+ {
+  "folder": "20270106-02-toilet-short1",
+  "build": "tl-short-pour",
+  "text": "upload_text/tl-short-pour",
+  "kind": "short",
+  "long_folder": "20270106-01-toilet"
+ },
+ {
+  "folder": "20270106-03-toilet-short2",
+  "build": "tl-short-seal",
+  "text": "upload_text/tl-short-seal",
+  "kind": "short",
+  "long_folder": "20270106-01-toilet"
+ },
+ {
+  "folder": "20270107-01-thermos",
+  "build": "th-long",
+  "text": "upload_text/th-long",
+  "kind": "long",
+  "long_folder": "20270107-01-thermos"
+ },
+ {
+  "folder": "20270107-02-thermos-short1",
+  "build": "th-short-gap",
+  "text": "upload_text/th-short-gap",
+  "kind": "short",
+  "long_folder": "20270107-01-thermos"
+ },
+ {
+  "folder": "20270107-03-thermos-short2",
+  "build": "th-short-both",
+  "text": "upload_text/th-short-both",
+  "kind": "short",
+  "long_folder": "20270107-01-thermos"
  }
 ]

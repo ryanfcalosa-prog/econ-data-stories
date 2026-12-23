@@ -1,0 +1,18 @@
+TITLE
+How Does a Thermos Keep Drinks Hot AND Cold?
+
+DESCRIPTION
+Two walls, an empty gap and a mirror: a flask blocks conduction, convection and radiation, in both directions. The stopper is where the heat finally slips out.
+
+Sources:
+• Explain that Stuff: https://www.explainthatstuff.com/vacuumflasks.html
+• HowStuffWorks: https://home.howstuffworks.com/thermos.htm/printable
+• Thermos: https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products
+• Hackaday: https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #thermos #physics
+
+TAGS
+thermos, vacuum flask, how does a thermos work, molipedia

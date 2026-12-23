@@ -655,7 +655,7 @@
    "source": "USDA FSIS, High Altitude Cooking"
   },
   {
-   "claim": "During boiling, added heat goes into the phase change to vapor while the temperature stays at 212 °F.",
+   "claim": "During boiling, added heat goes into the phase change to vapor while the temperature stays at 100 °C (212 °F).",
    "scene": 7,
    "url": "https://hyperphysics.gsu.edu/hbase/thermo/phase.html",
    "source": "HyperPhysics, Phase Changes"

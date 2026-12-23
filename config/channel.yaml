@@ -33,14 +33,20 @@ video:
   max_minutes: 12
   fps: 30
   reveal_seconds: 4.0          # how long a chart takes to draw itself
-  shorts_per_video: 4
+  # 2 since 23 Dec 2026 (Ryan: 1 long + 2 Shorts a day). Four near-identical Shorts from one story,
+  # live within minutes, is the "minimal variation" pattern YouTube's inauthentic-content rule names.
+  shorts_per_video: 2
   shorts_max_seconds: 58
 
 schedule:
   # Long video goes up as private + publishAt; this is the Telegram veto window.
   veto_window_hours: 20
   publish_hour_utc: 14          # 14:00 UTC = morning in the US east coast
-  shorts_spacing_hours: 24      # Shorts go out one a day after the long video
+  # Shorts are scheduled (private + publishAt) even when the long video goes public now:
+  # Short 1 goes live shorts_first_delay_hours after the upload, Short 2 a day after that,
+  # so each day carries one long video and two Shorts from two different stories.
+  shorts_first_delay_hours: 12   # run ~01:20 UTC + upload => Short 1 near 14:00 UTC (US morning)
+  shorts_spacing_hours: 24
 
 topics:
   # How many candidates of each format go to the Gemini ranking (more = more often picked).

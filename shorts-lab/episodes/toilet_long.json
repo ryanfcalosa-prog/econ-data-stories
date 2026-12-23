@@ -1,0 +1,945 @@
+{
+ "title": "How a Toilet Flushes",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Does a Toilet Flush? The Hidden Siphon Explained",
+  "description": "A tank that empties in seconds, a curved trapway that becomes a siphon, a gurgle when air gets in, and a slow refill that seals out the sewer.",
+  "hashtags": [
+   "#science",
+   "#toilet",
+   "#howitworks"
+  ],
+  "tags": [
+   "toilet",
+   "how does a toilet flush",
+   "toilet siphon",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "toilet",
+   "title": [
+    "WHERE DOES",
+    "IT GO?"
+   ],
+   "narration": "Push a handle, and a whole bowl of water swirls away, then quietly comes back. No one pours it out and no one pours it in. So what's actually going on in there?"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE PARTS",
+   "title": [
+    "THREE",
+    "PARTS"
+   ],
+   "a": "tank",
+   "b": "bowl and trapway",
+   "narration": "Here's a toilet cut open from the side. On top sits the tank of clean water. Below is the bowl, and behind it a curved passage leads down to the drain.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE PARTS",
+   "title": [
+    "ONE FULL",
+    "FLUSH"
+   ],
+   "a": "tank",
+   "b": "bowl and trapway",
+   "narration": "Watch one full flush. The tank empties into the bowl, the bowl empties down the drain, and then everything quietly fills back up again, ready for next time.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE PARTS",
+   "title": [
+    "SAME ORDER",
+    "EVERY TIME"
+   ],
+   "a": "tank",
+   "b": "bowl and trapway",
+   "narration": "Every flush follows the same order. The tank drops, the bowl fills, the bowl empties, and then the tank and the bowl both refill.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE PARTS",
+   "title": [
+    "A HIDDEN",
+    "SIPHON"
+   ],
+   "a": "tank",
+   "b": "bowl and trapway",
+   "narration": "The clever part is how the bowl empties. It isn't simply pushed out. The curved tube behind it turns into a siphon for a moment. Let's start at the top.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "READY AND",
+    "WAITING"
+   ],
+   "a": "tank",
+   "b": "water in the bend",
+   "narration": "Before anyone presses anything, nothing moves. The tank is full and still, and the bowl holds water at its usual level, sitting in the bend behind it.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "STORED",
+    "WATER"
+   ],
+   "mode": "fill",
+   "a": "fill valve",
+   "b": "several gallons",
+   "narration": "The tank holds several gallons of water. HowStuffWorks says it takes perhaps 30 to 60 seconds to collect it all, so it's stored up and waiting before you flush.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "HANDLE AND",
+    "CHAIN"
+   ],
+   "mode": "lift",
+   "a": "flapper",
+   "b": "chain",
+   "narration": "Push the handle, and it pulls a chain connected to the valve at the bottom of the tank. That small tug is all your hand has to do.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "THE",
+    "FLAPPER"
+   ],
+   "mode": "lift",
+   "a": "flapper",
+   "b": "chain",
+   "narration": "That valve is usually a rubber flapper. How It Works calls it a rubber stopper that acts as a gateway to the bowl, siphon and trapway.",
+   "source": "How It Works"
+  },
+  {
+   "template": "tl_timer",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "ABOUT 3",
+    "SECONDS"
+   ],
+   "mode": "empty",
+   "a": "about 3 seconds",
+   "b": "tank level",
+   "narration": "When the handle lifts the flapper, the hole opens and the tank water rushes out. HowStuffWorks says the tank dumps into the bowl in about three seconds.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_timer",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "ALL AT",
+    "ONCE"
+   ],
+   "mode": "empty",
+   "a": "about 3 seconds",
+   "b": "tank level",
+   "narration": "How It Works gives the same figure, roughly three seconds. That's a lot of water arriving all at once, and that speed is the whole point, as we'll see.",
+   "source": "How It Works"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE TANK",
+   "title": [
+    "SEALED",
+    "AGAIN"
+   ],
+   "mode": "lift",
+   "a": "flapper",
+   "b": "chain",
+   "narration": "Once the tank is nearly empty, the flapper drops back onto its seat and closes the hole again, so the tank can start filling up.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_bowl",
+   "bg": "bathroom",
+   "chapter": "INTO THE BOWL",
+   "title": [
+    "THE",
+    "RIM"
+   ],
+   "narration": "Where does all that water go? In most toilets it enters the hollow rim of the bowl, and some of it drains out through small holes in the rim.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_bowl",
+   "bg": "bathroom",
+   "chapter": "INTO THE BOWL",
+   "title": [
+    "RIM",
+    "JETS"
+   ],
+   "narration": "Those rim holes send thin streams down the inside of the bowl. Family Handyman calls them rim jets, and you can see them working every time you flush.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_bowl",
+   "bg": "bathroom",
+   "chapter": "INTO THE BOWL",
+   "title": [
+    "THE BIG",
+    "JET"
+   ],
+   "a": "rim holes",
+   "b": "siphon jet",
+   "narration": "But HowStuffWorks says most of the water goes directly into the siphon tube. Family Handyman calls this bigger opening the siphon jet.",
+   "source": "HowStuffWorks / Family Handyman"
+  },
+  {
+   "template": "tl_bowl",
+   "bg": "bathroom",
+   "chapter": "INTO THE BOWL",
+   "title": [
+    "A FAST",
+    "SHOVE"
+   ],
+   "a": "rim holes",
+   "b": "siphon jet",
+   "narration": "So a flush isn't a gentle pour. It's a fast shove of water, aimed straight into the curved tube hiding behind the bowl.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "THE",
+    "TRAPWAY"
+   ],
+   "mode": "seal",
+   "a": "trapway",
+   "b": "sewer gas",
+   "narration": "That curved tube is the trapway. Roto-Rooter describes it as a curved passage inside the toilet that traps water to block sewer gases.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "A SIDEWAYS",
+    "S"
+   ],
+   "mode": "seal",
+   "a": "up, over, down",
+   "b": "to the drain",
+   "narration": "Follow its shape. The trapway climbs up from the bottom of the bowl, curves over a hump, and then drops away toward the drain, a bit like a sideways S.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "WATER",
+    "AT REST"
+   ],
+   "mode": "seal",
+   "a": "water at rest",
+   "b": "sewer gas",
+   "narration": "Between flushes, water sits in the low part of the bend. Family Handyman says it settles just below the top of the trapway.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "A WATER",
+    "SEAL"
+   ],
+   "mode": "seal",
+   "a": "water seal",
+   "b": "sewer gas",
+   "narration": "That standing water is a seal. Roto-Rooter says it forms an airtight seal that blocks sewer gases from traveling back up the pipe.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "NOT",
+    "LEFTOVER"
+   ],
+   "mode": "seal",
+   "a": "water seal",
+   "b": "sewer gas",
+   "narration": "So the water you always see in the bowl isn't just leftover. It's a plug of water with a job: keeping the smell of the sewer on the other side.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "BUILT",
+    "IN"
+   ],
+   "mode": "seal",
+   "a": "trapway",
+   "b": "sewer gas",
+   "narration": "It's built right into the toilet. Roto-Rooter notes that toilets don't use a separate P-trap pipe. Instead, they're built with an internal trapway.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE TRAPWAY",
+   "title": [
+    "A HANDY",
+    "BEND"
+   ],
+   "mode": "catch",
+   "a": "trapway",
+   "b": "caught",
+   "narration": "The bend has a bonus. Roto-Rooter says the built-in trap can come in handy if you've dropped a toy or flushed keys down the toilet.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "OVER THE",
+    "TOP"
+   ],
+   "mode": "siphon",
+   "a": "tube full",
+   "b": "down the drain",
+   "narration": "Now the flush. The rush of tank water fills the bowl fast, and the water climbs right over the top of the bend and pours down the other side.",
+   "source": "Family Handyman / HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "SUCTION"
+   ],
+   "mode": "siphon",
+   "a": "tube full",
+   "b": "down the drain",
+   "narration": "Family Handyman says water rushing over the top of the trapway creates suction, pulling the waste and the water out of the bowl.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "A",
+    "SIPHON"
+   ],
+   "mode": "siphon",
+   "a": "tube full",
+   "b": "down the drain",
+   "narration": "That's a siphon. Once the tube is completely full of water, the water falling down the far side pulls the rest of the water along behind it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "THEN IT",
+    "RUNS ITSELF"
+   ],
+   "mode": "siphon",
+   "a": "tube full",
+   "b": "down the drain",
+   "narration": "HowStuffWorks puts it simply: once the tube was filled, the rest was automatic. The siphon sucked the water out of the bowl and down the sewer pipe.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "START IT,",
+    "THEN WATCH"
+   ],
+   "a": "tank",
+   "b": "siphon",
+   "narration": "That's why the bowl seems to drain all at once. The tank only has to start the siphon. Once it's going, the siphon finishes the job on its own.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_bowl",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "WHY THE",
+    "JET MATTERS"
+   ],
+   "a": "rim holes",
+   "b": "siphon jet",
+   "narration": "And that's why the big jet matters. It sends water straight into the siphon tube, filling it quickly enough to get the siphon going.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SIPHON",
+   "title": [
+    "SPEED IS",
+    "EVERYTHING"
+   ],
+   "mode": "siphon",
+   "a": "tube full",
+   "b": "down the drain",
+   "narration": "Speed is everything here. HowStuffWorks says you need enough water, poured fast enough, to fill the siphon tube. Go slowly, and nothing happens.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "question",
+   "bg": "bathroom",
+   "object": "toilet",
+   "title": [
+    "SLOW POUR?",
+    "GURGLE?"
+   ],
+   "narration": "So a fast rush of water starts a siphon that empties the bowl. Moli has two questions. What happens if you pour water in slowly, and what's that gurgle at the end?"
+  },
+  {
+   "template": "tl_pour",
+   "bg": "bathroom",
+   "chapter": "SLOW OR FAST",
+   "title": [
+    "25 CUPS,",
+    "NO FLUSH"
+   ],
+   "a": "one cup at a time",
+   "b": "a bucket at once",
+   "narration": "Try it with a cup. HowStuffWorks says you can pour 25 cups of water into a toilet, one at a time, and still nothing will happen.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_pour",
+   "bg": "bathroom",
+   "chapter": "SLOW OR FAST",
+   "title": [
+    "IT JUST",
+    "SPILLS OVER"
+   ],
+   "a": "one cup at a time",
+   "b": "a bucket at once",
+   "narration": "Each cup raises the bowl just a little. The extra water immediately spills over the edge of the siphon tube and drains away, without ever starting a siphon.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_pour",
+   "bg": "bathroom",
+   "chapter": "SLOW OR FAST",
+   "title": [
+    "ALL AT",
+    "ONCE"
+   ],
+   "a": "one cup at a time",
+   "b": "a bucket at once",
+   "narration": "Now dump about 2 gallons in all at once. HowStuffWorks says pouring in that amount quickly makes the bowl flush, with the tank not involved at all.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_pour",
+   "bg": "bathroom",
+   "chapter": "SLOW OR FAST",
+   "title": [
+    "HOW FAST,",
+    "NOT HOW MUCH"
+   ],
+   "a": "slow: no flush",
+   "b": "fast: flush",
+   "narration": "So it isn't only how much water goes in. It's how fast it arrives. Only a quick rush can fill the whole tube and start the siphon.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_timer",
+   "bg": "bathroom",
+   "chapter": "SLOW OR FAST",
+   "title": [
+    "ONE BIG",
+    "RUSH"
+   ],
+   "mode": "empty",
+   "a": "about 3 seconds",
+   "b": "tank level",
+   "narration": "That's why the tank sits up high and empties in about three seconds. Its job isn't to supply a steady stream. Its job is to deliver one sudden rush.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE GURGLE",
+   "title": [
+    "THE",
+    "GURGLE"
+   ],
+   "mode": "gurgle",
+   "a": "air gets in",
+   "b": "gurgle",
+   "narration": "Back to a real flush. As the bowl runs low, the siphon runs out of water to pull. Then air gets into the siphon tube, making that distinctive gurgling sound.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE GURGLE",
+   "title": [
+    "SIPHON",
+    "BROKEN"
+   ],
+   "mode": "gurgle",
+   "a": "air gets in",
+   "b": "gurgle",
+   "narration": "That gurgle is the sound of the siphon breaking. With air in the tube, the pull stops, and the flush is over.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE GURGLE",
+   "title": [
+    "ALL",
+    "DONE"
+   ],
+   "mode": "gurgle",
+   "a": "air gets in",
+   "b": "gurgle",
+   "narration": "So the gurgle is usually just the normal sound of a siphon running out of water at the end of the flush. It's the toilet telling you it's done.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "THE",
+    "FLOAT"
+   ],
+   "mode": "fill",
+   "a": "float",
+   "b": "fill valve",
+   "narration": "Meanwhile, the tank is empty. As the water drops, the float drops with it, and HowStuffWorks says the valve turns the water on when the float falls.",
+   "source": "HowStuffWorks / Family Handyman"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "FLOAT UP,",
+    "WATER OFF"
+   ],
+   "mode": "fill",
+   "a": "float",
+   "b": "fill valve",
+   "narration": "Fresh water flows in. As the tank refills, the float rises, and when it reaches a certain level, the valve shuts the water off again.",
+   "source": "HowStuffWorks / Family Handyman"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "THE REFILL",
+    "TUBE"
+   ],
+   "mode": "fill",
+   "a": "refill tube",
+   "b": "overflow tube",
+   "narration": "Some of that incoming water takes a detour. Family Handyman says a refill tube sends water down the overflow tube to the bowl.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "SEAL",
+    "RESTORED"
+   ],
+   "mode": "refill",
+   "a": "float",
+   "b": "refill stream",
+   "narration": "HowStuffWorks says this refills the bowl slowly. And remember the seal? That slow top-up puts water back in the bend, blocking the sewer gases again.",
+   "source": "HowStuffWorks / Roto-Rooter"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "A SAFETY",
+    "DRAIN"
+   ],
+   "mode": "overflow",
+   "a": "water too high",
+   "b": "into the bowl",
+   "narration": "The overflow tube has a backup job too. If the water ever rises too high, it directs the extra water into the bowl instead of onto the floor.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_timer",
+   "bg": "bathroom",
+   "chapter": "THE REFILL",
+   "title": [
+    "READY",
+    "AGAIN"
+   ],
+   "mode": "refill",
+   "a": "half a minute or so",
+   "b": "tank level",
+   "narration": "All this refilling is slower than the flush itself. Family Handyman says it takes half a minute or so for the tank and bowl to be ready again.",
+   "source": "Family Handyman"
+  },
+  {
+   "template": "tl_bars",
+   "bg": "bathroom",
+   "chapter": "WATER PER FLUSH",
+   "title": [
+    "UP TO 6",
+    "GALLONS"
+   ],
+   "items": [
+    {
+     "label": "older toilet",
+     "val": 6
+    }
+   ],
+   "a": "gallons per flush",
+   "narration": "How much water goes down each time? According to the EPA, older toilets can use as much as 6 gallons per flush.",
+   "source": "EPA WaterSense"
+  },
+  {
+   "template": "tl_bars",
+   "bg": "bathroom",
+   "chapter": "WATER PER FLUSH",
+   "title": [
+    "LESS PER",
+    "FLUSH"
+   ],
+   "items": [
+    {
+     "label": "older toilet",
+     "val": 6
+    },
+    {
+     "label": "standard",
+     "val": 1.6
+    },
+    {
+     "label": "WaterSense",
+     "val": 1.28
+    }
+   ],
+   "a": "gallons per flush",
+   "narration": "Today's federal standard is 1.6 gallons per flush. Toilets with the EPA's WaterSense label use 1.28 gallons or less, which is 20 percent less water.",
+   "source": "EPA WaterSense"
+  },
+  {
+   "template": "tl_house",
+   "bg": "bathroom",
+   "chapter": "WATER PER FLUSH",
+   "title": [
+    "A BIG",
+    "SHARE"
+   ],
+   "val": "30",
+   "a": "toilets",
+   "b": "of indoor water",
+   "narration": "It adds up. The EPA says toilets account for nearly 30 percent of an average home's indoor water use. That's a lot of flushing.",
+   "source": "EPA WaterSense"
+  },
+  {
+   "template": "tl_house",
+   "bg": "bathroom",
+   "chapter": "WATER PER FLUSH",
+   "title": [
+    "13,000",
+    "GALLONS"
+   ],
+   "val": "30",
+   "a": "toilets",
+   "b": "13,000 gal a year",
+   "narration": "The EPA estimates that swapping old toilets for WaterSense models can save a home nearly 13,000 gallons of water every year.",
+   "source": "EPA WaterSense"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TANK, RUSH,",
+    "SIPHON"
+   ],
+   "a": "tank",
+   "b": "siphon",
+   "narration": "So here's the answer. The tank dumps its water in a few seconds, the rush fills the curved trapway, and a siphon pulls the bowl empty.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "tl_cut",
+   "bg": "bathroom",
+   "chapter": "THE ANSWER",
+   "title": [
+    "GURGLE,",
+    "REFILL, SEAL"
+   ],
+   "mode": "refill",
+   "a": "float",
+   "b": "refill stream",
+   "narration": "Air breaks the siphon with a gurgle, the float lets fresh water back into the tank, and a slow trickle refills the bowl to seal out the sewer.",
+   "source": "HowStuffWorks / Roto-Rooter"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "toilet",
+   "title": [
+    "WHY SO",
+    "WEAK?"
+   ],
+   "narration": "Here's one for you. If speed is what starts the siphon, what do you think a weak, slow flush is missing? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "This is a curved passage inside the toilet that traps water to block sewer gases.",
+   "scene": 2,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "It takes half a minute or so for the tank and bowl to refill after you flush.",
+   "scene": 3,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "The siphon sucked the water out of the bowl and down the sewer pipe.",
+   "scene": 5,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "just below the top of the trapway.",
+   "scene": 6,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "It holds several gallons of water, which it takes perhaps 30 to 60 seconds to accumulate.",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When you push on the handle, it pulls the chain, which is connected to the flush valve.",
+   "scene": 8,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "a rubber stopper that acts as a gateway to the bowl, siphon and trapway.",
+   "scene": 9,
+   "url": "https://www.howitworksdaily.com/how-does-a-toilet-work/",
+   "source": "How It Works"
+  },
+  {
+   "claim": "When you flush, all of the water in the tank is dumped into the bowl in about three seconds",
+   "scene": 10,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The release of the tank's water occurs in roughly three seconds.",
+   "scene": 11,
+   "url": "https://www.howitworksdaily.com/how-does-a-toilet-work/",
+   "source": "How It Works"
+  },
+  {
+   "claim": "The float drops as the tank empties, opening the fill valve, and the flapper drops back onto its seat.",
+   "scene": 12,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "In most toilets, the bowl has been molded so that the water enters the rim, and some of it drains out through holes in the rim.",
+   "scene": 13,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The lifted flapper releases tank water into the bowl via rim jets and the larger siphon jet.",
+   "scene": 14,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "It releases most of the water directly into the siphon tube.",
+   "scene": 15,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This water forms an airtight seal that blocks sewer gases from traveling back up the pipe.",
+   "scene": 20,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "Instead, they're built with an internal toilet trapway.",
+   "scene": 22,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "This built-in toilet trap can also come in handy, especially if you've dropped a toy or flushed keys down the toilet.",
+   "scene": 23,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "Water rushing over the top of the trapway creates suction, evacuating the waste and water from the bowl.",
+   "scene": 24,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "You've poured enough water into the bowl fast enough to fill the siphon tube.",
+   "scene": 24,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "And once the tube was filled, the rest was automatic.",
+   "scene": 26,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "you can pour 25 cups (6 L) of water into a toilet, one at a time, and still, nothing will happen.",
+   "scene": 30,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the extra water immediately spills over the edge of the siphon tube and drains away.",
+   "scene": 33,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "pouring in this amount of water causes the bowl to flush",
+   "scene": 34,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "air entered the siphon tube, producing that distinctive gurgling sound",
+   "scene": 37,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The valve turns the water on when the filler float (or ball float) falls.",
+   "scene": 40,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "As the tank refills, the float rises, and when it reaches a certain level the refill valve shuts off.",
+   "scene": 41,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "As the tank water rises, it lifts the float until it shuts off the fill valve.",
+   "scene": 41,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "The refill tube sends water down the overflow tube to the bowl.",
+   "scene": 42,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "This refills the bowl slowly.",
+   "scene": 43,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "directing the extra water into the bowl instead of onto the floor.",
+   "scene": 44,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "use as much as 6 gallons per flush.",
+   "scene": 46,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  },
+  {
+   "claim": "the current federal standard of 1.6 gallons per flush.",
+   "scene": 47,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  },
+  {
+   "claim": "use 1.28 gallons per flush or less.",
+   "scene": 47,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  },
+  {
+   "claim": "This is 20 percent less water.",
+   "scene": 47,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  },
+  {
+   "claim": "accounting for nearly 30 percent of an average home's indoor water consumption.",
+   "scene": 48,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  },
+  {
+   "claim": "nearly 13,000 gallons of water savings for your home every year.",
+   "scene": 49,
+   "url": "https://www.epa.gov/watersense/residential-toilets",
+   "source": "EPA WaterSense"
+  }
+ ]
+}

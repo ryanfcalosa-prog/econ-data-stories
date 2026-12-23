@@ -280,17 +280,19 @@ def check(spec, fmt="short"):
             if len(v) >= 2 and max(v) / min(v) > 50:
                 errs.append(f"scene {i}: scale values differ more than 50x ({min(v):g} vs {max(v):g}), the small ones become invisible; use number or compare instead")
     # sensitive comparisons: no ranking of ethnic groups, nationalities or sexes
-    ETH = r"\b(asian|african|european|caucasian|black people|white people|hispanic|latino|arab|indian people|chinese people|ethnic|ancestry|race|races)\b"
+    ETH = r"\b(asian|african|european|caucasian|black people|white people|hispanic|latino|arab|indian people|chinese people|ethnic|ancestry)\b"
+    # "race" alone is often a contest ("the race", "race to boil"); only flag it next to words about people
+    RACE = r"\braces?\b(?=.*\b(people|human|skin|genetic|population|ancestr))|\b(people|human|skin|genetic|population|ancestr)\w*\b.*\braces?\b"
     for i, s in enumerate(sc, 1):
         blob = json.dumps(s).lower()
-        if re.search(ETH, blob):
+        if re.search(ETH, blob) or re.search(RACE, blob):
             errs.append(f"scene {i}: compares ethnic groups or ancestry; Molipedia does not do that, explain the mechanism instead")
         L, R = s.get("left") or {}, s.get("right") or {}
         people = {"man", "woman", "person", "boy", "girl", "baby", "older_person", "older_man", "older_woman"}
         if s.get("template") == "compare" and L.get("object") in people and R.get("object") in people and (L.get("good") or R.get("good")):
             errs.append(f"scene {i}: do not mark one group of people as good and another as bad; set good to false on both or compare things instead")
     for c in claims:
-        if re.search(ETH, (c.get("claim") or "").lower()):
+        if re.search(ETH, (c.get("claim") or "").lower()) or re.search(RACE, (c.get("claim") or "").lower()):
             errs.append(f"claim '{c.get('claim', '')[:40]}' compares ethnic groups; drop it")
     # variety: one picture should not be the main character of almost every scene
     from collections import Counter

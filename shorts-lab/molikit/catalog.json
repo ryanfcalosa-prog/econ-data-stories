@@ -2068,6 +2068,196 @@
    },
    "custom": true
   },
+  "th_cool": {
+   "desc": "Thermos: an open mug of coffee and a closed flask side by side, each with a thermometer. On a loop the clock hand spins; the mug's steam thins out and its thermometer falls, while the flask's thermometer barely moves. mode cold: a glass of ice water next to a flask of ice water; the glass's ice melts and its thermometer climbs while the flask's stays low.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_ways": {
+   "desc": "Thermos: three panels for the three ways heat moves. Conduction: a metal spoon in hot coffee glows red from the bottom up as its atoms jiggle. Convection: warm air rises off a mug and loops round in a circle. Radiation: wavy orange rays spread out from a campfire. mode cond, conv or rad: that panel grows and the others dim.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_flask": {
+   "desc": "Thermos: one big flask cut open: outer case, an empty gap, a silvery inner bottle and the drink, with a stopper on top. mode hot: coffee steams inside and small orange heat arrows bounce back off the inner wall; cold: ice cubes bob in blue water and blue arrows from outside bounce off the outer wall; gap: the empty gap between the walls pulses with red dots so it stands out; open: the stopper lifts and a puff escapes, then it drops back.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_atoms": {
+   "desc": "Thermos: a close-up slice of the two walls. The hot inner wall's atoms jiggle hard; the outer wall's atoms barely move. mode air: air molecules fill the gap, bump the hot wall, speed up and carry the jiggle across to the outer wall, which starts to shake; vacuum: the gap is empty, the jiggle has nothing to pass to, and the outer wall stays calm.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_mirror": {
+   "desc": "Thermos: the hot drink on the left gives off wavy orange infrared rays toward a wall on the right. mode silver: the wall is a shiny mirror and the rays bounce straight back into the drink; plain: the wall is dull and the rays pass through and fade away outside.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_leak": {
+   "desc": "Thermos: the top of the flask up close, cut open, with the hot drink below. Thin red heat arrows creep up through the stopper and slip out into the room as faint wisps. mode lid: the lid pops open again and again and a puff of warm air escapes each time.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_steel": {
+   "desc": "Thermos: two flasks cut open side by side and rocking gently. Left: a classic flask with a fragile silvered glass bottle inside, which wobbles with a hairline crack flashing. Right: an all-steel flask with two stainless steel walls and a polished inner wall that glints as a highlight sweeps down it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "th_bars": {
+   "desc": "Thermos: a small flask beside bars (items: label, val) that grow to their values while a clock hand spins; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "tl_cut": {
+   "desc": "Toilet: the whole toilet cut open from the side on a loop: tank on top, bowl below, S-shaped trapway to the floor drain. The flapper lifts, the tank water drops into the bowl, the trapway fills and the bowl empties down the drain, a few air bubbles gurgle, then the float rises as the tank refills and a thin stream tops the bowl back up. mode refill: the same loop with the float and the refill stream circled.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_tank": {
+   "desc": "Toilet: the tank up close, cut open: handle and chain, the rubber flapper over the hole at the bottom, the overflow tube and the fill valve with its float. mode lift: the handle tips, the chain pulls the flapper up and the water swirls down the hole; fill: the float rides up as water rises, a stream from the fill valve and a thin refill tube trickles into the overflow tube; overflow: the water climbs to the top of the overflow tube and spills down into it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_bowl": {
+   "desc": "Toilet: the bowl cut open with the hollow rim around its top. Tank water races round the rim and sprays down from small rim holes in thin streams, while a bigger jet at the bottom shoots water straight into the trapway; the water in the bowl swirls and rises.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_trap": {
+   "desc": "Toilet: the S-shaped trapway up close, from the bottom of the bowl, up over a bend and down to the drain. mode seal: water rests in the low part just under the top of the bend while green sewer-gas puffs rise from the drain and bounce off the water; siphon: water fills the whole tube and races over the bend and down, the bowl level falls; gurgle: the bowl runs low, air bubbles slip into the tube and sound rings pop out; catch: a toy duck bobs, stuck at the bottom of the bend.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_pour": {
+   "desc": "Toilet: two small bowl-and-trapway cutaways side by side. Left: a cup tips a thin stream in, one cup after another; the bowl level stays put and the extra just trickles over the bend. Right: a bucket dumps a big gush all at once; the trapway fills completely and the bowl empties down the drain.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_timer": {
+   "desc": "Toilet: a stopwatch beside a tank-level gauge. mode empty: the gauge drops from full to empty in a quick sweep of the stopwatch hand; refill: the gauge creeps back up while the hand goes much further round.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "tl_bars": {
+   "desc": "Toilet: a row of water jugs beside bars (items: label, val) that grow to their values, each bar filling with rippling water; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "tl_house": {
+   "desc": "Toilet: a house outline with water drops falling into it; beside it a ring chart of the home's indoor water use where one slice (the toilet's share, val) grows and pulses while the percentage counts up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "val": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "wm_load": {
    "desc": "Washer: a front-loading washer; a white shirt with a green grass stain flies in an arc into the open door. mode spin: the door is shut and the drum turns with clothes inside; clean: the shirt comes back out with no stain.",
    "fields": {
@@ -2230,6 +2420,7 @@
   "corn_kernel_dry": "dried-out, wrinkled corn kernel",
   "popcorn_puff": "one popped popcorn flake",
   "smoke_alarm": "ceiling smoke alarm (side view, beeping)",
+  "thermos": "vacuum flask / thermos (cut-away, hot drink inside)",
   "washing_machine": "front-loading washing machine (front view)"
  },
  "moods": [

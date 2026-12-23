@@ -1,0 +1,20 @@
+{
+ "title": "Hot and Cold",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "How Does a Thermos Keep Ice Water Cold? #shorts", "description": "One job, both directions.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#thermos"], "tags": ["thermos", "vacuum flask", "how does a thermos work", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "thermos", "title": ["HOT AND", "COLD?"], "narration": "A thermos keeps coffee hot. So why does the very same bottle keep ice water cold? It isn't doing two different jobs. It's doing just one."},
+  {"template": "th_flask", "bg": "kitchen", "chapter": "BOTH WAYS", "title": ["BOTH", "DIRECTIONS"], "mode": "cold", "a": "heat stays out", "b": "stopper", "narration": "Thermos says the vacuum creates thermal isolation in both directions. It doesn't care which side the heat is on.", "source": "Thermos"},
+  {"template": "th_cool", "bg": "kitchen", "chapter": "THE PROOF", "title": ["ICE ON A", "HOT DAY"], "mode": "cold", "a": "open glass", "b": "flask", "narration": "That's why the same vacuum keeps your ice water cold on a 90-degree day and your coffee hot on a winter commute.", "source": "Thermos"},
+  {"template": "th_leak", "bg": "kitchen", "chapter": "THE LID", "title": ["STOP", "PEEKING"], "mode": "lid", "a": "lid open", "b": "warm air out", "narration": "The weak spot is the top. Thermos says performance depends partly on how often the lid is opened.", "source": "Thermos"},
+  {"template": "th_flask", "bg": "kitchen", "chapter": "A HEAD START", "title": ["PRE-", "CHILL"], "mode": "open", "a": "pre-chill", "b": "stopper", "narration": "Pre-chilling the bottle first primes the inner wall temperature, and Thermos says it can add hours to how long it works.", "source": "Thermos"},
+  {"template": "outro", "bg": "kitchen", "hero": "thermos", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know why the gap between the two walls is empty. Full video below."}
+ ],
+ "claims": [
+  {"claim": "the vacuum creates thermal isolation in both directions.", "scene": 2, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"},
+  {"claim": "keeps your ice water cold on a 90-degree day keeps your coffee hot on a winter commute.", "scene": 3, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"},
+  {"claim": "how often the lid is opened", "scene": 4, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"},
+  {"claim": "primes the inner wall temperature and can add hours to effective performance.", "scene": 5, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"}
+ ]
+}

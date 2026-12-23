@@ -1,0 +1,20 @@
+{
+ "title": "The Empty Gap",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Is There Nothing Inside a Thermos Wall? #shorts", "description": "The vacuum is the trick.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#thermos"], "tags": ["thermos", "vacuum flask", "how does a thermos work", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "thermos", "title": ["THE EMPTY", "PART"], "narration": "The most important part of a thermos is something you can't even see. It's an empty gap between two walls, and it's empty on purpose."},
+  {"template": "th_atoms", "bg": "micro", "chapter": "WITH AIR", "title": ["AIR", "LEAKS"], "mode": "air", "narration": "With air in that gap, molecules bump the hot inner wall and carry the heat across, while the air swirls and carries even more.", "source": "Thermos"},
+  {"template": "th_atoms", "bg": "micro", "chapter": "NO AIR", "title": ["NOTHING TO", "BUMP"], "mode": "vacuum", "narration": "Take the air out, and HowStuffWorks says that without atoms, you eliminate conduction and convection completely.", "source": "HowStuffWorks"},
+  {"template": "th_bars", "bg": "kitchen", "chapter": "THE DIFFERENCE", "title": ["4 TO 6", "TIMES"], "items": [{"label": "air gap", "val": 1}, {"label": "vacuum", "val": 4}], "a": "times as long", "narration": "Thermos says vacuum bottles typically keep drinks cold 4 to 6 times longer than bottles with just an air gap.", "source": "Thermos"},
+  {"template": "th_mirror", "bg": "kitchen", "chapter": "THE MIRROR", "title": ["A", "MIRROR"], "mode": "silver", "narration": "The last path is radiation, so the inner wall is made shiny like a mirror, bouncing infrared heat back inside.", "source": "HowStuffWorks"},
+  {"template": "outro", "bg": "kitchen", "hero": "thermos", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know why the same flask keeps ice water cold too. Full video below."}
+ ],
+ "claims": [
+  {"claim": "Convection is eliminated — there's no air to circulate and carry heat.", "scene": 2, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"},
+  {"claim": "Without atoms you eliminate conduction and convection completely.", "scene": 3, "url": "https://home.howstuffworks.com/thermos.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "typically keep drinks cold 4–6x longer than an air-gap double-wall bottle.", "scene": 4, "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products", "source": "Thermos"},
+  {"claim": "The glass is silvered (like a mirror) to reduce infrared radiation.", "scene": 5, "url": "https://home.howstuffworks.com/thermos.htm/printable", "source": "HowStuffWorks"}
+ ]
+}

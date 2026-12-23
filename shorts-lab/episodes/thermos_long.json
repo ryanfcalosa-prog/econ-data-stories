@@ -1,0 +1,913 @@
+{
+ "title": "How a Thermos Works",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Does a Thermos Keep Drinks Hot AND Cold?",
+  "description": "Two walls, an empty gap and a mirror: a flask blocks conduction, convection and radiation, in both directions. The stopper is where the heat finally slips out.",
+  "hashtags": [
+   "#science",
+   "#thermos",
+   "#physics"
+  ],
+  "tags": [
+   "thermos",
+   "vacuum flask",
+   "how does a thermos work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "thermos",
+   "title": [
+    "HOT OR",
+    "COLD?"
+   ],
+   "narration": "Pour hot coffee into a flask in the morning, and it can still be steaming at lunch. Pour ice water in instead, and it stays icy. How does one bottle do both?"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "THE",
+    "RACE"
+   ],
+   "a": "open mug",
+   "b": "flask",
+   "narration": "Here's the race. An open mug of coffee loses its heat fast. Explain that Stuff says uncovered coffee can go from piping hot to cold in less than an hour.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "SEVERAL",
+    "HOURS"
+   ],
+   "a": "open mug",
+   "b": "flask",
+   "narration": "Put the same coffee in a good flask, and it can stay hot for several hours. The flask doesn't heat anything. It just stops the heat from leaving.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "COLD",
+    "TOO"
+   ],
+   "mode": "cold",
+   "a": "open glass",
+   "b": "flask",
+   "narration": "And it works the other way too. Thermos says the same vacuum keeps your ice water cold on a 90-degree day and your coffee hot on a winter commute.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "NO HEATER,",
+    "NO COOLER"
+   ],
+   "mode": "cold",
+   "a": "open glass",
+   "b": "flask",
+   "narration": "So a flask isn't a heater or a cooler. HowStuffWorks says it simply lets its contents keep their temperature nearly constant for a long period of time.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "THREE",
+    "WAYS"
+   ],
+   "narration": "To see how, you need to know how heat travels. There are three ways: conduction, convection and radiation. A flask has to fight all three at once.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "HOT TO",
+    "COLD"
+   ],
+   "mode": "conv",
+   "narration": "First, one rule. Heat always flows from hot to cold. Hot coffee warms the room around it, and a warm room warms ice water. A flask's whole job is to slow that flow.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "BY",
+    "TOUCH"
+   ],
+   "mode": "cond",
+   "narration": "Conduction is heat passing by touch. Hot, jiggling atoms bump their neighbors and the jiggle spreads, like heat climbing up a metal spoon left in hot coffee.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "BY",
+    "FLOW"
+   ],
+   "mode": "conv",
+   "narration": "Convection is heat carried by moving air or liquid. Warm air rises off your mug, cooler air slides in to take its place, and the loop keeps carrying heat away.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "BY",
+    "GLOW"
+   ],
+   "mode": "rad",
+   "narration": "Radiation is heat sent out as invisible infrared light. It's the warmth you feel on your face from a campfire, even standing a few steps back.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "HOW HEAT MOVES",
+   "title": [
+    "BLOCK ALL",
+    "THREE"
+   ],
+   "narration": "HowStuffWorks puts the goal simply: to build a good thermos, you want to reduce these three heat transfer phenomena as much as possible.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "TWO WALLS",
+   "title": [
+    "TWO",
+    "WALLS"
+   ],
+   "mode": "gap",
+   "a": "inner wall",
+   "b": "the gap",
+   "narration": "So let's cut a flask open. Explain that Stuff calls it a bit like a super-insulated jug. Inside there isn't one wall, but two, with a gap between them.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "TWO WALLS",
+   "title": [
+    "A BOTTLE IN",
+    "A BOTTLE"
+   ],
+   "mode": "hot",
+   "a": "inner bottle",
+   "b": "outer case",
+   "narration": "Picture a bottle inside a bottle. The drink touches only the inner one, and the outer one is what your hand holds. Between them sits the gap.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "TWO WALLS",
+   "title": [
+    "GLASS AND",
+    "NOTHING"
+   ],
+   "mode": "gap",
+   "a": "inner wall",
+   "b": "the gap",
+   "narration": "In a classic flask, those are two layers of glass with a vacuum in between. HowStuffWorks says inside a thermos is glass, and around the glass is a vacuum.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "TWO WALLS",
+   "title": [
+    "NO AIR",
+    "INSIDE"
+   ],
+   "mode": "gap",
+   "a": "inner wall",
+   "b": "near-vacuum",
+   "narration": "Thermos describes it plainly: the space between those two walls is not filled with air. The air is removed to create a near-vacuum.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "TWO WALLS",
+   "title": [
+    "THE EMPTY",
+    "HEART"
+   ],
+   "mode": "gap",
+   "a": "inner wall",
+   "b": "near-vacuum",
+   "narration": "That empty gap is the heart of the trick. It's the most important part of the flask, even though you can't see it and there's almost nothing in it.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE VACUUM",
+   "title": [
+    "AIR IN",
+    "THE GAP"
+   ],
+   "mode": "air",
+   "narration": "Here's why empty matters. With air in the gap, hot atoms on the inner wall bump air molecules, and those molecules carry the heat across to the outer wall.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE VACUUM",
+   "title": [
+    "TWO",
+    "LEAKS"
+   ],
+   "mode": "air",
+   "narration": "That air also swirls around, which is convection. So a gap full of air still leaks heat in two ways at once, by touch and by flow.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE VACUUM",
+   "title": [
+    "NOTHING TO",
+    "BUMP"
+   ],
+   "mode": "vacuum",
+   "narration": "Now take the air out. HowStuffWorks says that without atoms, you eliminate conduction and convection completely. There's nothing left in the gap to pass the jiggle along.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE VACUUM",
+   "title": [
+    "TWO PATHS",
+    "BLOCKED"
+   ],
+   "mode": "vacuum",
+   "narration": "Explain that Stuff agrees that the vacuum prevents conduction. Thermos adds that convection is eliminated, because there's no air to circulate and carry heat.",
+   "source": "Explain that Stuff / Thermos"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE VACUUM",
+   "title": [
+    "NO",
+    "SWIRL"
+   ],
+   "mode": "vacuum",
+   "narration": "Hackaday makes the same point: the near-vacuum between the inner and outer flasks helps to further prevent heat loss by convection.",
+   "source": "Hackaday"
+  },
+  {
+   "template": "th_bars",
+   "bg": "kitchen",
+   "chapter": "THE VACUUM",
+   "title": [
+    "JUST AN",
+    "AIR GAP"
+   ],
+   "items": [
+    {
+     "label": "air gap",
+     "val": 6
+    }
+   ],
+   "a": "hours cold, up to",
+   "narration": "How much does the vacuum matter? Thermos says bottles with just an air gap typically keep drinks cold for 3 to 6 hours.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_bars",
+   "bg": "kitchen",
+   "chapter": "THE VACUUM",
+   "title": [
+    "4 TO 6",
+    "TIMES"
+   ],
+   "items": [
+    {
+     "label": "air gap",
+     "val": 1
+    },
+    {
+     "label": "vacuum",
+     "val": 4
+    }
+   ],
+   "a": "times as long",
+   "narration": "With a vacuum instead, Thermos says bottles typically keep drinks cold 4 to 6 times longer than an air-gap bottle. Same shape, but nothing in the gap.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_mirror",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "ONE PATH",
+    "LEFT"
+   ],
+   "mode": "plain",
+   "narration": "But one path is left. Radiation doesn't need any atoms at all. Infrared light can cross an empty gap, the same way sunlight crosses empty space to reach us.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_mirror",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "A",
+    "MIRROR"
+   ],
+   "mode": "silver",
+   "narration": "So the walls get a mirror. HowStuffWorks says the glass is silvered, like a mirror, to reduce infrared radiation.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_mirror",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "RIGHT BACK",
+    "IN"
+   ],
+   "mode": "silver",
+   "narration": "Explain that Stuff says the reflective lining of the inner chamber reflects that heat straight back in again. The heat leaves the coffee, hits the mirror and heads home.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_mirror",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "POLISHED",
+    "STEEL"
+   ],
+   "mode": "silver",
+   "narration": "Thermos says radiation is significantly reduced, not stopped completely. Its steel bottles do the same job with inner walls polished to a reflective finish.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_steel",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "THE SHINE",
+    "MATTERS"
+   ],
+   "a": "silvered glass",
+   "b": "polished steel",
+   "narration": "That's why the inside of an old glass flask looks like a mirror, and why a good steel bottle is so shiny inside. The shine is doing real work.",
+   "source": "HowStuffWorks / Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "FEW WAYS",
+    "OUT"
+   ],
+   "mode": "hot",
+   "a": "heat bounces back",
+   "b": "stopper",
+   "narration": "Put it all together. The vacuum blocks conduction and convection, and the mirror sends radiation back. The heat inside has very few ways out.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "thermos",
+   "title": [
+    "COLD TOO?",
+    "LEAKS?"
+   ],
+   "narration": "So the flask blocks heat with emptiness and a mirror. Moli has two more questions. Why does it work for cold drinks too, and where does the heat finally escape?"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "BOTH WAYS",
+   "title": [
+    "EITHER",
+    "WAY"
+   ],
+   "mode": "cold",
+   "a": "heat stays out",
+   "b": "stopper",
+   "narration": "The flask doesn't know whether your drink is hot or cold. It just slows heat moving through its walls, in either direction.",
+   "source": "HowStuffWorks / Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "BOTH WAYS",
+   "title": [
+    "BOTH",
+    "DIRECTIONS"
+   ],
+   "mode": "cold",
+   "a": "heat stays out",
+   "b": "stopper",
+   "narration": "Thermos says the vacuum creates thermal isolation in both directions. With ice water, the heat is outside, trying to get in, and the same walls hold it back.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "BOTH WAYS",
+   "title": [
+    "SLOW",
+    "MELT"
+   ],
+   "mode": "cold",
+   "a": "heat stays out",
+   "b": "stopper",
+   "narration": "So the ice melts slowly. Heat from a warm room has the same hard time getting in that heat from hot coffee has getting out.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "BOTH WAYS",
+   "title": [
+    "GLASS VS",
+    "FLASK"
+   ],
+   "mode": "cold",
+   "a": "open glass",
+   "b": "flask",
+   "narration": "Compare an open glass of ice water. Its ice melts away and the water warms up, while the ice water in the flask stays cold.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "THE",
+    "STOPPER"
+   ],
+   "a": "stopper",
+   "b": "slow leak",
+   "narration": "No flask is perfect, though. Explain that Stuff says some heat still escapes, or gets in, eventually, and mostly through the stopper.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "THE ONE",
+    "OPENING"
+   ],
+   "a": "stopper",
+   "b": "slow leak",
+   "narration": "That's the one part the double wall can't wrap around, because you need an opening to fill the flask and pour from it.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "A TIGHT",
+    "SEAL"
+   ],
+   "a": "stopper",
+   "b": "no air flow",
+   "narration": "The stopper still does a job. Explain that Stuff says the tight stopper keeps air from entering or leaving the flask, so convection isn't possible either.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "KEEP IT",
+    "TIGHT"
+   ],
+   "mode": "lid",
+   "a": "lid open",
+   "b": "warm air out",
+   "narration": "So a loose or missing stopper undoes a lot of the work. Without it, warm air can simply flow out of the top, and the walls can't help.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "LID",
+    "OFF"
+   ],
+   "mode": "lid",
+   "a": "lid open",
+   "b": "warm air out",
+   "narration": "Hackaday says the lid seals off the chamber and prevents heat transfer by both convection and evaporation. Every time it comes off, some warm, moist air escapes.",
+   "source": "Hackaday"
+  },
+  {
+   "template": "th_leak",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "STOP",
+    "PEEKING"
+   ],
+   "mode": "lid",
+   "a": "lid open",
+   "b": "warm air out",
+   "narration": "That's why Thermos says performance depends partly on how often the lid is opened. Each peek lets a little heat out, or a little warmth in.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "THE WEAK SPOT",
+   "title": [
+    "A HEAD",
+    "START"
+   ],
+   "mode": "open",
+   "a": "pre-heat",
+   "b": "stopper",
+   "narration": "Thermos also suggests a head start. Pre-heating or pre-chilling the bottle primes the inner wall temperature and can add hours to effective performance.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_steel",
+   "bg": "kitchen",
+   "chapter": "GLASS OR STEEL",
+   "title": [
+    "THE GLASS",
+    "FLASK"
+   ],
+   "narration": "Classic flasks used a glass bottle inside. Hackaday says back when flasks were lined with glass, they had a silver coating that prevented heat loss by radiation.",
+   "source": "Hackaday"
+  },
+  {
+   "template": "th_steel",
+   "bg": "kitchen",
+   "chapter": "GLASS OR STEEL",
+   "title": [
+    "UNBREAKABLE"
+   ],
+   "a": "glass inside",
+   "b": "stainless steel",
+   "narration": "Glass is fragile, though. Explain that Stuff says unbreakable flasks do away with the glass and use two layers of stainless steel instead.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_steel",
+   "bg": "kitchen",
+   "chapter": "GLASS OR STEEL",
+   "title": [
+    "MOSTLY",
+    "STEEL"
+   ],
+   "a": "glass inside",
+   "b": "18% chromium",
+   "narration": "Hackaday notes today's flasks are much more likely to be lined with steel. Thermos says its steel has 18 percent chromium and 8 percent nickel.",
+   "source": "Hackaday / Thermos"
+  },
+  {
+   "template": "th_steel",
+   "bg": "kitchen",
+   "chapter": "GLASS OR STEEL",
+   "title": [
+    "SAME",
+    "IDEA"
+   ],
+   "narration": "The idea stays the same in both. Two walls, a near-vacuum between them and a shiny inner surface. Only the material changed.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_bars",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "UP TO",
+    "24 HOURS"
+   ],
+   "items": [
+    {
+     "label": "cold",
+     "val": 24
+    },
+    {
+     "label": "hot",
+     "val": 12
+    }
+   ],
+   "a": "hours, up to",
+   "narration": "So how long does it last? In its own lab tests, Thermos says its vacuum bottles keep drinks cold for up to 24 hours and hot for up to 12.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_bars",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "THE MAKER'S",
+    "FIGURE"
+   ],
+   "items": [
+    {
+     "label": "cold",
+     "val": 24
+    },
+    {
+     "label": "hot",
+     "val": 12
+    }
+   ],
+   "a": "hours, up to",
+   "narration": "Notice that cold lasts longer than hot. Those are the maker's lab figures, and real results depend on the bottle's size, the drink, the room and the lid.",
+   "source": "Thermos"
+  },
+  {
+   "template": "th_cool",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "A LONG",
+    "SHOT"
+   ],
+   "a": "open mug",
+   "b": "flask",
+   "narration": "Either way, it beats an open mug by a long shot. The mug can lose its heat in under an hour, while a good flask holds it for several hours.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "th_ways",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ALL THREE",
+    "BLOCKED"
+   ],
+   "narration": "So here's the answer. Heat moves by conduction, convection and radiation, and a flask is built to block all three at once.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_atoms",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "EMPTY",
+    "GAP"
+   ],
+   "mode": "vacuum",
+   "narration": "The near-vacuum between two walls leaves almost no atoms to carry heat, either by touch or by flow.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "th_mirror",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "MIRROR AND",
+    "STOPPER"
+   ],
+   "mode": "silver",
+   "narration": "A mirror wall bounces radiation back, and a tight stopper guards the one opening, where most of the leftover heat slips out.",
+   "source": "HowStuffWorks / Explain that Stuff"
+  },
+  {
+   "template": "th_flask",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "IT JUST",
+    "WAITS"
+   ],
+   "mode": "cold",
+   "a": "heat stays out",
+   "b": "stopper",
+   "narration": "The flask never makes heat or cold. It just stands in the way, in both directions, for hours.",
+   "source": "Thermos"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "thermos",
+   "title": [
+    "WARM PLUS",
+    "ICE?"
+   ],
+   "narration": "Here's one for you. If a flask just blocks heat both ways, what do you think happens to a warm drink with an ice cube floating in it? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "less than an hour",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "several hours",
+   "scene": 3,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "keep its temperature nearly constant for a long period of time",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/thermos.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "keeps your ice water cold on a 90-degree day keeps your coffee hot on a winter commute.",
+   "scene": 4,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "To build a good thermos, what you want to do is reduce these three heat transfer phenomena as much as possible.",
+   "scene": 6,
+   "url": "https://home.howstuffworks.com/thermos.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Some heat still escapes (or gets in) eventually, mostly through the stopper.",
+   "scene": 7,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The glass is silvered (like a mirror) to reduce infrared radiation.",
+   "scene": 10,
+   "url": "https://home.howstuffworks.com/thermos.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A vacuum flask is a bit like a super-insulated jug",
+   "scene": 12,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "two layers of glass with a vacuum in between",
+   "scene": 12,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The space between those two walls is not filled with air.",
+   "scene": 13,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "Inside a thermos is glass, and around the glass is a vacuum.",
+   "scene": 14,
+   "url": "https://home.howstuffworks.com/thermos.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the air is removed to create a near-vacuum.",
+   "scene": 15,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "Without atoms you eliminate conduction and convection completely.",
+   "scene": 17,
+   "url": "https://home.howstuffworks.com/thermos.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Convection is eliminated — there's no air to circulate and carry heat.",
+   "scene": 18,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "The vacuum prevents conduction.",
+   "scene": 20,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The near-vacuum between the inner and outer flasks helps to further prevent heat loss by convection.",
+   "scene": 21,
+   "url": "https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask",
+   "source": "Hackaday"
+  },
+  {
+   "claim": "Drinks typically stay cold for 3–6 hours.",
+   "scene": 22,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "typically keep drinks cold 4–6x longer than an air-gap double-wall bottle.",
+   "scene": 23,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "Radiation is significantly reduced.",
+   "scene": 24,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "The reflective lining of the inner chamber reflects it straight back in again.",
+   "scene": 26,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the inner walls of high-quality vacuum bottles are polished to a reflective finish.",
+   "scene": 27,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "the vacuum creates thermal isolation in both directions.",
+   "scene": 31,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "The tight stopper prevents air from entering or leaving the flask, so convection isn't possible either.",
+   "scene": 37,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "seals off the chamber and prevents heat transfer by both convection and evaporation.",
+   "scene": 39,
+   "url": "https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask",
+   "source": "Hackaday"
+  },
+  {
+   "claim": "how often the lid is opened",
+   "scene": 40,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "primes the inner wall temperature and can add hours to effective performance.",
+   "scene": 41,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "Back when the flasks were lined with glass, they had a silver coating that prevented heat lost by radiation.",
+   "scene": 42,
+   "url": "https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask",
+   "source": "Hackaday"
+  },
+  {
+   "claim": "Unbreakable flasks do away with the glass",
+   "scene": 43,
+   "url": "https://www.explainthatstuff.com/vacuumflasks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "today's flasks are much more likely to be lined with steel instead.",
+   "scene": 44,
+   "url": "https://hackaday.com/2021/10/21/the-incredible-tech-of-the-vacuum-seal-flask",
+   "source": "Hackaday"
+  },
+  {
+   "claim": "18% chromium and 8% nickel.",
+   "scene": 44,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  },
+  {
+   "claim": "Drinks stay cold for up to 24 hours and hot for up to 12.",
+   "scene": 46,
+   "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "source": "Thermos"
+  }
+ ]
+}

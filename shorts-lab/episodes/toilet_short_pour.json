@@ -1,0 +1,22 @@
+{
+ "title": "Cup or Bucket",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Won't a Toilet Flush If You Pour Slowly? #shorts", "description": "Speed starts the siphon.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#toilet"], "tags": ["toilet", "how does a toilet flush", "toilet siphon", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "bathroom", "hero": "toilet", "title": ["CUP OR", "BUCKET?"], "narration": "Pour water into a toilet one cup at a time, and nothing happens. Dump in a bucket, and it flushes. The secret is speed."},
+  {"template": "tl_pour", "bg": "bathroom", "chapter": "SLOW", "title": ["25 CUPS,", "NO FLUSH"], "a": "one cup at a time", "b": "a bucket at once", "narration": "HowStuffWorks says you can pour 25 cups into a toilet, one at a time, and the extra just spills over the edge of the siphon tube.", "source": "HowStuffWorks"},
+  {"template": "tl_pour", "bg": "bathroom", "chapter": "FAST", "title": ["ALL AT", "ONCE"], "a": "slow: no flush", "b": "fast: flush", "narration": "Dump about 2 gallons in at once, though, and the bowl flushes, with no tank needed at all.", "source": "HowStuffWorks"},
+  {"template": "tl_trap", "bg": "bathroom", "chapter": "THE SIPHON", "title": ["A", "SIPHON"], "mode": "siphon", "a": "tube full", "b": "down the drain", "narration": "A quick rush fills the whole curved tube behind the bowl. Once it's full, the siphon pulls the rest of the water down the drain.", "source": "HowStuffWorks"},
+  {"template": "tl_trap", "bg": "bathroom", "chapter": "THE GURGLE", "title": ["THE", "GURGLE"], "mode": "gurgle", "a": "air gets in", "b": "gurgle", "narration": "When the bowl runs low, air slips into the tube with a gurgle, and the siphon stops.", "source": "HowStuffWorks"},
+  {"template": "outro", "bg": "bathroom", "hero": "toilet", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know why there's always some water left in the bowl. Full video below."}
+ ],
+ "claims": [
+  {"claim": "you can pour 25 cups (6 L) of water into a toilet, one at a time, and still, nothing will happen.", "scene": 2, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "the extra water immediately spills over the edge of the siphon tube and drains away.", "scene": 2, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "pouring in this amount of water causes the bowl to flush", "scene": 3, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "You've poured enough water into the bowl fast enough to fill the siphon tube.", "scene": 4, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "The siphon sucked the water out of the bowl and down the sewer pipe.", "scene": 4, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
+  {"claim": "air entered the siphon tube, producing that distinctive gurgling sound", "scene": 5, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"}
+ ]
+}

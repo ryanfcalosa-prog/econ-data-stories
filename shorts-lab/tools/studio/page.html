@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Molikit Studio</title>
+<meta name="claude:search" content="A browser studio for previewing and checking animated science video scenes. Paste a scene pack (JavaScript) and a video spec (JSON), scrub through each scene, and run layout and motion checks that flag overlapping text and scenes that stand still.">
+<style>
+/*FONTS*/
+:root{color-scheme:light dark;--bg:light-dark(#F4F1EC,#15131A);--panel:light-dark(#FFF,#211E27);--ink:light-dark(#2A1A12,#EFE9E2);--mute:light-dark(#7A6A60,#A59A90);--acc:#FF8A1F;--line:light-dark(#E2DAD0,#37323F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{padding:14px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid var(--line)}
+h1{font:900 22px/1.1 P,system-ui;margin:0 12px 0 0}
+button,select{font:600 15px system-ui;padding:9px 14px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.main{background:var(--acc);border-color:var(--acc);color:#1A0F08}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;padding:16px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+#stage{background:#000;border-radius:12px;overflow:hidden}
+#s{display:block;width:100%;height:auto;max-height:78vh;margin:auto}
+.ctl{display:flex;gap:10px;align-items:center;margin:10px 0}
+#t{flex:1}
+#tv{font:600 13px ui-monospace,monospace;color:var(--mute);width:120px;text-align:right}
+aside{display:flex;flex-direction:column;gap:12px}
+#scenes{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+#scenes li{padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+#scenes li.on{background:color-mix(in srgb,var(--acc) 22%,transparent)}
+#scenes small{color:var(--mute)}
+b.bad{color:#E0464E}b.ok{color:#2E9E5B}
+#log{font:13px/1.45 ui-monospace,monospace;white-space:pre-wrap;max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:10px}
+#log .bad{color:#E0464E}#log .ok{color:#2E9E5B}
+.io{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;padding:0 16px 24px}
+@media(max-width:900px){.io{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;height:340px;font:13px/1.4 ui-monospace,monospace;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+label{font-weight:700;display:block;margin-bottom:6px}
+p.note{color:var(--mute);margin:4px 0 0;font-size:13px}
+</style></head><body>
+<header><h1>Molikit Studio</h1>
+<button id="ex">Load example</button><button id="go">Load my code</button><button id="check" class="main">Run all checks</button>
+<select id="fmt" aria-label="Format"><option value="long">Long 16:9</option><option value="short">Short 9:16</option></select>
+</header>
+<main>
+<section>
+<div id="stage"><svg id="s" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs id="defs"></defs><g id="dyn"></g></svg></div>
+<div class="ctl"><button id="play">Play scene</button><input id="t" type="range" min="0" max="5" step="0.05" value="2" aria-label="Time in scene"><span id="tv"></span></div>
+<p class="note">Timings are estimated from word counts, so captions and scene lengths differ a little from the real voice. Library emoji (hook, question and outro heroes) show as a dashed "?" box here; the real renderer has them.</p>
+</section>
+<aside><ul id="scenes"></ul><div id="log"></div></aside>
+</main>
+<div class="io">
+<div><label for="pack">Topic pack (JavaScript, molikit/topics/&lt;topic&gt;.js)</label><textarea id="pack" spellcheck="false"></textarea></div>
+<div><label for="spec">Spec (JSON)</label><textarea id="spec" spellcheck="false"></textarea></div>
+</div>
+<script>/*LIB*/</script>
+<script>/*EXAMPLE*/</script>
+<script>/*APP*/</script>
+</body></html>

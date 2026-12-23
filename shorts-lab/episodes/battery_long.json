@@ -717,7 +717,7 @@
   {
    "claim": "The SEI protects the electrode; batteries are tested at high temperature to accelerate aging.",
    "scene": 16,
-   "url": "https://arxiv.org/pdf/1210.3672",
+   "url": "https://arxiv.org/abs/1210.3672",
    "source": "Pinson & Bazant, arXiv 1210.3672"
   },
   {
@@ -735,7 +735,7 @@
   {
    "claim": "Capacity fade from SEI growth is faster at high temperature; accelerated aging tests use high temperatures.",
    "scene": 19,
-   "url": "https://arxiv.org/pdf/1210.3672",
+   "url": "https://arxiv.org/abs/1210.3672",
    "source": "Pinson & Bazant, arXiv 1210.3672"
   },
   {

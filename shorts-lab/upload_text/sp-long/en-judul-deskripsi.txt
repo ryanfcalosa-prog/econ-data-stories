@@ -1,0 +1,26 @@
+TITLE
+How Soap Actually Works (It Mostly Doesn't Kill Germs)
+
+DESCRIPTION
+Soap is a double agent: one end loves water, the other loves grease. That's how it wraps grease and germs into tiny balls that water carries away. Why water alone fails, how soap was first made, how it breaks fat-coated viruses, why 20 seconds matters, and which handwashing myths are wrong.
+
+Sources:
+• USGS Water Science School, Adhesion and Cohesion: https://www.usgs.gov/water-science-school/science/adhesion-and-cohesion-water
+• OpenStax Organic Chemistry 27.2, Soap: https://openstax.org/books/organic-chemistry/pages/27-2-soap
+• World Economic Forum, Thordarson on soap: https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene
+• Yale School of Medicine, Why Soap Works: https://medicine.yale.edu/news-article/why-soap-works
+• National Park Service, Fort Scott: Making Soap: https://www.nps.gov/fosc/learn/education/laundress7.htm
+• CDC, Handwashing facts and stats: https://www.cdc.gov/clean-hands/data-research/facts-stats
+• CDC, Hand Hygiene FAQ: https://www.cdc.gov/clean-hands/faq
+• Minnesota Dept. of Health, How Soap Works: https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html
+• CDC, About Handwashing: https://www.cdc.gov/clean-hands/about/index.html
+• TIME, Cold water works as well as hot: https://time.com/4800412/wash-hands-cold-water/
+• National Geographic, Hot water handwashing: https://www.nationalgeographic.com/science/article/131213-washing-hands-hot-water-wastes-energy-health
+• US FDA, Antibacterial Soap? You Can Skip It: https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #chemistry #soap #handwashing
+
+TAGS
+how does soap work, soap chemistry, micelle, why wash hands 20 seconds, hot water handwashing myth, antibacterial soap, molipedia

@@ -1,0 +1,28 @@
+TITLE
+Your Fridge Has Never Made Cold. Here's What It Actually Does
+
+DESCRIPTION
+Your refrigerator doesn't make cold. It moves heat out of a box and dumps it into your kitchen, using two tricks: evaporation steals heat, and low pressure makes a liquid boil cooler. We follow the refrigerant around the loop, find out why an open fridge heats your kitchen, meet the ice king who shipped winter to the Caribbean, and see how fridge gases went from leaky to ozone-wrecking to almost harmless.
+
+Sources:
+• OpenStax University Physics 2, 4.4: https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics
+• Penn State EGEE 102, Refrigerators: https://courses.ems.psu.edu/egee102/node/2402
+• Wikipedia, Frederic Tudor: https://en.wikipedia.org/wiki/Frederic_Tudor
+• Smithsonian, The Ice King Cometh: https://www.smithsonianmag.com/arts-culture/the-ice-king-cometh-frederic-tudor-father-of-the-ice-industry-29955743/
+• HyperPhysics, Perspiration Cooling: https://hyperphysics.gsu.edu/hbase/thermo/sweat.html
+• Pew Research Center, 2015: https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/
+• EPA, Low-GWP domestic refrigeration: https://www.epa.gov/sites/default/files/2016-12/documents/transitioning_to_low-gwp_alternatives_in_domestic_refrigeration.pdf
+• Wikipedia, Isobutane: https://en.wikipedia.org/wiki/Isobutane
+• Wikipedia, Second law of thermodynamics: https://en.wikipedia.org/wiki/Second_law_of_thermodynamics
+• Univ. of Illinois Physics Van: https://van.physics.illinois.edu/ask/listing/1790
+• US Dept. of Energy, Air-Source Heat Pumps: https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps
+• Smithsonian, One Man, Two Deadly Substances: https://www.smithsonianmag.com/smart-news/one-man-two-deadly-substances-20th-century-180963269/
+• EPA, Regulatory history of CFCs: https://www.epa.gov/archive/epa/aboutepa/regulatory-history-cfcs-and-other-stratospheric-ozone-depleting-chemicals-1993.html
+• US FDA, Refrigerator Thermometers: https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #refrigerator #physics #kitchenscience
+
+TAGS
+how a refrigerator works, refrigerator, refrigeration cycle, why open fridge heats room, heat pump, isobutane refrigerant, kitchen science, molipedia

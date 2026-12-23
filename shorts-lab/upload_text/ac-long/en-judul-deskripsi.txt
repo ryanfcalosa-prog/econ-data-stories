@@ -1,0 +1,30 @@
+TITLE
+Your Air Conditioner Is Secretly a Dehumidifier
+
+DESCRIPTION
+That water dripping from an air conditioner isn't coolant. It's humidity pulled out of someone's home. Follow one drop backwards: shower steam, the dew point, why sticky air feels hotter, the 1902 printing plant, the cold coil, the hot breeze outside, where the water goes, why a cold house can feel clammy, and how a heat pump runs it all in reverse.
+
+Sources:
+• EPA, Control moisture in your home: https://epa.gov/mold/what-are-main-ways-control-moisture-your-home
+• NOAA SciJinks, What is humidity?: https://scijinks.gov/what-is-humidity
+• Univ. of Washington, Water Burns: https://uw.pressbooks.pub/fundamentalsofclimatechange/chapter/water-burns/
+• National Weather Service, Heat Index: https://www.weather.gov/ama/heatindex
+• Carrier, Invention of Air Conditioning: https://www.carrier.com/us/en/history/invention-of-air-conditioning/
+• US DOE, Home Cooling 101: https://www.energy.gov/sites/prod/files/2014/06/f16/HomeCooling101.pdf
+• Penn State EGEE 102, Refrigerators: https://courses.ems.psu.edu/egee102/node/2402
+• Minnesota Dept. of Commerce, Humidity Control (2005): https://www.lrl.mn.gov/docs/2005/other/050659.pdf
+• Penn State EGEE 102, Air Conditioning: https://courses.ems.psu.edu/egee102/node/2425
+• Mississippi State Extension, Air Conditioning: https://extension.msstate.edu/publications/energy-efficient-homes-air-conditioning
+• OpenStax College Physics 15.5: https://openstax.org/books/college-physics/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators
+• US DOE, Air Conditioner Maintenance (archived): https://web.archive.org/web/20240101031642/https://www.energy.gov/energysaver/maintaining-your-air-conditioner
+• US Patent 6,067,812: https://patents.google.com/patent/US6067812
+• ACCA, Guide to HVAC Condensate: https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/
+• EPA Mold Course, Chapter 2: https://www.epa.gov/mold/mold-course-chapter-2
+• US DOE, Air-Source Heat Pumps (archived): https://web.archive.org/web/20231231230912/https://www.energy.gov/energysaver/air-source-heat-pumps
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #physics #airconditioning #humidity
+
+TAGS
+how does air conditioning work, why does my ac drip water, dew point explained, heat index, ac dehumidify, heat pump defrost, molipedia

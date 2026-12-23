@@ -1,0 +1,18 @@
+TITLE
+How Does a Rice Cooker Know the Rice Is Done? #shorts
+
+DESCRIPTION
+No timer. The temperature stays at boiling until the water is gone, then a magnet lets go of a piece of ferrite.
+
+Full video: {LONG_URL}
+
+Sources:
+• Wikipedia, Rice cooker: https://en.wikipedia.org/wiki/Rice_cooker
+• TDK Tech-Mag, Thermal sensors: https://www.tdk.com/en/tech-mag/inductive/thermal-sensors
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#shorts #science #ricecooker
+
+TAGS
+rice cooker, curie temperature, how rice cooker works, molipedia

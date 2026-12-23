@@ -1,0 +1,34 @@
+TITLE
+Every Kitchen Appliance Explained (One Trick Each)
+
+DESCRIPTION
+Thirteen kitchen machines, one surprising idea each: a disposal with no knives, a coffee maker with no pump, a kettle that waits for steam, a rice cooker run by a magnet, a pan that heats itself, and an oven that cleans at up to 885°F (GE ovens).
+
+Sources:
+• GE Appliances, Self-clean cycle: https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661
+• Explain that Stuff, Refrigerators: https://explainthatstuff.com/refrigerator.html
+• Wikipedia, Rice cooker: https://en.wikipedia.org/wiki/Rice_cooker
+• InSinkErator, How a disposal works: https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works
+• Sears Home Services, How a disposal works: https://www.searshomeservices.com/blog/how-does-a-garbage-disposal-work-overview
+• GE Appliances, Clearing disposer jams: https://products.geappliances.com/appliance/gea-support-search-content?contentId=17328
+• HowStuffWorks, How dishwashers work: https://home.howstuffworks.com/dishwasher.htm
+• Explain that Stuff, Dishwashers: https://explainthatstuff.com/dishwashers.html
+• HowStuffWorks, How coffee makers work: https://home.howstuffworks.com/coffee-maker.htm
+• Ingenia, How kettles switch off: https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off
+• Explain that Stuff, Electric kettles: https://explainthatstuff.com/how-electric-kettles-work.html
+• TDK Tech-Mag, Thermal sensors: https://www.tdk.com/en/tech-mag/inductive/thermal-sensors
+• FDA, Microwave ovens: https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm
+• USDA FSIS, Slow cookers and food safety: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/slow-cookers-and-food-safety
+• HyperPhysics, Pressure cooker: https://hyperphysics.gsu.edu/hbase/thermo/precook.html
+• US DOE, Switching to induction: https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops
+• HowStuffWorks, How toasters work: https://home.howstuffworks.com/toaster.htm
+• PBS NOVA, How air fryers work: https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection
+• GE Appliances, Tips for self clean: https://products.geappliances.com/appliance/gea-support-search-content?contentId=19655
+• KitchenAid, High Temperature Clean: https://producthelp.kitchenaid.com/Cooking/Wall_Ovens_and_Ranges/Ranges/Cleaning_and_Maintenance/Oven/Using_High_Temperature_Clean_-_Electric_Range
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #physics #kitchen #howitworks
+
+TAGS
+every kitchen appliance explained, how kitchen appliances work, how a rice cooker knows, garbage disposal no blades, how a kettle turns off, self cleaning oven temperature, molipedia

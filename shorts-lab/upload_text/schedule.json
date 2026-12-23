@@ -1,0 +1,149 @@
+[
+ {
+  "folder": "20261225-01-pressure-cooker",
+  "build": "pc-long",
+  "text": "upload_text/pc-long",
+  "kind": "long",
+  "long_folder": "20261225-01-pressure-cooker"
+ },
+ {
+  "folder": "20261225-02-pressure-cooker-short1",
+  "build": "pc-short-mountain",
+  "text": "upload_text/pc-short-mountain",
+  "kind": "short",
+  "long_folder": "20261225-01-pressure-cooker"
+ },
+ {
+  "folder": "20261225-03-pressure-cooker-short2",
+  "build": "pc-short-weight",
+  "text": "upload_text/pc-short-weight",
+  "kind": "short",
+  "long_folder": "20261225-01-pressure-cooker"
+ },
+ {
+  "folder": "20261226-01-super-glue",
+  "build": "gl-long",
+  "text": "upload_text/gl-long",
+  "kind": "long",
+  "long_folder": "20261226-01-super-glue"
+ },
+ {
+  "folder": "20261226-02-super-glue-short1",
+  "build": "gl-short-tube",
+  "text": "upload_text/gl-short-tube",
+  "kind": "short",
+  "long_folder": "20261226-01-super-glue"
+ },
+ {
+  "folder": "20261226-03-super-glue-short2",
+  "build": "gl-short-rag",
+  "text": "upload_text/gl-short-rag",
+  "kind": "short",
+  "long_folder": "20261226-01-super-glue"
+ },
+ {
+  "folder": "20261227-01-fridge",
+  "build": "fr2-long",
+  "text": "upload_text/fr2-long",
+  "kind": "long",
+  "long_folder": "20261227-01-fridge"
+ },
+ {
+  "folder": "20261227-02-fridge-short1",
+  "build": "fr-short-open",
+  "text": "upload_text/fr-short-open",
+  "kind": "short",
+  "long_folder": "20261227-01-fridge"
+ },
+ {
+  "folder": "20261227-03-fridge-short2",
+  "build": "fr-short-boiling",
+  "text": "upload_text/fr-short-boiling",
+  "kind": "short",
+  "long_folder": "20261227-01-fridge"
+ },
+ {
+  "folder": "20261228-01-soap",
+  "build": "sp-long",
+  "text": "upload_text/sp-long",
+  "kind": "long",
+  "long_folder": "20261228-01-soap"
+ },
+ {
+  "folder": "20261228-02-soap-short1",
+  "build": "sp-short-hot",
+  "text": "upload_text/sp-short-hot",
+  "kind": "short",
+  "long_folder": "20261228-01-soap"
+ },
+ {
+  "folder": "20261228-03-soap-short2",
+  "build": "sp-short-antibac",
+  "text": "upload_text/sp-short-antibac",
+  "kind": "short",
+  "long_folder": "20261228-01-soap"
+ },
+ {
+  "folder": "20261229-01-air-conditioner",
+  "build": "ac-long",
+  "text": "upload_text/ac-long",
+  "kind": "long",
+  "long_folder": "20261229-01-air-conditioner"
+ },
+ {
+  "folder": "20261229-02-air-conditioner-short1",
+  "build": "ac-short-drip",
+  "text": "upload_text/ac-short-drip",
+  "kind": "short",
+  "long_folder": "20261229-01-air-conditioner"
+ },
+ {
+  "folder": "20261229-03-air-conditioner-short2",
+  "build": "ac-short-dryheat",
+  "text": "upload_text/ac-short-dryheat",
+  "kind": "short",
+  "long_folder": "20261229-01-air-conditioner"
+ },
+ {
+  "folder": "20261230-01-kitchen-appliances",
+  "build": "kl-long",
+  "text": "upload_text/kl-long",
+  "kind": "long",
+  "long_folder": "20261230-01-kitchen-appliances"
+ },
+ {
+  "folder": "20261230-02-kitchen-appliances-short1",
+  "build": "kl-short-rice",
+  "text": "upload_text/kl-short-rice",
+  "kind": "short",
+  "long_folder": "20261230-01-kitchen-appliances"
+ },
+ {
+  "folder": "20261230-03-kitchen-appliances-short2",
+  "build": "kl-short-disposal",
+  "text": "upload_text/kl-short-disposal",
+  "kind": "short",
+  "long_folder": "20261230-01-kitchen-appliances"
+ },
+ {
+  "folder": "20261231-01-nonstick-pan",
+  "build": "ns-long",
+  "text": "upload_text/ns-long",
+  "kind": "long",
+  "long_folder": "20261231-01-nonstick-pan"
+ },
+ {
+  "folder": "20261231-02-nonstick-pan-short1",
+  "build": "ns-short-coating",
+  "text": "upload_text/ns-short-coating",
+  "kind": "short",
+  "long_folder": "20261231-01-nonstick-pan"
+ },
+ {
+  "folder": "20261231-03-nonstick-pan-short2",
+  "build": "ns-short-egg",
+  "text": "upload_text/ns-short-egg",
+  "kind": "short",
+  "long_folder": "20261231-01-nonstick-pan"
+ }
+]

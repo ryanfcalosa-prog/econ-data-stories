@@ -1,0 +1,24 @@
+TITLE
+The Kitchen Pot That Cheats the Boiling Point (How Pressure Cookers Work)
+
+DESCRIPTION
+Boiling water has a speed limit: 212°F at sea level. Crank the burner and it won't get hotter. A pressure cooker gets around the rule by trapping steam, raising the pressure, and pushing the boiling point up to about 250°F. Here's how boiling really works, what that rattling weight does, why canners vent first, and why it all matters more in the mountains.
+
+Sources:
+• UF/IFAS Extension FS446, Pressure Cookers: https://ask.ifas.ufl.edu/publication/FS446
+• Wikipedia, Boiling point: https://en.wikipedia.org/wiki/Boiling_point
+• USDA FSIS, High Altitude Cooking: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking
+• HyperPhysics, Phase Changes: https://hyperphysics.gsu.edu/hbase/thermo/phase.html
+• Healthy Canning, 10 vs 15 pounds: https://healthycanning.com/10-pounds-instead-of-15-pounds-pressure-canning/
+• Penn State Extension, Canning Foods: https://extension.psu.edu/time-temperature-and-pressure-in-canning-foods
+• Wikipedia, Arrhenius equation: https://en.wikipedia.org/wiki/Arrhenius_equation
+• NCHFP, Electric Cookers: https://nchfp.uga.edu/publications/nchfp/factsheets/electric_cookers.html
+• Linda Hall Library, Denis Papin: https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin
+• Wikipedia, Steam digester: https://en.wikipedia.org/wiki/Steam_digester
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #cooking #physics #kitchen
+
+TAGS
+how pressure cookers work, why does water boil at 212, boiling point altitude, pressure canning, instant pot vs stovetop, denis papin, molipedia

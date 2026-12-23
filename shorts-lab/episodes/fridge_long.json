@@ -1,0 +1,820 @@
+{
+ "title": "How a Refrigerator Actually Makes Cold",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Your Fridge Has Never Made Cold. Here's What It Actually Does",
+  "description": "Your refrigerator doesn't make cold. It moves heat out of a box and dumps it into your kitchen, using two tricks: evaporation steals heat, and low pressure makes a liquid boil cooler. We follow the refrigerant around the loop, find out why an open fridge heats your kitchen, meet the ice king who shipped winter to the Caribbean, and see how fridge gases went from leaky to ozone-wrecking to almost harmless.",
+  "hashtags": [
+   "#science",
+   "#refrigerator",
+   "#physics",
+   "#kitchenscience"
+  ],
+  "tags": [
+   "how a refrigerator works",
+   "refrigerator",
+   "refrigeration cycle",
+   "why open fridge heats room",
+   "heat pump",
+   "isobutane refrigerant",
+   "kitchen science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "mood": "smile",
+   "title": [
+    "IT NEVER",
+    "MAKES COLD"
+   ],
+   "narration": "It's 2 a.m. You open the fridge, and a wave of cold rolls out over your feet. Here's the uncomfortable truth: your refrigerator has never made a single degree of cold."
+  },
+  {
+   "template": "fr_door",
+   "bg": "kitchen",
+   "chapter": "THE BIG IDEA",
+   "title": [
+    "A HEAT SMUGGLER"
+   ],
+   "label": "NOT COLD: LESS HOT",
+   "narration": "Not one. Cold isn't something a machine can make. What your fridge actually does is stranger and smarter. It's a heat smuggler, and the evidence is hiding right behind it."
+  },
+  {
+   "template": "fr_jiggle",
+   "bg": "micro",
+   "chapter": "WHAT COLD IS",
+   "title": [
+    "HEAT = JIGGLE"
+   ],
+   "mode": "slider",
+   "narration": "Start with what temperature even is. Everything is made of molecules that never sit still. They jiggle and bump into each other. Fast jiggling feels hot. Slow jiggling feels cold."
+  },
+  {
+   "template": "fr_jiggle",
+   "bg": "micro",
+   "chapter": "WHAT COLD IS",
+   "title": [
+    "NO SUCH THING",
+    "AS 'A COLD'"
+   ],
+   "mode": "canister",
+   "a": "COLD",
+   "b": "nothing comes out",
+   "narration": "So cold isn't a substance. It's an absence, the way darkness is the absence of light. You can't pour cold into a box any more than you can pour darkness into a room."
+  },
+  {
+   "template": "fr_jiggle",
+   "bg": "micro",
+   "chapter": "THE ONLY WAY",
+   "title": [
+    "TAKE IT AWAY"
+   ],
+   "mode": "drain",
+   "a": "calmer = colder",
+   "b": "somewhere else",
+   "narration": "The only way to make something colder is to take some of its motion away and put it somewhere else. Remember that, because it's the whole trick."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WHERE DOES",
+    "IT GO?"
+   ],
+   "object": "fridge",
+   "narration": "So where does all that jiggle go? Hold that thought. To answer it, we first need one stubborn rule about heat."
+  },
+  {
+   "template": "fr_downhill",
+   "bg": "kitchen",
+   "chapter": "HEAT'S HABIT",
+   "title": [
+    "HOT TO COLD"
+   ],
+   "mode": "everyday",
+   "a": "coffee cools",
+   "b": "ice melts",
+   "narration": "Heat has one firm habit. It flows from hot things to cold things, all on its own, every time. Your coffee cools down. Your ice cube melts.",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "template": "fr_downhill",
+   "bg": "sky",
+   "chapter": "HEAT'S HABIT",
+   "title": [
+    "ONLY DOWNHILL"
+   ],
+   "mode": "hill",
+   "a": "heat rolls downhill",
+   "narration": "Nobody has ever watched a lukewarm drink split itself into a hot half and an ice cube. Physicists turned that habit into a law.",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "template": "fr_downhill",
+   "bg": "sky",
+   "chapter": "THE LAW",
+   "title": [
+    "UPHILL COSTS"
+   ],
+   "mode": "pump",
+   "a": "needs energy",
+   "narration": "The law says no fridge can move heat from a cold place to a hot place unless something supplies energy. Heat runs downhill for free. Uphill takes a pump.",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "template": "process",
+   "bg": "kitchen",
+   "chapter": "A HEAT PUMP",
+   "title": [
+    "A HEAT PUMP"
+   ],
+   "steps": [
+    {
+     "object": "snowflake",
+     "label": "cold box"
+    },
+    {
+     "object": "electric_plug",
+     "label": "energy"
+    },
+    {
+     "object": "fire",
+     "label": "warm kitchen"
+    }
+   ],
+   "helpers": [
+    {
+     "object": "thermometer",
+     "label": "heat out"
+    },
+    {
+     "object": "high_voltage",
+     "label": "push"
+    }
+   ],
+   "narration": "A fridge is that pump. It shoves warmth out of a cold box and into a warmer kitchen, the exact direction heat refuses to go by itself.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_iceship",
+   "bg": "outdoors",
+   "chapter": "BEFORE FRIDGES",
+   "title": [
+    "BUYING WINTER"
+   ],
+   "mode": "harvest",
+   "narration": "Before that pump existed, if you wanted cold, you had to find cold that nature already made, saw it out of a frozen lake, and haul it around."
+  },
+  {
+   "template": "fr_iceship",
+   "bg": "outdoors",
+   "chapter": "THE ICE KING",
+   "title": [
+    "ICE BY SEA"
+   ],
+   "mode": "ship",
+   "distance": "about 1,500 miles",
+   "trip": "three weeks",
+   "narration": "In 1806, a Boston businessman named Frederic Tudor shipped pond ice about 1,500 miles to the island of Martinique. Much of it melted on the three-week trip.",
+   "source": "Wikipedia, Frederic Tudor"
+  },
+  {
+   "template": "fr_iceship",
+   "bg": "outdoors",
+   "chapter": "THE ICE KING",
+   "title": [
+    "$4,500 LOST"
+   ],
+   "mode": "ship",
+   "trip": "lost $4,500",
+   "narration": "He sold much of what was left and still lost about 4,500 dollars. Boston's shippers had wanted no part of the idea, so he'd had to buy his own ship.",
+   "source": "Wikipedia, Frederic Tudor"
+  },
+  {
+   "template": "fr_iceship",
+   "bg": "outdoors",
+   "chapter": "AN ICE BOOM",
+   "title": [
+    "5,000 ON ONE",
+    "LAKE"
+   ],
+   "mode": "harvest",
+   "count": 5000,
+   "count_label": "men on one lake",
+   "narration": "He kept going anyway. By the end of that century, ice harvesting was booming, with about 5,000 men working the ice on Lake Champlain alone.",
+   "source": "Smithsonian, The Ice King Cometh"
+  },
+  {
+   "template": "compare",
+   "bg": "kitchen",
+   "chapter": "THE BREAKTHROUGH",
+   "title": [
+    "HEAT ON COMMAND"
+   ],
+   "left": {
+    "object": "ice",
+    "label": "buy winter",
+    "good": false
+   },
+   "right": {
+    "object": "fridge",
+    "label": "move heat",
+    "good": true
+   },
+   "narration": "Still, you were buying winter by the block. The real breakthrough was making heat leave on command, with a trick your own body already uses every summer."
+  },
+  {
+   "template": "fr_sweat",
+   "bg": "body",
+   "chapter": "TRICK ONE",
+   "title": [
+    "SWEAT STEALS",
+    "HEAT"
+   ],
+   "a": "evaporation takes heat",
+   "narration": "When you sweat, the liquid on your skin evaporates, and evaporating takes energy. A lot of it. That energy leaves as heat, taken straight from you.",
+   "source": "HyperPhysics, Perspiration Cooling"
+  },
+  {
+   "template": "fr_sweat",
+   "bg": "body",
+   "chapter": "TRICK ONE",
+   "title": [
+    "580 CALORIES"
+   ],
+   "a": "breeze = faster",
+   "value": 580,
+   "unit": "calories",
+   "label": "to evaporate 1 gram",
+   "narration": "At skin temperature, each gram of water needs about 580 calories of heat to turn into vapor. That's why a breeze on a sweaty arm feels so good.",
+   "source": "HyperPhysics, Perspiration Cooling"
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "TRICK TWO",
+   "title": [
+    "BOILING POINT",
+    "MOVES"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "Denver",
+     "value": 202
+    }
+   ],
+   "narration": "Second piece of the puzzle: the temperature where a liquid boils depends on pressure. Water boils at 212 degrees Fahrenheit at sea level, and about 202 in Denver.",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "TRICK TWO",
+   "title": [
+    "LESS PRESSURE,",
+    "COOLER BOIL"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "Denver",
+     "value": 202
+    },
+    {
+     "label": "Everest",
+     "value": 162
+    }
+   ],
+   "start": 1,
+   "note": "less air = cooler boil",
+   "narration": "On the summit of Everest, with far less air pressing down, it boils at around 162. Lower the pressure, and a liquid boils at a lower temperature.",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "template": "fr_poll",
+   "bg": "sky",
+   "chapter": "POP QUIZ",
+   "title": [
+    "ONLY 34%"
+   ],
+   "value": 34,
+   "label": "knew the answer",
+   "narration": "In a 2015 Pew quiz, only 34 percent of Americans knew water boils cooler in Denver than in Los Angeles. If you just learned that, you're in good company.",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "template": "process",
+   "bg": "kitchen",
+   "chapter": "PUT IT TOGETHER",
+   "title": [
+    "TWO TRICKS"
+   ],
+   "steps": [
+    {
+     "object": "sweat_droplets",
+     "label": "evaporate"
+    },
+    {
+     "object": "snow_capped_mountain",
+     "label": "low pressure"
+    },
+    {
+     "object": "fridge",
+     "label": "fridge"
+    }
+   ],
+   "helpers": [
+    {
+     "object": "fire",
+     "label": "takes heat"
+    },
+    {
+     "object": "thermometer",
+     "label": "boils cooler"
+    }
+   ],
+   "narration": "Put the two tricks together. Evaporation steals heat, and low pressure makes a liquid boil cooler. Combine them, and you've built a refrigerator. Let's follow the loop."
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "A SEALED LOOP"
+   ],
+   "mode": "intro",
+   "label": "sealed loop",
+   "note": "refrigerant inside",
+   "narration": "Inside your fridge is a sealed loop of tubing filled with a refrigerant. In many newer home fridges and freezers, that refrigerant is a gas called isobutane.",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 1",
+   "title": [
+    "THE VALVE"
+   ],
+   "mode": "valve",
+   "label": "expansion valve",
+   "note": "pressure drops",
+   "narration": "First, the liquid squeezes through an expansion valve, a narrow choke point. On the far side, it suddenly expands into a low pressure zone.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 2",
+   "title": [
+    "IT BOILS",
+    "IN THERE"
+   ],
+   "mode": "evaporator",
+   "label": "low pressure: boils",
+   "note": "colder than freezer",
+   "narration": "At normal air pressure, isobutane already boils at about 11 degrees Fahrenheit. Past the valve the pressure is much lower, so it boils colder still, colder than the freezer around it.",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 2",
+   "title": [
+    "THE EVAPORATOR"
+   ],
+   "mode": "evaporator",
+   "label": "evaporator coils",
+   "note": "heat flows into coils",
+   "narration": "That boiling happens in coils called the evaporator, behind your freezer walls. Like sweat, the boiling refrigerant needs energy, so it takes heat from the air and food around it.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "SIPPING MY",
+    "PIZZA'S HEAT?"
+   ],
+   "object": "pizza",
+   "narration": "So the coils are quietly sipping your pizza's warmth? Exactly. Steadily, all day long. Your leftovers get colder because their jiggle is being carried away."
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 3",
+   "title": [
+    "THE PROBLEM"
+   ],
+   "mode": "compressor",
+   "label": "cold vapor in",
+   "note": "kitchen is warmer",
+   "narration": "Now the refrigerant is a cold vapor full of stolen heat. But the kitchen is warmer than the vapor, and heat won't roll uphill. So the fridge cheats.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 3",
+   "title": [
+    "THE COMPRESSOR"
+   ],
+   "mode": "compressor",
+   "label": "compressor",
+   "note": "squeezed = hotter",
+   "narration": "The vapor goes to the compressor, the part that uses the most electricity. It squeezes the gas hard, and squeezing makes it hotter, hotter than your kitchen.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 4",
+   "title": [
+    "THE CONDENSER"
+   ],
+   "mode": "condenser",
+   "label": "condenser coils",
+   "narration": "Now heat can roll downhill again, out of the refrigerant and into the room, through coils on the back or bottom of the fridge, called the condenser.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "STEP 4",
+   "title": [
+    "BACK TO LIQUID"
+   ],
+   "mode": "condenser",
+   "label": "condenser coils",
+   "note": "back to liquid",
+   "narration": "As it sheds that heat, the refrigerant turns back into a liquid, heads to the expansion valve, and the whole loop starts over again.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "THE FULL LOOP",
+   "title": [
+    "AROUND AND",
+    "AROUND"
+   ],
+   "mode": "full",
+   "narration": "Drop the pressure, boil, steal heat. Squeeze, get hot, dump heat. Around and around, all day and all night. That warm air behind your fridge? That's your food's heat.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "SUMMER MISTAKE",
+   "title": [
+    "DOOR OPEN?"
+   ],
+   "mode": "door",
+   "a": "small cold patch",
+   "b": "hot coils",
+   "narration": "Which brings us to a classic summer mistake: opening the fridge to cool down a hot kitchen. It doesn't work. In fact, it makes the room warmer.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "SUMMER MISTAKE",
+   "title": [
+    "IN A CIRCLE"
+   ],
+   "mode": "both",
+   "a": "cold out the front",
+   "b": "heat out the back",
+   "narration": "The fridge moves heat from its inside to its outside, and with the door open, both of those are your kitchen. The heat just goes around in a circle.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "SUMMER MISTAKE",
+   "title": [
+    "NET: WARMER"
+   ],
+   "mode": "meter",
+   "a": "cold out the front",
+   "b": "more heat out back",
+   "narration": "Worse, no machine is perfect, and the electricity it burns ends up as heat too. So more heat comes out the back than gets pulled out the front.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "fr_heatpump",
+   "bg": "outdoors",
+   "chapter": "THE COUSIN",
+   "title": [
+    "HEAT PUMPS"
+   ],
+   "a": "moves heat indoors",
+   "narration": "The same trick can be used on purpose. A home heat pump uses the same kind of compressor and coils to move heat into a house, or out of it.",
+   "source": "US Dept. of Energy, Air-Source Heat Pumps"
+  },
+  {
+   "template": "fr_heatpump",
+   "bg": "outdoors",
+   "chapter": "THE COUSIN",
+   "title": [
+    "UP TO 3×"
+   ],
+   "mode": "ratio",
+   "a": "moves heat indoors",
+   "b": "electricity",
+   "narration": "Because it moves heat instead of making it, the Department of Energy says a heat pump can deliver up to three times more heat energy than the electricity it uses.",
+   "source": "US Dept. of Energy, Air-Source Heat Pumps"
+  },
+  {
+   "template": "fr_history",
+   "bg": "lab",
+   "chapter": "BAD GASES",
+   "title": [
+    "LEAKY FRIDGES"
+   ],
+   "mode": "leak",
+   "year": "1920s",
+   "narration": "Early home fridges had a problem. In the 1920s, many used dangerous gases like ammonia, butane and sulfur dioxide, and those sometimes leaked.",
+   "source": "Smithsonian, One Man, Two Deadly Substances"
+  },
+  {
+   "template": "fr_history",
+   "bg": "lab",
+   "chapter": "THE FIX?",
+   "title": [
+    "THE CANDLE",
+    "TRICK"
+   ],
+   "mode": "candle",
+   "year": "1930",
+   "narration": "The fix was a new gas, Freon. In 1930, its inventor, Thomas Midgley, inhaled a lungful and blew out a candle, to show it wasn't toxic and wouldn't burn.",
+   "source": "Smithsonian, One Man, Two Deadly Substances"
+  },
+  {
+   "template": "fr_history",
+   "bg": "space",
+   "chapter": "THE SEQUEL",
+   "title": [
+    "OZONE TROUBLE"
+   ],
+   "mode": "ozone",
+   "year": "1987",
+   "narration": "Great party trick. Terrible sequel. Freon and its cousins, called CFCs, turned out to be damaging the ozone layer. In 1987, countries signed the Montreal Protocol to phase them out.",
+   "source": "EPA, Regulatory history of CFCs"
+  },
+  {
+   "template": "fr_gwp",
+   "bg": "lab",
+   "chapter": "ROUND TWO",
+   "title": [
+    "BETTER, NOT",
+    "GREAT"
+   ],
+   "items": [
+    {
+     "label": "CFC-12",
+     "value": 10900
+    },
+    {
+     "label": "HFC-134a",
+     "value": 1430
+    }
+   ],
+   "label": "warming power",
+   "narration": "American fridges first switched to a gas called HFC-134a in the mid-1990s. It doesn't harm the ozone layer, but on the scale that measures how much a gas warms the planet, it scores 1,430.",
+   "source": "EPA, Low-GWP domestic refrigeration"
+  },
+  {
+   "template": "fr_gwp",
+   "bg": "lab",
+   "chapter": "TODAY",
+   "title": [
+    "10,900 VS 3"
+   ],
+   "label": "warming power",
+   "narration": "Newer fridges increasingly use isobutane. Compared with the old fridge gas CFC-12, which scores 10,900 on that same warming scale, isobutane scores just 3.",
+   "source": "EPA, Low-GWP domestic refrigeration"
+  },
+  {
+   "template": "fr_thermo",
+   "bg": "kitchen",
+   "chapter": "CHECK YOURS",
+   "title": [
+    "40°F AND 0°F"
+   ],
+   "fridge": "fridge: 40°F or below",
+   "freezer": "freezer: 0°F",
+   "narration": "So check yours. The FDA says to keep the fridge at 40 degrees Fahrenheit or below, and the freezer at 0. A cheap thermometer will tell you.",
+   "source": "US FDA, Refrigerator Thermometers"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "title": [
+    "MOVES HEAT,",
+    "LEAVES COLD"
+   ],
+   "narration": "So your fridge isn't a cold machine. It's a heat-moving machine that happens to leave cold behind. Did you know something was boiling in there? Tell us below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Heat flows spontaneously from hot objects to cold objects, never the reverse on its own.",
+   "scene": 7,
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "claim": "It is impossible for a refrigerator to transfer heat from a cold reservoir to a hot reservoir without work input.",
+   "scene": 9,
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "claim": "A refrigerator moves heat from its cold inside out into the warmer kitchen.",
+   "scene": 10,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "In 1806 Tudor shipped ice about 1,500 miles to Martinique; much of it melted on the three-week trip.",
+   "scene": 12,
+   "url": "https://en.wikipedia.org/wiki/Frederic_Tudor",
+   "source": "Wikipedia, Frederic Tudor"
+  },
+  {
+   "claim": "Tudor sold much of what remained but lost $4,500 overall.",
+   "scene": 13,
+   "url": "https://en.wikipedia.org/wiki/Frederic_Tudor",
+   "source": "Wikipedia, Frederic Tudor"
+  },
+  {
+   "claim": "None of the shippers in Boston wanted any part of it, so Tudor had to buy his own ship.",
+   "scene": 13,
+   "url": "https://www.smithsonianmag.com/arts-culture/the-ice-king-cometh-frederic-tudor-father-of-the-ice-industry-29955743/",
+   "source": "Smithsonian, The Ice King Cometh"
+  },
+  {
+   "claim": "By the end of the 19th century ice harvesting was booming; 5,000 men worked on Lake Champlain alone.",
+   "scene": 14,
+   "url": "https://www.smithsonianmag.com/arts-culture/the-ice-king-cometh-frederic-tudor-father-of-the-ice-industry-29955743/",
+   "source": "Smithsonian, The Ice King Cometh"
+  },
+  {
+   "claim": "Evaporation of perspiration cools the body.",
+   "scene": 16,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/sweat.html",
+   "source": "HyperPhysics, Perspiration Cooling"
+  },
+  {
+   "claim": "The heat of vaporization of water is about 580 cal per gram at normal skin temperature.",
+   "scene": 17,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/sweat.html",
+   "source": "HyperPhysics, Perspiration Cooling"
+  },
+  {
+   "claim": "Water boils at 212 degrees Fahrenheit at sea level and about 202 degrees in Denver.",
+   "scene": 18,
+   "url": "https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "claim": "On Mount Everest water boils at about 162 degrees Fahrenheit.",
+   "scene": 19,
+   "url": "https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "claim": "In 2015 only 34% of Americans knew water boils at a lower temperature in Denver than in Los Angeles.",
+   "scene": 20,
+   "url": "https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "claim": "Isobutane (R-600a) is increasingly used as a refrigerant in domestic refrigerators and freezers.",
+   "scene": 22,
+   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "claim": "High-pressure liquid refrigerant squeezes through the expansion valve and expands into a low-pressure zone.",
+   "scene": 23,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "Isobutane boils at -11.7 C, which is 11 F, at normal atmospheric pressure.",
+   "scene": 24,
+   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "claim": "Heat only flows on its own from hotter to colder, so the coils must be colder than the freezer for heat to flow into them.",
+   "scene": 24,
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics",
+   "source": "OpenStax University Physics 2, 4.4"
+  },
+  {
+   "claim": "The cold, low-pressure refrigerant evaporates in the evaporator coils and carries heat away from the inside.",
+   "scene": 25,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "The compressor is the part that uses the most electricity; leaving it, the refrigerant is hotter than the kitchen air.",
+   "scene": 28,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "The hot refrigerant flows through the condenser coils and releases heat into the room.",
+   "scene": 29,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "In the condenser the refrigerant turns back into a liquid and returns to the expansion valve.",
+   "scene": 30,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "An open fridge door heats the room more than it cools it.",
+   "scene": 32,
+   "url": "https://van.physics.illinois.edu/ask/listing/1790",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "claim": "The average room temperature rises with the fridge door open because the motor work also ends up as heat.",
+   "scene": 34,
+   "url": "https://van.physics.illinois.edu/ask/listing/1790",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "claim": "An air-source heat pump moves heat into or out of a home.",
+   "scene": 35,
+   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US Dept. of Energy, Air-Source Heat Pumps"
+  },
+  {
+   "claim": "An air-source heat pump can deliver up to three times more heat energy to a home than the electrical energy it consumes.",
+   "scene": 36,
+   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US Dept. of Energy, Air-Source Heat Pumps"
+  },
+  {
+   "claim": "Refrigerators in the 1920s often used dangerous gases such as ammonia, butane and sulphur dioxide that sometimes leaked.",
+   "scene": 37,
+   "url": "https://www.smithsonianmag.com/smart-news/one-man-two-deadly-substances-20th-century-180963269/",
+   "source": "Smithsonian, One Man, Two Deadly Substances"
+  },
+  {
+   "claim": "In 1930 Midgley inhaled Freon and blew out a candle to show it was non-toxic and non-flammable.",
+   "scene": 38,
+   "url": "https://www.smithsonianmag.com/smart-news/one-man-two-deadly-substances-20th-century-180963269/",
+   "source": "Smithsonian, One Man, Two Deadly Substances"
+  },
+  {
+   "claim": "CFCs were later found to be causing serious damage to the ozone layer.",
+   "scene": 39,
+   "url": "https://www.smithsonianmag.com/smart-news/one-man-two-deadly-substances-20th-century-180963269/",
+   "source": "Smithsonian, One Man, Two Deadly Substances"
+  },
+  {
+   "claim": "The Montreal Protocol on ozone-depleting substances was signed in 1987.",
+   "scene": 39,
+   "url": "https://www.epa.gov/archive/epa/aboutepa/regulatory-history-cfcs-and-other-stratospheric-ozone-depleting-chemicals-1993.html",
+   "source": "EPA, Regulatory history of CFCs"
+  },
+  {
+   "claim": "US home fridges moved to HFC-134a in the mid-1990s; HFC-134a is non-ozone-depleting; GWP of HFC-134a is 1,430.",
+   "scene": 40,
+   "url": "https://www.epa.gov/sites/default/files/2016-12/documents/transitioning_to_low-gwp_alternatives_in_domestic_refrigeration.pdf",
+   "source": "EPA, Low-GWP domestic refrigeration"
+  },
+  {
+   "claim": "Global warming potential: CFC-12 10,900; isobutane (R-600a) 3. Isobutane use in US home fridges has grown.",
+   "scene": 41,
+   "url": "https://www.epa.gov/sites/default/files/2016-12/documents/transitioning_to_low-gwp_alternatives_in_domestic_refrigeration.pdf",
+   "source": "EPA, Low-GWP domestic refrigeration"
+  },
+  {
+   "claim": "Keep the refrigerator at 40 F or below and the freezer at 0 F.",
+   "scene": 42,
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+   "source": "US FDA, Refrigerator Thermometers"
+  }
+ ]
+}

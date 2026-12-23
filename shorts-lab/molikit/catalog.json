@@ -138,6 +138,165 @@
     "items": "items"
    }
   },
+  "fr_door": {
+   "desc": "Fridge: door opens at night, light floods out, cold air spills to the floor, then a label.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "fr_jiggle": {
+   "desc": "Fridge: molecules jiggle; temperature = jiggle (slider, empty COLD can, or heat carried away).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "fr_downhill": {
+   "desc": "Fridge: heat flows hot to cold (cooling coffee, melting ice, ball rolling downhill, pump pulls it up).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "fr_iceship": {
+   "desc": "Fridge: the ice trade (cutting lake ice into blocks; a ship carrying melting ice on a map).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "count": "num",
+    "count_label": "text",
+    "from": "text",
+    "to": "text",
+    "distance": "text",
+    "trip": "text"
+   },
+   "custom": true
+  },
+  "fr_sweat": {
+   "desc": "Fridge: evaporating sweat carries heat away from the skin (optional calorie counter).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "value": "num",
+    "unit": "text",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "fr_altitude": {
+   "desc": "Fridge: boiling point falls with altitude (pot + mountain, stops like sea level / Denver / Everest).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "stops": "items",
+    "start": "num",
+    "unit": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "fr_poll": {
+   "desc": "Fridge: a 100-dot poll where the share who answered right lights up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "num",
+    "label": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "fr_loop": {
+   "desc": "Fridge: cutaway of the refrigeration loop (intro, valve, evaporator, compressor, condenser, full).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "label": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "fr_thermal": {
+   "desc": "Fridge: thermal view of an open fridge; small cold patch, bigger hot bloom at the back, room warms.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "fr_heatpump": {
+   "desc": "Fridge: a home heat pump moves heat indoors (optional: 1 unit of power in, 3 units of heat out).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "fr_history": {
+   "desc": "Fridge: refrigerant history (leaky 1920s gases, the candle demo, ozone damage and the agreement).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "items": "text_list",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "fr_gwp": {
+   "desc": "Fridge: warming-potential bars, old fridge gas versus isobutane, with a counter.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "fr_thermo": {
+   "desc": "Fridge: thermometers inside the fridge and freezer settle at the safe temperatures.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "fridge": "text",
+    "freezer": "text"
+   },
+   "custom": true
+  },
   "mw_plate": {
    "desc": "Microwave: a plate of leftovers seen through a thermal camera (hot edges, frozen middle).",
    "fields": {
@@ -478,6 +637,7 @@
   "blob_white": "round white particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_brown": "round brown particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "fridge": "refrigerator, front view (freezer on top)",
   "microwave_oven": "countertop microwave oven (front view)",
   "corn_kernel": "raw popcorn kernel (unpopped corn seed)",
   "corn_kernel_dry": "dried-out, wrinkled corn kernel",

@@ -1,0 +1,134 @@
+{
+ "title": "Something Is Boiling in Your Fridge",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Something Is Boiling Inside Your Fridge Right Now #shorts",
+  "description": "Your fridge keeps food cold by boiling a refrigerant at low pressure. Here's how boiling makes cold.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#refrigerator"
+  ],
+  "tags": [
+   "how a fridge works",
+   "refrigerant boiling",
+   "isobutane",
+   "kitchen science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "mood": "smile",
+   "title": [
+    "IT'S BOILING",
+    "IN THERE"
+   ],
+   "narration": "Right now, inside your refrigerator, something is boiling. And that's exactly why your food stays cold."
+  },
+  {
+   "template": "fr_altitude",
+   "bg": "outdoors",
+   "chapter": "PRESSURE",
+   "title": [
+    "LESS PRESSURE,",
+    "COOLER BOIL"
+   ],
+   "stops": [
+    {
+     "label": "sea level",
+     "value": 212
+    },
+    {
+     "label": "Everest",
+     "value": 162
+    }
+   ],
+   "note": "less air = cooler boil",
+   "narration": "Boiling depends on pressure. Water boils at 212 degrees at sea level, but on top of Everest, at about 162.",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "IN THE COILS",
+   "title": [
+    "IT BOILS",
+    "IN THERE"
+   ],
+   "mode": "evaporator",
+   "label": "low pressure: boils",
+   "note": "colder than freezer",
+   "narration": "Fridges use a refrigerant like isobutane. At normal air pressure it boils at about 11 degrees Fahrenheit. In the low pressure coils, it boils colder than your freezer.",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "template": "fr_loop",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "STEAL, SQUEEZE,",
+    "DUMP"
+   ],
+   "mode": "full",
+   "narration": "Boiling takes energy, so the refrigerant steals heat from your food. Then a compressor squeezes the vapor until it's hot enough to dump that heat out the back.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "BOIL AWAY",
+    "SUMMER?"
+   ],
+   "object": "sweat_droplets",
+   "narration": "Could you boil your way out of summer? Humans already do. It's called sweat. Cats, sadly, are on their own."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Follow the whole loop, step by step, in the full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Water boils at 212 F at sea level and about 162 F on Mount Everest.",
+   "scene": 2,
+   "url": "https://www.pewresearch.org/short-reads/2015/09/14/does-waters-boiling-point-change-with-altitude-americans-arent-sure/",
+   "source": "Pew Research Center, 2015"
+  },
+  {
+   "claim": "Isobutane, used in domestic refrigerators, boils at 11 F at normal atmospheric pressure.",
+   "scene": 3,
+   "url": "https://www.chemeurope.com/en/encyclopedia/Isobutane.html",
+   "source": "ChemEurope, Isobutane"
+  },
+  {
+   "claim": "Past the expansion valve the refrigerant is at low pressure and evaporates in the coils.",
+   "scene": 3,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "The evaporating refrigerant carries heat away; the compressor makes it hotter than the kitchen; the condenser releases the heat.",
+   "scene": 4,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "Evaporation of perspiration cools the body.",
+   "scene": 5,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/sweat.html",
+   "source": "HyperPhysics, Perspiration Cooling"
+  }
+ ]
+}

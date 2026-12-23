@@ -1,0 +1,112 @@
+{
+ "title": "Does Opening the Fridge Cool Your Kitchen?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Does Opening the Fridge Cool Your Kitchen? #shorts",
+  "description": "Standing in front of an open fridge on a hot day makes your kitchen warmer, not cooler. Here's why.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#refrigerator"
+  ],
+  "tags": [
+   "open fridge",
+   "does an open fridge cool a room",
+   "refrigerator",
+   "kitchen science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "mood": "smile",
+   "title": [
+    "BAD IDEA"
+   ],
+   "narration": "It's a hot day, so you open the fridge and stand in front of it. Congratulations. You just made your kitchen hotter."
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "WHY",
+   "title": [
+    "IT MOVES HEAT"
+   ],
+   "mode": "door",
+   "a": "small cold patch",
+   "b": "hot coils",
+   "narration": "Your fridge doesn't make cold. It moves heat. It pulls warmth out of the box and dumps it through coils on the back.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "WHY",
+   "title": [
+    "IN A CIRCLE"
+   ],
+   "mode": "both",
+   "a": "cold out the front",
+   "b": "heat out the back",
+   "narration": "Leave the door open and both ends of that trip are your kitchen, so the heat just goes around in a circle.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "NET RESULT",
+   "title": [
+    "WARMER"
+   ],
+   "mode": "meter",
+   "a": "cold out the front",
+   "b": "more heat out back",
+   "narration": "And the motor's electricity turns into heat too. So more heat comes out the back than gets pulled out the front. Net result: warmer.",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "CLOSE THE",
+    "DOOR?"
+   ],
+   "object": "fridge",
+   "narration": "So should you just close the door? Yes. Fridges are for food, not for people."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "fridge",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Want the whole story of how a fridge moves heat? The full video is linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A refrigerator moves heat from its inside and releases it through the condenser coils into the room.",
+   "scene": 2,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "With the fridge door open, the fridge heats the room more than it cools it.",
+   "scene": 3,
+   "url": "https://van.physics.illinois.edu/ask/listing/1790",
+   "source": "Univ. of Illinois Physics Van"
+  },
+  {
+   "claim": "The average room temperature rises because the motor work also ends up as heat.",
+   "scene": 4,
+   "url": "https://van.physics.illinois.edu/ask/listing/1790",
+   "source": "Univ. of Illinois Physics Van"
+  }
+ ]
+}

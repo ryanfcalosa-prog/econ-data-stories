@@ -34,3 +34,17 @@ Unknown objects are never drawn from imagination: the spec is sent back to Muse 
 and if it still asks for a missing thing the run is held and the name is written to `*.missing_objects.json`.
 
 Licences: Fluent Emoji - MIT (Microsoft); Poppins - OFL; Kokoro - Apache-2.0; bell sound synthesised in code.
+
+## Fact review checklist for outside scripts (Duet and others)
+
+Checked by hand before a spec is made, on top of `check_sources.py`:
+
+1. **A number must hold in the condition the scene shows.** On-screen labels count too. Example of
+   what this catches: "isobutane boils at 11°F" is true at normal air pressure, but a label on the
+   low-pressure freezer coil saying "11°F boiling point" is wrong there (it boils colder than the
+   freezer). Say which condition the number belongs to, or leave the number off the picture.
+2. **History stays light.** At most one name and one year per scene, and no scene that is a list of
+   inventors and dates. Cut the people who do not change the story.
+3. **Two sources that disagree mean the claim is cut or softened** (e.g. "nobody was buying" vs
+   "sold much of what remained" for Tudor's 1806 ice: the script now says only what both allow).
+4. Every scene that states a number has `source`, and the claim list quotes the page.

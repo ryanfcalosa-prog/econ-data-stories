@@ -1,0 +1,113 @@
+{
+ "title": "Why Does Your AC Drip Water?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does Your AC Drip Water? #shorts",
+  "description": "It isn't coolant. It's humidity from inside the house, condensed on a coil colder than about 55°F.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#airconditioning"
+  ],
+  "tags": [
+   "ac dripping water",
+   "air conditioner condensation",
+   "dew point",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "droplet",
+   "mood": "smile",
+   "title": [
+    "NOT",
+    "COOLANT"
+   ],
+   "narration": "That water dripping out of an air conditioner? It isn't coolant, and it isn't a leak."
+  },
+  {
+   "template": "ac_drop",
+   "bg": "city",
+   "chapter": "SPLAT",
+   "title": [
+    "FROM INSIDE"
+   ],
+   "narration": "A few minutes ago it was floating around in somebody's living room, as invisible water vapor.",
+   "source": "EPA, Control moisture in your home"
+  },
+  {
+   "template": "ac_mirror",
+   "bg": "living_room",
+   "chapter": "DEW POINT",
+   "title": [
+    "A SWEATY GLASS"
+   ],
+   "mode": "glass",
+   "a": "glass: below dew point",
+   "narration": "Chill humid air below its dew point and the vapor turns back into liquid. That's why a cold glass sweats.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "THE COIL",
+   "title": [
+    "BELOW 55°F"
+   ],
+   "mode": "nolatent",
+   "narration": "Inside your AC is a coil kept colder than about 55 degrees. Muggy air blows across it, and water condenses right on the fins.",
+   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
+  },
+  {
+   "template": "ac_jug",
+   "bg": "outdoors",
+   "chapter": "THE DRAIN",
+   "title": [
+    "5 TO 20 GALLONS"
+   ],
+   "value": "5–20",
+   "narration": "It runs into a pan and out the back, or down a drain line. An AC can drain 5 to 20 gallons a day, depending on size, run time and humidity.",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "droplet",
+   "title": [
+    "IT SWEATS",
+    "FOR YOU"
+   ],
+   "narration": "So the AC sweats so Moli doesn't have to? Pretty much. Now move. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Showers, cooking and drying clothes indoors add moisture to the air in a home.",
+   "scene": 2,
+   "url": "https://epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+   "source": "EPA, Control moisture in your home"
+  },
+  {
+   "claim": "The dew point marks the temperature at which water vapor will turn into liquid water droplets.",
+   "scene": 3,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "Cooling coils dehumidify only when continuously cold (< 55°F).",
+   "scene": 4,
+   "url": "https://www.lrl.mn.gov/docs/2005/other/050659.pdf",
+   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
+  },
+  {
+   "claim": "Condensate can range from 5-20 gallons per day, depending on size, run time and moisture in the air.",
+   "scene": 5,
+   "url": "https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/",
+   "source": "ACCA, Guide to HVAC Condensate"
+  }
+ ]
+}

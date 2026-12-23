@@ -1,0 +1,120 @@
+{
+ "title": "Is 'It's a Dry Heat' Actually a Thing?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Is \"It's a Dry Heat\" Actually a Thing? #shorts",
+  "description": "Same 100°F, very different feel. The heat index explains why humid air feels so much hotter.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#weather"
+  ],
+  "tags": [
+   "dry heat",
+   "heat index",
+   "humidity",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "thermometer",
+   "mood": "smile",
+   "title": [
+    "SAME 100°F?"
+   ],
+   "narration": "Both of these thermometers say 100 degrees. One of them feels like 96. The other feels like 124.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "SWEAT",
+   "title": [
+    "SWEAT COOLS YOU"
+   ],
+   "narration": "Your body cools off by sweating. When sweat evaporates, it carries heat away from your skin.",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "STICKY AIR",
+   "title": [
+    "IT JUST SITS"
+   ],
+   "narration": "But when the air is already loaded with water vapor, sweat evaporates slowly. It just sits there, and so does the heat.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "HEAT INDEX",
+   "title": [
+    "96 VS. 124"
+   ],
+   "mode": "dials",
+   "a": "100°F, 15%, shade",
+   "b": "100°F, 55%, shade",
+   "va": 96,
+   "vb": 124,
+   "narration": "The National Weather Service tracks this with the heat index. At 100 degrees in the shade, 15 percent humidity feels like 96. At 55 percent it feels like 124.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "FULL SUN: +15°F"
+   ],
+   "object": "sun",
+   "narration": "Step into full sun and it can feel up to 15 degrees worse. That's why your air conditioner pulls water out of the air, not just heat.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "thermometer",
+   "title": [
+    "DRY HEAT",
+    "IS REAL"
+   ],
+   "narration": "So \"it's a dry heat\" is real, Moli asks? It's real. It's also still a hundred degrees. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "At 100°F: 15% RH gives heat index 96°F, 55% RH gives 124°F (shade).",
+   "scene": 1,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "Evaporating sweat cools you because evaporation extracts latent heat.",
+   "scene": 2,
+   "url": "https://uw.pressbooks.pub/fundamentalsofclimatechange/chapter/water-burns/",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "claim": "High humidity slows evaporation from the body.",
+   "scene": 3,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "At 100°F: 15% RH gives heat index 96°F, 55% RH gives 124°F (shade).",
+   "scene": 4,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "Direct sunlight can increase heat index values by up to 15°F.",
+   "scene": 5,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  }
+ ]
+}

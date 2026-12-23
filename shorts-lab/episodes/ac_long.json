@@ -1,0 +1,801 @@
+{
+ "title": "Your Air Conditioner Is Secretly a Dehumidifier",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Your Air Conditioner Is Secretly a Dehumidifier",
+  "description": "That water dripping from an air conditioner isn't coolant. It's humidity pulled out of someone's home. Follow one drop backwards: shower steam, the dew point, why sticky air feels hotter, the 1902 printing plant, the cold coil, the hot breeze outside, where the water goes, why a cold house can feel clammy, and how a heat pump runs it all in reverse.",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#airconditioning",
+   "#humidity"
+  ],
+  "tags": [
+   "how does air conditioning work",
+   "why does my ac drip water",
+   "dew point explained",
+   "heat index",
+   "ac dehumidify",
+   "heat pump defrost",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "droplet",
+   "mood": "smile",
+   "title": [
+    "WHERE DID",
+    "THIS COME FROM?"
+   ],
+   "narration": "Every summer, in every city, this happens. A drop falls out of a window air conditioner and lands on someone who did nothing to deserve it."
+  },
+  {
+   "template": "ac_drop",
+   "bg": "city",
+   "chapter": "SPLAT",
+   "title": [
+    "NOT COOLANT"
+   ],
+   "a": "not a leak",
+   "narration": "Most people assume it's coolant leaking out. It isn't. That drop is water that was floating around inside somebody's apartment a few minutes ago."
+  },
+  {
+   "template": "ac_drop",
+   "bg": "city",
+   "chapter": "REWIND",
+   "title": [
+    "BACKWARDS"
+   ],
+   "mode": "rewind",
+   "narration": "So let's follow that drop backwards. Its trip explains the job your air conditioner does that nobody talks about."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "A COLD",
+    "DEHUMIDIFIER?"
+   ],
+   "object": "droplet",
+   "narration": "Your AC isn't just a cooler. It's a dehumidifier that happens to be cold. Moli wants to know where the water even comes from."
+  },
+  {
+   "template": "ac_vapor",
+   "bg": "living_room",
+   "chapter": "THE SOURCE",
+   "title": [
+    "SHOWER STEAM"
+   ],
+   "narration": "Rewind a few minutes. Our water starts out as steam in a hot shower. Showers, cooking and laundry drying on a rack all add water vapor to the air at home.",
+   "source": "EPA, Control moisture in your home"
+  },
+  {
+   "template": "ac_vapor",
+   "bg": "living_room",
+   "chapter": "THE SOURCE",
+   "title": [
+    "INVISIBLE WATER"
+   ],
+   "a": "warm air holds more",
+   "narration": "That vapor is invisible. It's water as a gas, single molecules wandering around with the air. Warm air can carry more of it than cold air.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "ac_mirror",
+   "bg": "bathroom",
+   "chapter": "DEW POINT",
+   "title": [
+    "THE DEW POINT"
+   ],
+   "mode": "mirror",
+   "a": "vapor becomes drops",
+   "narration": "Weather people track this with the dew point: the temperature at which the vapor turns back into liquid droplets.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "ac_mirror",
+   "bg": "bathroom",
+   "chapter": "DEW POINT",
+   "title": [
+    "A FOGGY MIRROR"
+   ],
+   "mode": "mirror",
+   "a": "below the dew point",
+   "narration": "Cool air to its dew point and water appears out of nowhere. You've seen it. The bathroom mirror is colder than that, so vapor that touches it turns to droplets.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "STICKY AIR",
+   "title": [
+    "SWEAT COOLS YOU"
+   ],
+   "narration": "So why should you care about invisible water? Because your body runs on evaporation. When sweat evaporates, it carries heat away with it.",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "STICKY AIR",
+   "title": [
+    "STILL WET"
+   ],
+   "narration": "That only works if the air has room for more vapor. When the air is already loaded, sweat evaporates slowly, and you just stay wet and hot.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "HEAT INDEX",
+   "title": [
+    "FEELS LIKE 96"
+   ],
+   "mode": "dials",
+   "a": "100°F, 15%, shade",
+   "b": "100°F, 55%, shade",
+   "va": 96,
+   "vb": 0,
+   "narration": "The National Weather Service puts numbers on this with the heat index. At 100 degrees in the shade with 15 percent humidity, it feels like 96.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "ac_sweat",
+   "bg": "living_room",
+   "chapter": "HEAT INDEX",
+   "title": [
+    "FEELS LIKE 124"
+   ],
+   "mode": "dials",
+   "a": "100°F, 15%, shade",
+   "b": "100°F, 55%, shade",
+   "va": 96,
+   "vb": 124,
+   "note": "same 100°F",
+   "narration": "At the same 100 degrees with 55 percent humidity, it feels like 124. Same thermometer, 28 degrees apart, all because of water you can't see.",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "template": "ac_dew",
+   "bg": "living_room",
+   "chapter": "GUT CHECK",
+   "title": [
+    "55 VS. 65"
+   ],
+   "narration": "The dew point is a handy gut check too. At 55 or below, the air feels dry and comfortable. At 65 or above, it's sticky and miserable.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WHO EMPTIES IT?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli, flattened on a windowsill, fur puffed out: so the air is full. Who empties it? People have been doing it on purpose for over a century.",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "template": "ac_press",
+   "bg": "living_room",
+   "chapter": "BUILT FOR PAPER",
+   "title": [
+    "A PRINTING PLANT"
+   ],
+   "year": "1902",
+   "narration": "In 1902, a Brooklyn printing plant had a problem. Color printing meant running the same sheet through the press more than once, one color at a time.",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "template": "ac_press",
+   "bg": "living_room",
+   "chapter": "BUILT FOR PAPER",
+   "title": [
+    "TWO NOSES"
+   ],
+   "a": "colors misaligned",
+   "narration": "But paper soaks up moisture. As the humidity changed, the paper changed. The colors didn't line up, and wavy sheets jammed the machines.",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "template": "ac_press",
+   "bg": "living_room",
+   "chapter": "BUILT FOR PAPER",
+   "title": [
+    "STEADY 55%"
+   ],
+   "mode": "fixed",
+   "a": "55% humidity",
+   "narration": "A young engineer named Willis Carrier designed chilled coils, fans and ducts that held the plant at a steady 55 percent humidity, all year round.",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "template": "ac_press",
+   "bg": "living_room",
+   "chapter": "BUILT FOR PAPER",
+   "title": [
+    "NOT FOR PEOPLE"
+   ],
+   "mode": "fixed",
+   "narration": "The company that carries his name calls it the first modern air-conditioning system. Notice what it was built for. Not cooling people. Pulling water out of the air.",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "THE COLD COIL",
+   "title": [
+    "THE COIL"
+   ],
+   "mode": "nolatent",
+   "a": "cold coil",
+   "narration": "Back to our drop. Inside your AC is a coil, a grid of thin metal fins wrapped around tubes of refrigerant.",
+   "source": "US DOE, Home Cooling 101"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "THE COLD COIL",
+   "title": [
+    "IT GETS COLD"
+   ],
+   "mode": "nolatent",
+   "a": "refrigerant boils",
+   "narration": "Quick recap from our fridge episode: refrigerant boils at low pressure inside those tubes, boiling soaks up heat, and the coil gets cold.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "THE COLD COIL",
+   "title": [
+    "BELOW 55°F"
+   ],
+   "mode": "nolatent",
+   "narration": "To dry the air, the coil has to stay colder than about 55 degrees. Muggy room air blows across the fins and gets chilled past its dew point.",
+   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "CONDENSING",
+   "title": [
+    "A DROP AGAIN"
+   ],
+   "mode": "nolatent",
+   "b": "condenses on fins",
+   "narration": "And the vapor does exactly what it did on the bathroom mirror. It turns back into water, right on the coil. Our molecule is now part of a drop.",
+   "source": "Penn State EGEE 102, Air Conditioning"
+  },
+  {
+   "template": "ac_coil",
+   "bg": "micro",
+   "chapter": "CONDENSING",
+   "title": [
+    "A HIDDEN COST"
+   ],
+   "a": "condensing = heat",
+   "narration": "There's a catch. When vapor turns back into liquid it gives off heat, the same heat sweat carries away when it evaporates. So the coil has to soak that up too.",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "template": "ac_load",
+   "bg": "living_room",
+   "chapter": "THE LOAD",
+   "title": [
+    "30% IS DRYING"
+   ],
+   "pct": 30,
+   "narration": "Drying air is real work. In one example from Mississippi State University's extension service, 70 percent of the load goes to cooling and 30 percent to removing humidity.",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "DRY AIR?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli, pawing at the dripping fins: so the cold air is dry air? Drier, Moli. Once it mixes into the room and warms up, it has room to spare.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "ac_outdoor",
+   "bg": "outdoors",
+   "chapter": "THE HOT BREEZE",
+   "title": [
+    "HOT AIR OUT"
+   ],
+   "bricks": 0,
+   "narration": "All that heat has to go somewhere, and that somewhere is outside. Walk past an outdoor unit on a summer day and it blasts you with air hotter than the weather.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "ac_outdoor",
+   "bg": "outdoors",
+   "chapter": "THE HOT BREEZE",
+   "title": [
+    "SQUEEZED HOT"
+   ],
+   "bricks": 0,
+   "a": "hotter than outside",
+   "narration": "A compressor squeezes the refrigerant until it's hotter than the outdoor air, and the outdoor coil dumps the heat into the breeze.",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "template": "ac_outdoor",
+   "bg": "outdoors",
+   "chapter": "MORE OUT THAN IN",
+   "title": [
+    "MORE OUT"
+   ],
+   "bricks": 1,
+   "narration": "Here's the part people miss. That hot breeze carries more heat than the AC pulled out of your house. The heat going out equals the heat taken from inside plus the work.",
+   "source": "OpenStax College Physics 15.5"
+  },
+  {
+   "template": "ac_outdoor",
+   "bg": "outdoors",
+   "chapter": "MORE OUT THAN IN",
+   "title": [
+    "THREE PARTS"
+   ],
+   "bricks": 3,
+   "narration": "So the plume holds the heat from your room's air, the heat given off by all that condensing water, and the electricity the compressor burned.",
+   "source": "OpenStax College Physics 15.5"
+  },
+  {
+   "template": "ac_outdoor",
+   "bg": "outdoors",
+   "chapter": "ROOM TO BREATHE",
+   "title": [
+    "2 FEET"
+   ],
+   "mode": "hedge",
+   "narration": "The Department of Energy says to keep plants trimmed back at least two feet from the outdoor unit, because that coil needs room to breathe.",
+   "source": "US DOE, Air Conditioner Maintenance"
+  },
+  {
+   "template": "ac_slinger",
+   "bg": "living_room",
+   "chapter": "THE EXIT",
+   "title": [
+    "THE DRAIN PAN"
+   ],
+   "narration": "From the coil, our drop falls into a drain pan. And this is where window units get clever.",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "template": "ac_slinger",
+   "bg": "living_room",
+   "chapter": "THE EXIT",
+   "title": [
+    "THE SLINGER"
+   ],
+   "narration": "Many use a ring on the outdoor fan that picks up that water and flings it onto the hot outside coil. It evaporates there, helping the coil shed heat.",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "template": "ac_slinger",
+   "bg": "living_room",
+   "chapter": "THE EXIT",
+   "title": [
+    "ON PURPOSE"
+   ],
+   "narration": "It disposes of the water at the same time. Your AC is sweating on itself, on purpose. Whatever it doesn't use can drip out the back.",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "template": "ac_drop",
+   "bg": "city",
+   "chapter": "SPLAT AGAIN",
+   "title": [
+    "MYSTERY SOLVED"
+   ],
+   "a": "humidity, not coolant",
+   "narration": "Which is how our drop ended up on a stranger's head."
+  },
+  {
+   "template": "ac_jug",
+   "bg": "outdoors",
+   "chapter": "THE DRAIN LINE",
+   "title": [
+    "5 TO 20 GALLONS"
+   ],
+   "value": "5–20",
+   "narration": "Central systems send their water down a drain line instead, and it adds up. A trade group says an AC can drain anywhere from 5 to 20 gallons a day.",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "template": "ac_jug",
+   "bg": "outdoors",
+   "chapter": "THE DRAIN LINE",
+   "title": [
+    "IT DEPENDS"
+   ],
+   "value": "5–20",
+   "a": "size, hours, humidity",
+   "narration": "That depends on its size, how long it runs and how much moisture is in the air.",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "DRINK IT?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli, sitting under the drip: can I drink it? Please don't. Bacteria and fungus can grow in drain lines. It's a gutter, not a fountain.",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "template": "ac_clammy",
+   "bg": "living_room",
+   "chapter": "COLD BUT CLAMMY",
+   "title": [
+    "COLD AND DAMP"
+   ],
+   "mode": "clog",
+   "a": " ",
+   "narration": "Which explains a weirdly common complaint: the house is cold, but it feels damp. Usually the drying part has broken down."
+  },
+  {
+   "template": "ac_clammy",
+   "bg": "living_room",
+   "chapter": "COLD BUT CLAMMY",
+   "title": [
+    "CLOGGED DRAIN"
+   ],
+   "mode": "clog",
+   "a": "drain clogged",
+   "narration": "One culprit is a clogged drain. The Department of Energy warns it stops an air conditioner from reducing humidity, and the moisture can discolor walls and carpet.",
+   "source": "US DOE, Air Conditioner Maintenance"
+  },
+  {
+   "template": "ac_clammy",
+   "bg": "outdoors",
+   "chapter": "COLD BUT CLAMMY",
+   "title": [
+    "TOO BIG"
+   ],
+   "mode": "oversized",
+   "narration": "Another culprit is a unit that's too big. Mississippi State says an oversized unit cools your home too quickly to remove moisture effectively.",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "template": "ac_clammy",
+   "bg": "outdoors",
+   "chapter": "COLD BUT CLAMMY",
+   "title": [
+    "SHORT RUNS"
+   ],
+   "mode": "oversized",
+   "a": "off too soon",
+   "narration": "It hits the number on the thermostat and shuts off before it has wrung much water out of the air.",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "template": "ac_clammy",
+   "bg": "living_room",
+   "chapter": "THE TARGET",
+   "title": [
+    "30 TO 50%"
+   ],
+   "mode": "target",
+   "narration": "The EPA says to keep indoor humidity below 60 percent, ideally between 30 and 50. A cheap humidity gauge will tell you which kind of cold you've got.",
+   "source": "EPA Mold Course, Chapter 2"
+  },
+  {
+   "template": "ac_heatpump",
+   "bg": "outdoors",
+   "chapter": "RUNNING BACKWARDS",
+   "title": [
+    "A HEAT PUMP"
+   ],
+   "mode": "summer",
+   "a": "summer: heat out",
+   "narration": "One last twist. If your outdoor unit is a heat pump, it runs this whole act in reverse in winter.",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "template": "ac_heatpump",
+   "bg": "outdoors",
+   "chapter": "RUNNING BACKWARDS",
+   "title": [
+    "VALVE FLIPS"
+   ],
+   "mode": "winter",
+   "a": "winter: heat in",
+   "narration": "A reversing valve near the compressor flips the direction the refrigerant flows. Now the outdoor coil is the cold one, pulling heat out of the winter air.",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "template": "ac_heatpump",
+   "bg": "outdoors",
+   "chapter": "DEFROST",
+   "title": [
+    "DEFROST"
+   ],
+   "mode": "defrost",
+   "a": "drips outside",
+   "narration": "Remember the dew point? The outdoor coil can get cold enough to grow frost. So now and then the valve flips back for a while, just to defrost it.",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "template": "ac_drop",
+   "bg": "city",
+   "chapter": "THE DROP GOES HOME",
+   "title": [
+    "NOT PERSONAL"
+   ],
+   "narration": "So the next time an air conditioner drips on you, don't take it personally. That's water pulled out of somebody's air so they could feel human again."
+  },
+  {
+   "template": "ac_vapor",
+   "bg": "living_room",
+   "chapter": "ROUND TRIP",
+   "title": [
+    "A HEAT MOVER"
+   ],
+   "a": "back into the air",
+   "narration": "Your AC isn't really a cold machine. It's a heat mover with a drying habit. And our drop will evaporate off the sidewalk, maybe right back through that window.",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "droplet",
+   "title": [
+    "A ROUND",
+    "TRIP"
+   ],
+   "narration": "Moli, on the window ledge: so it's a round trip? Most things are, Moli. Close the window."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Showers, cooking and drying clothes indoors add moisture to the air in a home.",
+   "scene": 5,
+   "url": "https://epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+   "source": "EPA, Control moisture in your home"
+  },
+  {
+   "claim": "Warm air can hold more water vapor than cold air.",
+   "scene": 6,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "The dew point marks the temperature at which water vapor will turn into liquid water droplets.",
+   "scene": 7,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "Vapor touching a cool surface below the dew point condenses.",
+   "scene": 8,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "Evaporating sweat cools you because evaporation extracts latent heat.",
+   "scene": 9,
+   "url": "https://uw.pressbooks.pub/fundamentalsofclimatechange/chapter/water-burns/",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "claim": "High humidity slows evaporation from the body.",
+   "scene": 10,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "Heat index at 100°F and 15% relative humidity is 96°F, in shade.",
+   "scene": 11,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "Heat index at 100°F and 55% relative humidity is 124°F, in shade; difference 28°F.",
+   "scene": 12,
+   "url": "https://www.weather.gov/ama/heatindex",
+   "source": "National Weather Service, Heat Index"
+  },
+  {
+   "claim": "Dew point 55°F or lower: dry and comfortable; 65°F or higher: very humid and uncomfortable.",
+   "scene": 13,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "First modern air-conditioning installed 1902.",
+   "scene": 14,
+   "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "claim": "In 1902 the system was installed at the Sackett & Wilhelms printing plant in Brooklyn.",
+   "scene": 15,
+   "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "claim": "Humidity changes caused misalignment of colors and wavy edges that jammed feeding mechanisms.",
+   "scene": 16,
+   "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "claim": "Chilled coils held the plant at a constant 55 percent humidity year-round.",
+   "scene": 17,
+   "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "claim": "Carrier calls it the first modern air-conditioning system.",
+   "scene": 18,
+   "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+   "source": "Carrier, Invention of Air Conditioning"
+  },
+  {
+   "claim": "Cooling coils remove heat and humidity.",
+   "scene": 19,
+   "url": "https://www.energy.gov/sites/prod/files/2014/06/f16/HomeCooling101.pdf",
+   "source": "US DOE, Home Cooling 101"
+  },
+  {
+   "claim": "Refrigerant evaporates at low pressure in the cold coils and absorbs heat.",
+   "scene": 20,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "Cooling coils dehumidify only when continuously cold (< 55°F).",
+   "scene": 21,
+   "url": "https://www.lrl.mn.gov/docs/2005/other/050659.pdf",
+   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
+  },
+  {
+   "claim": "Air passing a cold evaporator coil drops to its dew point and vapor condenses on the coil.",
+   "scene": 22,
+   "url": "https://courses.ems.psu.edu/egee102/node/2425",
+   "source": "Penn State EGEE 102, Air Conditioning"
+  },
+  {
+   "claim": "When vapor condenses, latent heat is released.",
+   "scene": 23,
+   "url": "https://uw.pressbooks.pub/fundamentalsofclimatechange/chapter/water-burns/",
+   "source": "Univ. of Washington, Water Burns"
+  },
+  {
+   "claim": "Example SHR 0.7: 70 percent of the load to cooling, 30 percent to removing humidity.",
+   "scene": 24,
+   "url": "https://extension.msstate.edu/publications/energy-efficient-homes-air-conditioning",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "claim": "Warm air can hold more water vapor than cold air.",
+   "scene": 25,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  },
+  {
+   "claim": "The hot coils release collected heat outside.",
+   "scene": 26,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "The compressor raises refrigerant pressure and temperature above the surrounding air.",
+   "scene": 27,
+   "url": "https://courses.ems.psu.edu/egee102/node/2402",
+   "source": "Penn State EGEE 102, Refrigerators"
+  },
+  {
+   "claim": "Qh = Qc + W.",
+   "scene": 28,
+   "url": "https://openstax.org/books/college-physics/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators",
+   "source": "OpenStax College Physics 15.5"
+  },
+  {
+   "claim": "Qh = Qc + W.",
+   "scene": 29,
+   "url": "https://openstax.org/books/college-physics/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators",
+   "source": "OpenStax College Physics 15.5"
+  },
+  {
+   "claim": "Trim foliage back at least 2 feet from the condenser.",
+   "scene": 30,
+   "url": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
+   "source": "US DOE, Air Conditioner Maintenance"
+  },
+  {
+   "claim": "Room air conditioners commonly send condensate to the condenser side.",
+   "scene": 31,
+   "url": "https://patents.google.com/patent/US6067812",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "claim": "A slinger on the condenser fan throws condensate onto the condenser coil, where it evaporates.",
+   "scene": 32,
+   "url": "https://patents.google.com/patent/US6067812",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "claim": "Condensate evaporation disposes of the water automatically.",
+   "scene": 33,
+   "url": "https://patents.google.com/patent/US6067812",
+   "source": "US Patent 6,067,812"
+  },
+  {
+   "claim": "Condensate can range from 5-20 gallons per day.",
+   "scene": 35,
+   "url": "https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "claim": "Depending on size, how long the unit runs and how much moisture is in the air.",
+   "scene": 36,
+   "url": "https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "claim": "Bacteria and fungus can build up in the drain line.",
+   "scene": 37,
+   "url": "https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/",
+   "source": "ACCA, Guide to HVAC Condensate"
+  },
+  {
+   "claim": "Clogged drain channels prevent a unit from reducing humidity; excess moisture may discolor walls or carpet.",
+   "scene": 39,
+   "url": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner",
+   "source": "US DOE, Air Conditioner Maintenance"
+  },
+  {
+   "claim": "An oversized unit will cool your home too quickly to remove moisture effectively.",
+   "scene": 40,
+   "url": "https://extension.msstate.edu/publications/energy-efficient-homes-air-conditioning",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "claim": "An oversized unit cools the home too quickly to remove moisture.",
+   "scene": 41,
+   "url": "https://extension.msstate.edu/publications/energy-efficient-homes-air-conditioning",
+   "source": "Mississippi State Extension, Air Conditioning"
+  },
+  {
+   "claim": "Indoor relative humidity should be kept below 60 percent, ideally between 30 and 50 percent.",
+   "scene": 42,
+   "url": "https://www.epa.gov/mold/mold-course-chapter-2",
+   "source": "EPA Mold Course, Chapter 2"
+  },
+  {
+   "claim": "Heat pumps can reverse refrigerant flow.",
+   "scene": 43,
+   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "claim": "A reversing valve near the compressor changes the direction of refrigerant flow; in heating mode the outdoor coil absorbs heat from outside air.",
+   "scene": 44,
+   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "claim": "The reversing valve is used for defrosting the outdoor coils in winter.",
+   "scene": 45,
+   "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+   "source": "US DOE, Air-Source Heat Pumps"
+  },
+  {
+   "claim": "Water evaporates back into the air.",
+   "scene": 47,
+   "url": "https://scijinks.gov/what-is-humidity",
+   "source": "NOAA SciJinks, What is humidity?"
+  }
+ ]
+}

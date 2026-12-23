@@ -138,6 +138,156 @@
     "items": "items"
    }
   },
+  "ac_drop": {
+   "desc": "AC: a window AC on a brick wall drips; a drop falls to the sidewalk onto a passer-by (mode rewind: the drop flies back up into the unit).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_vapor": {
+   "desc": "AC: a cutaway home where a shower, a boiling pot and drying laundry release invisible vapor (blue dots) that drifts through the rooms; one dot has a ring.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_mirror": {
+   "desc": "AC: a cold surface below the air dew point collects droplets from vapor (mode mirror: bathroom mirror fogs; mode glass: an iced drink sweats).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_sweat": {
+   "desc": "AC: two patches of skin at the same temperature; on the dry side sweat evaporates and carries heat away, on the humid side it sits (mode dials: two feels-like dials, a and b values).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "va": "num",
+    "vb": "num",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "ac_dew": {
+   "desc": "AC: a dew point scale with a dry band (at or below 55°F) and a sticky band (65°F and up); a needle sweeps between them.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ac_press": {
+   "desc": "AC: a printing press runs a sheet twice; with changing humidity the second color lands off the first (a face with two noses) and edges go wavy (mode fixed: chilled coils hold the room steady, prints line up; year shows).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_coil": {
+   "desc": "AC: humid room air (blue vapor dots) blows across a cold finned coil; vapor sticks and beads into drops that run into a pan; small flame icons (released heat) sink into the coil.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ac_load": {
+   "desc": "AC: one example AC load split as a bar: a share for cooling and a share for removing humidity (pct = humidity share).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "pct": "num",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ac_outdoor": {
+   "desc": "AC: an outdoor unit with its top fan spinning and an orange plume of hot air; three bricks stack in the plume (room heat, condensing water heat, compressor electricity); mode hedge: a hedge trimmed back to a 2-ft line.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "bricks": "num",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_slinger": {
+   "desc": "AC: cutaway of a window unit: drops fall from the cold coil into a pan, a ring on the outdoor fan flings the water onto the hot coil where it steams away; some drips out the back.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ac_jug": {
+   "desc": "AC: a white drain pipe beside a house dribbles into a gallon jug that fills and is swapped in time-lapse; a counter shows the range (value).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_clammy": {
+   "desc": "AC: a thermostat beside a humidity gauge (mode clog: a clogged drain backs up and a stain spreads; mode oversized: a big unit short-cycles on and off; mode target: gauge settles in a green 30–50% band, below 60%).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ac_heatpump": {
+   "desc": "AC: a heat pump in winter: a reversing valve flips, refrigerant arrows reverse, the outdoor coil turns cold and frosts over, then briefly defrosts (mode: summer|winter|defrost).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
   "bt_cell": {
    "desc": "Battery: cell cross-section (graphite | electrolyte | oxide) with lithium ions; modes parts, discharge, charge, sei, plating, fullhot, old.",
    "fields": {

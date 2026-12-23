@@ -196,8 +196,9 @@
       } else if (m === 'snap') {
         const ph = (t * 0.5) % 1, flip = ph > 0.5 ? 1 : -1;
         // the disc holds its shape (it does not bend slowly), trembles as steam heats it, then snaps; steam keeps rising from below
-        const bow = ph > 0.5 ? 90 : -90 + 5 * Math.sin(t * 22) * (ph > 0.3 ? 1 : 0);
-        for (let i = 0; i < 9; i++) { const q = (t * 0.7 + i / 9) % 1; s += `<circle cx="${560 + (i * 37) % 280 + 14 * Math.sin(t * 3 + i)}" cy="${520 - q * 170}" r="${10 + 6 * q}" fill="#D6E8F5" stroke="#7A9CB8" stroke-width="2" opacity="${1 - q}"/>`; }
+        const bow = ph > 0.5 ? 90 : -90 + (ph > 0.3 ? 9 : 4) * Math.sin(t * 22);
+        for (let i = 0; i < 16; i++) { const q = (t * 0.9 + i / 16) % 1; s += `<circle cx="${490 + (i * 53) % 420 + 22 * Math.sin(t * 3 + i)}" cy="${540 - q * 210}" r="${16 + 18 * q}" fill="#D6E8F5" stroke="#7A9CB8" stroke-width="2" opacity="${1 - q}"/>`; }
+        s += `<ellipse cx="700" cy="330" rx="${300 + 30 * Math.sin(t * 3.3)}" ry="${150 + 20 * Math.sin(t * 3.3)}" fill="#FFB347" opacity="${0.25 + 0.2 * Math.sin(t * 3.3)}"/>`;   // the disc warms and cools in waves
         s += `<g transform="translate(700 300)"><path d="M-220,0 Q0,${-bow} 220,0" fill="none" stroke="#E8A33A" stroke-width="22"/><path d="M-220,22 Q0,${-bow + 22} 220,22" fill="none" stroke="#9AA3AE" stroke-width="22"/></g>`;
         s += `<g transform="translate(1250 300)"><rect x="-80" y="40" width="160" height="40" fill="${GR}"/><line x1="0" y1="40" x2="${flip > 0 ? 90 : 0}" y2="${flip > 0 ? -60 : -100}" ${st(INK, 14)}/><path d="M-300,120 L300,120" stroke="${flip > 0 ? '#9AA3AE' : '#FFC23D'}" stroke-width="10" stroke-dasharray="20 10"/></g>` + small(1250, 520, flip > 0 ? 'OFF' : 'ON', 44, flip > 0 ? '#C62828' : '#2E7D32');
         s += small(700, 140, 'two metals', 30, INK);

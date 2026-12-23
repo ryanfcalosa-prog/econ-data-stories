@@ -1,0 +1,120 @@
+{
+ "title": "How Does a Rice Cooker Know the Rice Is Done?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "How Does a Rice Cooker Know the Rice Is Done? #shorts",
+  "description": "No timer. The temperature stays at boiling until the water is gone, then a magnet lets go of a piece of ferrite.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#ricecooker"
+  ],
+  "tags": [
+   "rice cooker",
+   "curie temperature",
+   "how rice cooker works",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "cooked_rice",
+   "mood": "smile",
+   "title": [
+    "HOW DOES",
+    "IT KNOW?"
+   ],
+   "narration": "Your rice cooker has no timer watching the rice. So how does it know when to stop?",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "STUCK",
+   "title": [
+    "STUCK"
+   ],
+   "mode": "graph",
+   "narration": "While there's still water in the pot, the temperature is stuck at boiling. The extra heat just turns water into steam.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "IT CLIMBS",
+   "title": [
+    "IT CLIMBS"
+   ],
+   "mode": "climb",
+   "narration": "When the rice soaks up the last of the water, the bottom of the pot starts climbing above boiling.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "THE MAGNET",
+   "title": [
+    "FERRITE + MAGNET"
+   ],
+   "mode": "magnet",
+   "narration": "Under the pot, a magnet is stuck to a piece of ferrite. As long as it holds on, the heat stays on.",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "CURIE POINT",
+   "title": [
+    "IT LETS GO"
+   ],
+   "mode": "release",
+   "narration": "Ferrite stops being magnetic above its Curie temperature. So the magnet lets go, a spring pulls it away, and the cooker clicks off.",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "cooked_rice",
+   "title": [
+    "A MAGNET",
+    "TIMER"
+   ],
+   "narration": "So a magnet decides when dinner's ready, Moli asks? A magnet decides when the water's gone. Close enough. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The rice cooker trips its thermostat when the temperature rises above boiling.",
+   "scene": 1,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "The water stays at boiling point until absorbed.",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "Once the water is absorbed the temperature rises above boiling.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "A magnet sticks to ferrite beneath the pot during cooking.",
+   "scene": 4,
+   "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "claim": "At its Curie temperature the ferrite loses magnetism; a spring retracts the magnet, turning the cooker off.",
+   "scene": 5,
+   "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  }
+ ]
+}

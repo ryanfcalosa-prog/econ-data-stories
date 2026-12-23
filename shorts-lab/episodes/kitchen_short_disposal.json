@@ -1,0 +1,126 @@
+{
+ "title": "Why Your Garbage Disposal Has No Knives",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Your Garbage Disposal Has No Knives #shorts",
+  "description": "Blunt impellers fling food against a grind ring. Still: hands out, power off at the breaker, use tongs.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#kitchen"
+  ],
+  "tags": [
+   "garbage disposal",
+   "no blades",
+   "how garbage disposal works",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "wastebasket",
+   "mood": "smile",
+   "title": [
+    "ZERO",
+    "KNIVES"
+   ],
+   "narration": "How many knife blades are in your garbage disposal? According to InSinkErator, which makes them: zero.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "INSIDE",
+   "title": [
+    "IMPELLERS"
+   ],
+   "mode": "parts",
+   "narration": "Inside is a spinning plate with blunt lugs called impellers, and a fixed ring around the edge.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "SPIN",
+   "title": [
+    "FLING, GRIND"
+   ],
+   "mode": "fling",
+   "narration": "As it spins, centrifugal force throws food outward against the ring, which grinds it into very fine particles.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "FLUSH",
+   "title": [
+    "WASHED AWAY"
+   ],
+   "mode": "flush",
+   "narration": "Running water flushes those particles through the ring and down the pipe.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "SAFETY",
+   "title": [
+    "HANDS OUT"
+   ],
+   "mode": "safety",
+   "narration": "Blunt still isn't safe. Never put your hand inside. GE says cut power at the breaker first, then use long-handled tongs to pull anything out.",
+   "source": "GE Appliances, Clearing disposer jams"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "wastebasket",
+   "title": [
+    "NOT A",
+    "BLENDER"
+   ],
+   "narration": "So it's not a blender. It's a very angry pepper grinder. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "No blades involved.",
+   "scene": 1,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Spinning impellers (not sharp blades) press scraps against a grind ring.",
+   "scene": 1,
+   "url": "https://www.searshomeservices.com/blog/how-does-a-garbage-disposal-work-overview",
+   "source": "Sears Home Services, How a disposal works"
+  },
+  {
+   "claim": "Impellers, or lugs, mounted on a spinning plate; stationary grind ring.",
+   "scene": 2,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Centrifugal force presses food against the grind ring, breaking it into very fine particles.",
+   "scene": 3,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Running water flushes the particles through the grind ring.",
+   "scene": 4,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Never put your hand in the disposer; disconnect power at the breaker; use long-handled tongs.",
+   "scene": 5,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17328",
+   "source": "GE Appliances, Clearing disposer jams"
+  }
+ ]
+}

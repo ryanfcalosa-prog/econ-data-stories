@@ -1,0 +1,1096 @@
+{
+ "title": "Every Kitchen Appliance Explained",
+ "format": "long",
+ "faces": false,
+ "end_screen": "silent",
+ "youtube": {
+  "title": "Every Kitchen Appliance Explained (One Trick Each)",
+  "description": "Thirteen kitchen machines, one surprising idea each: a disposal with no knives, a coffee maker with no pump, a kettle that waits for steam, a rice cooker run by a magnet, a pan that heats itself, and an oven that cleans at up to 885°F (GE ovens).",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#kitchen",
+   "#howitworks"
+  ],
+  "tags": [
+   "every kitchen appliance explained",
+   "how kitchen appliances work",
+   "how a rice cooker knows",
+   "garbage disposal no blades",
+   "how a kettle turns off",
+   "self cleaning oven temperature",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "fork_and_knife_with_plate",
+   "mood": "smile",
+   "title": [
+    "KITCHEN",
+    "SECRETS"
+   ],
+   "narration": "Your kitchen is full of machines that look boring and secretly run on clever physics. One of them heats its whole inside to 885 degrees. We'll get there last.",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "template": "ka_row",
+   "bg": "kitchen",
+   "chapter": "THE LINEUP",
+   "title": [
+    "ONE IDEA EACH"
+   ],
+   "value": "885°F",
+   "a": "GE self-clean max",
+   "source": "GE Appliances, Self-clean cycle",
+   "narration": "Thirteen appliances, one surprising idea each. No sales pitch. Just how the thing actually works."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "FOOD FIRST?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli asks: can we start with the one that has food in it? Fine. The fridge."
+  },
+  {
+   "template": "fr_downhill",
+   "bg": "kitchen",
+   "chapter": "1. FRIDGE",
+   "title": [
+    "IT MOVES HEAT"
+   ],
+   "mode": "pump",
+   "a": "heat leaves the box",
+   "narration": "Quick version, because the fridge has its own episode. It doesn't make cold. It pumps heat out of the box and dumps it through the coils on the back.",
+   "source": "Explain that Stuff, Refrigerators"
+  },
+  {
+   "template": "fr_thermal",
+   "bg": "kitchen",
+   "chapter": "1. FRIDGE",
+   "title": [
+    "COLD = NO HEAT"
+   ],
+   "narration": "So cold is just what's left when heat is carried away. Keep that idea handy. Almost every machine today is about moving heat, or refusing to.",
+   "source": "Explain that Stuff, Refrigerators"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "2. DISPOSAL",
+   "title": [
+    "THE GUESS"
+   ],
+   "mode": "guess",
+   "narration": "Next, under the sink. Most people picture a garbage disposal as a blender, with spinning knives at the bottom."
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "2. DISPOSAL",
+   "title": [
+    "NO KNIVES"
+   ],
+   "mode": "parts",
+   "narration": "The maker, InSinkErator, says there are no blades involved. Inside is a spinning plate with blunt lugs called impellers, and a fixed ring around the edge.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "2. DISPOSAL",
+   "title": [
+    "FLING, GRIND"
+   ],
+   "mode": "fling",
+   "narration": "The plate spins, and centrifugal force flings the food outward, against the ring. The ring grinds it into very fine particles.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "2. DISPOSAL",
+   "title": [
+    "WASHED AWAY"
+   ],
+   "mode": "flush",
+   "narration": "Running water flushes those particles through the ring and down the pipe. So it's less of a blender and more of a very angry pepper grinder.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_disposal",
+   "bg": "kitchen",
+   "chapter": "2. DISPOSAL",
+   "title": [
+    "HANDS OUT"
+   ],
+   "mode": "safety",
+   "narration": "Blunt doesn't mean safe. Never put your hand in it. To clear something out, GE says cut power at the breaker first and use long-handled tongs.",
+   "source": "GE Appliances, Clearing disposer jams"
+  },
+  {
+   "template": "ka_dish",
+   "bg": "kitchen",
+   "chapter": "3. DISHWASHER",
+   "title": [
+    "THE GUESS"
+   ],
+   "mode": "guess",
+   "narration": "The dishwasher. The obvious guess is that it fills up like a bathtub and sloshes your plates around."
+  },
+  {
+   "template": "ka_dish",
+   "bg": "kitchen",
+   "chapter": "3. DISHWASHER",
+   "title": [
+    "A SMALL POOL"
+   ],
+   "mode": "loop",
+   "narration": "It doesn't. Only a small basin at the bottom fills. A pump pushes that water up to the spray arms, and it rains back down into the same pool.",
+   "source": "HowStuffWorks, How dishwashers work"
+  },
+  {
+   "template": "ka_dish",
+   "bg": "kitchen",
+   "chapter": "3. DISHWASHER",
+   "title": [
+    "SELF-SPINNING"
+   ],
+   "mode": "spin",
+   "narration": "So what spins the spray arms? The water itself. The force of the water leaving the arms makes them rotate, the same way a lawn sprinkler does.",
+   "source": "HowStuffWorks, How dishwashers work"
+  },
+  {
+   "template": "ka_dish",
+   "bg": "kitchen",
+   "chapter": "3. DISHWASHER",
+   "title": [
+    "HOTTER WATER"
+   ],
+   "mode": "heat",
+   "a": "hotter than hand-wash",
+   "narration": "Spray, drain back to the pool, heat, spray again. A heater keeps warming that same water, hotter than most people wash dishes by hand.",
+   "source": "Explain that Stuff, Dishwashers"
+  },
+  {
+   "template": "ka_coffee",
+   "bg": "kitchen",
+   "chapter": "4. COFFEE MAKER",
+   "title": [
+    "WHERE'S A PUMP?"
+   ],
+   "mode": "puzzle",
+   "narration": "The drip coffee maker has a puzzle in it. Cold water sits in a tank at the bottom. Hot water comes out at the top. So where's the pump?",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "template": "ka_coffee",
+   "bg": "kitchen",
+   "chapter": "4. COFFEE MAKER",
+   "title": [
+    "ONE-WAY VALVE"
+   ],
+   "mode": "valve",
+   "a": "heated tube",
+   "narration": "There isn't one. Water flows down by gravity into an aluminum tube heated by the element. A one-way valve lets water in but won't let it flow back.",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "template": "ka_coffee",
+   "bg": "kitchen",
+   "chapter": "4. COFFEE MAKER",
+   "title": [
+    "BUBBLE LIFT"
+   ],
+   "mode": "bubbles",
+   "a": "bubbles lift water",
+   "narration": "When the water in the tube boils, bubbles rise, and each one carries a little slug of water up with it. Same trick an aquarium filter uses.",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "template": "ka_coffee",
+   "bg": "kitchen",
+   "chapter": "4. COFFEE MAKER",
+   "title": [
+    "NO PUMP"
+   ],
+   "mode": "drip",
+   "narration": "At the top, the water drips over the grounds. No pump, and almost no moving parts. Just a valve and a lot of very motivated bubbles.",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "template": "ka_kettle",
+   "bg": "kitchen",
+   "chapter": "5. KETTLE",
+   "title": [
+    "A 212°F SENSOR?"
+   ],
+   "mode": "guess",
+   "narration": "The electric kettle clicks off right when the water boils. The natural guess: there's a thermometer in the water, set to 212 degrees.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_kettle",
+   "bg": "outdoors",
+   "chapter": "5. KETTLE",
+   "title": [
+    "IT SHIFTS"
+   ],
+   "mode": "altitude",
+   "narration": "That would fail, because water doesn't always boil at the same temperature. It changes with altitude, and with whatever is dissolved in it.",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "template": "ka_kettle",
+   "bg": "kitchen",
+   "chapter": "5. KETTLE",
+   "title": [
+    "IT WAITS"
+   ],
+   "mode": "steam",
+   "a": "steam channel",
+   "narration": "So the kettle doesn't measure the water. It waits for steam. A channel, often inside the handle, carries steam down to a sensor near the base.",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "template": "ka_kettle",
+   "bg": "kitchen",
+   "chapter": "5. KETTLE",
+   "title": [
+    "SNAP"
+   ],
+   "mode": "snap",
+   "narration": "The sensor is a disc made of two metals that expand at different rates. Hit it with steam and it doesn't bend slowly. It snaps, and the switch goes off.",
+   "source": "Explain that Stuff, Electric kettles"
+  },
+  {
+   "template": "ka_kettle",
+   "bg": "kitchen",
+   "chapter": "5. KETTLE",
+   "title": [
+    "THE CLICK"
+   ],
+   "mode": "snap",
+   "a": "John C. Taylor",
+   "narration": "Many of these switches trace back to an invention by British engineer John Taylor. So the click you hear is a piece of metal changing its mind.",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "NO TIMER?"
+   ],
+   "mode": "notimer",
+   "narration": "The rice cooker has no idea what rice is. It can't see it, taste it, or time it. And yet it shuts off when the rice is done.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "STUCK"
+   ],
+   "mode": "graph",
+   "narration": "Here's the trick. While there's still free water in the pot, the temperature is stuck at boiling. Extra heat just turns water into steam.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "IT CLIMBS"
+   ],
+   "mode": "climb",
+   "narration": "Once the rice has absorbed the water, nothing is holding the temperature down. The bottom of the pot starts to climb above boiling.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WHO WATCHES?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli asks: so who's watching the thermometer? A magnet. Under the pot sits a piece of ferrite, and a magnet stuck to it holds the switch on.",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "FERRITE + MAGNET"
+   ],
+   "mode": "magnet",
+   "narration": "Here it is: the magnet clings to the ferrite, a spring tugging below it. As long as it holds, the heater stays on.",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "CURIE POINT"
+   ],
+   "mode": "release",
+   "narration": "Ferrite stops being magnetic above its Curie temperature. When the pot passes it, the magnet lets go, a spring pulls it down, and the cooker switches off.",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "template": "ka_rice",
+   "bg": "kitchen",
+   "chapter": "6. RICE COOKER",
+   "title": [
+    "WARM MODE"
+   ],
+   "mode": "warm",
+   "narration": "Simpler cookers just stop. Others drop into a warm mode that holds rice around 150 degrees. No timer, no camera. Just physics doing quality control.",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "template": "mw_depth",
+   "bg": "kitchen",
+   "chapter": "7. MICROWAVE",
+   "title": [
+    "MYTH"
+   ],
+   "depth_label": "outer layers",
+   "inner_label": "inside: conduction",
+   "narration": "The microwave has its own episode, so just one myth. It does not cook food from the inside out.",
+   "source": "FDA, Microwave ovens"
+  },
+  {
+   "template": "mw_depth",
+   "bg": "kitchen",
+   "chapter": "7. MICROWAVE",
+   "title": [
+    "OUTSIDE FIRST"
+   ],
+   "depth_label": "outer layers",
+   "inner_label": "heat moves inward",
+   "narration": "According to the FDA, microwaves mainly heat the outer layers. The inside cooks the old-fashioned way, from heat moving in from the outside.",
+   "source": "FDA, Microwave ovens"
+  },
+  {
+   "template": "ka_slow",
+   "bg": "kitchen",
+   "chapter": "8. SLOW COOKER",
+   "title": [
+    "HOT ENOUGH?"
+   ],
+   "mode": "bath",
+   "narration": "The slow cooker. People worry it isn't hot enough to be safe, since it sits there all day like a warm bath."
+  },
+  {
+   "template": "ka_slow",
+   "bg": "kitchen",
+   "chapter": "8. SLOW COOKER",
+   "title": [
+    "170 TO 280°F"
+   ],
+   "mode": "range",
+   "a": "USDA, typical",
+   "narration": "The USDA says slow cookers generally run between 170 and 280 degrees. Safety comes from three things together: direct heat, long cooking time, and steam.",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "template": "ka_slow",
+   "bg": "kitchen",
+   "chapter": "8. SLOW COOKER",
+   "title": [
+    "LID ON"
+   ],
+   "mode": "lid",
+   "narration": "That's why the lid matters. The USDA says keep it on, and lift it only to stir or check if it's done. The trapped steam is part of the job.",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "template": "ka_slow",
+   "bg": "kitchen",
+   "chapter": "8. SLOW COOKER",
+   "title": [
+    "THAW FIRST"
+   ],
+   "mode": "thaw",
+   "a": "safety: thaw meat",
+   "narration": "One rule to remember: thaw meat and poultry first. The exception the USDA gives is a frozen slow-cooker meal with its own instructions.",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "template": "pc_lock",
+   "bg": "kitchen",
+   "chapter": "9. PRESSURE COOKER",
+   "title": [
+    "SEALED STEAM"
+   ],
+   "stops": [
+    {
+     "psi": 0,
+     "temp": 212
+    },
+    {
+     "psi": 15,
+     "temp": 250
+    }
+   ],
+   "note": "at sea level",
+   "narration": "The pressure cooker also has its own episode. One-line version: seal the steam in, and water must get hotter before it boils. At sea level, about 15 psi more gives roughly 250 degrees.",
+   "source": "HyperPhysics, Pressure cooker"
+  },
+  {
+   "template": "ka_induction",
+   "bg": "kitchen",
+   "chapter": "10. INDUCTION",
+   "title": [
+    "THE PAN HEATS"
+   ],
+   "mode": "pan",
+   "narration": "Now a stove where the burner isn't the hot part. On an induction cooktop, the heat is made inside the pan itself.",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "template": "ka_induction",
+   "bg": "kitchen",
+   "chapter": "10. INDUCTION",
+   "title": [
+    "A FIELD"
+   ],
+   "mode": "field",
+   "a": "currents in the pan",
+   "narration": "Under the glass is a coil. It makes an electromagnetic field that drives electric currents directly into the metal of the pan.",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "template": "ka_induction",
+   "bg": "kitchen",
+   "chapter": "10. INDUCTION",
+   "title": [
+    "MAGNET TEST"
+   ],
+   "mode": "magnet",
+   "narration": "Not every pan works. The Department of Energy's test is simple: if a magnet sticks to the flat bottom, it works.",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "template": "ka_induction",
+   "bg": "kitchen",
+   "chapter": "10. INDUCTION",
+   "title": [
+    "UP TO 3×"
+   ],
+   "mode": "lift",
+   "narration": "Lift the pan and the heating stops, because the pan was the heater. The Department of Energy says induction can be up to three times more efficient than gas.",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "template": "ka_toaster",
+   "bg": "kitchen",
+   "chapter": "11. TOASTER",
+   "title": [
+    "NICHROME"
+   ],
+   "mode": "wire",
+   "narration": "The toaster. Inside are wires of nichrome, an alloy that doesn't oxidize when it heats up. Plain iron wire would rust quickly at those temperatures.",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "template": "ka_toaster",
+   "bg": "kitchen",
+   "chapter": "11. TOASTER",
+   "title": [
+    "INFRARED"
+   ],
+   "mode": "infrared",
+   "narration": "It toasts with infrared radiation, which dries out the surface of the bread and browns it.",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "template": "ka_toaster",
+   "bg": "kitchen",
+   "chapter": "11. TOASTER",
+   "title": [
+    "BATCH 1 DARKER?"
+   ],
+   "mode": "batches",
+   "narration": "Now the mystery. Why did old toasters make the first batch darker than the second? Their timer was a strip of two metals that bent as the toaster warmed.",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "template": "ka_toaster",
+   "bg": "kitchen",
+   "chapter": "11. TOASTER",
+   "title": [
+    "COLD START"
+   ],
+   "mode": "clocks",
+   "narration": "In a cold kitchen the strip took longer to bend, so the first batch cooked longer. A toaster that was already hot tripped sooner, so batch two came out lighter.",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "template": "ka_toaster",
+   "bg": "kitchen",
+   "chapter": "11. TOASTER",
+   "title": [
+    "POP"
+   ],
+   "mode": "pop",
+   "narration": "Modern toasters use a small electronic timer. An electromagnet holds the bread down, and when the timer runs out it lets go, and a spring pops the toast up.",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "template": "ka_air",
+   "bg": "kitchen",
+   "chapter": "12. AIR FRYER",
+   "title": [
+    "A FAN OVEN"
+   ],
+   "mode": "loop",
+   "narration": "The air fryer. Despite the name, nothing gets fried. It's a small oven with a fan above the food, blowing hot air around a tight space.",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WHY CRISPIER?"
+   ],
+   "object": "cat_face",
+   "narration": "Moli asks: then why is it crispier than the big oven? Because moving air carries heat into food far faster than still air does.",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "template": "ka_air",
+   "bg": "kitchen",
+   "chapter": "12. AIR FRYER",
+   "title": [
+    "MOVING AIR"
+   ],
+   "mode": "compare",
+   "narration": "An engineer quoted by PBS NOVA says crispiness tracks how fast heat reaches the food's surface. Still air delivers heat slowly. A fan delivers it much faster.",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "template": "ka_air",
+   "bg": "kitchen",
+   "chapter": "12. AIR FRYER",
+   "title": [
+    "OIL STILL WINS"
+   ],
+   "mode": "bars",
+   "narration": "Hot oil delivers heat faster still. So the air fryer is about the best a box of air can do, and it's not deep frying.",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "template": "ka_air",
+   "bg": "kitchen",
+   "chapter": "12. AIR FRYER",
+   "title": [
+    "CAPPED"
+   ],
+   "mode": "cap",
+   "narration": "It's also capped. The same article says an air fryer can't go above 450 or 500 degrees, for safety.",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "template": "ka_oven",
+   "bg": "kitchen",
+   "chapter": "13. SELF-CLEAN",
+   "title": [
+    "SELF-CLEAN"
+   ],
+   "mode": "glow",
+   "narration": "And now the hottest cooking chamber on this list. Not the air fryer, not the pressure cooker. The oven, when you press self-clean.",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "template": "ka_oven",
+   "bg": "kitchen",
+   "chapter": "13. SELF-CLEAN",
+   "title": [
+    "885°F"
+   ],
+   "mode": "scale",
+   "items": [
+    {
+     "label": "212°F boiling",
+     "frac": 0.235,
+     "dy": -22
+    },
+    {
+     "label": "250°F pressure",
+     "frac": 0.28,
+     "dy": 22
+    },
+    {
+     "label": "450–500°F fryer",
+     "frac": 0.53
+    },
+    {
+     "label": "885°F GE clean",
+     "frac": 0.98
+    }
+   ],
+   "narration": "The guess is a special cleaning chemical. Nope. It just gets very hot. GE says its ovens reach up to 885 degrees Fahrenheit, for about four hours.",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "template": "ka_oven",
+   "bg": "kitchen",
+   "chapter": "13. SELF-CLEAN",
+   "title": [
+    "GREASE TO ASH"
+   ],
+   "mode": "ash",
+   "narration": "At that heat, baked-on grease and spills break down. What's left is a little ash you wipe out with a wet cloth. Cleaning by cremation.",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "template": "ka_oven",
+   "bg": "kitchen",
+   "chapter": "13. SELF-CLEAN",
+   "title": [
+    "EMPTY IT"
+   ],
+   "mode": "empty",
+   "narration": "Before running it, GE says take everything out: foil, mats, stored pans, and racks unless they're labeled for self-clean. And open a window or run the exhaust fan.",
+   "source": "GE Appliances, Tips for self clean"
+  },
+  {
+   "template": "ka_oven",
+   "bg": "kitchen",
+   "chapter": "13. SELF-CLEAN",
+   "title": [
+    "BIRDS OUT"
+   ],
+   "mode": "birds",
+   "a": "move pet birds out",
+   "narration": "Moli asks: should I leave the room? KitchenAid's warning is about birds. Some are extremely sensitive to the fumes, so move them to another closed, well-ventilated room.",
+   "source": "KitchenAid, High Temperature Clean"
+  },
+  {
+   "template": "ka_icons",
+   "bg": "kitchen",
+   "chapter": "RECAP",
+   "title": [
+    "THE TRICKS"
+   ],
+   "items": [
+    {
+     "key": "disposal",
+     "label": "no knives"
+    },
+    {
+     "key": "coffee",
+     "label": "no pump"
+    },
+    {
+     "key": "rice",
+     "label": "magnet timer"
+    }
+   ],
+   "narration": "So that's the kitchen. A disposal with no knives. A coffee maker with no pump. A rice cooker that times dinner with a magnet.",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "template": "ka_icons",
+   "bg": "kitchen",
+   "chapter": "RECAP",
+   "title": [
+    "AND MORE"
+   ],
+   "items": [
+    {
+     "key": "kettle",
+     "label": "steam switch"
+    },
+    {
+     "key": "induction",
+     "label": "pan = heater"
+    },
+    {
+     "key": "oven",
+     "label": "heat = cleaner"
+    }
+   ],
+   "narration": "A kettle that waits for steam. A pan that heats itself. And an oven that cleans by turning dirt into ash.",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "template": "ka_row",
+   "bg": "kitchen",
+   "chapter": "THE GAME",
+   "title": [
+    "ONE GAME"
+   ],
+   "mode": "end",
+   "narration": "Nearly all of it is the same game. Thirteen machines, one habit."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "fork_and_knife_with_plate",
+   "title": [
+    "MOVE HEAT"
+   ],
+   "narration": "Move heat where you want it, and notice the exact moment something changes."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GE ovens heat to a maximum of 885°F during self-clean.",
+   "scene": 1,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "claim": "GE ovens heat to a maximum of 885°F during self-clean.",
+   "scene": 2,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "claim": "A fridge takes heat from the cabinet and expels it through the condenser at the back.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/refrigerator.html",
+   "source": "Explain that Stuff, Refrigerators"
+  },
+  {
+   "claim": "A fridge works by moving heat out of the cabinet.",
+   "scene": 5,
+   "url": "https://explainthatstuff.com/refrigerator.html",
+   "source": "Explain that Stuff, Refrigerators"
+  },
+  {
+   "claim": "Water boils at 100°C (212°F) at sea level.",
+   "scene": 19,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "No blades involved; impellers on a spinning plate push food against a stationary grind ring.",
+   "scene": 7,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Spinning impellers (not sharp blades) press scraps against a grind ring.",
+   "scene": 7,
+   "url": "https://www.searshomeservices.com/blog/how-does-a-garbage-disposal-work-overview",
+   "source": "Sears Home Services, How a disposal works"
+  },
+  {
+   "claim": "Impellers use centrifugal force to press food against the grind ring, breaking it into fine particles.",
+   "scene": 8,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Running water flushes the particles through the grind ring into the waste pipe.",
+   "scene": 9,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Never put your hand in the disposer; disconnect power at the breaker; use long-handled tongs.",
+   "scene": 10,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17328",
+   "source": "GE Appliances, Clearing disposer jams"
+  },
+  {
+   "claim": "Dishwashers do not fill; a small basin fills and a pump sends water to the spray arms.",
+   "scene": 12,
+   "url": "https://home.howstuffworks.com/dishwasher.htm",
+   "source": "HowStuffWorks, How dishwashers work"
+  },
+  {
+   "claim": "The force of the water rotates the spray arms, like a lawn sprinkler.",
+   "scene": 13,
+   "url": "https://home.howstuffworks.com/dishwasher.htm",
+   "source": "HowStuffWorks, How dishwashers work"
+  },
+  {
+   "claim": "Water is reheated and pumped again; hotter than most hand-washing water.",
+   "scene": 14,
+   "url": "https://explainthatstuff.com/dishwashers.html",
+   "source": "Explain that Stuff, Dishwashers"
+  },
+  {
+   "claim": "A coffee maker has no pump.",
+   "scene": 15,
+   "url": "https://home.howstuffworks.com/coffee-maker.htm",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "claim": "Gravity feed; one-way valve; aluminum tube heated by the element.",
+   "scene": 16,
+   "url": "https://home.howstuffworks.com/coffee-maker.htm",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "claim": "Bubbles lift water up the tube, like an aquarium filter.",
+   "scene": 17,
+   "url": "https://home.howstuffworks.com/coffee-maker.htm",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "claim": "Water drips over the grounds; no pump.",
+   "scene": 18,
+   "url": "https://home.howstuffworks.com/coffee-maker.htm",
+   "source": "HowStuffWorks, How coffee makers work"
+  },
+  {
+   "claim": "The boiling point of water changes with altitude and impurities.",
+   "scene": 20,
+   "url": "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "claim": "A channel, typically inside the handle, carries steam to the thermostat near the base.",
+   "scene": 21,
+   "url": "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "claim": "Steam heats a bimetallic thermostat that snaps and cuts the current.",
+   "scene": 22,
+   "url": "https://explainthatstuff.com/how-electric-kettles-work.html",
+   "source": "Explain that Stuff, Electric kettles"
+  },
+  {
+   "claim": "Many such devices are based on an invention by UK engineer John Crawshaw Taylor.",
+   "scene": 23,
+   "url": "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off",
+   "source": "Ingenia, How kettles switch off"
+  },
+  {
+   "claim": "The rice cooker trips its thermostat when the temperature rises above boiling.",
+   "scene": 24,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "The water stays at boiling point, 100°C (212°F), until absorbed.",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "Once the water is absorbed the temperature rises above boiling.",
+   "scene": 26,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "A magnet sticks to ferrite placed beneath the pot.",
+   "scene": 27,
+   "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "claim": "A magnet sticks to ferrite beneath the pot during cooking.",
+   "scene": 28,
+   "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "claim": "At its Curie temperature the ferrite loses magnetism; a spring retracts the magnet, turning the cooker off.",
+   "scene": 29,
+   "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
+   "source": "TDK Tech-Mag, Thermal sensors"
+  },
+  {
+   "claim": "Some models switch to a warm mode at about 65°C (150°F); simpler ones switch off.",
+   "scene": 30,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "Microwaves do not cook food from the inside out.",
+   "scene": 31,
+   "url": "https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+   "source": "FDA, Microwave ovens"
+  },
+  {
+   "claim": "Outer layers are heated mainly by microwaves; the inside mainly by conduction.",
+   "scene": 32,
+   "url": "https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+   "source": "FDA, Microwave ovens"
+  },
+  {
+   "claim": "Slow cookers cook generally between 170°F and 280°F; direct heat, lengthy cooking and steam destroy bacteria.",
+   "scene": 34,
+   "url": "https://www.fsis.usda.gov/es/node/3527",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "claim": "Keep the lid in place, removing it only to stir or check doneness.",
+   "scene": 35,
+   "url": "https://www.fsis.usda.gov/es/node/3527",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "claim": "Always thaw meat or poultry first; follow instructions for commercially frozen slow-cooker meals.",
+   "scene": 36,
+   "url": "https://www.fsis.usda.gov/es/node/3527",
+   "source": "USDA FSIS, Slow cookers and food safety"
+  },
+  {
+   "claim": "About 15 psi above atmospheric raises the boiling point to about 121°C (250°F).",
+   "scene": 37,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/precook.html",
+   "source": "HyperPhysics, Pressure cooker"
+  },
+  {
+   "claim": "Heat is made in the cookware.",
+   "scene": 38,
+   "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "claim": "An electromagnetic field transfers currents directly to the cookware.",
+   "scene": 39,
+   "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "claim": "Pans with a flat bottom that a magnet sticks to will work.",
+   "scene": 40,
+   "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "claim": "Heating stops when the pan is removed; induction is up to three times more efficient than gas.",
+   "scene": 41,
+   "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+   "source": "US DOE, Switching to induction"
+  },
+  {
+   "claim": "Nichrome does not oxidize when heated; iron wire would rust quickly.",
+   "scene": 42,
+   "url": "https://home.howstuffworks.com/toaster.htm",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "claim": "Infrared radiation dries and chars the bread surface.",
+   "scene": 43,
+   "url": "https://home.howstuffworks.com/toaster.htm",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "claim": "Old toasters used a bimetal strip timer.",
+   "scene": 44,
+   "url": "https://home.howstuffworks.com/toaster.htm",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "claim": "A cold kitchen made the first batch darker; a hot toaster made the second batch lighter.",
+   "scene": 45,
+   "url": "https://home.howstuffworks.com/toaster.htm",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "claim": "Modern toasters use a timer circuit, an electromagnet and a spring.",
+   "scene": 46,
+   "url": "https://home.howstuffworks.com/toaster.htm",
+   "source": "HowStuffWorks, How toasters work"
+  },
+  {
+   "claim": "The fan blows hot air around the small chamber.",
+   "scene": 47,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "A fan raises convective heat flux well above natural convection in an oven.",
+   "scene": 48,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "Crispiness is directly correlated to heat flux value (Keener).",
+   "scene": 49,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "Deep frying heat flux (about 30,000 W/m²) exceeds the best hot air (about 5,000 W/m²).",
+   "scene": 50,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "An air fryer cannot go above 450 or 500°F for safety reasons.",
+   "scene": 51,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "GE self-clean heats to a maximum of 885°F.",
+   "scene": 52,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "claim": "GE ovens heat to a maximum of 885°F (471°C); cycle about 4 hours.",
+   "scene": 53,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "claim": "Water boils at 100°C (212°F).",
+   "scene": 53,
+   "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+   "source": "Wikipedia, Rice cooker"
+  },
+  {
+   "claim": "About 15 psi above atmospheric: about 121°C (250°F).",
+   "scene": 53,
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/precook.html",
+   "source": "HyperPhysics, Pressure cooker"
+  },
+  {
+   "claim": "Air fryer capped at 450-500°F.",
+   "scene": 53,
+   "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
+   "source": "PBS NOVA, How air fryers work"
+  },
+  {
+   "claim": "Soil breaks down leaving slight ash; wipe with a wet cloth.",
+   "scene": 54,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
+   "source": "GE Appliances, Self-clean cycle"
+  },
+  {
+   "claim": "Remove foil, mats, stored pans, racks unless labeled Self-Clean; ventilate.",
+   "scene": 55,
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19655",
+   "source": "GE Appliances, Tips for self clean"
+  },
+  {
+   "claim": "Some birds are extremely sensitive to the fumes; move them to another closed, well-ventilated room.",
+   "scene": 56,
+   "url": "https://producthelp.kitchenaid.com/Cooking/Wall_Ovens_and_Ranges/Ranges/Cleaning_and_Maintenance/Oven/Using_High_Temperature_Clean_-_Electric_Range",
+   "source": "KitchenAid, High Temperature Clean"
+  },
+  {
+   "claim": "No blades; coffee maker no pump; rice cooker magnet.",
+   "scene": 57,
+   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "source": "InSinkErator, How a disposal works"
+  },
+  {
+   "claim": "Kettle steam switch; induction pan heats; self-clean ash.",
+   "scene": 58,
+   "url": "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off",
+   "source": "Ingenia, How kettles switch off"
+  }
+ ]
+}

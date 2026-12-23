@@ -735,6 +735,144 @@
    },
    "custom": true
   },
+  "ka_row": {
+   "desc": "Kitchen list: a counter with 13 appliance outlines; a glow sweeps along lighting each one (mode cards: one card flips up big; mode end: all lit, the oven glows and pulses; value text above the oven).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "value": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_disposal": {
+   "desc": "Kitchen list, garbage disposal (mode guess: a thought bubble with a spinning knife gets crossed out; parts: exploded plate, blunt impellers, grind ring; fling: top-down plate flings chunks to the ring; flush: water carries particles down the pipe; safety: breaker off, tongs, no hands).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ka_dish": {
+   "desc": "Kitchen list, dishwasher cutaway (mode guess: it fills to the top, then turns dotted and drains; loop: small pool, pump, arms, rain; spin: spray arm beside a lawn sprinkler, both spun by jets; heat: one drop loops past a heater, a thermometer creeps up).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_coffee": {
+   "desc": "Kitchen list, drip coffee maker cutaway: reservoir, one-way valve, heated tube, riser, showerhead, carafe (mode puzzle: question marks along the tube; valve: water passes a flap into the glowing tube; bubbles: bubbles lift slugs of water up a riser; drip: drips through grounds, carafe fills).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_kettle": {
+   "desc": "Kitchen list, electric kettle (mode guess: a dial thermometer in the water sweeps to 212 with a question mark; altitude: a mountain kettle boils before a shoreline one; steam: a channel carries steam down to a disc; snap: a two-layer disc flips and the switch pops off).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_rice": {
+   "desc": "Kitchen list, rice cooker (mode notimer: lid steams, a stopwatch is crossed out; graph: pot water drops while a temperature line sits flat at boiling; climb: water gone, the line climbs; magnet: base cutaway, magnet clings to ferrite on a spring; release: ferrite passes its Curie temperature, the magnet drops, power off; warm: COOK light fades, WARM glows).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_slow": {
+   "desc": "Kitchen list, slow cooker (mode bath: a lazy bathtub morphs into the cooker; range: a thermometer bar fills between two marks while heat, clock and steam icons lock into a triangle; lid: lid lifts, steam escapes, rebuilds; thaw: a frozen block goes to the fridge, thaws, then into the cooker).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "lo": "text",
+    "hi": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_induction": {
+   "desc": "Kitchen list, induction cooktop (mode pan: the pan base glows while the ring stays gray; field: coil under glass pulses field lines, looping currents circle in the pan base; magnet: a magnet slips off one pan and snaps onto the other, which heats; lift: lifting the pan stops the heat; bars show up to 3x).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_toaster": {
+   "desc": "Kitchen list, toaster (mode wire: nichrome glows and stays whole while an iron wire rusts and crumbles; infrared: red waves brown a slice from both sides; batches: a dark slice and a light slice, a two-metal strip bends; clocks: run 1 slow bend, run 2 fast; pop: electromagnet lets go, a spring pops the toast).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ka_air": {
+   "desc": "Kitchen list, air fryer (mode loop: fan above food blows hot air down past the heater, around the basket and back; compare: heat dots crawl to food in still air and rush to it in moving air; bars: three unlabeled bars oven < air fryer < hot oil, no numbers; cap: a thermometer tops out at a marked band).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "band": "text"
+   },
+   "custom": true
+  },
+  "ka_oven": {
+   "desc": "Kitchen list, self-cleaning oven (mode glow: self-clean pressed, door locks, window glows; scale: a tall thermometer climbs past marks (items: label, frac) to the top; ash: baked-on blobs crumble to ash, a cloth wipes; empty: items slide out, window opens, hood fan turns; birds: a birdcage glides out of the room and the door shuts).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ka_icons": {
+   "desc": "Kitchen list recap: appliance icons pop in as rows with short captions (items: key + label; keys from the 13 appliance outlines).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items"
+   },
+   "custom": true
+  },
   "mw_plate": {
    "desc": "Microwave: a plate of leftovers seen through a thermal camera (hot edges, frozen middle).",
    "fields": {

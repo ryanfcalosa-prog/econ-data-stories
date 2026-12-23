@@ -36,6 +36,9 @@ function usedObjects(spec, pack) {
   const p = await b.newPage({ viewport: { width: L[0], height: L[1] }, deviceScaleFactor: 1 });
   await p.goto('file://' + path.join(__dirname, 'page.html'));
   for (const f of LIB) await p.addScriptTag({ path: path.join(__dirname, 'lib', f + '.js') });
+  // topic packs: hand-drawn objects and scenes for one topic (molikit/topics/*.js)
+  const TOP = path.join(__dirname, 'topics');
+  if (fs.existsSync(TOP)) for (const f of fs.readdirSync(TOP).filter(f => f.endsWith('.js')).sort()) await p.addScriptTag({ path: path.join(TOP, f) });
   await p.evaluate(async ({ spec, TL, format, sub, symbols }) => {
     MK.PACK = sub; window.SYMBOLS = symbols;
     await document.fonts.ready;

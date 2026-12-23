@@ -1,0 +1,157 @@
+{
+ "title": "Why does popcorn pop?",
+ "format": "short",
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "corn_kernel",
+   "mood": [
+    "smile",
+    "wow"
+   ],
+   "title": [
+    "WHY DOES",
+    "POPCORN POP?"
+   ],
+   "narration": "This hard little kernel can blow up to dozens of times its size in a split second. How?"
+  },
+  {
+   "template": "kernel_cutaway",
+   "bg": "micro",
+   "chapter": "INSIDE A KERNEL",
+   "title": [
+    "CRACK IT OPEN"
+   ],
+   "labels": [
+    "hard hull",
+    "starch",
+    "water"
+   ],
+   "source": "Wikipedia, Popcorn",
+   "narration": "Crack one open. A tough, waterproof hull wraps hard starch and a little water, about fourteen percent."
+  },
+  {
+   "template": "kernel_heat",
+   "bg": "kitchen",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "STEAM TRAPPED!"
+   ],
+   "temp": 180,
+   "pressure_text": "9\u00d7 air",
+   "soft_label": "starch goes soft",
+   "source": "Wikipedia, Popcorn",
+   "narration": "Heat it. The water turns to steam, but the hull won't let it out. Pressure climbs to about nine times normal air pressure, and the starch goes soft."
+  },
+  {
+   "template": "kernel_pop",
+   "bg": "kitchen",
+   "chapter": "THE BIG POP",
+   "title": [
+    "BURST!"
+   ],
+   "badge": "SLOW-MO",
+   "size_text": "20\u201350\u00d7 bigger",
+   "source": "Wikipedia, Popcorn",
+   "narration": "At about 180 degrees Celsius, the hull bursts. The steam rushes out and blows the soft starch into foam, which cools into a crispy puff."
+  },
+  {
+   "template": "myth",
+   "bg": "lab",
+   "chapter": "MYTH BUSTER",
+   "title": [
+    "THAT POP",
+    "SOUND?"
+   ],
+   "hero": "popcorn_puff",
+   "myth": "The shell cracking",
+   "fact": "Steam escaping",
+   "source": "Virot & Ponomarenko, 2015",
+   "narration": "Myth: that pop is the shell cracking. Scientists who filmed popping kernels think the sound is the steam escaping."
+  },
+  {
+   "template": "compare",
+   "bg": "kitchen",
+   "chapter": "DUDS",
+   "title": [
+    "WHY SOME",
+    "NEVER POP"
+   ],
+   "left": {
+    "object": "corn_kernel_dry",
+    "label": "too dry",
+    "good": false
+   },
+   "right": {
+    "object": "corn_kernel",
+    "label": "enough water",
+    "good": true
+   },
+   "source": "Wikipedia, Popcorn",
+   "narration": "And the kernels that never pop? They're too dry inside, so there isn't enough water to make enough steam."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "popcorn_puff",
+   "title": [
+    "SALTY OR",
+    "SWEET?"
+   ],
+   "narration": "So every pop is a tiny steam explosion. Salty or sweet: which popcorn do you like best?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A popcorn kernel's strong hull contains the seed's hard, starchy endosperm with 14\u201320% moisture, which turns to steam as the kernel is heated; the hull is strong and impervious to moisture.",
+   "scene": 2,
+   "source": "Wikipedia, Popcorn",
+   "url": "https://en.wikipedia.org/wiki/Popcorn"
+  },
+  {
+   "claim": "Steam pressure builds until the hull breaks at about 930 kPa (135 psi), roughly 9 times normal air pressure, and a temperature of 180 \u00b0C; the starch inside gelatinizes and softens.",
+   "scene": 3,
+   "source": "Wikipedia, Popcorn",
+   "url": "https://en.wikipedia.org/wiki/Popcorn"
+  },
+  {
+   "claim": "The hull ruptures at about 180 \u00b0C; the rapid expansion of the steam blows the starch into an airy foam that cools into a crispy puff, 20 to 50 times the kernel's original size.",
+   "scene": 4,
+   "source": "Wikipedia, Popcorn",
+   "url": "https://en.wikipedia.org/wiki/Popcorn"
+  },
+  {
+   "claim": "By synchronizing video and acoustic recordings, the authors propose that the familiar pop sound of popcorn is caused by the release of water vapour.",
+   "scene": 5,
+   "source": "Virot & Ponomarenko, 2015",
+   "url": "https://doi.org/10.1098/rsif.2014.1247"
+  },
+  {
+   "claim": "Unpopped kernels ('old maids') fail to pop because they do not have enough moisture to create enough steam for an explosion.",
+   "scene": 6,
+   "source": "Wikipedia, Popcorn",
+   "url": "https://en.wikipedia.org/wiki/Popcorn"
+  }
+ ],
+ "youtube": {
+  "title": "Why Does Popcorn Pop? A Tiny Steam Bomb",
+  "description": "A hard kernel blows up to 20\u201350 times its size in a split second. Crack one open, heat it to 180 \u00b0C and watch trapped water turn into a steam blast. Plus: what the pop sound really is, and why some kernels never pop.",
+  "hashtags": [
+   "#popcorn",
+   "#science",
+   "#foodscience",
+   "#shorts"
+  ],
+  "tags": [
+   "popcorn",
+   "why does popcorn pop",
+   "popcorn science",
+   "how popcorn pops",
+   "food science",
+   "steam pressure",
+   "molipedia",
+   "science shorts"
+  ]
+ }
+}

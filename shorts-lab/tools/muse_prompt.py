@@ -13,6 +13,8 @@ def library_text():
     fluent = json.load(open(idx_p))["items"] if os.path.exists(idx_p) else {}
     out = ["SCENE TEMPLATES (field: type):"]
     for k, v in cat["templates"].items():
+        if v.get("custom"):      # topic-pack scenes are drawn for one topic; Muse does not use them
+            continue
         f = ", ".join(f"{n}: {t}" for n, t in v["fields"].items())
         out.append(f'- "{k}": {v["desc"]}\n    fields: {f}')
     out.append("FIELD TYPES: " + "; ".join(f"{k} = {v}" for k, v in cat["field_types"].items()))

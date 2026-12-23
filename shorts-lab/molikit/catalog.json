@@ -137,6 +137,39 @@
     "title": "lines",
     "items": "items"
    }
+  },
+  "kernel_cutaway": {
+   "desc": "Popcorn: a kernel splits open; labels point at the hard hull, the starch and the water drops.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "labels": "text_list"
+   },
+   "custom": true
+  },
+  "kernel_heat": {
+   "desc": "Popcorn: a cut-open kernel in a hot pan; thermometer climbs, water turns to steam, pressure gauge rises.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "temp": "num",
+    "pressure_text": "text",
+    "soft_label": "text"
+   },
+   "custom": true
+  },
+  "kernel_pop": {
+   "desc": "Popcorn: slow-motion burst; hull cracks, steam rushes out, the starch foams into a popped flake that jumps.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "badge": "text",
+    "size_text": "text"
+   },
+   "custom": true
   }
  },
  "field_types": {
@@ -154,7 +187,8 @@
   "reaction": "tears|zap|sweat|glow|shiver|sparkle",
   "side": "{object, label, value, unit, good, particle (optional object shown as a swarm that grows with value)}",
   "note": "{object, text, sub}",
-  "num": "number"
+  "num": "number",
+  "text_list": "list of short texts"
  },
  "backgrounds": {
   "kitchen": "warm kitchen wall + wooden counter (food, cooking)",
@@ -185,7 +219,10 @@
   "blob_red": "round red particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_white": "round white particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_brown": "round brown particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
-  "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)"
+  "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "corn_kernel": "raw popcorn kernel (unpopped corn seed)",
+  "corn_kernel_dry": "dried-out, wrinkled corn kernel",
+  "popcorn_puff": "one popped popcorn flake"
  },
  "moods": [
   "smile",

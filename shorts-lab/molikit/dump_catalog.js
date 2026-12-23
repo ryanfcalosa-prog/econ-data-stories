@@ -5,9 +5,11 @@ const ctx = { console, Math, JSON, Object, Array, String, Number, Set };
 vm.createContext(ctx);
 for (const f of ['core', 'faces', 'objects', 'backgrounds', 'widgets', 'scenes'])
   vm.runInContext(fs.readFileSync(path.join(__dirname, 'lib', f + '.js'), 'utf8').replace(/^if \(typeof module.*$/m, ''), ctx);
+const TOP = path.join(__dirname, 'topics');
+if (fs.existsSync(TOP)) for (const f of fs.readdirSync(TOP).filter(f => f.endsWith('.js')).sort()) vm.runInContext(fs.readFileSync(path.join(TOP, f), 'utf8'), ctx);
 const MK = vm.runInContext('MK', ctx);
 const out = {
-  templates: Object.fromEntries(Object.entries(MK.TEMPLATES).map(([k, v]) => [k, { desc: v.desc, fields: v.fields }])),
+  templates: Object.fromEntries(Object.entries(MK.TEMPLATES).map(([k, v]) => [k, Object.assign({ desc: v.desc, fields: v.fields }, v.custom ? { custom: true } : {})])),
   field_types: MK.FIELD_TYPES,
   backgrounds: Object.fromEntries(Object.entries(MK.BG).map(([k, v]) => [k, v.desc])),
   native_objects: Object.fromEntries(Object.entries(MK.NATIVE).map(([k, v]) => [k, v.desc])),

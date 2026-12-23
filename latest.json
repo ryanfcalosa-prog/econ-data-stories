@@ -1,14 +1,47 @@
 {
- "at": "2026-12-23T06:17:45Z",
+ "at": "2026-12-23T14:04:38Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
   "views": 631,
-  "videos": 38
+  "videos": 39
  },
  "videos": [
+  {
+   "id": "Vyr8maLxyHY",
+   "title": "The United States vs the Typical Country: 8 Charts Since 1990",
+   "published": "2026-12-23T07:42:31Z",
+   "type": "long",
+   "duration_s": 533,
+   "privacy": "public",
+   "views": 5,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "Yo_7CLLcB9k",
+   "title": "US exports vs the typical country #Shorts",
+   "published": "2026-12-23T07:42:03Z",
+   "type": "short",
+   "duration_s": 24,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "X74ZImylvE8",
+   "title": "US GDP per person vs the median country #Shorts",
+   "published": "2026-12-23T07:42:01Z",
+   "type": "short",
+   "duration_s": 28,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "rNgzCx0N0FA",
    "title": "US Economy Doubled. CO2? Down 1% #Shorts",
@@ -27,7 +60,7 @@
    "type": "short",
    "duration_s": 20,
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -60,7 +93,7 @@
    "type": "long",
    "duration_s": 523,
    "privacy": "public",
-   "views": 8,
+   "views": 17,
    "likes": 0,
    "comments": 1
   },
@@ -71,7 +104,7 @@
    "type": "short",
    "duration_s": 33,
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -115,7 +148,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 24,
+   "views": 33,
    "likes": 0,
    "comments": 0
   },
@@ -170,7 +203,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 18,
+   "views": 20,
    "likes": 0,
    "comments": 1
   },
@@ -247,7 +280,7 @@
    "type": "long",
    "duration_s": 576,
    "privacy": "public",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -429,6 +462,20 @@
   }
  ],
  "runs": [
+  {
+   "workflow": "produce",
+   "started": "2026-12-23T11:48:37Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51324755338"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-23T07:22:09Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51275172396"
+  },
   {
    "workflow": "localize",
    "started": "2026-12-22T16:08:06Z",
@@ -624,20 +671,6 @@
    "event": "push",
    "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50430329271"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T18:01:05Z",
-   "event": "workflow_dispatch",
-   "status": "cancelled",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50355731746"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-18T17:09:31Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50346113937"
   }
  ],
  "daily": [],

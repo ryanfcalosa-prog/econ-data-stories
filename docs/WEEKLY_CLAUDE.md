@@ -35,7 +35,7 @@ Work in priority order; stop cleanly if the session runs out.
 - House rules = `SYSTEM` in `econpipe/writer.py` (descriptive only, no advice, no politics,
   numbers only from facts, no computed differences/ratios, year spans allowed in words).
 - Total script length must be within `video.min_words`-`video.max_words` (1200-1400, see `config/channel.yaml`),
-  4 shorts per story. Shorter scripts rendered under 8 minutes and were not uploaded (21 Dec 2026).
+  2 shorts per story (since 23 Dec 2026), each from a different scene with a different angle. Shorter scripts rendered under 8 minutes and were not uploaded (21 Dec 2026).
 - Do the Claude fact check (see guardrails below) and add `claude_review` to each item.
 - Run `python tools/validate_queue.py` until every item is OK, then commit + push to main.
   The produce run still re-checks; if an item fails it falls back to Gemini.

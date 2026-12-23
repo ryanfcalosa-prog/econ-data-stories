@@ -1,0 +1,956 @@
+{
+ "title": "How Soap Actually Works",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Soap Actually Works (It Mostly Doesn't Kill Germs)",
+  "description": "Soap is a double agent: one end loves water, the other loves grease. That's how it wraps grease and germs into tiny balls that water carries away. Why water alone fails, how soap was first made, how it breaks fat-coated viruses, why 20 seconds matters, and which handwashing myths are wrong.",
+  "hashtags": [
+   "#science",
+   "#chemistry",
+   "#soap",
+   "#handwashing"
+  ],
+  "tags": [
+   "how does soap work",
+   "soap chemistry",
+   "micelle",
+   "why wash hands 20 seconds",
+   "hot water handwashing myth",
+   "antibacterial soap",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "micro",
+   "hero": "soap",
+   "mood": "smile",
+   "title": [
+    "A DOUBLE",
+    "AGENT"
+   ],
+   "narration": "Every time you wash your hands, you hire a double agent. It gets along with water. It gets along with grease. And those two refuse to share a room."
+  },
+  {
+   "template": "sp_room",
+   "bg": "micro",
+   "chapter": "THE SUSPECT",
+   "title": [
+    "ON BOTH PAYROLLS"
+   ],
+   "narration": "This little molecule is on the payroll of both sides. It doesn't scrub, and for most of what's on your hands, it doesn't kill anything either."
+  },
+  {
+   "template": "sp_room",
+   "bg": "micro",
+   "chapter": "THE SUSPECT",
+   "title": [
+    "THE OPERATION"
+   ],
+   "a": "water",
+   "b": "grease",
+   "narration": "What it does is betray the grease, kidnap the germs, and hand them both to the water on the way down the drain. That's how soap actually works."
+  },
+  {
+   "template": "sp_room",
+   "bg": "micro",
+   "chapter": "THE CASE FILES",
+   "title": [
+    "SEVEN FILES"
+   ],
+   "source": "CDC, About Handwashing",
+   "narration": "Once you see the operation, you'll also see why twenty seconds matters, why hot water is mostly a feeling, and why antibacterial was never the point."
+  },
+  {
+   "template": "sp_water",
+   "bg": "micro",
+   "chapter": "FILE ONE",
+   "title": [
+    "TWO ENDS"
+   ],
+   "a": "− oxygen, + hydrogen",
+   "narration": "File one: the two sides. A water molecule is bent. The oxygen end is slightly negative, and the hydrogen end is slightly positive.",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "template": "sp_water",
+   "bg": "micro",
+   "chapter": "FILE ONE",
+   "title": [
+    "ONE BIG CLIQUE"
+   ],
+   "narration": "Opposite ends attract, so water molecules stick to each other. Among liquids that aren't metals, water has the highest cohesion there is. Basically one big clique.",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "template": "sp_water",
+   "bg": "micro",
+   "chapter": "FILE ONE",
+   "title": [
+    "CLINGY"
+   ],
+   "a": "+ grabs −",
+   "narration": "It's the clingiest thing in your kitchen that isn't a cat. Each molecule keeps grabbing the next one, swapping partners like a crowded party.",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "template": "sp_water",
+   "bg": "micro",
+   "chapter": "FILE ONE",
+   "title": [
+    "THE OUTSIDER"
+   ],
+   "mode": "oil",
+   "narration": "Oil is different. It's long chains of carbon and hydrogen with no charged ends at all. So water sticks with its own kind and squeezes the oil out.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_water",
+   "bg": "bathroom",
+   "chapter": "FILE ONE",
+   "title": [
+    "SLIDES PAST"
+   ],
+   "mode": "tap",
+   "narration": "That's why rinsing greasy hands under the tap feels pointless. The water slides right past the grease, and the grease is where dirt and germs hang on.",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "MORE WATER?"
+   ],
+   "object": "droplet",
+   "narration": "One chemist put it simply: water alone is far less likely to shift a virus off your skin. Moli asks: then why not just use more water?",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "template": "sp_water",
+   "bg": "micro",
+   "chapter": "FILE ONE",
+   "title": [
+    "STILL NO"
+   ],
+   "mode": "oil",
+   "a": "still separate",
+   "narration": "You could use the whole lake, Moli. Those two still wouldn't talk."
+  },
+  {
+   "template": "sp_agent",
+   "bg": "micro",
+   "chapter": "FILE TWO",
+   "title": [
+    "LIKE A PIN"
+   ],
+   "narration": "File two: the agent. A soap molecule is shaped roughly like a pin. At one end is a head that carries an electric charge.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_agent",
+   "bg": "micro",
+   "chapter": "FILE TWO",
+   "title": [
+    "LOVES WATER"
+   ],
+   "a": "head: loves water",
+   "b": " ",
+   "narration": "Charged things are exactly what water loves, so the head is hydrophilic, water-loving.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_agent",
+   "bg": "micro",
+   "chapter": "FILE TWO",
+   "title": [
+    "FEARS WATER"
+   ],
+   "narration": "The rest is a long tail of carbon and hydrogen, the same kind of chain oil is made of. Water ignores it. The tail is hydrophobic, water-fearing.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_agent",
+   "bg": "micro",
+   "chapter": "FILE TWO",
+   "title": [
+    "TWO LOYALTIES"
+   ],
+   "mode": "inwater",
+   "a": "water holds the head",
+   "b": "tail looks for grease",
+   "narration": "Drop it in water, and the water crowds the head while the tail twists away, looking for something greasy. One molecule, two loyalties. That's the cover story, and it's enough to break the standoff.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_saponify",
+   "bg": "kitchen",
+   "chapter": "FILE THREE",
+   "title": [
+    "FAT AND ASHES"
+   ],
+   "mode": "ash",
+   "year": "2800 BC",
+   "a": " ",
+   "narration": "File three: the recruitment. As early as 2800 BC, Babylonians were boiling fats with ashes to make a soap-like substance.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_saponify",
+   "bg": "kitchen",
+   "chapter": "FILE THREE",
+   "title": [
+    "LYE"
+   ],
+   "mode": "ash",
+   "narration": "It sounds like a bad cooking show, but it's real chemistry. Pour water through wood ash, and what drips out is lye, a strong alkali.",
+   "source": "National Park Service, Fort Scott: Making Soap"
+  },
+  {
+   "template": "sp_saponify",
+   "bg": "micro",
+   "chapter": "FILE THREE",
+   "title": [
+    "FAT SPLITS"
+   ],
+   "narration": "Boil that alkali with fat, and the fat molecules split apart. Each piece that comes off is a soap molecule, with an oily tail and a charged head.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_saponify",
+   "bg": "micro",
+   "chapter": "FILE THREE",
+   "title": [
+    "SAPONIFICATION"
+   ],
+   "a": "fat + alkali",
+   "narration": "What's left behind is glycerol. Chemists call it saponification, and it's still the basic way soap gets made. Grease turned into the thing that removes grease.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "TAILS DIVE IN"
+   ],
+   "a": " ",
+   "narration": "File four: the capture. When soap meets a smear of grease in water, the tails finally get what they want. They dive into the grease.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "WRAPPED UP"
+   ],
+   "narration": "The heads stay outside, in the water. Soap molecules do this from every side at once, until the grease is wrapped in a tiny ball.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "A MICELLE"
+   ],
+   "mode": "drift",
+   "narration": "Tails in, heads out. That ball is called a micelle. From the outside it looks like nothing but water-loving heads, so water happily carries it off.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "ALONG FOR A RIDE"
+   ],
+   "mode": "drift",
+   "a": "dirt and germs inside",
+   "narration": "The grease is still in there, like a prisoner in the back of an unmarked van. And whatever was stuck in it, dirt or bacteria, rides along.",
+   "source": "CDC, Handwashing facts and stats"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "A DISGUISE"
+   ],
+   "mode": "drift",
+   "a": "disguised",
+   "narration": "Micelles can even wrap up fragments of viruses and bacteria. Soap didn't dissolve the grease. It disguised it as something water would accept.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "FILE FOUR",
+   "title": [
+    "GETAWAY CAR"
+   ],
+   "mode": "drift",
+   "a": "water drives",
+   "narration": "Think of it as a getaway car. Grease and germs in the back seat, water-loving heads on the outside, and the water itself doing the driving."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "NO DAMAGE?"
+   ],
+   "object": "microbe",
+   "narration": "Moli, watching a micelle float by: so soap doesn't destroy anything? Mostly it evicts. But for some germs, it's a lot less polite."
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "FILE FIVE",
+   "title": [
+    "A FAT COAT"
+   ],
+   "b": " ",
+   "narration": "File five: the hit. Some viruses, including the coronaviruses, wear an outer coat made of fat. It looks a lot like a double layer of micelle.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "FILE FIVE",
+   "title": [
+    "CROWBARS"
+   ],
+   "mode": "burst",
+   "narration": "To a soap molecule, that coat is just more grease. The tails wedge in and pry it apart. One chemist compared them to crowbars.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "FILE FIVE",
+   "title": [
+    "IT FALLS APART"
+   ],
+   "mode": "burst",
+   "a": "coat breaks",
+   "b": "virus falls apart",
+   "narration": "Once the coat breaks open, the virus falls apart. Some bacteria have fatty membranes that soap can damage too.",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "TWO OPERATIONS",
+   "title": [
+    "REMOVE VS. KILL"
+   ],
+   "mode": "compare",
+   "narration": "But for most of what's on your hands, soap's main move is removal. The CDC puts it plainly. Soap and water remove germs. Alcohol sanitizer kills them.",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "TWO OPERATIONS",
+   "title": [
+    "THE BACKUP PLAN"
+   ],
+   "mode": "compare",
+   "b": "sanitizer: the backup",
+   "narration": "Both are useful. That's why sanitizer is the backup for when there's no sink, not a replacement for one.",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "template": "sp_ridges",
+   "bg": "micro",
+   "chapter": "FILE SIX",
+   "title": [
+    "A QUICK SQUIRT?"
+   ],
+   "secs": 3,
+   "narration": "So if soap is this good, why can't you just wave your hands under the tap with a quick squirt and call it done?"
+  },
+  {
+   "template": "sp_ridges",
+   "bg": "micro",
+   "chapter": "FILE SIX",
+   "title": [
+    "RIDGES, CRACKS"
+   ],
+   "a": "germs in the cracks",
+   "secs": 0,
+   "narration": "File six: the timing. At germ scale, your skin isn't smooth. It's bumpy and full of ridges, and germs settle down into the cracks.",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "template": "sp_ridges",
+   "bg": "micro",
+   "chapter": "FILE SIX",
+   "title": [
+    "FRICTION"
+   ],
+   "secs": 20,
+   "narration": "Soap needs time to reach them, and it needs backup. The backup is friction. Rubbing your hands pulls the grease and dirt free.",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "template": "sp_ridges",
+   "bg": "micro",
+   "chapter": "FILE SIX",
+   "title": [
+    "THE TOWEL COUNTS"
+   ],
+   "a": "last bit of friction",
+   "secs": 20,
+   "narration": "Even drying with a towel adds one last bit of friction that takes more germs off.",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "template": "sp_count",
+   "bg": "micro",
+   "chapter": "TWENTY SECONDS",
+   "title": [
+    "20 SECONDS"
+   ],
+   "from": 20,
+   "to": 0,
+   "narration": "The CDC says to scrub for at least twenty seconds, including the backs of your hands, between your fingers, and under your nails.",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "template": "sp_count",
+   "bg": "micro",
+   "chapter": "TWENTY SECONDS",
+   "title": [
+    "NOT ARBITRARY"
+   ],
+   "step": "virus",
+   "from": 20,
+   "to": 0,
+   "narration": "That number isn't arbitrary. According to the CDC, studies show twenty seconds of scrubbing is what it takes to remove harmful germs.",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "template": "sp_stat",
+   "bg": "living_room",
+   "chapter": "THE PAYOFF",
+   "title": [
+    "FEWER COLDS"
+   ],
+   "value": "16–21%",
+   "pct": 18,
+   "a": "fewer colds",
+   "narration": "And it pays off. In the general population, teaching handwashing cuts colds and other respiratory illnesses by 16 to 21 percent.",
+   "source": "CDC, Handwashing facts and stats"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "BAD INTEL",
+   "title": [
+    "FOUR RUMORS"
+   ],
+   "items": [
+    {
+     "label": "Hot water",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Antibacterial",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Gel on grease",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Hard water",
+     "verdict": "TRUE"
+    }
+   ],
+   "show": 0,
+   "narration": "File seven: bad intel. Four rumors on the board. First up, hot water cleans better.",
+   "source": "TIME, Cold water works as well as hot"
+  },
+  {
+   "template": "sp_temps",
+   "bg": "bathroom",
+   "chapter": "RUMOR ONE",
+   "title": [
+    "NO DIFFERENCE"
+   ],
+   "temps": [
+    {
+     "label": "60°F"
+    },
+    {
+     "label": "79°F"
+    },
+    {
+     "label": "100°F"
+    }
+   ],
+   "narration": "In a Rutgers study, volunteers washed in cool, room-temperature and warm water. No significant difference. Heat that kills germs would scald you first.",
+   "source": "TIME, Cold water works as well as hot"
+  },
+  {
+   "template": "sp_temps",
+   "bg": "bathroom",
+   "chapter": "RUMOR ONE",
+   "title": [
+    "COLD IS FINE"
+   ],
+   "temps": [
+    {
+     "label": "60°F"
+    },
+    {
+     "label": "79°F"
+    },
+    {
+     "label": "100°F"
+    }
+   ],
+   "note": "same germs removed",
+   "narration": "So use warm water if you like it. Cold water is fine too. The CDC says both remove the same number of germs. Soap and scrubbing do the work.",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "RUMOR TWO",
+   "title": [
+    "IN 2016"
+   ],
+   "items": [
+    {
+     "label": "Hot water",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Antibacterial",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Gel on grease",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Hard water",
+     "verdict": "TRUE"
+    }
+   ],
+   "show": 1,
+   "narration": "Second, antibacterial soap. In 2016, the FDA ruled a list of antibacterial ingredients, including triclosan, could no longer be sold in consumer hand soaps.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "RUMOR TWO",
+   "title": [
+    "PLAIN SOAP WINS"
+   ],
+   "items": [
+    {
+     "label": "Hot water",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Antibacterial",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Gel on grease",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Hard water",
+     "verdict": "TRUE"
+    }
+   ],
+   "show": 1,
+   "narration": "Makers hadn't shown they beat plain soap and water. The double agent was doing the real work all along.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "RUMOR THREE",
+   "title": [
+    "GREASE IS SOAP'S"
+   ],
+   "items": [
+    {
+     "label": "Hot water",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Antibacterial",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Gel on grease",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Hard water",
+     "verdict": "TRUE"
+    }
+   ],
+   "show": 2,
+   "narration": "Third, sanitizer on greasy hands. The CDC's advice is sanitizer for hands that aren't visibly dirty. Grease is soap's job.",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "RUMOR FOUR",
+   "title": [
+    "THIS ONE'S TRUE"
+   ],
+   "items": [
+    {
+     "label": "Hot water",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Antibacterial",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Gel on grease",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Hard water",
+     "verdict": "TRUE"
+    }
+   ],
+   "show": 3,
+   "narration": "And one rumor turns out to be true. Hard water really does fight back.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_hard",
+   "bg": "bathroom",
+   "chapter": "RUMOR FOUR",
+   "title": [
+    "CAPTURED AGENTS"
+   ],
+   "a": "soap scum",
+   "narration": "Its calcium and magnesium grab soap molecules and turn them into insoluble scum. That ring around your bathtub is a pile of captured agents.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_count",
+   "bg": "micro",
+   "chapter": "THE MISSION",
+   "title": [
+    "STARTING NOW"
+   ],
+   "step": "micelle",
+   "from": 20,
+   "to": 14,
+   "narration": "So here's the whole mission, in the time it takes. Twenty seconds. Starting now. Soap on. Tails dive into the grease.",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "template": "sp_count",
+   "bg": "micro",
+   "chapter": "THE MISSION",
+   "title": [
+    "RUB"
+   ],
+   "step": "micelle",
+   "from": 14,
+   "to": 7,
+   "narration": "Heads hold on to the water. Rub, and friction drags the grease out of the cracks. Micelles wrap it up, with dirt and germs inside.",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "template": "sp_count",
+   "bg": "micro",
+   "chapter": "THE MISSION",
+   "title": [
+    "AND RINSE"
+   ],
+   "step": "virus",
+   "from": 7,
+   "to": 0,
+   "narration": "Fat-coated viruses get pried apart. Backs of the hands. Between the fingers. Under the nails. And rinse.",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "EXFILTRATION",
+   "title": [
+    "DOWN THE DRAIN"
+   ],
+   "mode": "drift",
+   "a": " ",
+   "narration": "The water that never wanted anything to do with that grease carries it all away. The agent goes down the drain with its prisoners."
+  },
+  {
+   "template": "outro",
+   "bg": "micro",
+   "hero": "soap",
+   "title": [
+    "JUST CLEAN",
+    "HANDS"
+   ],
+   "narration": "No medal. No funeral. Just clean hands."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The oxygen side has a partial negative charge and the hydrogen side a partial positive charge.",
+   "scene": 5,
+   "url": "https://www.usgs.gov/water-science-school/science/adhesion-and-cohesion-water",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "claim": "Water has the highest cohesion of the non-metallic liquids.",
+   "scene": 6,
+   "url": "https://www.usgs.gov/water-science-school/science/adhesion-and-cohesion-water",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "claim": "The long hydrocarbon chain is nonpolar and hydrophobic.",
+   "scene": 8,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Washing with water alone is far less likely to shift the virus from the skin surface.",
+   "scene": 9,
+   "url": "https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "claim": "Washing with water alone is far less likely to shift the virus from the skin surface.",
+   "scene": 10,
+   "url": "https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "claim": "Soap is made of pin-shaped molecules, each with a hydrophilic head.",
+   "scene": 12,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "The carboxylate end is ionic and therefore hydrophilic.",
+   "scene": 13,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "The long hydrocarbon tail is nonpolar and hydrophobic.",
+   "scene": 14,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Hydrophilic head bonds with water; hydrophobic tail prefers oils and fats.",
+   "scene": 15,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "As early as 2800 BC, the Babylonians boiled fats with ashes to create a soap-like substance.",
+   "scene": 16,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Water poured through wood ash produces lye.",
+   "scene": 17,
+   "url": "https://www.nps.gov/fosc/learn/education/laundress7.htm",
+   "source": "National Park Service, Fort Scott: Making Soap"
+  },
+  {
+   "claim": "Soap is produced by hydrolysis (saponification) of animal fat with alkali.",
+   "scene": 18,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Saponification of fat gives soap and glycerol.",
+   "scene": 19,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Grease and oil droplets are coated by the nonpolar tails of soap molecules in the center of micelles.",
+   "scene": 20,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Soap tails cluster in a micelle with ionic heads on the surface.",
+   "scene": 21,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Grease solubilized in micelles is rinsed away.",
+   "scene": 22,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "The surfactants in soap lift soil and microbes from skin.",
+   "scene": 23,
+   "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats",
+   "source": "CDC, Handwashing facts and stats"
+  },
+  {
+   "claim": "Micelles can form around particles of dirt and fragments of viruses and bacteria.",
+   "scene": 24,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "Some bacteria and viruses have lipid membranes that resemble double-layered micelles.",
+   "scene": 27,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "Soap molecules act like crowbars and destabilize the whole system.",
+   "scene": 28,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "Soap dissolves the fat membrane and the virus effectively falls apart.",
+   "scene": 29,
+   "url": "https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "claim": "Washing your hands with soap and water removes germs from your hands.",
+   "scene": 30,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "claim": "Alcohol-based sanitizer is a good backup when soap and water are not accessible.",
+   "scene": 31,
+   "url": "https://medicine.yale.edu/news-article/why-soap-works",
+   "source": "Yale School of Medicine, Why Soap Works"
+  },
+  {
+   "claim": "Skin is bumpy, uneven and full of little ridges where viruses lodge.",
+   "scene": 33,
+   "url": "https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "claim": "The friction motion helps pull dirt and greasy or oily soils free from the skin.",
+   "scene": 34,
+   "url": "https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "claim": "Final friction of wiping hands removes more germs.",
+   "scene": 35,
+   "url": "https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "claim": "Scrub hands for at least 20 seconds, including backs of hands, between fingers and under nails.",
+   "scene": 36,
+   "url": "https://www.cdc.gov/clean-hands/about/index.html",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "claim": "Scientific studies show you need to scrub for 20 seconds to remove harmful germs.",
+   "scene": 37,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "claim": "Handwashing education reduces respiratory illnesses, like colds, in the general population by 16-21%.",
+   "scene": 38,
+   "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats",
+   "source": "CDC, Handwashing facts and stats"
+  },
+  {
+   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100°F.",
+   "scene": 40,
+   "url": "https://time.com/4800412/wash-hands-cold-water/",
+   "source": "TIME, Cold water works as well as hot"
+  },
+  {
+   "claim": "Heat that would kill pathogens needs sustained contact that would scald the skin.",
+   "scene": 40,
+   "url": "https://www.nationalgeographic.com/science/article/131213-washing-hands-hot-water-wastes-energy-health",
+   "source": "National Geographic, Hot water handwashing"
+  },
+  {
+   "claim": "2016 FDA rule: 19 active ingredients including triclosan can no longer be marketed in consumer antiseptic washes.",
+   "scene": 42,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "Manufacturers did not show the ingredients were more effective than plain soap and water.",
+   "scene": 43,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "CDC recommends alcohol-based hand sanitizer unless hands are visibly dirty.",
+   "scene": 44,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "claim": "Hard water converts soluble soap into insoluble magnesium and calcium salts, the scum around bathtubs.",
+   "scene": 46,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Scrub hands for at least 20 seconds.",
+   "scene": 47,
+   "url": "https://www.cdc.gov/clean-hands/about/index.html",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "claim": "Friction pulls greasy soils free from the skin.",
+   "scene": 48,
+   "url": "https://www.health.state.mn.us/people/handhygiene/wash/howsoap.html",
+   "source": "Minnesota Dept. of Health, How Soap Works"
+  },
+  {
+   "claim": "Lather backs of hands, between fingers and under nails.",
+   "scene": 49,
+   "url": "https://www.cdc.gov/clean-hands/about/index.html",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "claim": "Scrub hands for at least 20 seconds.",
+   "scene": 4,
+   "url": "https://www.cdc.gov/clean-hands/about/index.html",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "claim": "Water molecules attract each other: positive side to negative side.",
+   "scene": 7,
+   "url": "https://www.usgs.gov/water-science-school/science/adhesion-and-cohesion-water",
+   "source": "USGS Water Science School, Adhesion and Cohesion"
+  },
+  {
+   "claim": "Warm and cold water remove the same number of germs from your hands.",
+   "scene": 41,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  }
+ ]
+}

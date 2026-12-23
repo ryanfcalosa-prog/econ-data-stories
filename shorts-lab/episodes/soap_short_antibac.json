@@ -1,0 +1,162 @@
+{
+ "title": "Is Antibacterial Soap Worth It?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Is Antibacterial Soap Worth Paying For? #shorts",
+  "description": "In 2016 the FDA ruled 19 antibacterial ingredients out of consumer hand soaps. Plain soap already does the job.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#soap"
+  ],
+  "tags": [
+   "antibacterial soap",
+   "triclosan",
+   "plain soap",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "micro",
+   "hero": "lotion_bottle",
+   "mood": "smile",
+   "title": [
+    "ONE JOB"
+   ],
+   "narration": "That antibacterial soap had one job: prove it works better than the plain stuff. It couldn't.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "THE RULING",
+   "title": [
+    "19 INGREDIENTS"
+   ],
+   "items": [
+    {
+     "label": "Triclosan",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Triclocarban",
+     "verdict": "FALSE"
+    }
+   ],
+   "show": 1,
+   "narration": "In 2016, the FDA ruled that 19 antibacterial ingredients, including triclosan and triclocarban, could no longer be marketed in consumer hand soaps and body washes.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "sp_board",
+   "bg": "micro",
+   "chapter": "THE REASON",
+   "title": [
+    "NOT PROVEN"
+   ],
+   "items": [
+    {
+     "label": "Triclosan",
+     "verdict": "FALSE"
+    },
+    {
+     "label": "Triclocarban",
+     "verdict": "FALSE"
+    }
+   ],
+   "show": 2,
+   "narration": "Makers hadn't shown they were safe for long-term daily use and more effective than plain soap and water.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "PLAIN SOAP",
+   "title": [
+    "TINY BALLS"
+   ],
+   "mode": "drift",
+   "a": " ",
+   "narration": "Plain soap already does the job. It wraps grease and germs into tiny balls that water carries away.",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "template": "sp_virus",
+   "bg": "micro",
+   "chapter": "VIRUSES",
+   "title": [
+    "FAT-COATED VIRUS"
+   ],
+   "mode": "burst",
+   "narration": "It also pries apart viruses that wear a fatty coat. Antibacterial ingredients have no effect on viruses.",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "template": "question",
+   "bg": "bathroom",
+   "title": [
+    "NOT COVERED"
+   ],
+   "object": "lotion_bottle",
+   "narration": "The rule didn't cover hand sanitizers or soaps used in hospitals. For everyday handwashing, plain soap is the CDC's pick.",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "template": "outro",
+   "bg": "micro",
+   "hero": "soap",
+   "title": [
+    "PLAIN",
+    "WINS"
+   ],
+   "narration": "So the cheap one is the good one, Moli asks? The cheap one was always the good one. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Manufacturers did not show the ingredients were more effective than plain soap and water.",
+   "scene": 1,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "2016 FDA rule: 19 active ingredients including triclosan and triclocarban can no longer be marketed in consumer antiseptic washes.",
+   "scene": 2,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "Not shown safe for long-term daily use or more effective than plain soap and water.",
+   "scene": 3,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "Grease in micelles is rinsed away.",
+   "scene": 4,
+   "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+   "source": "OpenStax Organic Chemistry 27.2, Soap"
+  },
+  {
+   "claim": "Antibacterial properties will have no effect on viruses.",
+   "scene": 5,
+   "url": "https://weforum.org/agenda/2020/03/coronavirus-soap-covid-19-virus-hygiene",
+   "source": "World Economic Forum, Thordarson on soap"
+  },
+  {
+   "claim": "The rule does not cover hand sanitizers or antibacterial soaps used in health-care settings.",
+   "scene": 6,
+   "url": "https://www.fda.gov/consumers/consumer-updates/antibacterial-soap-you-can-skip-it-use-plain-soap-and-water",
+   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+  },
+  {
+   "claim": "Studies have not found any added health benefit from using antibacterial soap.",
+   "scene": 6,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  }
+ ]
+}

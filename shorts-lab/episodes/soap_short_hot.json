@@ -1,0 +1,142 @@
+{
+ "title": "Does Hot Water Get Your Hands Cleaner?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Does Hot Water Get Your Hands Cleaner? #shorts",
+  "description": "A Rutgers study found no significant difference between cool and warm water. Soap and 20 seconds of scrubbing do the work.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#handwashing"
+  ],
+  "tags": [
+   "hot water handwashing",
+   "does hot water kill germs",
+   "soap",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "micro",
+   "hero": "soap",
+   "mood": "smile",
+   "title": [
+    "HOTTER =",
+    "CLEANER?"
+   ],
+   "narration": "You crank the tap to hot because hot water kills germs. It doesn't. Not at any temperature your hands can stand.",
+   "source": "National Geographic, Hot water handwashing"
+  },
+  {
+   "template": "sp_temps",
+   "bg": "bathroom",
+   "chapter": "THE TEST",
+   "title": [
+    "21 VOLUNTEERS"
+   ],
+   "temps": [
+    {
+     "label": "60°F"
+    },
+    {
+     "label": "79°F"
+    },
+    {
+     "label": "100°F"
+    }
+   ],
+   "note": "no real difference",
+   "narration": "Researchers at Rutgers had 21 volunteers wash in water at 60, 79 and 100 degrees Fahrenheit. No significant difference.",
+   "source": "TIME, Cold water works as well as hot"
+  },
+  {
+   "template": "sp_temps",
+   "bg": "bathroom",
+   "chapter": "THE CDC",
+   "title": [
+    "SAME GERMS"
+   ],
+   "temps": [
+    {
+     "label": "60°F"
+    },
+    {
+     "label": "79°F"
+    },
+    {
+     "label": "100°F"
+    }
+   ],
+   "narration": "The CDC says the same thing: warm and cold water remove the same number of germs.",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "template": "number",
+   "bg": "bathroom",
+   "chapter": "HOT TAP",
+   "hero": "soap",
+   "title": [
+    "TOO HOT"
+   ],
+   "value": "104–131°F",
+   "label": "typical hot tap",
+   "narration": "Hot tap water for handwashing usually runs about 104 to 131 degrees. To kill germs with heat, it would have to stay on your skin long enough to scald it.",
+   "source": "National Geographic, Hot water handwashing"
+  },
+  {
+   "template": "sp_micelle",
+   "bg": "micro",
+   "chapter": "THE REAL WORK",
+   "title": [
+    "SOAP + 20 S"
+   ],
+   "narration": "The real work is soap grabbing grease and germs, plus twenty seconds of scrubbing.",
+   "source": "CDC, About Handwashing"
+  },
+  {
+   "template": "outro",
+   "bg": "micro",
+   "hero": "soap",
+   "title": [
+    "COLD IS",
+    "FINE"
+   ],
+   "narration": "So cold water is fine, Moli asks? Totally fine. You're still not getting a bath. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Heat that would kill pathogens needs sustained contact that would scald the skin.",
+   "scene": 1,
+   "url": "https://www.nationalgeographic.com/science/article/131213-washing-hands-hot-water-wastes-energy-health",
+   "source": "National Geographic, Hot water handwashing"
+  },
+  {
+   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100°F.",
+   "scene": 2,
+   "url": "https://time.com/4800412/wash-hands-cold-water/",
+   "source": "TIME, Cold water works as well as hot"
+  },
+  {
+   "claim": "Warm and cold water remove the same number of germs from your hands.",
+   "scene": 3,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  },
+  {
+   "claim": "Hot water for handwashing is generally 104°F to 131°F; sustained contact needed to kill pathogens would scald the skin.",
+   "scene": 4,
+   "url": "https://www.nationalgeographic.com/science/article/131213-washing-hands-hot-water-wastes-energy-health",
+   "source": "National Geographic, Hot water handwashing"
+  },
+  {
+   "claim": "Scientific studies show you need to scrub for 20 seconds to remove harmful germs.",
+   "scene": 5,
+   "url": "https://www.cdc.gov/clean-hands/faq",
+   "source": "CDC, Hand Hygiene FAQ"
+  }
+ ]
+}

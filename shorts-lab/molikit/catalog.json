@@ -998,6 +998,143 @@
     "b": "text"
    },
    "custom": true
+  },
+  "sp_room": {
+   "desc": "Soap: interrogation room; a soap molecule under a swinging lamp between a water drop and a grease blob, taking a badge from each.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sp_water": {
+   "desc": "Soap: water molecules (− oxygen, + hydrogens) cling together (mode oil: an oil drop gets squeezed out; mode tap: rinse water slides past grease on a fingertip).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sp_agent": {
+   "desc": "Soap: one big soap molecule scanned: charged head (loves water) and oily tail (loves oil); mode inwater: water crowds the head, the tail twists away.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sp_saponify": {
+   "desc": "Soap: water through wood ash drips out as lye; lye splits a fat (three tails on a backbone) into three soap molecules plus glycerol.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sp_micelle": {
+   "desc": "Soap: soap tails dive into a grease blob holding germs on a skin crease; it peels off as a micelle and drifts away (mode drift: many micelles float off).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sp_virus": {
+   "desc": "Soap: an enveloped virus with a fatty double-layer coat; soap tails press in (mode burst: it splits; mode compare: soap removes, sanitizer kills).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sp_ridges": {
+   "desc": "Soap: skin at germ scale as ridges and canyons with germs in the cracks; rubbing shears the terrain and knocks micelles loose; a stopwatch counts.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "secs": "num"
+   },
+   "custom": true
+  },
+  "sp_board": {
+   "desc": "Soap: corkboard of myth cards joined by red string; one card at a time gets stamped (items: label + verdict TRUE/FALSE; show = card index).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "show": "num"
+   },
+   "custom": true
+  },
+  "sp_temps": {
+   "desc": "Soap: three sinks at different water temperatures; germ counters over each drop by the same amount.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "temps": "items",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "sp_stat": {
+   "desc": "Soap: a big percentage beside a crowd of 60 little people; a share of them (pct of the crowd) stop sneezing and turn green, on a loop.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "text",
+    "pct": "num",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sp_hard": {
+   "desc": "Soap: in hard water calcium and magnesium ions grab soap molecules and clump into scum; a grey bathtub ring.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sp_count": {
+   "desc": "Soap: overhead sink, soapy hands rubbing, a big countdown and a small molecule inset that cycles (step = which inset).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "from": "num",
+    "to": "num",
+    "step": "text",
+    "a": "text"
+   },
+   "custom": true
   }
  },
  "field_types": {

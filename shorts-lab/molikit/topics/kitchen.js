@@ -194,10 +194,13 @@
         s += `<path d="M150,560 L470,140 L790,560 Z" fill="#B7C4CF" ${st()}/><path d="M400,232 L470,140 L540,232 Z" fill="#FFF"/>` + kettle(470, 330, 0.55, true) + `<path d="M960,500 Q1300,470 1700,500 L1700,600 L960,600 Z" fill="#7FC8F8"/>` + kettle(1300, 330, 0.55, tl > d * 0.6);
         s += small(470, 590, 'high up: boils sooner', 28, INK) + small(1300, 590, 'sea level', 28, INK);
       } else if (m === 'snap') {
-        const flip = ((t * 0.5) % 1) > 0.5 ? 1 : -1;
-        s += `<g transform="translate(700 300)"><path d="M-220,0 Q0,${-90 * flip} 220,0" fill="none" stroke="#E8A33A" stroke-width="22"/><path d="M-220,22 Q0,${-90 * flip + 22} 220,22" fill="none" stroke="#9AA3AE" stroke-width="22"/></g>`;
+        const ph = (t * 0.5) % 1, flip = ph > 0.5 ? 1 : -1;
+        // the disc holds its shape (it does not bend slowly), trembles as steam heats it, then snaps; steam keeps rising from below
+        const bow = ph > 0.5 ? 90 : -90 + 5 * Math.sin(t * 22) * (ph > 0.3 ? 1 : 0);
+        for (let i = 0; i < 9; i++) { const q = (t * 0.7 + i / 9) % 1; s += `<circle cx="${560 + (i * 37) % 280 + 14 * Math.sin(t * 3 + i)}" cy="${520 - q * 170}" r="${10 + 6 * q}" fill="#D6E8F5" stroke="#7A9CB8" stroke-width="2" opacity="${1 - q}"/>`; }
+        s += `<g transform="translate(700 300)"><path d="M-220,0 Q0,${-bow} 220,0" fill="none" stroke="#E8A33A" stroke-width="22"/><path d="M-220,22 Q0,${-bow + 22} 220,22" fill="none" stroke="#9AA3AE" stroke-width="22"/></g>`;
         s += `<g transform="translate(1250 300)"><rect x="-80" y="40" width="160" height="40" fill="${GR}"/><line x1="0" y1="40" x2="${flip > 0 ? 90 : 0}" y2="${flip > 0 ? -60 : -100}" ${st(INK, 14)}/><path d="M-300,120 L300,120" stroke="${flip > 0 ? '#9AA3AE' : '#FFC23D'}" stroke-width="10" stroke-dasharray="20 10"/></g>` + small(1250, 520, flip > 0 ? 'OFF' : 'ON', 44, flip > 0 ? '#C62828' : '#2E7D32');
-        s += small(700, 470, 'two metals', 30, INK);
+        s += small(700, 140, 'two metals', 30, INK);
       } else {
         s += kettle(700, 300, 1, true);
         if (m === 'guess') { const k = seg(tl, 0.5, d * 0.7), a = -120 + 240 * k; s += `<g transform="translate(1250 280)">${MK.card(-170, -170, 340, 360)}<circle r="120" fill="#FFF" ${st()}/><line x1="0" y1="0" x2="${100 * Math.sin(a * Math.PI / 180)}" y2="${-100 * Math.cos(a * Math.PI / 180)}" ${st('#E0464E', 8)}/>${small(0, 160, '212°F?', 40, INK)}</g>` + qmark(1250, 60, t); }
@@ -257,7 +260,7 @@
         const k = eo(seg(tl, 0.6, 2)), X = v => 200 + (v - 100) / 250 * 900;
         s += `<rect x="200" y="200" width="900" height="70" rx="35" fill="#FFF" ${st()}/><rect x="${X(170)}" y="206" width="${(X(280) - X(170)) * k}" height="58" fill="${HOT}" opacity="${0.8 + 0.2 * Math.sin(t * 3)}"/>` + small(X(170), 320, p.lo || '170°F', 34, INK) + small(X(280), 320, p.hi || '280°F', 34, INK);
         const ic = [['heat', HOT], ['time', COLD], ['steam', '#8A939D']]; ic.forEach(([n, c], i) => { const kk = eb(seg(tl, 1.2 + i * 0.4, 1.6 + i * 0.4)), a = -Math.PI / 2 + i * 2.094 + t * 0.4; if (kk > 0) s += `<g transform="translate(${1420 + 130 * Math.cos(a)} ${300 + 130 * Math.sin(a)}) scale(${kk})">${MK.card(-80, -50, 160, 100)}<text y="12" text-anchor="middle" font-weight="900" font-size="30" fill="${c}">${n}</text></g>`; });
-      } else if (m === 'lid') { const lift = Math.max(0, Math.sin(t * 1.1)) * 70; s += cooker(880, 360, lift); for (let i = 0; i < 10; i++) { const q = (t * 0.7 + i / 10) % 1; s += `<circle cx="${740 + (i * 31) % 280 + 20 * Math.sin(t + i)}" cy="${320 - (lift > 20 ? q * 260 : q * 30)}" r="${10 + 8 * q}" fill="#EEF4F8" opacity="${0.9 - 0.6 * q}"/>`; } }
+      } else if (m === 'lid') { const lift = (0.5 + 0.5 * Math.sin(t * 1.1)) * 70; s += cooker(880, 360, lift); for (let i = 0; i < 10; i++) { const q = (t * 0.7 + i / 10) % 1; s += `<circle cx="${740 + (i * 31) % 280 + 20 * Math.sin(t + i)}" cy="${320 - (lift > 20 ? q * 260 : q * 30)}" r="${10 + 8 * q}" fill="#EEF4F8" opacity="${0.9 - 0.6 * q}"/>`; } }
       else { const k = seg(tl, 0.4, d * 0.9), x = k < 0.4 ? lerp(200, 640, k / 0.4) : (k < 0.7 ? 640 : lerp(640, 1240, (k - 0.7) / 0.3)), y = k < 0.7 ? 420 : lerp(420, 260, (k - 0.7) / 0.3), ice = clamp(1 - (k - 0.4) / 0.3);
         s += `<rect x="520" y="120" width="240" height="420" rx="16" fill="#EAF2F8" ${st()}/>` + cooker(1240, 380, 0) + `<g transform="translate(${x} ${y})"><rect x="-70" y="-40" width="140" height="80" rx="14" fill="${ice > 0.5 ? '#CDE7F7' : '#E8A08A'}" ${st()}/>${[0, 1, 2].map(i => `<line x1="${-50 + i * 40}" y1="-30" x2="${-30 + i * 40}" y2="30" stroke="#FFF" stroke-width="5" opacity="${ice}"/>`).join('')}</g><g transform="translate(640 80)"><circle r="40" fill="#FFF" ${st(INK, 4)}/><line x1="0" y1="0" x2="${30 * Math.sin(t * 4)}" y2="${-30 * Math.cos(t * 4)}" ${st(INK, 4)}/></g>`; }
       s += lab(1420, m === 'range' ? 540 : 120, p.a || '', seg(tl, 0.8, 1.2), INK, 28);

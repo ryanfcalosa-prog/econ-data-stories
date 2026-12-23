@@ -52,11 +52,15 @@ def music(seconds, seed=0):
             if key not in cache:
                 cache[key] = pluck(f, beat * 1.6, rng, 0.35)
             s = int(st * SR)
+            if s >= n:
+                continue
             w = cache[key] * (0.55 if step % 2 else 0.8)
             y[s:s + len(w)] += w[: n - s]
         bass = root / 2 * 2 ** (ch[0] / 12)                 # soft bass on beats 1 and 3
         for b in (0, 2):
             s = int((t + b * beat) * SR)
+            if s >= n:              # beat 3 of the last bar can start after the end
+                continue
             tt = np.arange(int(beat * 1.8 * SR)) / SR
             w = np.sin(2 * np.pi * bass * tt) * np.exp(-tt * 3) * 0.5
             y[s:s + len(w)] += w[: n - s].astype(np.float32)

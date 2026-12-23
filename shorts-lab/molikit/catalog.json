@@ -138,6 +138,83 @@
     "items": "items"
    }
   },
+  "mw_plate": {
+   "desc": "Microwave: a plate of leftovers seen through a thermal camera (hot edges, frozen middle).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "hot": "text",
+    "cold": "text"
+   },
+   "custom": true
+  },
+  "mw_oven": {
+   "desc": "Microwave: cutaway of the oven; magnetron, waveguide, bouncing waves, turntable.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "labels": "text_list"
+   },
+   "custom": true
+  },
+  "mw_molecules": {
+   "desc": "Microwave: water molecules spin to follow a flipping electric field and heat up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "field_label": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "mw_depth": {
+   "desc": "Microwave: cross-section of food; waves heat only the outer layer, then heat crawls inward.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "depth_label": "text",
+    "inner_label": "text"
+   },
+   "custom": true
+  },
+  "mw_standing": {
+   "desc": "Microwave: top view of standing-wave hot spots; marshmallows melt in spots; turntable evens it out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "spacing_text": "text",
+    "mode": "text"
+   },
+   "custom": true
+  },
+  "mw_ice": {
+   "desc": "Microwave: ice molecules locked (little heating) vs liquid water spinning (heats); a thawed pocket runs away.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "ice_text": "text",
+    "water_text": "text",
+    "runaway": "bool"
+   },
+   "custom": true
+  },
+  "mw_door": {
+   "desc": "Microwave: close-up of the door mesh; light passes through the small holes, microwaves bounce back.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "hole_label": "text",
+    "wave_label": "text"
+   },
+   "custom": true
+  },
   "kernel_cutaway": {
    "desc": "Popcorn: a kernel splits open; labels point at the hard hull, the starch and the water drops.",
    "fields": {
@@ -220,6 +297,7 @@
   "blob_white": "round white particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_brown": "round brown particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
+  "microwave_oven": "countertop microwave oven (front view)",
   "corn_kernel": "raw popcorn kernel (unpopped corn seed)",
   "corn_kernel_dry": "dried-out, wrinkled corn kernel",
   "popcorn_puff": "one popped popcorn flake"

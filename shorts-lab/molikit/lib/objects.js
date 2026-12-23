@@ -68,11 +68,11 @@
     if (N) {
       const s = size / Math.max(N.h, N.w || 0);
       inner = `<g transform="scale(${s})">${N.draw(t, o)}</g>`;
-      if (N.face && o.face !== false) faceSvg = `<g transform="scale(${s}) translate(${N.face[0]} ${N.face[1]}) scale(${N.face[2]})">${MK.face(o.mood || 'smile', t + ph, { look: o.look, skin: N.skin })}</g>`;
+      if (N.face && o.face !== false && !(MK.NOFACE && !o.forceFace)) faceSvg = `<g transform="scale(${s}) translate(${N.face[0]} ${N.face[1]}) scale(${N.face[2]})">${MK.face(o.mood || 'smile', t + ph, { look: o.look, skin: N.skin })}</g>`;
     } else if (MK.PACK && MK.PACK[name]) {
       inner = `<use href="#sym_${name}" x="${-size / 2}" y="${-size / 2}" width="${size}" height="${size}"/>`;
       const fp = FACEPOS[name] || { cx: 0.5, cy: 0.55, s: 0.6 };
-      if (!ownFace(name) && o.face !== false) {
+      if (!ownFace(name) && o.face !== false && !(MK.NOFACE && !o.forceFace)) {
         const fs = size * fp.s * 0.95 / 230;
         faceSvg = `<g transform="translate(${(fp.cx - 0.5) * size} ${(fp.cy - 0.5) * size}) scale(${fs})">${MK.face(o.mood || 'smile', t + ph, { look: o.look, skin: '#DDD' })}</g>`;
       }

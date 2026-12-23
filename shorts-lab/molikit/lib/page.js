@@ -6,6 +6,7 @@
     const L = MK.LAYOUTS[format || 'short'];
     const svg = document.getElementById('s');
     svg.setAttribute('width', L.W); svg.setAttribute('height', L.H); svg.setAttribute('viewBox', `0 0 ${L.W} ${L.H}`);
+    MK.NOFACE = spec.faces === false;   // grown-up style: objects without faces (Moli keeps hers)
     let n = 0;
     const chapters = spec.scenes.map(s => (!NO_CHAPTER.has(s.template) && s.chapter) ? ++n : 0);
     return { L, spec, tl, chapters, defsN: -1 };

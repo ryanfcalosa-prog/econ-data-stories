@@ -138,8 +138,10 @@
       if (p.mode === 'dials') {
         [[440, Number(p.va || 96), p.a, '#F2A93B'], [1320, Number(p.vb ?? 124), p.b, '#E0464E']].forEach(([x, v, label, col], i) => {
           if (!v) return;
-          const k = eo(seg(tl, 0.6 + i * 0.6, 1.8 + i * 0.6)), val = lerp(80, v, k) + 3 * Math.sin(t * 4 + i), a = -120 + (val - 80) / 60 * 240;
-          for (let j = 0; j < 6; j++) { const q = (t * 0.5 + j / 6) % 1; s += `<path d="M${x - 150 + j * 60},${520 - q * 420} q14,-22 0,-44" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round" opacity="${0.6 * (1 - q)}"/>`; }
+          const k = eo(seg(tl, 0.6 + i * 0.6, 1.8 + i * 0.6)), val = lerp(80, v, k) + 5 * Math.sin(t * 4 + i), a = -120 + (val - 80) / 60 * 240;
+          for (let j = 0; j < 6; j++) { const q = (t * 0.5 + j / 6) % 1; s += `<path d="M${x - 150 + j * 60},${520 - q * 420} q14,-22 0,-44" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round" opacity="${0.75 * (1 - q)}"/>`; }
+          const pulse = 0.5 + 0.5 * Math.sin(t * 3 + i * 1.7);
+          s += `<circle cx="${x}" cy="300" r="${230 + 22 * pulse}" fill="${col}" opacity="${0.10 + 0.12 * pulse}"/>`;
           s += `<g transform="translate(${x} 300)"><path d="M-200,0 A200,200 0 1 1 200,0" fill="none" stroke="#E5E7EB" stroke-width="34" stroke-linecap="round" transform="rotate(-30)"/><line x1="0" y1="0" x2="${170 * Math.sin(a * Math.PI / 180)}" y2="${-170 * Math.cos(a * Math.PI / 180)}" stroke="${col}" stroke-width="14" stroke-linecap="round"/><circle r="20" fill="${INK}"/>${big(0, 130, Math.round(lerp(80, v, k)) + '°F', 70, col)}</g>` + small(x, 560, label || '', 30, INK);
         });
         if (!Number(p.vb ?? 124)) s += `<g transform="translate(1320 260) rotate(${t * 25})">${[...Array(12)].map((_, j) => `<rect x="-10" y="-210" width="20" height="${70 + 20 * Math.sin(t * 3 + j)}" rx="10" fill="#FFC23D" transform="rotate(${j * 30})"/>`).join('')}<circle r="110" fill="#FFD54A" stroke="#E8A317" stroke-width="8"/></g>` + `<rect x="1120" y="420" width="400" height="60" rx="30" fill="#5B6470" opacity="0.25"/>` + small(1320, 560, 'dry air: 15%', 30, INK);
@@ -221,7 +223,11 @@
     draw(p, tl, d, t, L) {
       const pc = Number(p.pct || 30), k = eo(seg(tl, 0.6, 2)), W = 1300, x0 = 230, wc = W * (100 - pc) / 100 * k, wh = W * pc / 100 * clamp(k * 1.6 - 0.6);
       let s = `<rect x="${x0}" y="220" width="${W}" height="140" rx="20" fill="#F1F3F5" stroke="${INK}" stroke-width="6"/><rect x="${x0}" y="220" width="${wc}" height="140" rx="20" fill="${ICE}"/><rect x="${x0 + W * (100 - pc) / 100}" y="220" width="${wh}" height="140" fill="${VAP}"/>`;
-      for (let i = 0; i < 8; i++) { const q = (t * 0.5 + i / 8) % 1; s += vdot(x0 + W * (100 - pc) / 100 + 40 + (i * 53) % (W * pc / 100 - 60), 340 - q * 100, 8, wh > 10 ? 1 - q : 0); }
+      // flowing stripes inside both shares, so the bar keeps moving while it is read
+      const off = (t * 60) % 80;
+      s += `<clipPath id="acld"><rect x="${x0}" y="220" width="${wc + wh}" height="140" rx="20"/></clipPath><g clip-path="url(#acld)" opacity="0.28">${[...Array(24)].map((_, j) => `<path d="M${x0 - 160 + j * 80 + off},380 l120,-180" stroke="#FFF" stroke-width="22"/>`).join('')}</g>`;
+      for (let i = 0; i < 6; i++) { const q = (t * 0.4 + i / 6) % 1; s += snow(x0 + 80 + (i * 157) % (W * (100 - pc) / 100 - 160), 200 - q * 120, 0.9, k * (1 - q), t * 40 + i * 30); }
+      for (let i = 0; i < 14; i++) { const q = (t * 0.5 + i / 14) % 1; s += vdot(x0 + W * (100 - pc) / 100 + 40 + (i * 53) % (W * pc / 100 - 60), 340 - q * 180, 10, wh > 10 ? 1 - q : 0); }
       s += small(x0 + W * (100 - pc) / 200, 440, `${100 - pc}% ${p.a || 'cooling'}`, 40, '#1F5FB8') + small(x0 + W * (100 - pc / 2) / 100, 440, `${pc}% ${p.b || 'drying'}`, 40, '#1F5FB8');
       return out(p, s, tl, L, 'living_room');
     },

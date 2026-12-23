@@ -1,0 +1,892 @@
+{
+ "title": "Why Your Phone Battery Gets Old",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Why Your Phone Battery Gets Old (And the 3 Habits That Actually Matter)",
+  "description": "Your phone still says 100% every morning, but 100% of what? Inside the battery, lithium ions shuttle between two 'hotels', and every year some go missing: trapped in a crust, lost to heat while fully charged, or plated as metal when charged frozen. Here's what really ages a battery and which worries you can drop.",
+  "hashtags": [
+   "#science",
+   "#battery",
+   "#iphone",
+   "#technology"
+  ],
+  "tags": [
+   "why phone battery degrades",
+   "lithium ion battery explained",
+   "should i charge my phone overnight",
+   "battery health",
+   "charging in cold",
+   "fast charging battery",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mobile_phone",
+   "mood": "smile",
+   "title": [
+    "100% OF",
+    "WHAT?"
+   ],
+   "narration": "Every morning your phone says the same thing: 100 percent. And every year, that 100 percent gets you through a little less of the day. So, 100 percent of what?"
+  },
+  {
+   "template": "bt_tank",
+   "bg": "living_room",
+   "chapter": "THE SHRINKING TANK",
+   "title": [
+    "STILL SAYS FULL"
+   ],
+   "narration": "Your phone isn't lying, exactly. It's reading a tank that has been quietly shrinking since the day you peeled the plastic off. Today, let's find out where the missing energy went."
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "WHAT REALLY",
+    "MATTERS?"
+   ],
+   "object": "battery",
+   "narration": "And which charging habits actually matter? Spoiler: fewer than the internet thinks. But first, we need to look inside the battery."
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "INSIDE",
+   "title": [
+    "TWO HOTELS"
+   ],
+   "mode": "parts",
+   "labels": [
+    "graphite",
+    "",
+    "",
+    ""
+   ],
+   "narration": "A phone battery is basically two hotels with a hallway between them. On one side is graphite, the same stuff as pencil lead, stacked in flat sheets.",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "INSIDE",
+   "title": [
+    "THE OTHER HOTEL"
+   ],
+   "mode": "parts",
+   "labels": [
+    "graphite",
+    "",
+    "",
+    "metal oxide"
+   ],
+   "narration": "On the other side is a metal oxide. In many phones, that's lithium cobalt oxide, with lithium tucked in layers between sheets of cobalt and oxygen.",
+   "source": "Wikipedia, Lithium cobalt oxide"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "USING IT",
+   "title": [
+    "CHECKING OUT"
+   ],
+   "mode": "discharge",
+   "labels": [],
+   "narration": "The guests are lithium ions. When you use your phone, they check out of the graphite and cross the hallway, a liquid called the electrolyte, through a thin separator.",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "USING IT",
+   "title": [
+    "THE LONG WAY"
+   ],
+   "mode": "discharge",
+   "label": "electrons",
+   "narration": "But each lithium leaves its electron at the door, because electrons can't travel through the electrolyte. So the electrons take the long way around, through your phone's circuits.",
+   "source": "Explain That Stuff, Lithium-ion batteries"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "USING IT",
+   "title": [
+    "THAT'S POWER"
+   ],
+   "mode": "discharge",
+   "label": "the scenic route",
+   "narration": "They meet their ions on the far side. That detour is the electricity. Every scroll, every video, every late night text is electrons taking the scenic route.",
+   "source": "UW Clean Energy Institute"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "CHARGING",
+   "title": [
+    "CHECKING IN"
+   ],
+   "mode": "charge",
+   "narration": "Charging runs the whole thing backward. The charger pushes electrons back to the graphite side, and the lithium ions follow, slipping back between the graphite sheets.",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "CHARGING",
+   "title": [
+    "NO VACANCY"
+   ],
+   "mode": "charge",
+   "full": true,
+   "label": "1 Li per 6 carbons",
+   "narration": "Graphite can hold at most one lithium for every six carbon atoms. Fill those rooms, and you're at full charge. Nothing gets burned. Nothing gets used up.",
+   "source": "arXiv 2107.11137"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "DEAD BY",
+    "LUNCH?"
+   ],
+   "object": "low_battery",
+   "narration": "In a perfect world, the same guests would shuttle back and forth forever. So why is your phone dead by lunch? Because some of the guests go missing."
+  },
+  {
+   "template": "bt_history",
+   "bg": "lab",
+   "chapter": "WHY HOTELS?",
+   "title": [
+    "TOO EXPLOSIVE"
+   ],
+   "mode": "metal",
+   "year": "1970s",
+   "narration": "This hotel design exists because raw lithium is a terrible houseguest. An early rechargeable lithium battery from the 1970s used pure lithium metal, and it was too explosive to be practical.",
+   "source": "Nobel Prize press release, 2019"
+  },
+  {
+   "template": "bt_history",
+   "bg": "lab",
+   "chapter": "WHY HOTELS?",
+   "title": [
+    "A SAFER ROOM"
+   ],
+   "mode": "coke",
+   "year": "1985",
+   "narration": "In 1985, chemist Akira Yoshino used a carbon material instead, petroleum coke, that could hold lithium ions in its layers. That became the first commercially viable lithium-ion battery.",
+   "source": "Nobel Prize press release, 2019"
+  },
+  {
+   "template": "bt_history",
+   "bg": "lab",
+   "chapter": "THE RULE",
+   "title": [
+    "GUEST, NOT METAL"
+   ],
+   "mode": "rule",
+   "narration": "Hold on to that rule. In a healthy battery, lithium is always a guest in someone's room, never a lump of metal. When that rule breaks, things go wrong."
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "MISSING GUESTS",
+   "title": [
+    "A CRUST FORMS"
+   ],
+   "mode": "sei",
+   "label": "new crust",
+   "narration": "The first way guests vanish starts on day one. The very first time a battery is charged, some electrolyte breaks down on the graphite and forms a thin crust.",
+   "source": "PNNL"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "MISSING GUESTS",
+   "title": [
+    "THE SEI"
+   ],
+   "mode": "sei",
+   "label": "SEI: protective",
+   "narration": "Battery scientists call it the solid electrolyte interphase, or SEI. At first, it's a good thing. It protects the graphite from the electrolyte.",
+   "source": "Pinson & Bazant, arXiv 1210.3672"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "MISSING GUESTS",
+   "title": [
+    "TRAPPED GUESTS"
+   ],
+   "mode": "sei",
+   "label": "lithium trapped",
+   "narration": "But the crust is made partly of lithium compounds, lithium oxide and lithium carbonate. Every lithium built into it is a guest who never checks out again.",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "MISSING GUESTS",
+   "title": [
+    "IT KEEPS GROWING"
+   ],
+   "mode": "sei",
+   "label": "keeps growing",
+   "note": "even in a drawer",
+   "narration": "Worse, the crust keeps growing for the life of the battery, even while your phone sits in a drawer. For a resting battery, that's the main reason it loses capacity.",
+   "source": "arXiv 2209.10854"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "MISSING GUESTS",
+   "title": [
+    "HEAT SPEEDS IT"
+   ],
+   "mode": "sei",
+   "hot": true,
+   "label": "faster when hot",
+   "narration": "And it grows faster in the heat. Engineers actually use that. To see years of aging in a hurry, they run batteries hot on purpose.",
+   "source": "Pinson & Bazant, arXiv 1210.3672"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "PLUG IN",
+    "ALL DAY?"
+   ],
+   "object": "electric_plug",
+   "narration": "So if you plug in all day long, are you wearing it out faster? Good news for compulsive top-uppers: wear isn't counted in plug-ins."
+  },
+  {
+   "template": "bt_cycle",
+   "bg": "lab",
+   "chapter": "WHAT COUNTS",
+   "title": [
+    "ONE CYCLE"
+   ],
+   "a": 75,
+   "b": 25,
+   "narration": "Apple defines one charge cycle as using an amount equal to 100 percent of the battery's capacity. Use 75 percent today and 25 percent tomorrow, and that's one cycle, not two.",
+   "source": "Apple, Why lithium-ion?"
+  },
+  {
+   "template": "bt_target",
+   "bg": "lab",
+   "chapter": "DESIGN TARGETS",
+   "title": [
+    "500 CYCLES"
+   ],
+   "cycles": 500,
+   "narration": "The design targets are fairly generous, too. Apple says iPhone 14 and earlier batteries are designed to keep 80 percent of their original capacity at 500 complete cycles.",
+   "source": "Apple, Battery service"
+  },
+  {
+   "template": "bt_target",
+   "bg": "lab",
+   "chapter": "DESIGN TARGETS",
+   "title": [
+    "1,000 CYCLES"
+   ],
+   "cycles": 1000,
+   "narration": "For iPhone 15 models, it's 1,000 cycles. Both come with three important words: under ideal conditions. Which brings us to two conditions that are not ideal at all.",
+   "source": "Apple, Battery service"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "WORST COMBO",
+   "title": [
+    "FULL AND HOT"
+   ],
+   "mode": "fullhot",
+   "narration": "Heat. And sitting at full charge. Each one ages a battery on its own. Battery University calls the combination the worst situation: a full battery kept at high temperature.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_storage",
+   "bg": "lab",
+   "chapter": "A YEAR IN STORAGE",
+   "title": [
+    "96% LEFT"
+   ],
+   "items": [
+    {
+     "temp": "77°F room",
+     "charge": "kept at 40%",
+     "value": 96
+    },
+    {
+     "temp": "77°F room",
+     "charge": "kept at 100%",
+     "value": 80
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 40%",
+     "value": 85
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 100%",
+     "value": 65
+    }
+   ],
+   "show": 1,
+   "narration": "Battery University estimates how much capacity lithium-ion cells keep after a year in storage. At 77 degrees Fahrenheit, a cell kept at 40 percent charge keeps about 96 percent.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_storage",
+   "bg": "lab",
+   "chapter": "A YEAR IN STORAGE",
+   "title": [
+    "FULL: 80%"
+   ],
+   "items": [
+    {
+     "temp": "77°F room",
+     "charge": "kept at 40%",
+     "value": 96
+    },
+    {
+     "temp": "77°F room",
+     "charge": "kept at 100%",
+     "value": 80
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 40%",
+     "value": 85
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 100%",
+     "value": 65
+    }
+   ],
+   "show": 2,
+   "from": 1,
+   "narration": "Store that same cell at 100 percent, and it's down to about 80. Same room, same year. The only difference is how full it was.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_storage",
+   "bg": "lab",
+   "chapter": "A YEAR IN STORAGE",
+   "title": [
+    "HOT: 85% AND 65%"
+   ],
+   "items": [
+    {
+     "temp": "77°F room",
+     "charge": "kept at 40%",
+     "value": 96
+    },
+    {
+     "temp": "77°F room",
+     "charge": "kept at 100%",
+     "value": 80
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 40%",
+     "value": 85
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 100%",
+     "value": 65
+    }
+   ],
+   "show": 4,
+   "from": 2,
+   "narration": "Now warm the storage room to 104 degrees. The cell at 40 percent drops to about 85 percent, and the full one to about 65.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_storage",
+   "bg": "lab",
+   "chapter": "THE PATTERN",
+   "title": [
+    "FULL + HOT"
+   ],
+   "items": [
+    {
+     "temp": "77°F room",
+     "charge": "kept at 40%",
+     "value": 96
+    },
+    {
+     "temp": "77°F room",
+     "charge": "kept at 100%",
+     "value": 80
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 40%",
+     "value": 85
+    },
+    {
+     "temp": "104°F room",
+     "charge": "kept at 100%",
+     "value": 65
+    }
+   ],
+   "show": 4,
+   "from": 4,
+   "narration": "These are estimates for cells in storage, not a promise about your exact phone. But the pattern is the point: full plus hot is the fastest way to lose capacity.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "WHY FULL HURTS",
+   "title": [
+    "HIGH VOLTAGE"
+   ],
+   "mode": "fullhot",
+   "label": "full",
+   "narration": "Why does full hurt? At full charge, the voltage is at its highest. High voltage plus heat makes the electrolyte break down at the positive side, and the longer it sits there, the faster.",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "template": "bt_comfort",
+   "bg": "lab",
+   "chapter": "KEEP IT COOL",
+   "title": [
+    "62–72°F"
+   ],
+   "narration": "Apple's comfort zone for its devices is 62 to 72 degrees Fahrenheit, and it warns that surroundings above 95 degrees can permanently damage battery capacity.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "bt_case",
+   "bg": "bedroom",
+   "chapter": "ONE HABIT",
+   "title": [
+    "CASE OFF"
+   ],
+   "narration": "So if you change one habit, keep your phone out of the heat, especially while it charges. If it gets hot on the charger, Apple suggests taking it out of its case.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "bt_cold",
+   "bg": "outdoors",
+   "chapter": "COLD",
+   "title": [
+    "COLD DROP"
+   ],
+   "mode": "use",
+   "narration": "Cold is a different story. Use your phone on a ski lift and the percentage can nosedive. But Apple says that drop is temporary. Warm it up, and the battery life comes back.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "FROZEN CHARGING",
+   "title": [
+    "BELOW 32°F"
+   ],
+   "mode": "plating",
+   "note": "ions pile up",
+   "narration": "Charging in the cold is another matter. Battery University says consumer lithium-ion batteries can't be charged when the battery itself is below freezing, 32 degrees Fahrenheit.",
+   "source": "Battery University BU-410"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "FROZEN CHARGING",
+   "title": [
+    "LITHIUM PLATING"
+   ],
+   "mode": "plating",
+   "narration": "Lithium moves into the graphite too slowly. Instead of checking into rooms, some of it piles up on the surface as metallic lithium. It's called lithium plating.",
+   "source": "Battery University BU-410"
+  },
+  {
+   "template": "bt_history",
+   "bg": "lab",
+   "chapter": "THE RULE, BROKEN",
+   "title": [
+    "RULE BROKEN"
+   ],
+   "mode": "rule",
+   "a": "guest in a room",
+   "b": "plated metal",
+   "narration": "Remember that rule? Lithium is supposed to be a guest, never a lump of metal. This breaks it, and Battery University calls the result a permanent loss of performance and safety.",
+   "source": "Battery University BU-410"
+  },
+  {
+   "template": "bt_cold",
+   "bg": "outdoors",
+   "chapter": "GOOD NEWS",
+   "title": [
+    "ON HOLD"
+   ],
+   "mode": "hold",
+   "narration": "The good news: since iOS 16, iPhones put charging on hold when they get too cold, and resume once they warm up. After a night in a frozen car, let it warm up first.",
+   "source": "Apple Support, Charging On Hold"
+  },
+  {
+   "template": "myth",
+   "bg": "lab",
+   "chapter": "WORRY ONE",
+   "title": [
+    "DRAIN IT FIRST?"
+   ],
+   "hero": "low_battery",
+   "myth": "Drain it first",
+   "fact": "Charge anytime",
+   "narration": "Lightning round. Worry one: you have to drain it to empty before charging. You don't. Lithium-ion has no memory effect and doesn't need full discharges.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_charge80",
+   "bg": "bedroom",
+   "chapter": "WORRY TWO",
+   "title": [
+    "OVERNIGHT?"
+   ],
+   "narration": "Worry two: never charge overnight. On iPhone, Optimized Battery Charging learns your routine and delays charging past 80 percent in certain situations.",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "template": "bt_charge80",
+   "bg": "bedroom",
+   "chapter": "WORRY TWO",
+   "title": [
+    "SET A LIMIT"
+   ],
+   "mode": "slider",
+   "narration": "iPhone 15 and later let you set a charge limit anywhere from 80 to 100 percent, and Samsung Galaxy phones have Battery Protection, which stops at 80 percent or a level you choose.",
+   "source": "Samsung US Support"
+  },
+  {
+   "template": "bt_fast",
+   "bg": "lab",
+   "chapter": "WORRY THREE",
+   "title": [
+    "FAST, THEN SLOW"
+   ],
+   "narration": "Worry three: fast charging wrecks the battery. Charging very fast can cause that same lithium plating, which is why Apple's batteries fast charge to 80 percent, then switch to a slower trickle.",
+   "source": "Apple, Why lithium-ion?"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "WHERE IT WENT",
+   "title": [
+    "MISSING GUESTS"
+   ],
+   "mode": "old",
+   "narration": "So where did your missing energy go? Some lithium is locked in that crust. Some was lost to hot afternoons spent fully charged. Maybe a little turned to metal one cold morning.",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "template": "process",
+   "bg": "lab",
+   "chapter": "SLOW IT DOWN",
+   "title": [
+    "THREE HABITS"
+   ],
+   "steps": [
+    {
+     "object": "thermometer",
+     "label": "keep it cool"
+    },
+    {
+     "object": "battery",
+     "label": "not full and hot"
+    },
+    {
+     "object": "snowflake",
+     "label": "warm up first"
+    }
+   ],
+   "helpers": [
+    {
+     "object": "fire",
+     "label": "heat ages"
+    },
+    {
+     "object": "electric_plug",
+     "label": "then charge"
+    }
+   ],
+   "narration": "You can't stop it, but you can slow it down. Keep it cool. Don't let it bake at 100 percent. And let a frozen phone warm up before you charge it.",
+   "source": "Battery University BU-808"
+  },
+  {
+   "template": "bt_tank",
+   "bg": "living_room",
+   "chapter": "STORING A PHONE",
+   "title": [
+    "HALF CHARGED"
+   ],
+   "mode": "drawer",
+   "narration": "And if an old phone is going in a drawer for months, Apple suggests leaving it about half charged. Your phone's own charging settings can handle the rest.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "question",
+   "bg": "sky",
+   "title": [
+    "THE WARM",
+    "SPOT?"
+   ],
+   "object": "electric_plug",
+   "narration": "And Moli's favorite warm spot, right next to the charger? Bad for the phone. For a cat, it's perfect. Scoot over."
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "battery",
+   "title": [
+    "KEEP IT",
+    "COOL"
+   ],
+   "narration": "So, 100 percent of what? Of whatever lithium is still checking in. Which habit are you changing first? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The negative electrode is carbon (graphite); the positive is a metal oxide; the electrolyte is a lithium salt in a solvent.",
+   "scene": 4,
+   "url": "https://batteryuniversity.com/article/lithium-based-batteries",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "claim": "Lithium cobalt oxide is used in the positive electrodes of lithium-ion batteries in handheld electronics; lithium sits in layers between cobalt and oxygen.",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/LiCoO2",
+   "source": "Wikipedia, Lithium cobalt oxide"
+  },
+  {
+   "claim": "On discharge lithium ions move from the negative to the positive electrode through the electrolyte and separator.",
+   "scene": 6,
+   "url": "https://batteryuniversity.com/article/lithium-based-batteries",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "claim": "Electrons cannot pass through the electrolyte, so they flow through the outer circuit.",
+   "scene": 7,
+   "url": "https://explainthatstuff.com/how-lithium-ion-batteries-work.html",
+   "source": "Explain That Stuff, Lithium-ion batteries"
+  },
+  {
+   "claim": "On discharge the lithium ions recombine with their electrons at the positive electrode.",
+   "scene": 8,
+   "url": "https://www.cei.washington.edu/education/science-of-solar/battery-technology",
+   "source": "UW Clean Energy Institute"
+  },
+  {
+   "claim": "Charging reverses the flow; lithium ions return to the graphite.",
+   "scene": 9,
+   "url": "https://batteryuniversity.com/article/lithium-based-batteries",
+   "source": "Battery University, Lithium-based batteries"
+  },
+  {
+   "claim": "Graphite stores at most one lithium per six carbon atoms (LiC6).",
+   "scene": 10,
+   "url": "https://ar5iv.labs.arxiv.org/html/2107.11137",
+   "source": "arXiv 2107.11137"
+  },
+  {
+   "claim": "The 1970s battery used metallic lithium, which is reactive, and it was too explosive to be viable.",
+   "scene": 12,
+   "url": "https://nobelprize.org/prizes/chemistry/2019/press-release/",
+   "source": "Nobel Prize press release, 2019"
+  },
+  {
+   "claim": "In 1985 Akira Yoshino used petroleum coke, a carbon material, and created the first commercially viable lithium-ion battery.",
+   "scene": 13,
+   "url": "https://nobelprize.org/prizes/chemistry/2019/press-release/",
+   "source": "Nobel Prize press release, 2019"
+  },
+  {
+   "claim": "The SEI forms during the first charge of a lithium-ion battery.",
+   "scene": 15,
+   "url": "https://www.pnnl.gov/news-media/scientists-learn-more-about-first-hours-lithium-ion-batterys-life",
+   "source": "PNNL"
+  },
+  {
+   "claim": "The SEI protects the electrode; batteries are tested at high temperature to accelerate aging.",
+   "scene": 16,
+   "url": "https://arxiv.org/pdf/1210.3672",
+   "source": "Pinson & Bazant, arXiv 1210.3672"
+  },
+  {
+   "claim": "The SEI layer consists of lithium oxide and lithium carbonate and grows thicker over time.",
+   "scene": 17,
+   "url": "https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "claim": "During storage (calendar aging) SEI growth is the main cause of capacity loss.",
+   "scene": 18,
+   "url": "https://ar5iv.labs.arxiv.org/html/2209.10854",
+   "source": "arXiv 2209.10854"
+  },
+  {
+   "claim": "Capacity fade from SEI growth is faster at high temperature; accelerated aging tests use high temperatures.",
+   "scene": 19,
+   "url": "https://arxiv.org/pdf/1210.3672",
+   "source": "Pinson & Bazant, arXiv 1210.3672"
+  },
+  {
+   "claim": "One charge cycle is using 100% of capacity in total; 75% one day and 25% the next adds up to one cycle.",
+   "scene": 21,
+   "url": "https://apple.com/batteries/why-lithium-ion",
+   "source": "Apple, Why lithium-ion?"
+  },
+  {
+   "claim": "iPhone 14 models and earlier are designed to retain 80% of original capacity at 500 complete charge cycles under ideal conditions.",
+   "scene": 22,
+   "url": "https://apple.com/batteries/service-and-recycling",
+   "source": "Apple, Battery service"
+  },
+  {
+   "claim": "iPhone 15 models are designed to retain 80% of original capacity at 1000 complete charge cycles under ideal conditions.",
+   "scene": 23,
+   "url": "https://apple.com/batteries/service-and-recycling",
+   "source": "Apple, Battery service"
+  },
+  {
+   "claim": "The worst situation is keeping a fully charged battery at elevated temperatures.",
+   "scene": 24,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "Estimated recoverable capacity after one year of storage at 25°C (77°F): 96% at 40% charge.",
+   "scene": 25,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "At 25°C (77°F) for one year: 80% at 100% charge.",
+   "scene": 26,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "At 40°C (104°F) for one year: 85% at 40% charge and 65% at 100% charge.",
+   "scene": 27,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "Table 3: estimated recoverable capacity after storing Li-ion for one year: 96, 80, 85, 65 percent.",
+   "scene": 28,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "High voltage combined with elevated temperature oxidizes the electrolyte at the cathode; the longer at high voltage, the faster.",
+   "scene": 29,
+   "url": "https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "claim": "Ideal comfort zone 16 to 22 C (62 to 72 F); ambient temperatures above 35 C (95 F) can permanently damage battery capacity.",
+   "scene": 30,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "claim": "If the device gets hot while charging, take it out of its case first.",
+   "scene": 31,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "claim": "In cold conditions battery life may decrease, but this condition is temporary.",
+   "scene": 32,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "claim": "Consumer-grade lithium-ion batteries cannot be charged below 0 C (32 F).",
+   "scene": 33,
+   "url": "https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures",
+   "source": "Battery University BU-410"
+  },
+  {
+   "claim": "During a sub-freezing charge, metallic lithium plates on the anode.",
+   "scene": 34,
+   "url": "https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures",
+   "source": "Battery University BU-410"
+  },
+  {
+   "claim": "Plating causes a permanent degradation in performance and safety.",
+   "scene": 35,
+   "url": "https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures",
+   "source": "Battery University BU-410"
+  },
+  {
+   "claim": "With iOS 16 and later, charging is put on hold when the device becomes too hot or too cold and resumes at normal temperature.",
+   "scene": 36,
+   "url": "https://support.apple.com/104949",
+   "source": "Apple Support, Charging On Hold"
+  },
+  {
+   "claim": "There is no memory and the battery does not need periodic full discharge cycles.",
+   "scene": 37,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "With Optimized Battery Charging, iPhone delays charging past 80 percent in certain situations.",
+   "scene": 38,
+   "url": "https://support.apple.com/108055",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "claim": "On iPhone 15 models and later you can choose a charge limit between 80 and 100 percent.",
+   "scene": 39,
+   "url": "https://support.apple.com/108055",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "claim": "Battery Protection limits charging to 80% or a set level.",
+   "scene": 39,
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10013504/",
+   "source": "Samsung US Support"
+  },
+  {
+   "claim": "High charge rates can cause lithium plating.",
+   "scene": 40,
+   "url": "https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "claim": "Apple batteries fast charge to 80% of capacity, then switch to slower trickle charging.",
+   "scene": 40,
+   "url": "https://apple.com/batteries/why-lithium-ion",
+   "source": "Apple, Why lithium-ion?"
+  },
+  {
+   "claim": "Capacity loss comes from lithium trapped in the SEI, high-voltage high-temperature stress, and lithium plating.",
+   "scene": 41,
+   "url": "https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "claim": "Keep batteries cool and avoid keeping them fully charged at high temperature.",
+   "scene": 42,
+   "url": "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+   "source": "Battery University BU-808"
+  },
+  {
+   "claim": "For long-term storage, charge it to around 50%.",
+   "scene": 43,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  }
+ ]
+}

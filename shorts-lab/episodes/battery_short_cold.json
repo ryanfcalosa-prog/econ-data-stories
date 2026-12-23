@@ -1,0 +1,113 @@
+{
+ "title": "Don't Charge a Frozen Phone",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Don't Charge a Frozen Phone (Here's Why) #shorts",
+  "description": "Charging a battery below 32°F can plate lithium metal inside it. Using a cold phone is fine; charging it frozen is not.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#battery",
+   "#winter"
+  ],
+  "tags": [
+   "charging phone in cold",
+   "lithium plating",
+   "frozen phone",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "outdoors",
+   "hero": "mobile_phone",
+   "mood": "smile",
+   "title": [
+    "WAIT."
+   ],
+   "narration": "Your phone spent the night in a freezing car. Before you plug it in, stop."
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "FROZEN CHARGING",
+   "title": [
+    "BELOW 32°F"
+   ],
+   "mode": "plating",
+   "note": "ions pile up",
+   "narration": "Charging pushes lithium ions into layers of graphite. When the battery itself is below freezing, 32 degrees Fahrenheit, they can't get in fast enough.",
+   "source": "Battery University BU-410"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "FROZEN CHARGING",
+   "title": [
+    "LITHIUM PLATING"
+   ],
+   "mode": "plating",
+   "narration": "So some lithium piles up on the surface as metal. It's called lithium plating, and Battery University says it permanently degrades performance and safety.",
+   "source": "Battery University BU-410"
+  },
+  {
+   "template": "bt_cold",
+   "bg": "outdoors",
+   "chapter": "BUILT IN",
+   "title": [
+    "ON HOLD"
+   ],
+   "mode": "hold",
+   "narration": "Newer iPhones even put charging on hold when they're too cold, until they warm back up.",
+   "source": "Apple Support, Charging On Hold"
+  },
+  {
+   "template": "bt_cold",
+   "bg": "outdoors",
+   "chapter": "USING IT",
+   "title": [
+    "COLD DROP"
+   ],
+   "mode": "use",
+   "narration": "Just using a cold phone is a different story. Apple says the drop you see in the cold is temporary. Warm it up, and it comes back.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "outro",
+   "bg": "outdoors",
+   "hero": "battery",
+   "title": [
+    "WARM IT UP",
+    "FIRST"
+   ],
+   "narration": "Cold phone, fine to use. Frozen battery, warm it up first. The full story of battery aging is linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Consumer-grade lithium-ion batteries cannot be charged below 0 C (32 F).",
+   "scene": 2,
+   "url": "https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures",
+   "source": "Battery University BU-410"
+  },
+  {
+   "claim": "During a sub-freezing charge, metallic lithium plates on the anode, causing permanent degradation in performance and safety.",
+   "scene": 3,
+   "url": "https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures",
+   "source": "Battery University BU-410"
+  },
+  {
+   "claim": "With iOS 16 and later, charging is put on hold when the device becomes too cold and resumes at normal temperature.",
+   "scene": 4,
+   "url": "https://support.apple.com/104949",
+   "source": "Apple Support, Charging On Hold"
+  },
+  {
+   "claim": "In cold conditions battery life may decrease, but this condition is temporary.",
+   "scene": 5,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  }
+ ]
+}

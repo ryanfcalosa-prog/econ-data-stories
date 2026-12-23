@@ -138,6 +138,140 @@
     "items": "items"
    }
   },
+  "bt_cell": {
+   "desc": "Battery: cell cross-section (graphite | electrolyte | oxide) with lithium ions; modes parts, discharge, charge, sei, plating, fullhot, old.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "labels": "text_list",
+    "label": "text",
+    "note": "text",
+    "hot": "bool",
+    "full": "bool"
+   },
+   "custom": true
+  },
+  "bt_tank": {
+   "desc": "Battery: the phone says 100% every year while the tank behind it shrinks (mode drawer: stored half full).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "bt_history": {
+   "desc": "Battery: lithium history (mode metal: pure lithium fizzes and sparks; coke: a carbon block holds ions; rule: guest vs lump of metal).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "label": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bt_cycle": {
+   "desc": "Battery: 75% used one day + 25% the next slide together into one charge cycle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "num",
+    "b": "num",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "bt_target": {
+   "desc": "Battery: capacity line falls to 80% as a cycle counter runs to the design target.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "cycles": "num",
+    "label": "text",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "bt_storage": {
+   "desc": "Battery: four cells stored for a year at two room temperatures and two charge levels; capacity bars drop.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "show": "num",
+    "from": "num",
+    "note": "text"
+   },
+   "custom": true
+  },
+  "bt_comfort": {
+   "desc": "Battery: a big temperature scale with the comfort zone and the danger zone; a phone slides along it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "lo": "num",
+    "hi": "num",
+    "danger": "num"
+   },
+   "custom": true
+  },
+  "bt_case": {
+   "desc": "Battery: a phone glows hot on the charger in a case; the case comes off and it cools.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "bt_cold": {
+   "desc": "Battery: cold phone (mode use: temporary drop that comes back when warm; mode hold: charging paused until warm).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bt_charge80": {
+   "desc": "Battery: overnight charging holds at 80% while the clock runs (mode slider: charge limit 80 to 100).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bt_fast": {
+   "desc": "Battery: charge curve that races to 80% fast, then slows to a trickle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "fr_door": {
    "desc": "Fridge: door opens at night, light floods out, cold air spills to the floor, then a label.",
    "fields": {

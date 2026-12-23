@@ -1,0 +1,117 @@
+{
+ "title": "Is Charging Overnight Killing Your Battery?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Is Charging Overnight Killing Your Phone Battery? #shorts",
+  "description": "It's not the hours on the charger. It's sitting full and hot. Here's what your phone already does about it.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#battery",
+   "#iphone"
+  ],
+  "tags": [
+   "charging overnight",
+   "battery health",
+   "optimized battery charging",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "bedroom",
+   "hero": "mobile_phone",
+   "mood": "smile",
+   "title": [
+    "KILLING YOUR",
+    "BATTERY?"
+   ],
+   "narration": "You plug in before bed and unplug in the morning. That's all night on the charger. Is that slowly killing your battery?"
+  },
+  {
+   "template": "bt_cell",
+   "bg": "lab",
+   "chapter": "THE REAL PROBLEM",
+   "title": [
+    "FULL AND HOT"
+   ],
+   "mode": "fullhot",
+   "narration": "What actually wears a battery is sitting at full charge, especially when it's warm. At full, the voltage is at its highest. Add heat, and the electrolyte slowly breaks down.",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "template": "bt_charge80",
+   "bg": "bedroom",
+   "chapter": "BUILT IN",
+   "title": [
+    "HOLDS AT 80%"
+   ],
+   "narration": "That's why your phone already babysits itself. iPhone's Optimized Battery Charging learns your routine and delays charging past 80 percent in certain situations.",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "template": "bt_charge80",
+   "bg": "bedroom",
+   "chapter": "BUILT IN",
+   "title": [
+    "SET A LIMIT"
+   ],
+   "mode": "slider",
+   "narration": "iPhone 15 and later can cap it at 80. Samsung Galaxy phones have Battery Protection, which stops at 80 or a level you pick.",
+   "source": "Samsung US Support"
+  },
+  {
+   "template": "bt_case",
+   "bg": "bedroom",
+   "chapter": "THE VILLAIN",
+   "title": [
+    "HEAT"
+   ],
+   "narration": "The real overnight villain is heat. If your phone gets hot on the charger, Apple suggests taking it out of its case.",
+   "source": "Apple, Maximizing battery life"
+  },
+  {
+   "template": "outro",
+   "bg": "bedroom",
+   "hero": "battery",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Want to know where your battery's missing energy really goes? The full video is linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "High voltage combined with elevated temperature oxidizes the electrolyte; a full battery is at its highest voltage.",
+   "scene": 2,
+   "url": "https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die",
+   "source": "Battery University BU-808b"
+  },
+  {
+   "claim": "With Optimized Battery Charging, iPhone delays charging past 80 percent in certain situations.",
+   "scene": 3,
+   "url": "https://support.apple.com/108055",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "claim": "On iPhone 15 models and later you can choose a charge limit between 80 and 100 percent.",
+   "scene": 4,
+   "url": "https://support.apple.com/108055",
+   "source": "Apple Support, Charge Limit"
+  },
+  {
+   "claim": "Battery Protection limits charging to 80% or a set level.",
+   "scene": 4,
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10013504/",
+   "source": "Samsung US Support"
+  },
+  {
+   "claim": "If the device gets hot while charging, take it out of its case first.",
+   "scene": 5,
+   "url": "https://www.apple.com/il/batteries/maximizing-performance/",
+   "source": "Apple, Maximizing battery life"
+  }
+ ]
+}

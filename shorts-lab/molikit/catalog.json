@@ -667,6 +667,17 @@
    },
    "custom": true
   },
+  "mw_scratch": {
+   "desc": "Microwave: smooth cup (no bubbles, risky) vs scratched mug where bubbles stream from scratches.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "mw_cookware": {
    "desc": "Microwave: waves pass through the bowl and heat the food; the food then warms the bowl.",
    "fields": {

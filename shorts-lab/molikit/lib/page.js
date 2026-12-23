@@ -37,13 +37,15 @@
       const r = Math.hypot(L.W, L.H) * 0.62 * eio(tl / IR);
       s = `${prev}<clipPath id="iris"><circle cx="${L.W / 2}" cy="${L.irisY}" r="${r}"/></clipPath><g clip-path="url(#iris)">${s}</g><circle cx="${L.W / 2}" cy="${L.irisY}" r="${r}" fill="none" stroke="#FFF" stroke-width="16"/>`;
     }
-    if (!cur.noText) {
+    if (!cur.noText && !MK.CLEAN) {
       s += MK.source(L, S.spec.scenes[i].source, seg(tl, 0.3, 0.6));
       s += MK.caption(L, (S.tl.words || [])[i], tl);
     }
     const total = durs.reduce((a, b) => a + b, 0);
-    s += `<rect x="0" y="0" width="${L.W}" height="10" fill="#FFF" opacity="0.6"/><rect x="0" y="0" width="${L.W * clamp(t / total)}" height="10" fill="#FF8A1F"/>`;
+    if (!MK.CLEAN) s += `<rect x="0" y="0" width="${L.W}" height="10" fill="#FFF" opacity="0.6"/><rect x="0" y="0" width="${L.W * clamp(t / total)}" height="10" fill="#FF8A1F"/>`;
     document.getElementById('dyn').innerHTML = s;
+    // clean mode (thumbnails): drop the scene title and chapter pill too
+    if (MK.CLEAN) document.querySelectorAll('#dyn [data-k="title"], #dyn [data-k="pill"], #dyn [data-k="label"]').forEach(e => (e.dataset.k === 'title' ? e : e.parentNode).remove());
     const n = Object.keys(MK.DEFS).length;
     if (n !== S.defsN) { document.getElementById('defs').innerHTML = MK.STATIC_DEFS + Object.values(MK.DEFS).join('') + (window.SYMBOLS || ''); S.defsN = n; }
     return i;

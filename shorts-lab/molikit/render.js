@@ -1,6 +1,7 @@
 // Render a molikit spec to JPEG frames, or measure its layout.
 //   node molikit/render.js SPEC.json TL.json OUT_DIR [--format short|long] [--fps 30]
 //        [--only 1.5,3.2]  stills only (still_<t>.jpg)
+//        [--clean]         no captions, source, title, chapter or progress bar (for thumbnails)
 //        [--check]         no frames: writes OUT_DIR/layout.json (text boxes at sample times + missing objects)
 // TL.json: {durs: [scene seconds], words: [[[word, start_s], ...] per scene], tail: seconds after the last word}
 const { chromium } = require('playwright');
@@ -11,9 +12,9 @@ const LIB = ['core', 'faces', 'objects', 'backgrounds', 'widgets', 'scenes', 'pa
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
 const POS = [];
-for (let i = 0; i < args.length; i++) { if (args[i] === '--check') continue; if (args[i].startsWith('--')) { i++; continue; } POS.push(args[i]); }
+for (let i = 0; i < args.length; i++) { if (args[i] === '--check' || args[i] === '--clean') continue; if (args[i].startsWith('--')) { i++; continue; } POS.push(args[i]); }
 const [specF, tlF, out] = POS;
-const format = opt('format', 'short'), fps = Number(opt('fps', 30)), only = opt('only'), check = args.includes('--check');
+const format = opt('format', 'short'), fps = Number(opt('fps', 30)), only = opt('only'), check = args.includes('--check'), clean = args.includes('--clean');
 
 function usedObjects(spec, pack) {
   const names = new Set();
@@ -39,12 +40,13 @@ function usedObjects(spec, pack) {
   // topic packs: hand-drawn objects and scenes for one topic (molikit/topics/*.js)
   const TOP = path.join(__dirname, 'topics');
   if (fs.existsSync(TOP)) for (const f of fs.readdirSync(TOP).filter(f => f.endsWith('.js')).sort()) await p.addScriptTag({ path: path.join(TOP, f) });
-  await p.evaluate(async ({ spec, TL, format, sub, symbols }) => {
+  await p.evaluate(async ({ spec, TL, format, sub, symbols, clean }) => {
     MK.PACK = sub; window.SYMBOLS = symbols;
     await document.fonts.ready;
     await MK.measureFaces(Object.keys(sub));
     window.S = MK.setup(spec, TL, format);
-  }, { spec, TL, format, sub, symbols });
+    MK.CLEAN = clean;
+  }, { spec, TL, format, sub, symbols, clean });
   const total = TL.durs.reduce((a, c) => a + c, 0);
   if (check) {
     // sample each scene at 6 moments + the frame before the end card

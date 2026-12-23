@@ -373,24 +373,16 @@
    "narration": "Microwaves have one more trick. In rare cases, water in a very smooth cup heats slightly past boiling without forming bubbles. Disturb it, and it can flash into a violent boil."
   },
   {
-   "template": "compare",
+   "template": "mw_scratch",
    "bg": "kitchen",
    "chapter": "WHY SMOOTH CUPS",
    "title": [
     "SCRATCHES HELP"
    ],
-   "left": {
-    "object": "teacup_without_handle",
-    "label": "smooth cup",
-    "good": false
-   },
-   "right": {
-    "object": "hot_beverage",
-    "label": "old mug",
-    "good": true
-   },
    "source": "Wikipedia, Superheating",
-   "narration": "Scratches and chips trap tiny pockets of air that start bubbles. So it's mostly a smooth-container problem, and more likely when a forgotten cup of coffee gets reheated again and again."
+   "narration": "Scratches and chips trap tiny pockets of air that start bubbles. So it's mostly a smooth-container problem, and more likely when a forgotten cup of coffee gets reheated again and again.",
+   "a": "smooth: no bubbles",
+   "b": "scratches: bubbles"
   },
   {
    "template": "mw_egg",

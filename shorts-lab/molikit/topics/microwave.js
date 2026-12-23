@@ -39,6 +39,13 @@
     }
     return 'rgb(215,30,30)';
   };
+  // travelling microwave arcs (pink), clipped to a box; used to keep 'calm' scenes alive
+  function waveArcs(x, y, w, h, t, k = 1, n = 4, id = 'wa') {
+    if (k <= 0) return '';
+    let g = `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12"/></clipPath><g clip-path="url(#${id})" opacity="${0.75 * k}">`;
+    for (let i = 0; i < n; i++) { const q = (t * 0.45 + i / n) % 1, cx = x - 60 + q * (w + 120); g += `<path d="M${cx},${y + 10} q-50,${h / 2 - 10} 0,${h - 20}" fill="none" stroke="#FF4FA3" stroke-width="10" stroke-linecap="round" opacity="${Math.sin(q * Math.PI)}"/>`; }
+    return g + '</g>';
+  }
   function steamWisp(x, y, t, i, k = 1) {
     const q = (t * 0.5 + i * 0.37) % 1;
     return `<path d="M${x},${y - q * 90} q-16,-24 0,-48 q16,-24 0,-48" fill="none" stroke="#FFF" stroke-width="9" stroke-linecap="round" opacity="${k * 0.8 * (1 - q)}"/>`;
@@ -400,11 +407,11 @@
       // the wave grows in from the left
       const g = eo(seg(tl, 0.4, 1.8)), W = 12.2 * g;
       let dd = '';
-      for (let v = 0; v <= W; v += 0.05) dd += (v ? 'L' : 'M') + px(v).toFixed(1) + ',' + (230 - 130 * Math.sin(2 * Math.PI * v / 12.2 - t * 0.0)).toFixed(1);
+      for (let v = 0; v <= W; v += 0.05) dd += (v ? 'L' : 'M') + px(v).toFixed(1) + ',' + (230 - 130 * Math.sin(2 * Math.PI * v / 12.2 - t * 2.2)).toFixed(1);
       s += `<path d="${dd}" fill="none" stroke="#FF4FA3" stroke-width="12" stroke-linecap="round"/>`;
       // a dot rides the wave so it never sits still
       const q = (t * 0.25) % 1, v = 12.2 * q * g;
-      s += `<circle cx="${px(v)}" cy="${230 - 130 * Math.sin(2 * Math.PI * v / 12.2)}" r="18" fill="#FFF" stroke="#FF4FA3" stroke-width="6"/>`;
+      s += `<circle cx="${px(v)}" cy="${230 - 130 * Math.sin(2 * Math.PI * v / 12.2 - t * 2.2)}" r="18" fill="#FFF" stroke="#FF4FA3" stroke-width="6"/>`;
       const bk = seg(tl, 1.8, 2.6), end = p.half ? 6.1 : 12.2;
       if (bk > 0) {
         const x1 = px(end * eo(bk));
@@ -491,6 +498,7 @@
       const open = seg(tl, d * 0.65, d * 0.75);
       let s = `<g transform="translate(470 300) scale(1.45)">${ovenFront(t, { food: true, on: open < 0.5 ? 1 : 0, clock: open < 0.5 ? '2:41' : 'OPEN' })}</g>`;
       if (open > 0) s += `<g transform="translate(${470 - 377 + 26 * 1.45} 300)"><rect x="0" y="${-181}" width="${350 * 1.45}" height="${250 * 1.45}" rx="20" fill="${lg('#F4F6F8', '#C9D0D8')}" stroke="#3E4650" stroke-width="8" transform="skewY(${-18 * open}) scale(${1 - 0.6 * open} 1)" opacity="0.95"/></g>`;
+      if (open < 0.5) { s += waveArcs(150, 128, 450, 280, t * 1.6, 1, 5, 'waLk'); }
       // probe on a stick, 5 cm from the glass
       const px = 900 + 6 * Math.sin(t * 1.5);
       s += `<path d="M${px},300 L${px + 260},300" stroke="#3E4650" stroke-width="16" stroke-linecap="round"/><circle cx="${px}" cy="300" r="26" fill="#FFC93C" stroke="${INK}" stroke-width="6"/>`;
@@ -523,9 +531,11 @@
         ${[0, 1, 2, 3].map(i => `<circle cx="${-90 + i * 60}" cy="${-H + 250}" r="18" fill="#3E4650"/>`).join('')}
         ${[0, 1, 2, 3, 4, 5].map(i => `<rect x="-120" y="${-H + 300 + i * 22}" width="240" height="10" rx="5" fill="#6B747F"/>`).join('')}
         <text x="0" y="${-H + 40}" text-anchor="middle" font-weight="900" font-size="30" fill="#3E4650">RADARANGE</text></g>`;
+      s += waveArcs(560 - 100, floor - H * g + 70, 200, 130, t, g, 4, 'waRr');
+      for (let i = 0; i < 5; i++) { const q = (t * 0.5 + i / 5) % 1; s += `<circle cx="${500 + i * 30 + 30 * Math.sin(q * 5 + i)}" cy="${floor - H * g - 20 - q * 160}" r="${14 + 20 * q}" fill="#FFF" opacity="${0.7 * (1 - q) * g}"/>`; }
       // water pipes (it was water-cooled)
       s += `<path d="M710,${floor - 120} h80 v120" fill="none" stroke="#5E9FCF" stroke-width="14" stroke-linecap="round"/>`;
-      for (let i = 0; i < 3; i++) { const q = (t * 0.7 + i / 3) % 1; s += `<circle cx="${710 + 80 * Math.min(1, q * 2)}" cy="${floor - 120 + 120 * Math.max(0, q * 2 - 1)}" r="7" fill="#BFE8FF"/>`; }
+      for (let i = 0; i < 6; i++) { const q = (t * 1.1 + i / 6) % 1; s += `<circle cx="${710 + 80 * Math.min(1, q * 2)}" cy="${floor - 120 + 120 * Math.max(0, q * 2 - 1)}" r="7" fill="#BFE8FF"/>`; }
       // a person for scale
       const pk = seg(tl, 0.8, 1.4);
       if (pk > 0) s += `<g transform="translate(330 ${floor})" opacity="${pk}"><circle cy="${-H + 34}" r="34" fill="#C9A27A" stroke="${INK}" stroke-width="5"/><rect x="-46" y="${-H + 76}" width="92" height="190" rx="40" fill="#6B8FBF" stroke="${INK}" stroke-width="5"/><rect x="-40" y="${-H + 250}" width="34" height="${H - 250}" rx="14" fill="#3E4A5C"/><rect x="6" y="${-H + 250}" width="34" height="${H - 250}" rx="14" fill="#3E4A5C"/></g>`;
@@ -638,6 +648,9 @@
       const temp = calm ? lerp(20, 104, eo(seg(tl, 0.3, tb))) : 100;
       s += `<g transform="translate(260 120)">${MK.card(-80, -40, 160, 450)}<rect x="-18" y="0" width="36" height="320" rx="18" fill="#FFF" stroke="${INK}" stroke-width="5"/><rect x="-9" y="${320 - 300 * temp / 110}" width="18" height="${300 * temp / 110 + 10}" rx="9" fill="#FF4B3E"/><line x1="-30" y1="${320 - 300 * 100 / 110}" x2="30" y2="${320 - 300 * 100 / 110}" stroke="#2F6FD9" stroke-width="5"/>${big(0, 400, Math.round(temp) + '°C', 48)}</g>`;
       if (calm) {
+        s += waveArcs(cx - 360, top - 20, 720, bot - top + 60, t, 1, 5, 'waSh');
+        const hk = temp / 104;
+        for (let i = 0; i < 14; i++) { const jx = (10 + 14 * hk) * Math.sin(t * (9 + i) + i), jy = (10 + 14 * hk) * Math.cos(t * (11 + i) + 2 * i); s += `<circle cx="${cx - 130 + (i % 7) * 44 + jx}" cy="${lvl + 70 + Math.floor(i / 7) * 120 + jy}" r="14" fill="#5FA8E8" stroke="#2F6FD9" stroke-width="3"/>`; }
         s += lab(cx, 120, p.calm || 'no bubbles... yet', seg(tl, 1, 1.5), '#2F6FD9', 32);
         const sk = seg(tl, tb - 1, tb);
         if (sk > 0) s += `<g transform="translate(${cx + 40} ${lerp(-20, lvl - 20, eio(sk))}) rotate(-30)"><rect x="-12" y="-120" width="24" height="150" rx="12" fill="#B8C0C9" stroke="#5B6470" stroke-width="5"/><ellipse cx="0" cy="40" rx="34" ry="48" fill="#DDE3E8" stroke="#5B6470" stroke-width="5"/></g>`;
@@ -677,6 +690,11 @@
       const bk = seg(tl, d * 0.6, d * 0.6 + 0.6);
       if (bk > 0) [0, 1].forEach(i => { s += `<g transform="translate(${1250 + i * 260} 440) scale(${eb(bk)})" filter="url(#soft)"><path d="M-90,60 L-90,-40 Q-100,-100 -40,-100 Q0,-130 40,-100 Q100,-100 90,-40 L90,60 Z" fill="${i ? rg('#E9B070', '#C98A4A', '#8C5A2E') : rg('#FFF8E8', '#F6E7C8', '#E8D2A6')}" stroke="#8C5A2E" stroke-width="6"/></g>` + small(1250 + i * 260, 545, i ? 'toaster' : 'microwave', 26, INK); });
       for (let i = 0; i < 3; i++) s += steamWisp(560 + i * 60, v2y(tmp) - 10, t, i, seg(tl, d * 0.3, d * 0.4));
+      // a bowl of soup: the harder it bubbles, the more water leaves as steam, so it stays near 100
+      s += `<path d="M20,440 Q160,640 300,440 Z" fill="${lg('#FFFFFF', '#C9D0D8')}" stroke="#5B6470" stroke-width="7"/><ellipse cx="160" cy="440" rx="140" ry="22" fill="#F2A65A" stroke="#B4501F" stroke-width="4"/>`;
+      for (let i = 0; i < 10; i++) { const q = (t * 0.8 + i / 10) % 1, x = 60 + (i * 37) % 200; s += `<circle cx="${x + 20 * Math.sin(q * 6 + i)}" cy="${430 - q * 120}" r="${9 + 8 * q}" fill="#FFF" stroke="#9FB3C8" stroke-width="3" opacity="${1 - q}"/>`; }
+      for (let i = 0; i < 6; i++) { const q = (t * 1.6 + i / 6) % 1; s += `<circle cx="${70 + i * 34}" cy="440" r="${6 + 10 * Math.sin(q * Math.PI)}" fill="#FFE0B8" stroke="#B4501F" stroke-width="3"/>`; }
+      s += waveArcs(10, 410, 300, 180, t, 1, 3, 'waBr');
       return { bg: p.bg || 'kitchen', stage: '', over: wide(L, s) + titleOver(p, tl, L) };
     },
   };
@@ -750,7 +768,7 @@
         s += `<g transform="translate(${cx + sh} ${cy}) scale(${sw})"><ellipse rx="170" ry="220" fill="${rg('#FFFFFF', '#FBF3E4', '#E6D3B3')}" stroke="#A8895C" stroke-width="9"/>
           <clipPath id="eggIn"><ellipse rx="150" ry="200"/></clipPath><g clip-path="url(#eggIn)" opacity="0.55"><ellipse cy="40" rx="80" ry="80" fill="#FFC93C"/>${Array.from({ length: 8 }, (_, i) => { const q = (t * (0.5 + pre) + i / 8) % 1; return `<circle cx="${(rnd(i) - 0.5) * 220}" cy="${180 - q * 360}" r="${10 + 16 * pre}" fill="#FFF" stroke="#9FB3C8" stroke-width="3"/>`; }).join('')}</g>
           ${pre > 0.6 ? `<path d="M-60,-150 l30,40 l-20,30 l40,30" fill="none" stroke="#6B4A1E" stroke-width="${8 * (pre - 0.6) * 2.5}" stroke-linecap="round" stroke-linejoin="round"/>` : ''}</g>`;
-        s += `<g transform="translate(1300 160)">${gauge(0, 80, 90, pre, 'steam pressure')}</g>`;
+        s += waveArcs(cx - 420, cy - 240, 840, 480, t, 1, 5, 'waEg') + `<g transform="translate(1300 160)">${gauge(0, 80, 90, pre, 'steam pressure')}</g>`;
       } else {
         s += `<circle cx="${cx}" cy="${cy}" r="${100 + 500 * eo(b)}" fill="none" stroke="#FFF" stroke-width="${24 * (1 - b)}" opacity="${1 - b}"/>`;
         for (let i = 0; i < 14; i++) {
@@ -760,6 +778,37 @@
         for (let i = 0; i < 8; i++) s += `<g opacity="${1 - b}">${obj('steam', cx + Math.cos(i * 0.8) * 300 * eo(b), cy + Math.sin(i * 0.8) * 200 * eo(b), 90 + 50 * b, { t, ph: i, face: false })}</g>`;
         s += lab(cx, 80, p.label || 'BANG', eb(seg(tl, tb, tb + 0.3)), '#D7301E', 44);
       }
+      return { bg: p.bg || 'kitchen', stage: '', over: wide(L, s) + titleOver(p, tl, L) };
+    },
+  };
+
+  // ---------------------------------------------------------------- mw_scratch
+  // Two mugs heated side by side: the smooth one stays glassy, the scratched one streams bubbles from its scratches.
+  T.mw_scratch = {
+    custom: true,
+    desc: 'Microwave: smooth cup (no bubbles, risky) vs scratched mug where bubbles stream from scratches.',
+    fields: { bg: 'bg', chapter: 'text', title: 'lines', a: 'text', b: 'text' },
+    draw(p, tl, d, t, L) {
+      let s = '';
+      [0, 1].forEach(side => {
+        const cx = side ? 1260 : 480, top = 170, bot = 520, lvl = top + 50;
+        s += `<g filter="url(#shadow)"><path d="M${cx - 170},${top} L${cx - 150},${bot} Q${cx},${bot + 36} ${cx + 150},${bot} L${cx + 170},${top} Z" fill="${lg('#FFFFFF', side ? '#E4D6C4' : '#DDE7EE')}" stroke="#5B6470" stroke-width="9"/></g>`;
+        s += `<path d="M${cx - 164},${lvl} L${cx - 150},${bot - 6} Q${cx},${bot + 26} ${cx + 150},${bot - 6} L${cx + 164},${lvl} Z" fill="${lg('#CDEBFF', '#6DB8F0')}" opacity="0.9"/>`;
+        const wob = side ? 0 : 0;
+        s += `<ellipse cx="${cx}" cy="${lvl + wob}" rx="164" ry="14" fill="#E6F5FF" stroke="#6DB8F0" stroke-width="4"/>`;
+        if (side) {
+          const sites = [[-110, 470], [-40, 500], [60, 490], [120, 430], [-130, 380]];
+          sites.forEach(([dx, y], j) => {
+            s += `<path d="M${cx + dx - 14},${y + 6} l10,-12 l8,10 l10,-12" fill="none" stroke="#8C5A2E" stroke-width="4"/>`;
+            for (let i = 0; i < 6; i++) { const q = (t * (0.9 + 0.15 * j) + i / 6) % 1; s += `<circle cx="${cx + dx + 8 * Math.sin(q * 8 + j)}" cy="${y - q * (y - lvl)}" r="${5 + 7 * q}" fill="#FFF" stroke="#2F7FC4" stroke-width="2.5" opacity="${1 - 0.6 * q}"/>`; }
+          });
+          for (let i = 0; i < 3; i++) s += steamWisp(cx - 60 + i * 60, lvl - 20, t, i, 1);
+        } else {
+          for (let i = 0; i < 8; i++) { const jx = 10 * Math.sin(t * (10 + i) + i), jy = 10 * Math.cos(t * (12 + i) + i); s += `<circle cx="${cx - 105 + (i % 4) * 70 + jx}" cy="${lvl + 90 + Math.floor(i / 4) * 120 + jy}" r="12" fill="#5FA8E8" stroke="#2F6FD9" stroke-width="3"/>`; }
+        }
+        s += waveArcs(cx - 230, top - 30, 460, bot - top + 70, t + side * 0.7, 1, 3, 'waSc' + side);
+        s += lab(cx, 590 - 40, side ? (p.b || 'scratches: bubbles') : (p.a || 'smooth: no bubbles'), seg(tl, 0.5 + side * 0.6, 1 + side * 0.6), side ? '#2FA36B' : '#D7301E', 30);
+      });
       return { bg: p.bg || 'kitchen', stage: '', over: wide(L, s) + titleOver(p, tl, L) };
     },
   };

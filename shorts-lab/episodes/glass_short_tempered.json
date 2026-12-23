@@ -1,0 +1,22 @@
+{
+ "title": "Why Tempered Glass Breaks Into Small Pieces",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Does Tempered Glass Break Into Tiny Pieces? #shorts", "description": "A blast of air locks the surface in compression and the center in tension.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#glass"], "tags": ["glass", "why is glass transparent", "tempered glass", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "living_room", "hero": "window", "title": ["WHY SMALL", "PIECES?"], "narration": "Ordinary glass breaks into long, jagged shards. Tempered glass bursts into a pile of small pieces. Same material, so what's different?"},
+  {"template": "gs_crack", "bg": "living_room", "chapter": "STRETCH BREAKS", "title": ["STRETCH VS", "SQUEEZE"], "mode": "ratio", "a": "stretched", "b": "squeezed", "narration": "Glass breaks from tiny flaws on its surface, and those flaws grow when the glass is stretched. In tension it breaks about five times more easily than when it's squeezed.", "source": "Corning / Scientific American"},
+  {"template": "gs_temper", "bg": "lab", "chapter": "THE BLAST", "title": ["HEAT, THEN", "BLAST"], "mode": "quench", "a": "oven", "b": "air blast", "narration": "Tempering heats a pane, then blasts it with air for just seconds. The outer surfaces cool much faster than the center.", "source": "Scientific American"},
+  {"template": "gs_temper", "bg": "lab", "chapter": "LOCKED STRESS", "title": ["SQUEEZED", "SKIN"], "mode": "stress", "a": "skin: squeezed", "b": "core: stretched", "narration": "That leaves the surfaces squeezed and the center in tension, about four times stronger than ordinary glass.", "source": "Scientific American"},
+  {"template": "gs_shatter", "bg": "living_room", "chapter": "THE PAYOFF", "title": ["SMALL", "PIECES"], "a": "ordinary: shards", "b": "tempered: small bits", "narration": "So when tempered glass finally fails, it fractures into small, relatively harmless pieces instead of the jagged shards ordinary glass can make.", "source": "Scientific American"},
+  {"template": "outro", "bg": "living_room", "hero": "window", "title": ["FULL VIDEO", "BELOW"], "narration": "So, Moli, still want to test your oven door? Please don't. Full video below."}
+ ],
+ "claims": [
+  {"claim": "Glass will break from flaws on its surface. These flaws will propagate when there is tension on the glass.", "scene": 2, "url": "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html", "source": "Corning"},
+  {"claim": "Glass in tension breaks about five times more easily than it does in compression.", "scene": 2, "url": "https://www.scientificamerican.com/article/how-is-tempered-glass-mad/", "source": "Scientific American"},
+  {"claim": "high-pressure air blasts the surface of the glass from an array of nozzles in varying positions. ... During this process, which lasts just seconds,", "scene": 3, "url": "https://www.scientificamerican.com/article/how-is-tempered-glass-mad/", "source": "Scientific American"},
+  {"claim": "Quenching cools the outer surfaces of the glass much more quickly than the center. ... As a result, the center remains in tension, and the outer surfaces go into compression", "scene": 3, "url": "https://www.scientificamerican.com/article/how-is-tempered-glass-mad/", "source": "Scientific American"},
+  {"claim": "Tempered glass is about four times stronger than \"ordinary,\" or annealed, glass.", "scene": 4, "url": "https://www.scientificamerican.com/article/how-is-tempered-glass-mad/", "source": "Scientific American"},
+  {"claim": "tempered glass fractures into small, relatively harmless pieces ... unlike annealed glass, which can shatter into jagged shards when broken,", "scene": 5, "url": "https://www.scientificamerican.com/article/how-is-tempered-glass-mad/", "source": "Scientific American"}
+ ]
+}

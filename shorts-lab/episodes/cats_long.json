@@ -1,0 +1,947 @@
+{
+  "title": "How Cats Land on Their Feet",
+  "format": "long",
+  "faces": false,
+  "youtube": {
+    "title": "How Do Cats Land on Their Feet? The Physics of a Falling Cat",
+    "description": "With nothing to push against, a falling cat splits itself into two halves, tucks and stretches its legs like a figure skater, and turns front half first.",
+    "hashtags": [
+      "#science",
+      "#cats",
+      "#physics"
+    ],
+    "tags": [
+      "cats",
+      "why do cats land on their feet",
+      "cat righting reflex",
+      "molipedia"
+    ]
+  },
+  "scenes": [
+    {
+      "template": "hook",
+      "bg": "living_room",
+      "hero": "cat",
+      "title": [
+        "FEET FIRST,",
+        "EVERY TIME?"
+      ],
+      "narration": "A cat that slips off a shelf upside down nearly always lands on its feet. But how does anything flip over with nothing to push against?"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "THE PUZZLE",
+      "title": [
+        "FRONT, THEN",
+        "BACK"
+      ],
+      "a": "upside down",
+      "b": "feet down",
+      "narration": "Watch it in slow motion. The cat starts with its paws in the air. The front half rolls over first, then the back half follows, and the paws meet the cushion.",
+      "source": "ScienceAlert / Santa Clara University"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "THE PUZZLE",
+      "title": [
+        "AN OLD",
+        "PUZZLE"
+      ],
+      "a": "upside down",
+      "b": "feet down",
+      "narration": "Scientists have puzzled over this for a long time. Scientific American notes that the great physicist James Clerk Maxwell conducted several experiments in which he dropped cats from various heights.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE PUZZLE",
+      "title": [
+        "NO SPIN,",
+        "NO TURN"
+      ],
+      "mode": "still",
+      "a": "no spin",
+      "b": "spin: zero",
+      "narration": "Here's why it's strange. Drop something that isn't spinning, like this brick, and it falls without turning. A non-spinning object can't suddenly rotate without some outside push.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE PUZZLE",
+      "title": [
+        "NOTHING TO",
+        "PUSH ON"
+      ],
+      "mode": "still",
+      "a": "no spin",
+      "b": "spin: zero",
+      "narration": "A falling cat has nothing to grab and nothing to push against. There's only air around it. So where does the turn come from? Answering that took a camera.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_photo",
+      "bg": "lab",
+      "chapter": "CAUGHT ON FILM",
+      "title": [
+        "A CAT",
+        "ON FILM"
+      ],
+      "a": "1894",
+      "b": "frame by frame",
+      "narration": "In 1894, the French scientist Étienne-Jules Marey used a new photographic technique to catch a falling cat, one quick picture after another, like frames of a film.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_photo",
+      "bg": "lab",
+      "chapter": "CAUGHT ON FILM",
+      "title": [
+        "IN THE",
+        "FRAMES"
+      ],
+      "a": "feet up",
+      "b": "feet down",
+      "narration": "The frames showed the cat turning over in midair. Physicist Phil Kesten of Santa Clara University describes how the cat begins its fall by arching its back.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE SKATER",
+      "title": [
+        "THE SKATER",
+        "TRICK"
+      ],
+      "mode": "skater",
+      "narration": "To see the trick, picture a figure skater. A spinning object turns faster when more of its mass is pulled in close to the middle of the spin.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE SKATER",
+      "title": [
+        "ARMS IN,",
+        "SPIN FASTER"
+      ],
+      "mode": "skater",
+      "narration": "As the skater pulls her arms and hands in close, she spins faster and faster. Stretch them back out, and she slows down again. Nothing outside pushed her.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE SKATER",
+      "title": [
+        "ANGULAR",
+        "MOMENTUM"
+      ],
+      "mode": "skater",
+      "narration": "Physicists call the thing that stays the same angular momentum. It can't change on its own, so when the arms come in, the spin speed has to go up.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_spin",
+      "bg": "lab",
+      "chapter": "THE SKATER",
+      "title": [
+        "ZERO IN,",
+        "ZERO OUT"
+      ],
+      "mode": "still",
+      "a": "no spin",
+      "b": "spin: zero",
+      "narration": "But the skater was already spinning. The cat starts with no spin at all, and it has to finish with none. So it needs a cleverer version of the same trick.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "TWO",
+        "HALVES"
+      ],
+      "mode": "bend",
+      "a": "back half",
+      "b": "front half",
+      "narration": "The cat's answer is to stop being one object. Arching the back effectively breaks its body into two separate rotating parts, a front half and a back half.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "TWO",
+        "CYLINDERS"
+      ],
+      "mode": "cyl",
+      "a": "back",
+      "b": "front",
+      "narration": "That idea goes back decades. The problem was first solved in 1969 by treating the cat as a pair of cylinders, one for the front half and one for the back.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "OPPOSITE",
+        "WAYS"
+      ],
+      "mode": "cyl",
+      "a": "back",
+      "b": "front",
+      "narration": "If the two halves twist in opposite directions, their spins cancel out. Scientific American puts it simply: the upper and lower body rotate in opposite directions.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "TUCK THE",
+        "FRONT"
+      ],
+      "mode": "tuck",
+      "a": "back legs out",
+      "b": "front legs in",
+      "narration": "Now add the skater trick. By placing its front paws close to its body, the cat makes its front half easier to turn, so that half swings round quickly.",
+      "source": "Scientific American / Santa Clara University"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "STRETCH THE",
+        "BACK"
+      ],
+      "mode": "tuck",
+      "a": "back legs out",
+      "b": "front legs in",
+      "narration": "At the same time it stretches its back legs, making the back half as hard to turn as possible. The front swings round a lot, and the back turns only a little.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "BIG TURN,",
+        "SMALL TURN"
+      ],
+      "mode": "tuck",
+      "a": "a little",
+      "b": "a lot",
+      "narration": "Scientific American sums up that first step: the upper body rotates through a large angle, while the legs rotate less in the opposite direction.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "NOW",
+        "SWAP"
+      ],
+      "mode": "swap",
+      "a": "back legs in",
+      "b": "front legs out",
+      "narration": "Then the cat swaps. Live Science describes this part of the tuck and turn: the cat extends its front legs and tucks in its back legs, so now the back half swings round.",
+      "source": "Live Science / Santa Clara University"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "TWO HALVES",
+      "title": [
+        "FEET",
+        "DOWN"
+      ],
+      "mode": "swap",
+      "a": "back half",
+      "b": "front half",
+      "narration": "Finally, Kesten says, the cat fully extends its back legs to slow and stop the back half. Both halves now face the same way, feet down, and the total spin is still zero.",
+      "source": "Santa Clara University"
+    },
+    {
+      "template": "ct_spine",
+      "bg": "micro",
+      "chapter": "THE SPINE",
+      "title": [
+        "A BENDY",
+        "SPINE"
+      ],
+      "narration": "None of this works without a bendy body. Scientific American says the cat's extremely flexible spine makes the movement possible, and Live Science notes cats have skinny vertebrae.",
+      "source": "Scientific American / Live Science"
+    },
+    {
+      "template": "ct_spine",
+      "bg": "micro",
+      "chapter": "THE SPINE",
+      "title": [
+        "MORE",
+        "VERTEBRAE"
+      ],
+      "narration": "Live Science also says cats have very flexible backbones, with more vertebrae than humans. All those small joints add up to a body that can twist in the middle.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_spine",
+      "bg": "micro",
+      "chapter": "THE SPINE",
+      "title": [
+        "THE CHEST",
+        "TWISTS"
+      ],
+      "narration": "A recent study from Yamaguchi University in Japan looked closely at that twist. It found that the chest part of a cat's spine has an extremely high capacity for twisting.",
+      "source": "Yamaguchi University"
+    },
+    {
+      "template": "ct_spine",
+      "bg": "micro",
+      "chapter": "THE SPINE",
+      "title": [
+        "ABOUT 3",
+        "TIMES"
+      ],
+      "narration": "ScienceAlert reports that the chest section's range of motion was about three times that of the lower back. The front of the spine twists, while the rear stays stiffer.",
+      "source": "ScienceAlert"
+    },
+    {
+      "template": "ct_spine",
+      "bg": "micro",
+      "chapter": "THE SPINE",
+      "title": [
+        "A FREE",
+        "ZONE"
+      ],
+      "mode": "zone",
+      "a": "about 47°",
+      "b": "lower back: stiff",
+      "narration": "The chest spine also had a neutral zone of about 47 degrees, a range where it twists with hardly any force at all. That's a lot of free turning built right in.",
+      "source": "ScienceAlert"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "lab",
+      "chapter": "FRONT HALF FIRST",
+      "title": [
+        "A SOFT",
+        "LANDING"
+      ],
+      "mode": "cushion",
+      "a": "about 1 m",
+      "b": "thick cushion",
+      "narration": "To watch it happen, the team filmed two cats falling about 1 meter, or 3.3 feet, onto a thick, soft cushion placed there to prevent injury.",
+      "source": "ScienceAlert / Smithsonian"
+    },
+    {
+      "template": "ct_order",
+      "bg": "lab",
+      "chapter": "FRONT HALF FIRST",
+      "title": [
+        "FRONT",
+        "FIRST"
+      ],
+      "a": "front half",
+      "b": "then back half",
+      "narration": "High-speed video showed that the front half rotated first, then the back half followed. The twist wasn't one smooth motion but two quick steps in a row.",
+      "source": "ScienceAlert"
+    },
+    {
+      "template": "ct_order",
+      "bg": "lab",
+      "chapter": "FRONT HALF FIRST",
+      "title": [
+        "A TINY",
+        "GAP"
+      ],
+      "a": "94 ms",
+      "b": "72 ms",
+      "narration": "The gap was tiny: around 94 milliseconds for one cat and 72 milliseconds for the other. That's less than a tenth of a second between the two halves.",
+      "source": "ScienceAlert"
+    },
+    {
+      "template": "ct_order",
+      "bg": "lab",
+      "chapter": "FRONT HALF FIRST",
+      "title": [
+        "UPPER BODY",
+        "FIRST"
+      ],
+      "a": "front half",
+      "b": "then back half",
+      "narration": "Physicist Greg Gbur, who wasn't part of the study, said it really does look like the upper part of the body is properly oriented first.",
+      "source": "UNC Charlotte"
+    },
+    {
+      "template": "ct_order",
+      "bg": "lab",
+      "chapter": "FRONT HALF FIRST",
+      "title": [
+        "TWIST",
+        "RIGHT?"
+      ],
+      "a": "twist right?",
+      "b": "both ways",
+      "narration": "He also noticed something odd. There seems to be some natural tendency for cats to twist right, he said, even though they clearly can go both ways.",
+      "source": "Smithsonian"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "THE TAIL",
+      "title": [
+        "NO TAIL",
+        "NEEDED"
+      ],
+      "mode": "notail",
+      "a": "no tail",
+      "b": "still turns",
+      "narration": "What about the tail? It looks like a little propeller, but it isn't the key part. Cats without tails can still turn over and land on their feet.",
+      "source": "UNC Charlotte"
+    },
+    {
+      "template": "question",
+      "bg": "living_room",
+      "object": "cat",
+      "title": [
+        "WHICH WAY",
+        "IS DOWN?"
+      ],
+      "narration": "So the cat splits itself in two and turns one half at a time. Moli still has two questions. How does it know which way is up, and does the height matter?"
+    },
+    {
+      "template": "ct_ear",
+      "bg": "living_room",
+      "chapter": "WHICH WAY IS UP",
+      "title": [
+        "A SENSE OF",
+        "DOWN"
+      ],
+      "narration": "First, up and down. Live Science says righting is a behavioral response to gravity that relies on the vestibular system, which controls balance.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_ear",
+      "bg": "living_room",
+      "chapter": "WHICH WAY IS UP",
+      "title": [
+        "THE INNER",
+        "EAR"
+      ],
+      "narration": "That balance system is located in the inner ear. However the body is tumbling, it keeps track of which way gravity is pulling, so the cat knows where the floor is.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "WHICH WAY IS UP",
+      "title": [
+        "BY 7",
+        "WEEKS"
+      ],
+      "mode": "kitten",
+      "a": "kitten",
+      "b": "7 weeks",
+      "narration": "And it's an inborn skill. Live Science calls it an innate ability known as the righting reflex, and says most kittens master it by the time they're just 7 weeks old.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "WHICH WAY IS UP",
+      "title": [
+        "BUILT",
+        "IN"
+      ],
+      "mode": "kitten",
+      "a": "kitten",
+      "b": "first weeks",
+      "narration": "Nobody has to teach a kitten this move. The reflex is built in, and the young cat gets the hang of it during its first few weeks of life.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "TOO CLOSE",
+      "title": [
+        "TOO",
+        "CLOSE"
+      ],
+      "mode": "low",
+      "a": "short drop",
+      "b": "only halfway",
+      "narration": "Height does matter, but maybe not the way you'd guess. Live Science says cats are unlikely to turn properly from less than 1 or 2 feet.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "TOO CLOSE",
+      "title": [
+        "OUT OF",
+        "ROOM"
+      ],
+      "mode": "low",
+      "a": "short drop",
+      "b": "only halfway",
+      "narration": "From that close, the cushion arrives before the second half of the turn is done. The cat runs out of room, not out of skill.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_para",
+      "bg": "living_room",
+      "chapter": "THE PARACHUTE",
+      "title": [
+        "THE",
+        "PARACHUTE"
+      ],
+      "a": "legs spread",
+      "b": "more air drag",
+      "narration": "From much higher up, something else kicks in. Live Science says some cats spread out in parachute fashion, to create more resistance to air and fall more slowly.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_para",
+      "bg": "living_room",
+      "chapter": "THE PARACHUTE",
+      "title": [
+        "TOP",
+        "SPEED"
+      ],
+      "a": "legs spread",
+      "b": "74.5 mph",
+      "narration": "Air also puts a cap on speed. Scientific American works out a top falling speed for a cat of about 74.5 miles per hour, just under 120 kilometers per hour.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_para",
+      "bg": "living_room",
+      "chapter": "THE PARACHUTE",
+      "title": [
+        "TIME TO",
+        "RELAX"
+      ],
+      "a": "legs spread",
+      "b": "no more speeding up",
+      "narration": "Scientific American describes one proposed idea for very high falls. Once the cat stops speeding up, it can relax and will not stretch its legs.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_bars",
+      "bg": "living_room",
+      "chapter": "REAL FALLS",
+      "title": [
+        "132",
+        "CATS"
+      ],
+      "items": [
+        {
+          "label": "cats seen",
+          "val": 132
+        }
+      ],
+      "a": "cats in the report",
+      "narration": "Vets have looked at real falls too. One veterinary report described high-rise syndrome in 132 cats over a five-month period, described by two New York City vets.",
+      "source": "J Am Vet Med Assoc (1987) / Scientific American"
+    },
+    {
+      "template": "ct_bars",
+      "bg": "living_room",
+      "chapter": "REAL FALLS",
+      "title": [
+        "MOST",
+        "SURVIVED"
+      ],
+      "items": [
+        {
+          "label": "survived",
+          "val": 90
+        }
+      ],
+      "a": "% of the cats",
+      "narration": "Most of those cats made it. According to the report, 90 percent of the treated cats survived, and Scientific American gives the same figure for the group.",
+      "source": "J Am Vet Med Assoc (1987) / Scientific American"
+    },
+    {
+      "template": "ct_bars",
+      "bg": "living_room",
+      "chapter": "REAL FALLS",
+      "title": [
+        "FEET FIRST,",
+        "STILL HURT"
+      ],
+      "items": [
+        {
+          "label": "survived",
+          "val": 90
+        },
+        {
+          "label": "chest injury",
+          "val": 90
+        }
+      ],
+      "a": "% of the cats",
+      "narration": "But landing on your feet isn't the same as landing unhurt. The same report found that 90 percent of the cats had some form of chest injury.",
+      "source": "J Am Vet Med Assoc (1987)"
+    },
+    {
+      "template": "ct_drop",
+      "bg": "living_room",
+      "chapter": "REAL FALLS",
+      "title": [
+        "CLEVER,",
+        "NOT MAGIC"
+      ],
+      "a": "feet first",
+      "b": "still a hard stop",
+      "narration": "Live Science says the same thing plainly: cats can still be injured in a fall, even if they do land on their feet. The reflex is clever, not magic.",
+      "source": "Live Science"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "THE ANSWER",
+      "title": [
+        "BEND IN",
+        "THE MIDDLE"
+      ],
+      "mode": "bend",
+      "a": "back half",
+      "b": "front half",
+      "narration": "So here's the answer. A falling cat starts with no spin, so it bends in the middle and turns itself into two halves that can twist against each other.",
+      "source": "Santa Clara University / Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "THE ANSWER",
+      "title": [
+        "TUCK AND",
+        "STRETCH"
+      ],
+      "mode": "tuck",
+      "a": "a little",
+      "b": "a lot",
+      "narration": "It tucks its front legs and stretches its back legs, so the front swings round a lot while the back turns a little the other way.",
+      "source": "Scientific American"
+    },
+    {
+      "template": "ct_halves",
+      "bg": "living_room",
+      "chapter": "THE ANSWER",
+      "title": [
+        "THEN",
+        "SWAP"
+      ],
+      "mode": "swap",
+      "a": "back legs in",
+      "b": "front legs out",
+      "narration": "Then it swaps, stretching the front legs and tucking the back ones, so the back half catches up. All the while, its total spin stays the same.",
+      "source": "Live Science / Santa Clara University"
+    },
+    {
+      "template": "ct_order",
+      "bg": "lab",
+      "chapter": "THE ANSWER",
+      "title": [
+        "FRONT HALF",
+        "LEADS"
+      ],
+      "a": "front half",
+      "b": "then back half",
+      "narration": "A twisty chest spine lets the front half go first, the inner ear tells it where down is, and the whole move fits inside a drop of about a meter.",
+      "source": "ScienceAlert / Live Science"
+    },
+    {
+      "template": "outro",
+      "bg": "living_room",
+      "hero": "cat",
+      "title": [
+        "COULD YOU",
+        "DO IT?"
+      ],
+      "narration": "Here's one for you. A cat can flip over with nothing to push against. Could an astronaut floating in space pull off the same trick? Tell us in the comments."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "the front half rotated first, then the back half followed.",
+      "scene": 2,
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+      "source": "ScienceAlert"
+    },
+    {
+      "claim": "A falling cat usually lands on her feet.",
+      "scene": 2,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "conducted several experiments in which he dropped cats from various heights.",
+      "scene": 3,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "it is impossible for an object that is not spinning to suddenly rotate without external influence.",
+      "scene": 4,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "In 1894, French physiologist Étienne-Jules Marey used a new photographic technique",
+      "scene": 6,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "the cat begins her fall by arching her back. This effectively breaks her body into two, separate, rotating parts.",
+      "scene": 7,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "First, a rotating object spins faster when more of its mass is brought closer to the axis around which the rotation occurs.",
+      "scene": 8,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "As Kristi pulls her arms and hands in closer to her body, she spins faster and faster.",
+      "scene": 9,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "Her angular momentum cannot change, so something else has to get bigger.",
+      "scene": 10,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "The problem was initially solved in 1969 by modelling the cat as a pair of cylinders (the front and back halves of the cat).",
+      "scene": 13,
+      "url": "https://en.wikipedia.org/wiki/Falling_cat_problem",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "a cat's upper and lower body rotate in opposite directions.",
+      "scene": 14,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "by placing their front paws close to their body, they reduce their moment of inertia.",
+      "scene": 15,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "With her front legs in tight, her head and upper body rotate quickly.",
+      "scene": 15,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "They stretch their legs to create as large a moment of inertia as possible.",
+      "scene": 16,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "As a result, the upper body rotates through a large angle, while the legs rotate less in the opposite direction.",
+      "scene": 16,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "In the \"tuck and turn\" method, a cat extends its front legs and tucks in its back legs",
+      "scene": 18,
+      "url": "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet",
+      "source": "Live Science"
+    },
+    {
+      "claim": "In the next set of frames the cat extends her front legs to slow and eventually stop her upper body rotation.",
+      "scene": 18,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "Finally, she full extends her back legs to slow and stop the rotation of her lower body",
+      "scene": 19,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "To keep her total angular momentum from changing, her lower body begins to rotate in the opposite direction.",
+      "scene": 19,
+      "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html",
+      "source": "Santa Clara University"
+    },
+    {
+      "claim": "The animals' extremely flexible spine makes this movement possible.",
+      "scene": 20,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Cats have skinny vertebrae, which makes them more flexible than other four-legged vertebrates.",
+      "scene": 20,
+      "url": "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet",
+      "source": "Live Science"
+    },
+    {
+      "claim": "very flexible backbones (because they have more vertebrae than humans)",
+      "scene": 21,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    },
+    {
+      "claim": "The study revealed for the first time that the feline thoracic vertebrae possess an extremely high capacity for twisting.",
+      "scene": 22,
+      "url": "https://ds0n.cc.yamaguchi-u.ac.jp/~celldesign/en_news/260430en/",
+      "source": "Yamaguchi University"
+    },
+    {
+      "claim": "about three times that of the lumbar spines.",
+      "scene": 23,
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+      "source": "ScienceAlert"
+    },
+    {
+      "claim": "neutral zone of about 47 degrees.",
+      "scene": 24,
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+      "source": "ScienceAlert"
+    },
+    {
+      "claim": "a height of about 1 meter (3.3 feet).",
+      "scene": 25,
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+      "source": "ScienceAlert"
+    },
+    {
+      "claim": "To prevent injury, we placed a thick, soft cushion at the landing site,",
+      "scene": 25,
+      "url": "https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/",
+      "source": "Smithsonian"
+    },
+    {
+      "claim": "around 94 milliseconds for one cat and 72 milliseconds for the other.",
+      "scene": 27,
+      "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+      "source": "ScienceAlert"
+    },
+    {
+      "claim": "It really does look like the upper part of the body is properly oriented first.",
+      "scene": 28,
+      "url": "https://science.charlotte.edu/?p=23297",
+      "source": "UNC Charlotte"
+    },
+    {
+      "claim": "Apparently there is some natural tendency for cats to twist right, even though they clearly can go both ways,",
+      "scene": 29,
+      "url": "https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/",
+      "source": "Smithsonian"
+    },
+    {
+      "claim": "cats without tails can still turn over and land on their feet.",
+      "scene": 30,
+      "url": "https://science.charlotte.edu/?p=23297",
+      "source": "UNC Charlotte"
+    },
+    {
+      "claim": "Righting is a behavioral response to gravity that relies on the vestibular system, which controls balance.",
+      "scene": 32,
+      "url": "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet",
+      "source": "Live Science"
+    },
+    {
+      "claim": "a balance system located in the inner ear",
+      "scene": 33,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    },
+    {
+      "claim": "an innate ability known as their \"righting reflex.\"",
+      "scene": 34,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    },
+    {
+      "claim": "most learn to master the skill by the time they're just 7 weeks old.",
+      "scene": 34,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    },
+    {
+      "claim": "cats are unlikely to turn properly from less than 1 or 2 feet (0.3 to 0.6 meters)",
+      "scene": 36,
+      "url": "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet",
+      "source": "Live Science"
+    },
+    {
+      "claim": "in parachute fashion, to create more resistance to air to make them fall more slowly.",
+      "scene": 38,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    },
+    {
+      "claim": "v = 32.68 meters per second, which corresponds to just under 120 kilometers (or 74.5 miles) per hour.",
+      "scene": 39,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Thus, it can relax and will not stretch its legs.",
+      "scene": 40,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "High-rise syndrome was diagnosed in 132 cats over a 5-month period.",
+      "scene": 41,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3692980/",
+      "source": "J Am Vet Med Assoc (1987)"
+    },
+    {
+      "claim": "a total of 132 cases between June and November 1984",
+      "scene": 41,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Ninety percent of the treated cats survived.",
+      "scene": 42,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3692980/",
+      "source": "J Am Vet Med Assoc (1987)"
+    },
+    {
+      "claim": "Overall, 90 percent of the cats survived.",
+      "scene": 42,
+      "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Ninety percent of the cats had some form of thoracic trauma.",
+      "scene": 43,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3692980/",
+      "source": "J Am Vet Med Assoc (1987)"
+    },
+    {
+      "claim": "cats can still be injured in a fall, even if they do land on their feet.",
+      "scene": 44,
+      "url": "https://www.livescience.com/32117-why-do-cats-land-on-their-feet.html",
+      "source": "Live Science"
+    }
+  ]
+}

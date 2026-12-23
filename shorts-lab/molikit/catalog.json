@@ -422,6 +422,113 @@
    },
    "custom": true
   },
+  "ct_drop": {
+   "desc": "Cats: on a loop, a cat is let go upside down above a cushion; its front half rolls over first, then its back half, and it lands on its feet and squashes softly. mode low: a short drop, and the cat is only halfway round when it reaches the cushion; kitten: a small kitten does the same turn beside a calendar page; notail: the same turn by a cat with no tail; cushion: a lab drop next to a ruler marked about 1 m.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_photo": {
+   "desc": "Cats: an old film strip slides past like a projector reel; each frame shows the same falling cat a little further round, from feet up to feet down, and a highlight box steps from frame to frame.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_spin": {
+   "desc": "Cats: mode still: a brick dropped without any spin falls straight down on a loop and never turns, beside a spin meter stuck at zero. mode skater: a figure skater spins on ice; when she pulls her arms in she spins much faster, and when she stretches them out she slows down.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_halves": {
+   "desc": "Cats: a big cat floats mid-air on a loop, drawn as a front half and a back half with a red line where it bends. mode bend: the back arches and the halves tilt apart; tuck: front legs pulled in tight, the front half rolls a long way (big arrow) while the back half, legs stretched, rolls a little the other way (small arrow); swap: then the front legs stretch out and stop, the back legs tuck and the back half rolls round; cyl: the cat turns into two hinged cylinders that roll in opposite directions.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_spine": {
+   "desc": "Cats: a long chain of vertebrae across the scene. The front (chest) part twists back and forth a lot, each bone turning a little more than the last, while the rear (lower back) part barely turns. mode zone: a dial beside the chest bones shows a wide free zone where the needle swings with hardly any push.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_order": {
+   "desc": "Cats: slow motion of two falling cats side by side, each with a timeline bar under it; in both, the front half rolls round first and the back half follows a moment later, and a stopwatch hand ticks off the gap between them.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_ear": {
+   "desc": "Cats: a big cat head tips from side to side; a cut-away window over its ear shows three looped balance tubes with fluid sloshing inside and tiny crystals that roll to the low side, while a gravity arrow beside it always points straight down.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_para": {
+   "desc": "Cats: seen from above, a cat falls belly down with all four legs spread wide like a parachute; wind streaks rush up past it, air arrows push up on its body, and a speed dial needle climbs and then levels off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ct_bars": {
+   "desc": "Cats: a cat sits on a cushion, tail swishing, beside bars (items: label, val) that grow to their values; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
   "fr_door": {
    "desc": "Fridge: door opens at night, light floods out, cold air spills to the floor, then a label.",
    "fields": {
@@ -578,6 +685,162 @@
     "title": "lines",
     "fridge": "text",
     "freezer": "text"
+   },
+   "custom": true
+  },
+  "gs_sand": {
+   "desc": "Glass: a lamp shines on a sand pile (light bounces off in all directions) and on a glass pane (light goes straight through to a lit screen).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_trio": {
+   "desc": "Glass: three items in a row (a clear pane, a cracked pane, a phone) with labels; mode recap ticks each one.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "items": "items"
+   },
+   "custom": true
+  },
+  "gs_grains": {
+   "desc": "Glass: a zoom circle of sand grains, each a little crystal with atoms in rows; light zigzags off the grain edges.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_melt": {
+   "desc": "Glass: a furnace and crucible. mode mix: three hoppers drop sand, soda ash and limestone in; melt: sand alone glows in the crucible with a thermometer and the melting temperature (temp); lime: limestone pours into the orange melt; soda: white soda ash pours in.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "temp": "text",
+    "items": "items",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_atoms": {
+   "desc": "Glass: silicon (grey) and oxygen (red) atoms. mode freeze: a jiggling liquid jumble slows and freezes as a thermometer drops; both: an ordered crystal (left) beside the jumbled glass (right), light bouncing off the crystal edges and passing through the glass.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_ladder": {
+   "desc": "Glass: an energy ladder for electrons with a wide gap. mode visible: red, green and blue light waves pass the ladder and leave; uv: a violet wave is swallowed and an electron leaps the gap.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_float": {
+   "desc": "Glass: side view of a float line: orange melt pours from a furnace onto a long bath of molten tin, spreads into a flat ribbon and cools to pale blue as it moves; optional year.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "year": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_pane": {
+   "desc": "Glass: old window panes. mode cyl: a blown glass cylinder unrolls into a wedge-shaped pane that turns thick edge down into a frame; clock: the uneven pane in its frame beside a clock whose hands spin while nothing sags.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_crack": {
+   "desc": "Glass: a pane edge-on. mode flaw: a zoom shows tiny nicks on the surface; bend: the pane bends, its lower face stretches (red arrows) and a crack grows from a nick; ratio: two bars compare tension and compression.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_temper": {
+   "desc": "Glass: mode quench: a hot pane rolls out of an oven between rows of air nozzles that blast it; stress: a cross-section with squeezed blue skins (arrows in) and a stretched red core (arrows out).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_shatter": {
+   "desc": "Glass: a ball hits two panes on a loop; the ordinary pane (left) splits into long sharp shards, the tempered pane (right) into many small pieces.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_ion": {
+   "desc": "Glass: mode bath: a glass sheet hangs in a tank of molten salt; swap: in a zoom, small sodium ions leave the surface and bigger potassium ions take their seats; squeeze: the crowded surface layer pushes back with arrows.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gs_bars": {
+   "desc": "Glass: strength bars (items: label, val) grow side by side while a small hammer taps a pane above each bar.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
    },
    "custom": true
   },
@@ -1316,6 +1579,114 @@
    },
    "custom": true
   },
+  "po_pan": {
+   "desc": "Popcorn: two hot pans on flames. Left: popcorn kernels jiggle, then burst into white puffs that hop out. Right: ordinary corn kernels only jiggle and slowly brown.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_field": {
+   "desc": "Popcorn: a field of corn rows swaying in the wind; a thin strip of the rows (about one row in seventy) is highlighted yellow as popcorn.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_kernel": {
+   "desc": "Popcorn: one big kernel cut open. A thick, hard yellow hull wraps soft white starch with a blue drop of water inside, plus the small seed at the base. mode water: the water drop pulses and a moisture gauge needle settles near 14%; dry: the drop shrinks and wisps leak out of the hull.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_heat": {
+   "desc": "Popcorn: a big kernel cut open over flames with a thermometer. mode boil: the water drop turns into swirling steam inside the starch; pressure: steam fills the kernel, arrows push on the hull from inside and a pressure gauge climbs.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_hull": {
+   "desc": "Popcorn: two kernels cut open over flames. Left: popcorn with a thick, tight hull; steam builds inside and the hull holds. Right: an ordinary corn kernel with a thinner, leaky hull; steam seeps out through it in wisps and nothing builds up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_burst": {
+   "desc": "Popcorn: on a loop, a big kernel cracks open and its soft starch foams out, swelling into a white puff many times bigger while the hull flips to the bottom; a thermometer shows the temperature (temp).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "temp": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_jump": {
+   "desc": "Popcorn: slow motion on a loop. A kernel cracks on a hot plate, a leg of starch pushes out and squashes against the plate like a spring, then the kernel vaults up and somersaults through the air; faint ghost frames trail behind. mode gym: a small stick-figure gymnast flips beside it for comparison.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_sound": {
+   "desc": "Popcorn: on a loop, a kernel cracks silently (a crack line, no sound), then a puff of steam bursts out and only then sound rings spread from the steam; a small speaker icon lights up with the rings, not with the crack.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "po_bars": {
+   "desc": "Popcorn: a bowl of popped puffs with a few unpopped kernels rattling at the bottom, beside bars (items: label, val) that grow to their values; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
   "pc_race": {
    "desc": "Pressure cooker: open pot vs pressure cooker on twin burners with a stopwatch (mode end: the open pot is still at 212).",
    "fields": {
@@ -1422,6 +1793,138 @@
     "chapter": "text",
     "title": "lines",
     "year": "text",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_ceiling": {
+   "desc": "Smoke detector: a ceiling with a round alarm. mode calm: nothing happens but dust drifts; smoke: grey smoke rises and the alarm rings; toast: a toaster below puffs light smoke and the alarm rings.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_two": {
+   "desc": "Smoke detector: two alarms opened up side by side. Left: an ionization chamber with a tiny radioactive source and two plates. Right: a light chamber with an LED and a light sensor.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_ion": {
+   "desc": "Smoke detector: the ionization chamber between two plates, with a current meter. mode alpha: a speck of americium fires alpha particles that knock air into ions; current: the ions drift to the plates and the meter holds steady; smoke: grey smoke particles grab the ions, the meter drops and the alarm light flashes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_dose": {
+   "desc": "Smoke detector: two cups fill to the same small level. Left: two alarms on a ceiling while calendar pages flip through a year. Right: a clock spins through 12 hours.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_photo": {
+   "desc": "Smoke detector: a dark light chamber. An LED fires a beam straight across, past a light sensor set off to the side. mode clear: no smoke, the sensor stays dark; smoke: smoke particles drift through the beam and scatter light into the sensor, which lights up and the alarm flashes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_fires": {
+   "desc": "Smoke detector: two fires. Left: a flaming fire throwing up tiny black soot specks. Right: a smoldering cushion leaking big pale puffs. mode flame or smolder makes that side's alarm ring first.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_kitchen": {
+   "desc": "Smoke detector: a stove with a pan of food giving off fine particles (no flames) that drift up to a ceiling alarm. mode ring: the alarm rings; off: the alarm hangs open with its battery pulled out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_lab": {
+   "desc": "Smoke detector: history. mode gas: a 1930s lab bench with a sensor box, a drifting gas cloud and a twitching meter needle; license: a document gets stamped with the year (year).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "year": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_foam": {
+   "desc": "Smoke detector: a sofa with foam padding showing through a tear; mode burn: flames lick the sofa and dark smoke rolls toward the ceiling.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sd_bars": {
+   "desc": "Smoke detector: horizontal bars (items: label, val) shrink or grow to their values with a ticking stopwatch beside them; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "sd_test": {
+   "desc": "Smoke detector: a test room. mode burger: a broiler cooks two frozen hamburger patties under a ceiling alarm that stays quiet with a green check; fire: foam smoke rolls in and the same alarm rings.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
     "mode": "text",
     "a": "text",
     "b": "text"
@@ -1564,6 +2067,113 @@
     "a": "text"
    },
    "custom": true
+  },
+  "wm_load": {
+   "desc": "Washer: a front-loading washer; a white shirt with a green grass stain flies in an arc into the open door. mode spin: the door is shut and the drum turns with clothes inside; clean: the shirt comes back out with no stain.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_circle": {
+   "desc": "Washer: a circle split into four slices (time, motion, temperature, chemistry) that turns slowly. mode even: equal slices; trade: the temperature slice shrinks while the time slice grows, and back, but the circle stays whole; focus: one slice (a) pops out and pulses.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_dirt": {
+   "desc": "Washer: a zoom on woven fabric threads with brown dirt specks stuck between them. mode soak: water flows over and the specks swell and soften; rub: a second fabric rubs back and forth and specks break loose into the water; warm: red heat wavers rise and oily yellow specks loosen.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_top": {
+   "desc": "Washer: a top-loader cut open, tub full of water. mode agitator: a tall finned post twists back and forth in the middle and the clothes rub against it; impeller: a low disc at the bottom turns and the clothes rub against each other in a shallower pool.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_front": {
+   "desc": "Washer: a front-loader drum seen end-on, turning, with three paddles. Clothes ride up on the paddles and drop back into a small pool of water at the bottom. mode spray: jets of water spray onto the clothes from the top.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_bars": {
+   "desc": "Washer: water tanks (items: label, val) fill to their values side by side with ripples on top; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "wm_spin": {
+   "desc": "Washer: a drum seen end-on spinning fast; clothes are pressed flat against the drum wall while water drops shoot straight out through the holes and away along straight lines. mode dry: a drying-time bar beside the drum shrinks.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_heat": {
+   "desc": "Washer: where the energy goes. mode split: a big bar splits into a large red water-heating part and a thin grey motor part, with a heater coil glowing and a motor turning; eco: a thermometer sinks to cool while a clock hand sweeps a longer arc.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wm_full": {
+   "desc": "Washer: two drums side by side, end-on. Left: stuffed to the top, clothes barely shift and the water cannot spread. Right: filled to a dashed two-thirds line, clothes tumble freely through the water.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
   }
  },
  "field_types": {
@@ -1618,7 +2228,9 @@
   "microwave_oven": "countertop microwave oven (front view)",
   "corn_kernel": "raw popcorn kernel (unpopped corn seed)",
   "corn_kernel_dry": "dried-out, wrinkled corn kernel",
-  "popcorn_puff": "one popped popcorn flake"
+  "popcorn_puff": "one popped popcorn flake",
+  "smoke_alarm": "ceiling smoke alarm (side view, beeping)",
+  "washing_machine": "front-loading washing machine (front view)"
  },
  "moods": [
   "smile",

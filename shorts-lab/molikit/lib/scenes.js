@@ -250,16 +250,16 @@
     fields: { bg: 'bg', chapter: 'text', title: 'lines', hero: 'object', myth: 'text', fact: 'text' },
     draw(p, tl, d, t, L) {
       const flip = seg(tl, d * 0.45, d * 0.55);
-      let st = stand(p, 270, 360) + obj(p.hero, 270 + 18 * Math.sin(t * 1.3), 470 + bob(t, 16, 1.4), 330, { t, rot: 6 * Math.sin(t * 1.9), mood: flip < 1 ? 'sly' : 'wow' });
+      let st = stand(p, 270, 360) + obj(p.hero, 270 + 34 * Math.sin(t * 1.9), 470 + bob(t, 22, 2.2), 330, { t, rot: 9 * Math.sin(t * 2.4), mood: flip < 1 ? 'sly' : 'wow' });
       const cw = 560, cx = 740;
       const card1 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="205" text-anchor="middle" font-weight="900" font-size="34" fill="#E0464E" data-k="widget">PEOPLE SAY</text>
         <text x="${cx}" y="315" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.myth || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.myth || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.myth || '')}</text>`);
       const card2 = MK.card(cx - cw / 2, 140, cw, 260, `<text x="${cx}" y="205" text-anchor="middle" font-weight="900" font-size="34" fill="#2FA36B" data-k="widget">ACTUALLY</text>
         <text x="${cx}" y="315" text-anchor="middle" font-weight="900" font-size="${MK.textW(p.fact || '', 52) > cw - 50 ? Math.floor(52 * (cw - 50) / MK.textW(p.fact || '', 52)) : 52}" fill="${INK}" data-k="widget">${esc(p.fact || '')}</text>`, '#F2FFF6');
       const sx = 1 - flip * 2;   // card flips over its vertical axis
-      st += `<g transform="translate(0 ${bob(t, 10, 1.7, 3)}) rotate(${2.5 * Math.sin(t * 1.2)} ${cx} 270) translate(${cx} 0) scale(${Math.abs(sx) < 0.02 ? 0.02 : Math.abs(sx)} 1) translate(${-cx} 0)">${sx > 0 ? card1 : card2}</g>`;
+      st += `<g transform="translate(0 ${bob(t, 14, 2.1, 3)}) rotate(${3.5 * Math.sin(t * 1.8)} ${cx} 270) translate(${cx} 0) scale(${Math.abs(sx) < 0.02 ? 0.02 : Math.abs(sx)} 1) translate(${-cx} 0)">${sx > 0 ? card1 : card2}</g>`;
       const sk = eb(seg(tl, d * 0.22, d * 0.32));
-      if (sk > 0 && flip < 0.5) st += `<g transform="translate(${cx + 120} 450) rotate(-10) scale(${2 - sk})" opacity="${clamp(sk)}"><rect x="-110" y="-40" width="220" height="80" rx="14" fill="none" stroke="#E0464E" stroke-width="10"/><text y="22" text-anchor="middle" font-weight="900" font-size="58" fill="#E0464E">MYTH</text></g>`;
+      if (sk > 0 && flip < 0.5) st += `<g transform="translate(${cx + 120} 450) rotate(${-10 + 4 * Math.sin(t * 3)}) scale(${(2 - sk) * (1 + 0.06 * Math.sin(t * 5))})" opacity="${clamp(sk)}"><rect x="-110" y="-40" width="220" height="80" rx="14" fill="none" stroke="#E0464E" stroke-width="10"/><text y="22" text-anchor="middle" font-weight="900" font-size="58" fill="#E0464E">MYTH</text></g>`;
       if (flip >= 1) st += MK.sparkle(cx - 250, 140, 1.2, t, 0) + MK.sparkle(cx + 260, 420, 1, t, 2);
       for (let i = 0; i < 3; i++) st += MK.qmarks(t, [[100 + i * 90, 160 - 20 * i, flip < 1 ? 60 : 0]]);
       return { stage: st, over: MK.title(L, p.title, seg(tl, 0.1, 0.45)) };

@@ -1,0 +1,25 @@
+{
+ "title": "The No-Spin Puzzle",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "How Does a Falling Cat Flip With Nothing to Push On? #shorts", "description": "The figure skater trick, done in two halves.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#cats"], "tags": ["cats", "why do cats land on their feet", "cat righting reflex", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "living_room", "hero": "cat", "title": ["HOW DOES", "IT FLIP?"], "narration": "A cat dropped upside down has nothing to push against, yet it flips over anyway. That seems to break a basic rule of spinning."},
+  {"template": "ct_spin", "bg": "lab", "chapter": "THE RULE", "title": ["NO SPIN,", "NO TURN"], "mode": "still", "a": "no spin", "b": "spin: zero", "narration": "An object that isn't spinning can't suddenly start rotating without some outside push.", "source": "Scientific American"},
+  {"template": "ct_spin", "bg": "lab", "chapter": "THE SKATER", "title": ["ARMS IN,", "SPIN FASTER"], "mode": "skater", "narration": "Figure skaters know the fix. Pull your mass in close and you turn faster. Spread it out and you turn slower.", "source": "Santa Clara University"},
+  {"template": "ct_halves", "bg": "living_room", "chapter": "STEP ONE", "title": ["TUCK THE", "FRONT"], "mode": "tuck", "a": "back legs out", "b": "front legs in", "narration": "The cat bends in the middle, tucks its front paws and stretches its back legs. The front half swings round a lot, the back a little the other way.", "source": "Santa Clara University / Scientific American"},
+  {"template": "ct_halves", "bg": "living_room", "chapter": "STEP TWO", "title": ["NOW", "SWAP"], "mode": "swap", "a": "back legs in", "b": "front legs out", "narration": "Then it swaps, extending its front legs and tucking in its back legs, so the back half catches up.", "source": "Live Science / Santa Clara University"},
+  {"template": "outro", "bg": "living_room", "hero": "cat", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know which half turns first. A new spine study has the answer. Full video below."}
+ ],
+ "claims": [
+  {"claim": "it is impossible for an object that is not spinning to suddenly rotate without external influence.", "scene": 2, "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains", "source": "Scientific American"},
+  {"claim": "First, a rotating object spins faster when more of its mass is brought closer to the axis around which the rotation occurs.", "scene": 3, "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html", "source": "Santa Clara University"},
+  {"claim": "As Kristi pulls her arms and hands in closer to her body, she spins faster and faster.", "scene": 3, "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html", "source": "Santa Clara University"},
+  {"claim": "the cat begins her fall by arching her back. This effectively breaks her body into two, separate, rotating parts.", "scene": 4, "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html", "source": "Santa Clara University"},
+  {"claim": "by placing their front paws close to their body, they reduce their moment of inertia.", "scene": 4, "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains", "source": "Scientific American"},
+  {"claim": "They stretch their legs to create as large a moment of inertia as possible.", "scene": 4, "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains", "source": "Scientific American"},
+  {"claim": "As a result, the upper body rotates through a large angle, while the legs rotate less in the opposite direction.", "scene": 4, "url": "https://scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains", "source": "Scientific American"},
+  {"claim": "In the \"tuck and turn\" method, a cat extends its front legs and tucks in its back legs", "scene": 5, "url": "https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet", "source": "Live Science"},
+  {"claim": "To keep her total angular momentum from changing, her lower body begins to rotate in the opposite direction.", "scene": 5, "url": "https://www-archive.scu.edu/illuminate/thought-leaders/phil-kesten/why-do-cats-always-land-on-their-feet.html", "source": "Santa Clara University"}
+ ]
+}

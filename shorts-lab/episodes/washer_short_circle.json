@@ -1,0 +1,22 @@
+{
+ "title": "It's Not Just the Soap",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Is It the Soap That Cleans Your Clothes? #shorts", "description": "Time, temperature, motion and chemistry: the four-part circle of cleaning.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#laundry"], "tags": ["washing machine", "how a washing machine works", "laundry science", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "bathroom", "hero": "washing_machine", "title": ["JUST THE", "SOAP?"], "narration": "Ask anyone what cleans your laundry and they'll say the soap. Cleaning experts would say it's only one of four things."},
+  {"template": "wm_circle", "bg": "bathroom", "chapter": "FOUR FACTORS", "title": ["FOUR", "FACTORS"], "mode": "even", "b": "four factors", "narration": "The Sinner's circle splits cleaning into four factors: time, mechanical force, chemistry and temperature. The circle always stays closed.", "source": "Kärcher"},
+  {"template": "wm_dirt", "bg": "micro", "chapter": "TIME AND HEAT", "title": ["SOAK AND", "WARM"], "mode": "warm", "a": "warm water", "b": "oily dirt loosens", "narration": "Longer contact time softens stubborn dirt, and warm or hot water makes oily, greasy and waxy dirt easier to loosen.", "source": "Kärcher"},
+  {"template": "wm_dirt", "bg": "micro", "chapter": "MOTION", "title": ["KNOCK IT", "FREE"], "mode": "rub", "a": "rubbing", "b": "dirt breaks loose", "narration": "Then mechanical force knocks it free. In a washer that means rubbing, twisting or tumbling.", "source": "Kärcher"},
+  {"template": "wm_circle", "bg": "bathroom", "chapter": "THE TRADE-OFF", "title": ["LONGER,", "COOLER"], "mode": "trade", "a": "time up", "b": "heat down", "narration": "Eco programs use the trade-off. They run longer at a lower temperature, and Kärcher says the same cleaning result can be reached with less energy.", "source": "Kärcher"},
+  {"template": "outro", "bg": "bathroom", "hero": "washing_machine", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know where all the water goes at the end. Spoiler, it involves a lot of spinning. Full video below."}
+ ],
+ "claims": [
+  {"claim": "It contains four basic factors that play an important role when cleaning: Time, mechanical force, chemistry and temperature.", "scene": 2, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"},
+  {"claim": "The circle always remains closed. ... If one or two of the four factors are increased, the other factors are automatically decreased.", "scene": 2, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"},
+  {"claim": "Thanks to a longer contact time, stubborn dirt is softened and is then easier to loosen.", "scene": 3, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"},
+  {"claim": "Oily, greasy and waxy dirt is easier to loosen when warm or hot water is used.", "scene": 3, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"},
+  {"claim": "With \"Mechanical\", we mean the force that is required to loosen dirt.", "scene": 4, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"},
+  {"claim": "in which the duration of the washing cycle is increased and, at the same time, the temperature is reduced ... The same cleaning results can therefore be achieved but with lower energy use; the circle remains closed here.", "scene": 5, "url": "https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779", "source": "Kärcher"}
+ ]
+}

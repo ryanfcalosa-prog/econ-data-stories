@@ -1,0 +1,21 @@
+{
+ "title": "Why Cooking Sets Off Smoke Alarms",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Does Cooking Set Off the Smoke Alarm? #shorts", "description": "Food gives off particles too. Newer standards added a burger test.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#smokealarm"], "tags": ["smoke detector", "how smoke alarms work", "smoke alarm cooking", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "smoke_alarm", "title": ["NOTHING", "BURNED!"], "narration": "You didn't burn anything. Dinner looks perfect. And the smoke alarm is screaming anyway. What does it think it sees?"},
+  {"template": "sd_kitchen", "bg": "kitchen", "chapter": "FOOD PARTICLES", "title": ["PARTICLES", "FROM FOOD"], "mode": "ring", "a": "cooking particles", "b": "alarm!", "narration": "NIST says alarms near kitchens can detect particles coming off food as it cooks, even when you don't burn it.", "source": "NIST"},
+  {"template": "sd_ceiling", "bg": "kitchen", "chapter": "EVEN TOAST", "title": ["JUST A", "TOASTER"], "mode": "toast", "a": "toaster", "b": "alarm!", "narration": "Sometimes something as simple as turning on a toaster can set it off.", "source": "NIST"},
+  {"template": "sd_kitchen", "bg": "kitchen", "chapter": "THE PROBLEM", "title": ["SWITCHED", "OFF"], "mode": "off", "a": "cooking particles", "b": "switched off", "narration": "NIST says cooking causes most of these nuisance alarms, and they can push frustrated people to switch their alarms off or ignore them.", "source": "NIST"},
+  {"template": "sd_test", "bg": "kitchen", "chapter": "THE BURGER TEST", "title": ["THE BURGER", "TEST"], "mode": "burger", "a": "two frozen patties", "b": "alarm stays quiet", "narration": "So newer standards added a test. Two frozen hamburger patties get broiled under the alarm, and to pass, it has to stay quiet. The standards took effect on June 30, 2024.", "source": "NIST"},
+  {"template": "outro", "bg": "kitchen", "hero": "smoke_alarm", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli just wants to know who got to eat all the test burgers afterward. The full video is below."}
+ ],
+ "claims": [
+  {"claim": "Smoke alarms near kitchens can detect the particles coming off your food as it cooks, even if you don't burn it.", "scene": 2, "url": "https://www.nist.gov/node/1876376", "source": "NIST"},
+  {"claim": "Sometimes something as simple as turning on a toaster can set them off.", "scene": 3, "url": "https://www.nist.gov/node/1876376", "source": "NIST"},
+  {"claim": "Most of these nuisances are caused by cooking. ... These are a problem for fire safety because they can cause frustrated homeowners to deactivate or ignore their alarms.", "scene": 4, "url": "https://www.nist.gov/fire/history/2010s/upgraded-smoke-alarm-performance-standards-2010s", "source": "NIST"},
+  {"claim": "Broiling of two frozen hamburger patties. ... To pass the final test, the alarm needs to not go off when the hamburgers are cooked.", "scene": 5, "url": "https://www.nist.gov/fire/history/2010s/upgraded-smoke-alarm-performance-standards-2010s", "source": "NIST"},
+  {"claim": "The latest versions of the standards, ANSI/UL 217 8th edition and ANSI/UL 268 7th edition, contain these new tests. ... Both standards went into effect as of June 30, 2024.", "scene": 5, "url": "https://www.nist.gov/fire/history/2010s/upgraded-smoke-alarm-performance-standards-2010s", "source": "NIST"}
+ ]
+}

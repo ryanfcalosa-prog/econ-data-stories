@@ -1,0 +1,20 @@
+{
+ "title": "Why Popcorn Jumps",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Does Popcorn Jump Out of the Pan? #shorts", "description": "A leg of starch springs the kernel into a somersault.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#popcorn"], "tags": ["popcorn", "why does popcorn pop", "popcorn science", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "popcorn", "title": ["WHY DOES IT", "JUMP?"], "narration": "Popcorn doesn't just burst. It leaps out of the pan and flips in midair. High-speed cameras finally showed how it pulls off that trick."},
+  {"template": "po_jump", "bg": "kitchen", "chapter": "THE LEG", "title": ["A STARCH", "LEG"], "a": "starch leg", "b": "slow motion", "narration": "Researchers saw that popcorn jumps with a leg of starch, which squashes against the hot pan.", "source": "J. R. Soc. Interface (2015)"},
+  {"template": "po_jump", "bg": "kitchen", "chapter": "THE SPRING", "title": ["SPRING", "LAUNCH"], "a": "starch leg", "b": "somersault", "narration": "The leg compresses and releases like a spring, vaulting the kernel into the air and making it somersault.", "source": "Scientific American"},
+  {"template": "po_jump", "bg": "kitchen", "chapter": "THE HEIGHT", "title": ["A FEW", "CENTIMETERS"], "a": "starch leg", "b": "a few cm high", "narration": "It rises from a few millimeters to several centimeters high, which is enough to hop right out of a shallow pan.", "source": "J. R. Soc. Interface (2015)"},
+  {"template": "po_jump", "bg": "kitchen", "chapter": "THE GYMNAST", "title": ["BEAT THE", "GYMNAST"], "mode": "gym", "a": "popcorn", "b": "gymnast", "narration": "The researchers wrote that the jump is slightly better than the somersault of a running gymnast. Not bad for a snack.", "source": "J. R. Soc. Interface (2015)"},
+  {"template": "outro", "bg": "kitchen", "hero": "popcorn", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know why the pop happens at all, and why other corn never does it. Full video below."}
+ ],
+ "claims": [
+  {"claim": "We observe that popcorn jumps with a 'leg' of starch which is compressed on the ground.", "scene": 2, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489", "source": "J. R. Soc. Interface (2015)"},
+  {"claim": "it compresses and releases like a spring, vaulting the kernel into the air ... causing it to somersault.", "scene": 3, "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/", "source": "Scientific American"},
+  {"claim": "Then, the popcorn jumps a few millimetres high to several centimetres high and a characteristic 'pop' sound is emitted.", "scene": 4, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489", "source": "J. R. Soc. Interface (2015)"},
+  {"claim": "This is slightly better than the somersault of a running gymnast", "scene": 5, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489", "source": "J. R. Soc. Interface (2015)"}
+ ]
+}

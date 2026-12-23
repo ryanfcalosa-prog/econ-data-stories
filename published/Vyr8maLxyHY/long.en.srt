@@ -1,0 +1,796 @@
+1
+00:00:00,000 --> 00:00:03,889
+How different is the United States from the typical country in the
+
+2
+00:00:03,889 --> 00:00:04,242
+world?
+
+3
+00:00:04,242 --> 00:00:06,010
+Not from other rich countries,
+
+4
+00:00:06,010 --> 00:00:07,660
+but from the median country,
+
+5
+00:00:07,660 --> 00:00:10,900
+the one sitting right in the middle of the global list.
+
+6
+00:00:10,900 --> 00:00:14,318
+We will put the United States next to that median on eight
+
+7
+00:00:14,318 --> 00:00:14,730
+charts,
+
+8
+00:00:14,730 --> 00:00:16,733
+from food to factories to forests.
+
+9
+00:00:16,733 --> 00:00:19,326
+Some gaps are exactly what you would expect.
+
+10
+00:00:19,326 --> 00:00:20,151
+A few are not.
+
+11
+00:00:20,151 --> 00:00:21,035
+Eight measures,
+
+12
+00:00:21,035 --> 00:00:22,508
+one comparison each time:
+
+13
+00:00:22,508 --> 00:00:25,100
+the United States against the global middle.
+
+14
+00:00:25,500 --> 00:00:29,670
+The latest data puts the population of the United States at 341.8
+
+15
+00:00:29,670 --> 00:00:30,632
+million people.
+
+16
+00:00:30,632 --> 00:00:33,391
+For each of the eight measures that follow,
+
+17
+00:00:33,391 --> 00:00:34,867
+you will see two lines.
+
+18
+00:00:34,867 --> 00:00:37,240
+The orange line is the United States.
+
+19
+00:00:37,240 --> 00:00:41,090
+The dashed line is the median country among large countries,
+
+20
+00:00:41,090 --> 00:00:43,720
+those with more than five million people.
+
+21
+00:00:43,720 --> 00:00:47,569
+That median is simply the country in the middle of the list.
+
+22
+00:00:47,569 --> 00:00:52,060
+Comparing against the middle tells you how far from typical the United
+
+23
+00:00:52,060 --> 00:00:53,151
+States really is.
+
+24
+00:00:53,151 --> 00:00:54,305
+So on every chart,
+
+25
+00:00:54,305 --> 00:00:55,909
+the question is the same.
+
+26
+00:00:55,909 --> 00:00:58,540
+Is the orange line above the dashed line,
+
+27
+00:00:58,540 --> 00:00:59,117
+below it,
+
+28
+00:00:59,117 --> 00:01:00,400
+or right next to it?
+
+29
+00:01:00,800 --> 00:01:03,533
+Here is the United States on the world map.
+
+30
+00:01:03,533 --> 00:01:05,503
+We start here only to place it,
+
+31
+00:01:05,503 --> 00:01:07,600
+not to explain anything about it.
+
+32
+00:01:07,600 --> 00:01:12,239
+Everything in this video comes from public statistics from the World Bank
+
+33
+00:01:12,239 --> 00:01:13,637
+and Our World in Data.
+
+34
+00:01:13,637 --> 00:01:14,463
+No forecasts,
+
+35
+00:01:14,463 --> 00:01:16,051
+no opinions about policy,
+
+36
+00:01:16,051 --> 00:01:18,466
+just how the numbers moved since 1990,
+
+37
+00:01:18,466 --> 00:01:22,724
+and where the United States stands against the global middle today.
+
+38
+00:01:22,724 --> 00:01:23,296
+As we go,
+
+39
+00:01:23,296 --> 00:01:27,427
+try to guess before each chart whether the United States will sit
+
+40
+00:01:27,427 --> 00:01:28,507
+above the median,
+
+41
+00:01:28,507 --> 00:01:29,079
+below it,
+
+42
+00:01:29,079 --> 00:01:30,032
+or close to it.
+
+43
+00:01:30,032 --> 00:01:33,400
+The answers are not always the ones you would expect.
+
+44
+00:01:33,800 --> 00:01:34,353
+First,
+
+45
+00:01:34,353 --> 00:01:34,814
+food.
+
+46
+00:01:34,814 --> 00:01:40,898
+The daily calorie supply per person in the United States was 3,509
+
+47
+00:01:40,898 --> 00:01:42,833
+kilocalories in 1990.
+
+48
+00:01:42,833 --> 00:01:43,571
+By 2024,
+
+49
+00:01:43,571 --> 00:01:45,138
+it reached 3,950.
+
+50
+00:01:45,138 --> 00:01:49,194
+The median country went from 2,418 to 2,931.
+
+51
+00:01:49,194 --> 00:01:50,945
+So both lines rose,
+
+52
+00:01:50,945 --> 00:01:57,305
+but the United States started higher and stayed far above the middle.
+
+53
+00:01:57,305 --> 00:01:58,043
+In 2024,
+
+54
+00:01:58,043 --> 00:02:01,914
+it ranked number 2 of 117 large countries,
+
+55
+00:02:01,914 --> 00:02:04,864
+where number one is the highest.
+
+56
+00:02:04,864 --> 00:02:10,394
+The gap with the typical country is very wide in both years.
+
+57
+00:02:10,394 --> 00:02:13,160
+Read the two end points again.
+
+58
+00:02:13,160 --> 00:02:17,584
+The United States at 3,950 kilocalories in 2024.
+
+59
+00:02:17,584 --> 00:02:20,165
+The median country at 2,931.
+
+60
+00:02:20,165 --> 00:02:21,456
+On this chart,
+
+61
+00:02:21,456 --> 00:02:26,433
+the orange line is above the dashed line at both ends.
+
+62
+00:02:26,833 --> 00:02:27,251
+Next,
+
+63
+00:02:27,251 --> 00:02:28,254
+forest area,
+
+64
+00:02:28,254 --> 00:02:29,842
+as a share of land.
+
+65
+00:02:29,842 --> 00:02:30,510
+In 1990,
+
+66
+00:02:30,510 --> 00:02:35,357
+forests covered 33.0 percent of land in the United States.
+
+67
+00:02:35,357 --> 00:02:36,025
+In 2024,
+
+68
+00:02:36,025 --> 00:02:38,365
+the figure was 33.8 percent.
+
+69
+00:02:38,365 --> 00:02:43,211
+The median country went from 28.8 percent to 29.8 percent.
+
+70
+00:02:43,211 --> 00:02:47,807
+These two lines are close and both are remarkably flat.
+
+71
+00:02:47,807 --> 00:02:48,476
+In 2024,
+
+72
+00:02:48,476 --> 00:02:53,322
+the United States ranked number 52 of 124 large countries.
+
+73
+00:02:53,322 --> 00:02:54,492
+On this chart,
+
+74
+00:02:54,492 --> 00:02:58,336
+the United States looks surprisingly ordinary.
+
+75
+00:02:58,336 --> 00:03:02,681
+It sits only a little above the middle of the world.
+
+76
+00:03:02,681 --> 00:03:03,350
+In 2024:
+
+77
+00:03:03,350 --> 00:03:06,274
+33.8 percent for the United States,
+
+78
+00:03:06,274 --> 00:03:09,617
+and 29.8 percent for the median country.
+
+79
+00:03:09,617 --> 00:03:12,291
+Look at how flat both lines are.
+
+80
+00:03:12,291 --> 00:03:16,970
+From 33.0 percent to 33.8 percent for the United States.
+
+81
+00:03:16,970 --> 00:03:21,733
+From 28.8 percent to 29.8 percent for the median country.
+
+82
+00:03:22,133 --> 00:03:23,076
+Now exports,
+
+83
+00:03:23,076 --> 00:03:25,825
+measured as a share of the economy.
+
+84
+00:03:25,825 --> 00:03:29,908
+Here the United States is below the typical country.
+
+85
+00:03:29,908 --> 00:03:30,537
+In 1990,
+
+86
+00:03:30,537 --> 00:03:33,364
+exports were 9.3 percent of its GDP.
+
+87
+00:03:33,364 --> 00:03:33,992
+In 2024,
+
+88
+00:03:33,992 --> 00:03:35,799
+they were 11.0 percent.
+
+89
+00:03:35,799 --> 00:03:40,354
+The median country went from 23.1 percent to 30.8 percent.
+
+90
+00:03:40,354 --> 00:03:41,375
+So both rose,
+
+91
+00:03:41,375 --> 00:03:43,966
+and the gap between them widened.
+
+92
+00:03:43,966 --> 00:03:46,322
+Note what this chart measures:
+
+93
+00:03:46,322 --> 00:03:48,364
+exports as a share of GDP,
+
+94
+00:03:48,364 --> 00:03:50,799
+not the total value of exports.
+
+95
+00:03:50,799 --> 00:03:51,898
+On that share,
+
+96
+00:03:51,898 --> 00:03:57,003
+the United States stayed below the typical country in both years.
+
+97
+00:03:57,003 --> 00:03:58,103
+On this chart,
+
+98
+00:03:58,103 --> 00:04:02,501
+the orange line sits below the dashed line at both ends:
+
+99
+00:04:02,501 --> 00:04:05,721
+9.3 percent against 23.1 percent in 1990,
+
+100
+00:04:05,721 --> 00:04:09,333
+and 11.0 percent against 30.8 percent in 2024.
+
+101
+00:04:09,733 --> 00:04:12,264
+Female labor force participation,
+
+102
+00:04:12,264 --> 00:04:16,789
+the share of women aged fifteen and over who are working or
+
+103
+00:04:16,789 --> 00:04:18,093
+looking for work.
+
+104
+00:04:18,093 --> 00:04:22,464
+In the United States it was 56.0 percent in 1990 and 56.3
+
+105
+00:04:22,464 --> 00:04:23,691
+percent in 2025,
+
+106
+00:04:23,691 --> 00:04:26,759
+almost unchanged over thirty-five years.
+
+107
+00:04:26,759 --> 00:04:31,130
+The American figure barely moved between those two years.
+
+108
+00:04:31,130 --> 00:04:35,655
+The median country moved from 48.1 percent to 53.7 percent.
+
+109
+00:04:35,655 --> 00:04:38,493
+The two lines are now close together.
+
+110
+00:04:38,493 --> 00:04:39,106
+In 2025,
+
+111
+00:04:39,106 --> 00:04:43,555
+the United States ranked number 51 of 121 large countries.
+
+112
+00:04:43,555 --> 00:04:47,006
+That puts it close to the middle of the list.
+
+113
+00:04:47,006 --> 00:04:50,227
+Follow the dashed line from left to right.
+
+114
+00:04:50,227 --> 00:04:53,525
+It rises from 48.1 percent to 53.7 percent,
+
+115
+00:04:53,525 --> 00:04:55,825
+moving toward the orange line,
+
+116
+00:04:55,825 --> 00:04:59,967
+which starts at 56.0 percent and ends at 56.3 percent.
+
+117
+00:05:00,367 --> 00:05:03,033
+Manufacturing as a share of GDP.
+
+118
+00:05:03,033 --> 00:05:03,700
+In 1997,
+
+119
+00:05:03,700 --> 00:05:07,783
+manufacturing was 16.0 percent of the US economy.
+
+120
+00:05:07,783 --> 00:05:08,450
+By 2024,
+
+121
+00:05:08,450 --> 00:05:10,033
+it was 9.9 percent.
+
+122
+00:05:10,033 --> 00:05:12,450
+The median country also fell,
+
+123
+00:05:12,450 --> 00:05:15,283
+from 16.3 percent to 12.9 percent.
+
+124
+00:05:15,283 --> 00:05:17,450
+Notice the starting point.
+
+125
+00:05:17,450 --> 00:05:18,117
+In 1997,
+
+126
+00:05:18,117 --> 00:05:23,033
+the United States and the median country were almost level.
+
+127
+00:05:23,033 --> 00:05:23,950
+Since then,
+
+128
+00:05:23,950 --> 00:05:25,533
+both lines dropped,
+
+129
+00:05:25,533 --> 00:05:30,783
+and today the American line sits below the middle of the world,
+
+130
+00:05:30,783 --> 00:05:35,700
+at 9.9 percent against 12.9 percent for the median country.
+
+131
+00:05:35,700 --> 00:05:40,450
+So this is one of the charts where the United States ends
+
+132
+00:05:40,450 --> 00:05:42,283
+below the dashed line.
+
+133
+00:05:42,283 --> 00:05:42,950
+In 1997,
+
+134
+00:05:42,950 --> 00:05:45,783
+16.0 percent against 16.3 percent.
+
+135
+00:05:45,783 --> 00:05:46,450
+In 2024,
+
+136
+00:05:46,450 --> 00:05:49,200
+9.9 percent against 12.9 percent.
+
+137
+00:05:49,600 --> 00:05:54,245
+Now the chart many people expect first,
+
+138
+00:05:54,245 --> 00:05:59,010
+GDP per person in constant 2015 dollars.
+
+139
+00:05:59,010 --> 00:05:59,963
+In 1990,
+
+140
+00:05:59,963 --> 00:06:04,131
+the United States stood at $39,200.
+
+141
+00:06:04,131 --> 00:06:05,084
+In 2025,
+
+142
+00:06:05,084 --> 00:06:07,347
+it reached $67,946.
+
+143
+00:06:07,347 --> 00:06:12,827
+The median country went from $2,742 to $4,809.
+
+144
+00:06:12,827 --> 00:06:13,779
+In 2025,
+
+145
+00:06:13,779 --> 00:06:20,569
+the United States ranked number 5 of 120 large countries.
+
+146
+00:06:20,569 --> 00:06:22,832
+The median country,
+
+147
+00:06:22,832 --> 00:06:24,976
+at $4,809 in 2025,
+
+148
+00:06:24,976 --> 00:06:28,906
+sits far below the American line.
+
+149
+00:06:28,906 --> 00:06:30,574
+On this chart,
+
+150
+00:06:30,574 --> 00:06:32,480
+both lines rise.
+
+151
+00:06:32,480 --> 00:06:37,840
+The orange line goes from $39,200 to $67,946.
+
+152
+00:06:37,840 --> 00:06:42,961
+The dashed line goes from $2,742 to $4,809.
+
+153
+00:06:42,961 --> 00:06:50,465
+Number 5 of 120 large countries puts the United States near the
+
+154
+00:06:50,465 --> 00:06:52,967
+very top of the list.
+
+155
+00:06:53,367 --> 00:06:55,422
+Urban population share,
+
+156
+00:06:55,422 --> 00:06:59,623
+the percentage of people living in urban areas.
+
+157
+00:06:59,623 --> 00:07:01,500
+In the United States,
+
+158
+00:07:01,500 --> 00:07:06,684
+it went from 75.3 percent in 1990 to 80.2 percent in 2025.
+
+159
+00:07:06,684 --> 00:07:11,867
+The median country rose from 50.2 percent to 63.8 percent.
+
+160
+00:07:11,867 --> 00:07:13,297
+Both lines rose,
+
+161
+00:07:13,297 --> 00:07:17,587
+and the United States is still above the median.
+
+162
+00:07:17,587 --> 00:07:18,302
+In 2025,
+
+163
+00:07:18,302 --> 00:07:22,145
+it ranked number 30 of 126 large countries.
+
+164
+00:07:22,145 --> 00:07:24,827
+Both lines rise on this chart.
+
+165
+00:07:24,827 --> 00:07:30,547
+The orange line starts at 75.3 percent and ends at 80.2 percent.
+
+166
+00:07:30,547 --> 00:07:36,267
+The dashed line starts at 50.2 percent and ends at 63.8 percent.
+
+167
+00:07:36,667 --> 00:07:37,259
+Finally,
+
+168
+00:07:37,259 --> 00:07:39,481
+agriculture as a share of GDP.
+
+169
+00:07:39,481 --> 00:07:41,036
+In the United States,
+
+170
+00:07:41,036 --> 00:07:44,814
+it was 1.3 percent in 1997 and 0.9 percent in 2024.
+
+171
+00:07:44,814 --> 00:07:49,035
+The median country went from 18.6 percent to 8.7 percent.
+
+172
+00:07:49,035 --> 00:07:52,665
+So the typical country's farm share fell sharply,
+
+173
+00:07:52,665 --> 00:07:57,405
+while the American share was already tiny and got smaller still.
+
+174
+00:07:57,405 --> 00:08:00,960
+Put this next to the calorie chart from earlier.
+
+175
+00:08:00,960 --> 00:08:05,329
+The United States ranks number 2 of 117 for food supply per
+
+176
+00:08:05,329 --> 00:08:05,848
+person,
+
+177
+00:08:05,848 --> 00:08:09,773
+while agriculture is just 0.9 percent of its economy.
+
+178
+00:08:09,773 --> 00:08:09,995
+So,
+
+179
+00:08:09,995 --> 00:08:12,514
+a quick recap of the eight charts.
+
+180
+00:08:12,514 --> 00:08:13,773
+Above the median:
+
+181
+00:08:13,773 --> 00:08:14,439
+calories,
+
+182
+00:08:14,439 --> 00:08:15,328
+forest area,
+
+183
+00:08:15,328 --> 00:08:17,772
+female labor force participation,
+
+184
+00:08:17,772 --> 00:08:18,883
+GDP per person,
+
+185
+00:08:18,883 --> 00:08:20,883
+and urban population share.
+
+186
+00:08:20,883 --> 00:08:22,142
+Below the median:
+
+187
+00:08:22,142 --> 00:08:22,735
+exports,
+
+188
+00:08:22,735 --> 00:08:23,771
+manufacturing,
+
+189
+00:08:23,771 --> 00:08:26,808
+and agriculture as shares of the economy.
+
+190
+00:08:26,808 --> 00:08:29,622
+How many of those did you guess right?
+
+191
+00:08:29,622 --> 00:08:31,400
+Tell us in the comments.
+
+192
+00:08:31,800 --> 00:08:32,593
+Eight charts,
+
+193
+00:08:32,593 --> 00:08:35,581
+eight different distances from the global middle.
+
+194
+00:08:35,581 --> 00:08:37,532
+Far above it on income and food.
+
+195
+00:08:37,532 --> 00:08:39,849
+Below it on exports and manufacturing.
+
+196
+00:08:39,849 --> 00:08:43,386
+Close to typical on forests and on women in the workforce.
+
+197
+00:08:43,386 --> 00:08:47,105
+If you want to see your own country compared with the median,
+
+198
+00:08:47,105 --> 00:08:49,179
+tell us which one in the comments,
+
+199
+00:08:49,179 --> 00:08:52,167
+and subscribe to Median World for the next story.
+

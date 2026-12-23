@@ -257,7 +257,7 @@
       if (stir) {
         const cx = X0 + W / 2, cy = Y0 + H / 2;
         s += `<g transform="translate(${cx} ${cy}) rotate(${t * 220})" opacity="0.9">${[0, 1, 2, 3].map(i => `<path transform="rotate(${i * 90})" d="M0,0 C40,-30 150,-40 190,-10 C150,20 40,20 0,0 Z" fill="${lg('#DDE3E8', '#9AA3AE')}" stroke="#3E4650" stroke-width="6"/>`).join('')}<circle r="26" fill="#3E4650"/></g>`;
-        s += lab(cx, Y0 - 50, 'stirrer: spinning metal blades', seg(tl, 0.8, 1.3), '#B45309', 28);
+        s += lab(cx, Y0 + H - 70, 'stirrer: spinning metal blades', seg(tl, 0.8, 1.3), '#B45309', 28);
       } else if (!turn) {
         // a row of marshmallows (turntable removed): the ones sitting on hot spots puff up and melt first
         const by = Y0 + 100, melt = seg(tl, d * 0.3, d * 0.6);

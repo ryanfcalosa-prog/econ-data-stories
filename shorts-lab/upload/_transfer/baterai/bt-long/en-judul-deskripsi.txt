@@ -1,0 +1,32 @@
+TITLE
+Why Your Phone Battery Gets Old (And the 3 Habits That Actually Matter)
+
+DESCRIPTION
+Your phone still says 100% every morning, but 100% of what? Inside the battery, lithium ions shuttle between two 'hotels', and every year some go missing: trapped in a crust, lost to heat while fully charged, or plated as metal when charged frozen. Here's what really ages a battery and which worries you can drop.
+
+Sources:
+• Battery University, Lithium-based batteries: https://batteryuniversity.com/article/lithium-based-batteries
+• Wikipedia, Lithium cobalt oxide: https://en.wikipedia.org/wiki/LiCoO2
+• Explain That Stuff, Lithium-ion batteries: https://explainthatstuff.com/how-lithium-ion-batteries-work.html
+• UW Clean Energy Institute: https://www.cei.washington.edu/education/science-of-solar/battery-technology
+• arXiv 2107.11137: https://ar5iv.labs.arxiv.org/html/2107.11137
+• Nobel Prize press release, 2019: https://nobelprize.org/prizes/chemistry/2019/press-release/
+• PNNL: https://www.pnnl.gov/news-media/scientists-learn-more-about-first-hours-lithium-ion-batterys-life
+• Pinson & Bazant, arXiv 1210.3672: https://arxiv.org/abs/1210.3672
+• Battery University BU-808b: https://batteryuniversity.com/article/bu-808b-what-causes-li-ion-to-die
+• arXiv 2209.10854: https://ar5iv.labs.arxiv.org/html/2209.10854
+• Apple, Why lithium-ion?: https://apple.com/batteries/why-lithium-ion
+• Apple, Battery service: https://apple.com/batteries/service-and-recycling
+• Battery University BU-808: https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries
+• Apple, Maximizing battery life: https://www.apple.com/il/batteries/maximizing-performance/
+• Battery University BU-410: https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures
+• Apple Support, Charging On Hold: https://support.apple.com/104949
+• Apple Support, Charge Limit: https://support.apple.com/108055
+• Samsung US Support: https://www.samsung.com/us/support/troubleshoot/TSG10013504/
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #battery #iphone #technology
+
+TAGS
+why phone battery degrades, lithium ion battery explained, should i charge my phone overnight, battery health, charging in cold, fast charging battery, molipedia

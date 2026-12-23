@@ -119,7 +119,7 @@ def resolve_long_url(p: dict) -> str:
         if f.name == "quota.json":
             continue
         st = json.loads(f.read_text())
-        if st.get("kind") != "long" or not st.get("video_id") or st.get("privacy") != "public":
+        if st.get("kind") != "long" or not st.get("video_id") or st.get("privacy") != "public":  # incl. scheduled
             continue
         if p["long_ref"]:
             if f.stem == p["long_ref"]:
@@ -203,7 +203,7 @@ def validate(p: dict) -> list[str]:
             errs.append(f"{lang}.json (translated title + description) is missing")
     if p["thumb"] and p["thumb"].stat().st_size > 50 * 1024 * 1024:
         errs.append("thumbnail is over 50 MB")
-    if p["kind"] == "long" and not p["thumb"]:
+    if p["kind"] == "long" and not p["thumb"] and not p.get("no_thumb"):
         errs.append("long video needs thumb.jpg or thumb.png")
     info = probe(p["video"])
     if info:
@@ -419,10 +419,11 @@ def write_state(name: str, st: dict) -> None:
     tmp.replace(state_file(name))
 
 
-def video_body(p: dict, privacy: str, synthetic: bool) -> dict:
+def video_body(p: dict, privacy: str, synthetic: bool, publish_at: str = "") -> dict:
     body = {"snippet": {"title": p["title"], "description": p["description"], "tags": p["tags"],
                         "categoryId": p["category"], "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+            "status": {"privacyStatus": "private" if publish_at else privacy, **({"publishAt": publish_at} if publish_at else {}),
+                       "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": synthetic, "embeddable": True}}
     if p["localizations"]:
         body["localizations"] = p["localizations"]
@@ -447,8 +448,13 @@ def push_extras(yt, p: dict, st: dict, dry: bool) -> None:
             print(f"  thumbnail FAILED (video stays up; `resume` retries): {str(e)[:200]}")
         save()
     if p["kind"] == "short" and p.get("long_url") and st.get("comment") != "ok":
+        st["comment_text"] = f"Watch the full video 👉 {p['long_url']}"
+        if st.get("publish_at") and st["publish_at"] > dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"):
+            st["comment"] = "pending"; save()
+            print("  comment waits until the Short is public (`resume` posts it)")
+            return
         try:
-            yt.add_comment(st["video_id"], f"Watch the full video 👉 {p['long_url']}")
+            yt.add_comment(st["video_id"], st["comment_text"])
             st["comment"] = "ok"; print("  comment with the full-video link ok")
         except QuotaExceeded:
             raise
@@ -500,8 +506,26 @@ def cmd_whoami(a) -> int:
     return 0
 
 
+def parse_publish_at(text: str) -> str:
+    """'2026-12-24 05:00' is read as WIB (UTC+7); returns RFC 3339 UTC. Must be at least 15 minutes ahead."""
+    if not text:
+        return ""
+    t = dt.datetime.fromisoformat(text.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone(dt.timedelta(hours=7)))
+    t = t.astimezone(dt.timezone.utc)
+    if t < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=15):
+        raise SystemExit(f"--publish-at {text} is in the past or too soon")
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def cmd_upload(a) -> int:
-    p = fill_links(load_package(Path(a.package)))
+    publish_at = parse_publish_at(getattr(a, "publish_at", ""))
+    p = load_package(Path(a.package))
+    p["no_thumb"] = getattr(a, "no_thumb", False)
+    if p["no_thumb"]:
+        p["thumb"] = None
+    p = fill_links(p)
     errs = validate(p)
     if errs:
         print("Refusing, the package has problems:\n  " + "\n  ".join(errs))
@@ -519,13 +543,14 @@ def cmd_upload(a) -> int:
     print(f"Channel: {ch['title']} ({ch['id']})")
     try:
         if not st.get("video_id"):
-            vid = yt.insert_video(p["video"], video_body(p, a.privacy, a.synthetic))
-            st = {"video_id": vid, "privacy": a.privacy, "kind": p["kind"], "uploaded_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+            vid = yt.insert_video(p["video"], video_body(p, a.privacy, a.synthetic, publish_at))
+            st = {"video_id": vid, "privacy": a.privacy, "kind": p["kind"], "publish_at": publish_at, "uploaded_at": dt.datetime.now(dt.timezone.utc).isoformat(),
                   "package": str(p["dir"]), "captions": {},
                   "subtitles_wanted": wanted_captions(p, a.subtitles)}
             if not a.dry_run:
                 write_state(p["name"], st)
-            print(f"  video ok: https://youtu.be/{vid} ({a.privacy}, {p['kind']})")
+            print(f"  video ok: https://youtu.be/{vid} ({a.privacy}, {p['kind']}"
+                  + (f", goes public at {publish_at} UTC)" if publish_at else ")"))
         push_extras(yt, p, st, a.dry_run)
         pending = push_captions(yt, p, st, a.dry_run)
     except QuotaExceeded as e:
@@ -544,9 +569,13 @@ def cmd_resume(a) -> int:
             continue
         st = json.loads(f.read_text())
         p = load_package(Path(st["package"]))
-        p["long_url"] = ""   # comments are only posted at upload time
+        due = st.get("comment") == "pending" and st.get("publish_at", "") <= dt.datetime.now(
+            dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        p["long_url"] = st.get("comment_text", "").split("👉 ")[-1] if due else ""
+        if due:
+            st["comment"] = ""
         need_thumb = p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok"
-        if not need_thumb and all(l in st.get("captions", {}) for l in st.get("subtitles_wanted", p["captions"])):
+        if not need_thumb and not due and all(l in st.get("captions", {}) for l in st.get("subtitles_wanted", p["captions"])):
             continue
         if yt is None:
             yt = YouTube(load_creds()); guard(yt)
@@ -637,6 +666,8 @@ def main(argv=None) -> int:
     u.add_argument("--subtitles", choices=["none", "en", "all"], default="none",
                    help="subtitle files to upload (default none: English text is burned into the video and "
                         "Median World data showed almost no CC use; translated titles are always sent)")
+    u.add_argument("--publish-at", default="", help="schedule: 'YYYY-MM-DD HH:MM' in WIB (uploads private + publishAt)")
+    u.add_argument("--no-thumb", action="store_true", help="long video without thumbnail (set it by hand in Studio)")
     u.add_argument("--no-synthetic", dest="synthetic", action="store_false",
                    help="leave YouTube's altered/synthetic flag off. On by default: AI script + synthetic voice; for "
                         "animation YouTube shows it only in the expanded description, not as an overlay")

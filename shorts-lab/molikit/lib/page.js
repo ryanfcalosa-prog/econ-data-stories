@@ -14,6 +14,7 @@
   function sceneFrame(S, i, tl, t) {
     const { L, spec, tl: TL } = S, p = spec.scenes[i], d = TL.durs[i];
     const tpl = MK.TEMPLATES[p.template];
+    MK.SCENE_K = d > 0 ? Math.min(1, Math.max(0, tl / d)) : 0;   // scene progress, for camera moves
     const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
     const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
     const bgName = p.bg || r.bg || 'kitchen';

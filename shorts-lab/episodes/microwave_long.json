@@ -53,36 +53,12 @@
    "narration": "A part called the magnetron turns electricity into microwaves. A metal channel, the waveguide, carries them into the cooking box, where they bounce around off the metal walls."
   },
   {
-   "template": "timeline",
-   "bg": "lab",
-   "chapter": "A RADAR PART",
-   "title": [
-    "BORN IN RADAR"
-   ],
-   "items": [
-    {
-     "object": "satellite_antenna",
-     "label": "magnetron",
-     "value": 1940
-    },
-    {
-     "object": "radio",
-     "label": "microwave patent",
-     "value": 1945
-    }
-   ],
-   "source": "Wikipedia, Microwave oven",
-   "narration": "The magnetron is a wartime radar invention. Randall and Boot built a working prototype at the University of Birmingham in 1940, and it made waves short enough for radar."
-  },
-  {
-   "template": "number",
+   "template": "mw_freq",
    "bg": "lab",
    "chapter": "THE FREQUENCY",
    "title": [
     "2.45 GIGAHERTZ"
    ],
-   "hero": "microwave_oven",
-   "from": 0,
    "value": 2.45,
    "unit": "GHz",
    "label": "household ovens",
@@ -90,14 +66,12 @@
    "narration": "Household ovens run at about 2.45 gigahertz. In other words, the electric field in those waves flips direction billions of times every single second."
   },
   {
-   "template": "number",
+   "template": "mw_wavelength",
    "bg": "lab",
    "chapter": "THE WAVELENGTH",
    "title": [
     "12.2 CM WAVES"
    ],
-   "hero": "straight_ruler",
-   "from": 0,
    "value": 12.2,
    "unit": "cm",
    "label": "one wavelength",
@@ -130,24 +104,29 @@
    "narration": "A popular myth says microwaves hit a special resonance of water. They don't. Any molecule with a positive and a negative end joins in, over a wide range of frequencies."
   },
   {
-   "template": "compare",
-   "bg": "kitchen",
+   "template": "mw_polar",
+   "bg": "micro",
    "chapter": "WHO HEATS BEST",
    "title": [
     "WATER WINS"
    ],
-   "left": {
-    "object": "droplet",
-    "label": "water",
-    "good": true
-   },
-   "right": {
-    "object": "butter",
-    "label": "fats, sugars",
-    "good": false
-   },
+   "a": "water: spins hard",
+   "b": "fat: barely turns",
    "source": "Wikipedia, Dielectric heating",
    "narration": "Water heats best. Fats and sugars warm up too, but much less, because their molecules are far less lopsided than water's."
+  },
+  {
+   "template": "mw_cookware",
+   "bg": "kitchen",
+   "chapter": "COOL BOWL",
+   "title": [
+    "WHY THE BOWL",
+    "STAYS COOLER"
+   ],
+   "a": "waves pass the bowl",
+   "b": "warmed by food",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "That's also why the bowl often stays cooler than the food. Most cookware is transparent to microwaves, so the waves pass straight through it. The bowl only warms up later, from the hot food."
   },
   {
    "template": "action",
@@ -224,6 +203,56 @@
    "narration": "That's the first half of our hot ring. A thick plate gets a hot outer shell from the waves, and the core has to wait while heat slowly crawls inward."
   },
   {
+   "template": "mw_915",
+   "bg": "kitchen",
+   "chapter": "BIGGER WAVES",
+   "title": [
+    "915 MHZ GOES",
+    "DEEPER"
+   ],
+   "a": "home: 12.2 cm waves",
+   "b": "industrial: 32.8 cm",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Big commercial ovens often use 915 megahertz instead, with waves 32.8 centimetres long. Longer waves start heating deeper inside the food, so the whole thing warms up sooner."
+  },
+  {
+   "template": "mw_brown",
+   "bg": "kitchen",
+   "chapter": "NO CRUST",
+   "title": [
+    "WHY NO CRUST?"
+   ],
+   "stuck": "stuck near 100 °C",
+   "zone": "browning: 140–165 °C",
+   "source": "Wikipedia, Maillard reaction",
+   "narration": "And here's why microwaved food never gets a crust. Water-rich food rarely climbs past the boiling range, about 100 degrees. Browning reactions need roughly 140 to 165 degrees Celsius."
+  },
+  {
+   "template": "mw_susceptor",
+   "bg": "kitchen",
+   "chapter": "THE POPCORN BAG",
+   "title": [
+    "THE BAG CHEATS"
+   ],
+   "film": "thin metal film",
+   "ir": "gets very hot",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Microwave popcorn bags cheat. Inside is a thin aluminium film called a susceptor. It soaks up microwaves, gets extremely hot, and shines heat straight onto the oil and kernels."
+  },
+  {
+   "template": "journey",
+   "bg": "kitchen",
+   "chapter": "SAME TRICK",
+   "title": [
+    "CRISPY TRAYS"
+   ],
+   "from": "high_voltage",
+   "traveler": "blob_orange",
+   "to": "pie",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Frozen meals and pies use the same trick, with a susceptor in the packaging or on a small paper tray, so the surface can actually brown. Those trays are thrown away after one use."
+  },
+  {
    "template": "question",
    "bg": "sky",
    "title": [
@@ -245,17 +274,17 @@
    "narration": "The waves bouncing around the box overlap into a fixed pattern of hot spots and cold spots. Take the turntable out and heat marshmallows: they melt first at the hot spots."
   },
   {
-   "template": "number",
+   "template": "mw_light",
    "bg": "lab",
    "chapter": "KITCHEN PHYSICS",
    "title": [
-    "ABOUT 6 CM APART"
+    "MARSHMALLOW",
+    "PHYSICS"
    ],
-   "hero": "straight_ruler",
-   "from": 0,
-   "value": 6.1,
-   "unit": "cm",
-   "label": "half of 12.2 cm",
+   "gap": "6.1 cm",
+   "wl": "12.2 cm",
+   "freq": "2.45 GHz",
+   "result": "≈ speed of light",
    "source": "Wikipedia, Speed of light",
    "narration": "The gap between two melted spots is half a wavelength, about 6 centimetres. Double it, multiply by the oven's frequency, and you get the speed of light, often within 5 percent."
   },
@@ -269,6 +298,17 @@
    "mode": "turntable",
    "source": "Wikipedia, Microwave oven",
    "narration": "That's why most ovens have a turntable. It carries food through the hot and cold spots so every part gets its share. Food set off centre heats more evenly than food in the middle."
+  },
+  {
+   "template": "mw_standing",
+   "bg": "kitchen",
+   "chapter": "NO TURNTABLE?",
+   "title": [
+    "THE STIRRER"
+   ],
+   "mode": "stirrer",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Some ovens skip the turntable. Instead, a stirrer, a fan with metal blades hidden in the roof, spins and keeps reflecting the waves to different parts of the oven, while the food stays put."
   },
   {
    "template": "mw_ice",
@@ -296,39 +336,72 @@
    "water_text": "still frozen"
   },
   {
-   "template": "number",
-   "bg": "lab",
-   "chapter": "HOW STRONG?",
+   "template": "mw_power",
+   "bg": "kitchen",
+   "chapter": "THE POWER BUTTON",
    "title": [
-    "UP TO 1200 W"
+    "LOW = ON, OFF"
    ],
-   "hero": "microwave_oven",
-   "from": 0,
    "value": 1200,
    "unit": "W",
-   "label": "household ovens",
    "source": "Wikipedia, Microwave oven",
    "narration": "Home ovens usually cook at somewhere between 600 and 1200 watts. Here's a surprise: turning the power down doesn't make the waves weaker. The magnetron just switches on and off every few seconds."
   },
   {
-   "template": "compare",
+   "template": "mw_defrost",
    "bg": "kitchen",
    "chapter": "THE DEFROST BUTTON",
    "title": [
     "SLOW WINS"
    ],
+   "a": "full power",
+   "b": "defrost: on and off",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "That's what the defrost setting is for. It uses low power, or switches the magnetron on and off, giving heat time to spread into the parts that are still frozen."
+  },
+  {
+   "template": "mw_superheat",
+   "bg": "kitchen",
+   "chapter": "SUPERHEATED WATER",
+   "title": [
+    "CALM... THEN",
+    "BOIL!"
+   ],
+   "calm": "no bubbles yet",
+   "burst": "sudden boil!",
+   "source": "Wikipedia, Superheating",
+   "narration": "Microwaves have one more trick. In rare cases, water in a very smooth cup heats slightly past boiling without forming bubbles. Disturb it, and it can flash into a violent boil."
+  },
+  {
+   "template": "compare",
+   "bg": "kitchen",
+   "chapter": "WHY SMOOTH CUPS",
+   "title": [
+    "SCRATCHES HELP"
+   ],
    "left": {
-    "object": "high_voltage",
-    "label": "full power",
+    "object": "teacup_without_handle",
+    "label": "smooth cup",
     "good": false
    },
    "right": {
-    "object": "hourglass_not_done",
-    "label": "defrost",
+    "object": "hot_beverage",
+    "label": "old mug",
     "good": true
    },
+   "source": "Wikipedia, Superheating",
+   "narration": "Scratches and chips trap tiny pockets of air that start bubbles. So it's mostly a smooth-container problem, and more likely when a forgotten cup of coffee gets reheated again and again."
+  },
+  {
+   "template": "mw_egg",
+   "bg": "kitchen",
+   "chapter": "SEALED UP",
+   "title": [
+    "EGG PRESSURE"
+   ],
+   "label": "BANG",
    "source": "Wikipedia, Microwave oven",
-   "narration": "That's what the defrost setting is for. It uses low power, or switches the magnetron on and off, giving heat time to spread into the parts that are still frozen."
+   "narration": "Closed containers are trouble too. A whole egg in its shell traps the steam it makes. The pressure has nowhere to go, until the shell finally gives way."
   },
   {
    "template": "mw_door",
@@ -343,17 +416,31 @@
    "narration": "And the window? The door has a metal mesh with holes much smaller than those 12.2 centimetre waves. Light slips through so you can watch, but the microwaves stay inside."
   },
   {
-   "template": "number",
-   "bg": "lab",
+   "template": "mw_oven",
+   "bg": "kitchen",
+   "chapter": "NEVER RUN IT EMPTY",
+   "title": [
+    "NOTHING TO HEAT"
+   ],
+   "empty": true,
+   "labels": [
+    "magnetron",
+    "waveguide",
+    "metal walls",
+    "empty"
+   ],
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Running it empty? With nothing inside to absorb the energy, a standing wave forms. The energy reflects back and forth between the tube and the box, and the magnetron can overload and burn out."
+  },
+  {
+   "template": "mw_leak",
+   "bg": "kitchen",
    "chapter": "LEAK LIMITS",
    "title": [
     "TINY LEAK LIMIT"
    ],
-   "hero": "microwave_oven",
-   "from": 0,
-   "value": 5,
-   "unit": "mW/cm²",
-   "label": "U.S. leak limit",
+   "limit": "legal limit",
+   "distance": "5 cm",
    "source": "Wikipedia, Microwave oven",
    "narration": "A U.S. federal standard caps leakage at 5 milliwatts per square centimetre, measured about 5 centimetres from the oven, for its whole lifetime. And opening the door cuts power to the magnetron."
   },
@@ -392,46 +479,108 @@
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "template": "timeline",
+   "template": "process",
    "bg": "kitchen",
+   "chapter": "LET IT STAND",
+   "title": [
+    "WAIT A MINUTE"
+   ],
+   "steps": [
+    {
+     "object": "fire",
+     "label": "hot edges"
+    },
+    {
+     "object": "hourglass_not_done",
+     "label": "standing time"
+    },
+    {
+     "object": "bowl_with_spoon",
+     "label": "evened out"
+    }
+   ],
+   "helpers": [
+    {
+     "object": "thermometer",
+     "label": "conduction"
+    },
+    {
+     "object": "thermometer",
+     "label": "equalizes"
+    }
+   ],
+   "source": "Wikipedia, Microwave oven",
+   "narration": "That's also why so many instructions say to let food stand after cooking. A standing period gives the temperatures inside the food time to even out, from the hot edges toward the cold core."
+  },
+  {
+   "template": "mw_spencer",
+   "bg": "lab",
    "chapter": "A HAPPY ACCIDENT",
    "title": [
     "A MELTED BAR"
    ],
+   "year": "1945",
+   "label": "candy bar melts",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "It all started by accident. In 1945, engineer Percy Spencer noticed a radar set melting a candy bar in his pocket. The first food he cooked on purpose was popcorn."
+  },
+  {
+   "template": "mw_radarange",
+   "bg": "kitchen",
+   "chapter": "THE FIRST ONE",
+   "title": [
+    "THE RADARANGE"
+   ],
+   "height": "1.8 m",
+   "weight": 340,
+   "unit": "kg",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "In 1947 came the Radarange: almost 1.8 metres tall, 340 kilograms, and water cooled. It used about three times the power of a microwave today."
+  },
+  {
+   "template": "mw_homes",
+   "bg": "kitchen",
+   "chapter": "EVERY KITCHEN",
+   "title": [
+    "1% TO 90%"
+   ],
    "items": [
     {
-     "object": "candy",
-     "label": "candy bar melts",
-     "value": 1945
+     "year": 1971,
+     "value": 1,
+     "label": "of U.S. homes"
     },
     {
-     "object": "radio",
-     "label": "Radarange",
-     "value": 1947
+     "year": 1986,
+     "value": 25,
+     "label": "of U.S. homes"
     },
     {
-     "object": "microwave_oven",
-     "label": "home model",
-     "value": 1967
+     "year": 1997,
+     "value": 90,
+     "prefix": "over ",
+     "label": "of U.S. homes"
     }
    ],
    "source": "Wikipedia, Microwave oven",
-   "narration": "It started by accident. In 1945, engineer Percy Spencer noticed a radar set melting a candy bar in his pocket. The first Radarange went on sale in 1947, and a home model in 1967."
+   "narration": "Homes took a while. About 1 percent of U.S. households had a microwave in 1971, roughly 25 percent by 1986, and over 90 percent by 1997."
   },
   {
-   "template": "number",
-   "bg": "lab",
-   "chapter": "THE FIRST ONE",
+   "template": "mw_homes",
+   "bg": "kitchen",
+   "chapter": "EVERYWHERE NOW",
    "title": [
-    "340 KG OVEN"
+    "95% OF KITCHENS"
    ],
-   "hero": "radio",
-   "from": 0,
-   "value": 340,
-   "unit": "kg",
-   "label": "first Radarange",
+   "items": [
+    {
+     "year": 2008,
+     "value": 95,
+     "label": "of kitchens"
+    }
+   ],
    "source": "Wikipedia, Microwave oven",
-   "narration": "That first Radarange stood almost 1.8 metres tall and weighed about 340 kilograms. It used 3 kilowatts, roughly three times as much as a microwave today."
+   "narration": "Today they're everywhere. In Australia, a 2008 market study found a microwave in 95 percent of kitchens, and 83 percent of those ovens got used every single day."
   },
   {
    "template": "outro",
@@ -447,13 +596,13 @@
  "claims": [
   {
    "claim": "Consumer microwave ovens typically work at a nominal 2.45 gigahertz (GHz), a wavelength of 12.2 centimetres.",
-   "scene": 6,
+   "scene": 5,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
    "claim": "Consumer ovens work around 2.45 GHz, a wavelength of 12.2 cm.",
-   "scene": 7,
+   "scene": 6,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
@@ -465,19 +614,19 @@
   },
   {
    "claim": "Polar molecules such as water rotate as they try to align with the alternating field; rotating molecules push, pull and collide with other molecules, distributing the energy as heat.",
-   "scene": 8,
+   "scene": 7,
    "url": "https://en.wikipedia.org/wiki/Dielectric_heating",
    "source": "Wikipedia, Dielectric heating"
   },
   {
    "claim": "It is a common misconception that microwave ovens heat food at a special resonance of water molecules; all polar molecules participate, over a wide range of frequencies.",
-   "scene": 9,
+   "scene": 8,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
    "claim": "Dipole rotation operates most effectively on liquid water, and much less so on fats and sugars, because fats and sugar molecules are far less polar than water molecules.",
-   "scene": 10,
+   "scene": 9,
    "url": "https://en.wikipedia.org/wiki/Dielectric_heating",
    "source": "Wikipedia, Dielectric heating"
   },
@@ -495,67 +644,61 @@
   },
   {
    "claim": "With the turntable removed, food such as marshmallows cooks fastest at the antinodes, where it begins to melt; the distance between two such spots is half the wavelength (about 6.1 cm for 12.2 cm waves); multiplying the wavelength by the frequency gives the speed of light, often with less than 5% error.",
-   "scene": 16,
+   "scene": 20,
    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
    "source": "Wikipedia, Speed of light"
   },
   {
    "claim": "The distance between two melted spots is half the wavelength, about 6.1 cm; multiplying the wavelength by the frequency gives the speed of light, often with less than 5% error.",
-   "scene": 17,
+   "scene": 21,
    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
    "source": "Wikipedia, Speed of light"
   },
   {
    "claim": "Uneven energy distribution is reduced by a stirrer or a turntable that turns the food; heating can be more even if food is not centered on the turntable tray.",
-   "scene": 18,
-   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
-   "source": "Wikipedia, Microwave oven"
-  },
-  {
-   "claim": "Microwave heating is more efficient on liquid water than on frozen water, where the movement of molecules is more restricted.",
-   "scene": 19,
-   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
-   "source": "Wikipedia, Microwave oven"
-  },
-  {
-   "claim": "Microwave ovens set at too-high power levels may start to cook the edges of frozen food while the inside remains frozen.",
-   "scene": 20,
-   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
-   "source": "Wikipedia, Microwave oven"
-  },
-  {
-   "claim": "Defrost settings use low power levels or repeatedly turn the power off and on, allowing time for heat to be conducted within frozen foods.",
    "scene": 22,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "claim": "The door mesh perforations are much smaller than the 12.2 cm wavelength, so microwave radiation cannot pass through the door, while visible light can.",
-   "scene": 23,
+   "claim": "Microwave heating is more efficient on liquid water than on frozen water, where the movement of molecules is more restricted.",
+   "scene": 24,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "claim": "In 1945 Percy Spencer noticed microwaves from an active radar set melting a candy bar in his pocket; in 1947 Raytheon built the Radarange, the first commercially available microwave oven; in 1967 the first popular home countertop model was introduced.",
-   "scene": 26,
+   "claim": "Microwave ovens set at too-high power levels may start to cook the edges of frozen food while the inside remains frozen.",
+   "scene": 25,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "claim": "The 1947 Radarange was almost 1.8 metres tall, weighed 340 kilograms and consumed 3 kilowatts, about three times as much as today's microwave ovens.",
+   "claim": "Defrost settings use low power levels or repeatedly turn the power off and on, allowing time for heat to be conducted within frozen foods.",
    "scene": 27,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "claim": "Consumer household microwave ovens usually come with a cooking power of between 600 and 1200 watts; the magnetron is cycled on and off every few seconds rather than lowering the intensity.",
-   "scene": 21,
+   "claim": "The door mesh perforations are much smaller than the 12.2 cm wavelength, so microwave radiation cannot pass through the door, while visible light can.",
+   "scene": 31,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
-   "claim": "In 1940, at the University of Birmingham, Randall and Harry Boot produced a working cavity magnetron prototype that produced microwaves for radar; Raytheon filed a patent for Spencer's microwave cooking process in 1945.",
-   "scene": 5,
+   "claim": "In 1945 Percy Spencer noticed microwaves from an active radar set melting a candy bar in his pocket; in 1947 Raytheon built the Radarange, the first commercially available microwave oven; in 1967 the first popular home countertop model was introduced.",
+   "scene": 36,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "The 1947 Radarange was almost 1.8 metres tall, weighed 340 kilograms and consumed 3 kilowatts, about three times as much as today's microwave ovens.",
+   "scene": 37,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "Consumer household microwave ovens usually come with a cooking power of between 600 and 1200 watts; the magnetron is cycled on and off every few seconds rather than lowering the intensity.",
+   "scene": 26,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
@@ -573,15 +716,99 @@
   },
   {
    "claim": "A U.S. Federal Standard limits leakage to 5 milliwatts per square centimeter at approximately 5 cm from the surface of the oven throughout its lifetime; safety interlocks remove power from the magnetron if the door is opened.",
-   "scene": 24,
+   "scene": 33,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
   },
   {
    "claim": "2.45 GHz microwaves penetrate only about 1 cm into most foods; the wavelength is 12.2 cm; microwave heating is more efficient on liquid water than on frozen water; uneven distribution of microwave energy causes uneven heating.",
-   "scene": 25,
+   "scene": 34,
    "url": "https://en.wikipedia.org/wiki/Microwave_oven",
    "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "Cookware used in a microwave oven is often much cooler than the food because the cookware is transparent to microwaves, which penetrate the cookware and heat only the food, although the hot food heats the cookware to some extent.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 10
+  },
+  {
+   "claim": "Large industrial / commercial ovens often use 915 MHz, a wavelength of 32.8 centimetres; the longer wavelength allows the initial heating effects to begin deeper within the food and become evenly spread within its bulk sooner.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 15
+  },
+  {
+   "claim": "Microwave ovens usually do not directly brown or caramelize food, since they rarely attain the necessary temperature; the Maillard reaction typically proceeds rapidly from around 140 to 165 °C, while water-rich food stays near the boiling temperature of water (100 °C).",
+   "url": "https://en.wikipedia.org/wiki/Maillard_reaction",
+   "source": "Wikipedia, Maillard reaction",
+   "scene": 16
+  },
+  {
+   "claim": "Microwave popcorn bags may contain a susceptor made from thin aluminium film; the metal film absorbs microwave energy efficiently, becomes extremely hot and radiates in the infrared, concentrating the heating of oil for popcorn.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 17
+  },
+  {
+   "claim": "In rare cases water can superheat when heated in a microwave oven in a container with a smooth surface, reaching slightly above its boiling point without bubbles; boiling can start explosively when the liquid is disturbed.",
+   "url": "https://en.wikipedia.org/wiki/Superheating",
+   "source": "Wikipedia, Superheating",
+   "scene": 28
+  },
+  {
+   "claim": "Closed containers, such as eggs, can explode when heated in a microwave oven due to the increased pressure from steam.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 30
+  },
+  {
+   "claim": "The first food deliberately cooked by Spencer was popcorn; in 1945 microwaves from an active radar set melted a candy bar in his pocket.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 36
+  },
+  {
+   "claim": "By 1986, roughly 25% of households in the U.S. owned a microwave oven, up from about 1% in 1971; over 90% of American households owned a microwave oven in 1997.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 38
+  },
+  {
+   "claim": "Uneven distribution is reduced by a stirrer, a type of fan that reflects microwave energy to different parts of the oven as it rotates; a motor driven mode stirrer in the top of the oven cavity rotated allowing the food to remain stationary.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 23
+  },
+  {
+   "claim": "A standing period after cooking to allow temperatures in the food to equalize is recommended.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 35
+  },
+  {
+   "claim": "Frozen meals, pies, and microwave popcorn bags may contain a susceptor made from thin aluminium film in the packaging or on a small paper tray, browning surfaces of frozen foods; heating packages or trays containing susceptors are discarded after a single use.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 18
+  },
+  {
+   "claim": "The chance of superheating is greater with smooth containers, because scratches or chips can house small pockets of air, which serve as nucleation points; superheating is more likely after repeated heating and cooling cycles, as when a forgotten coffee cup is re-heated.",
+   "url": "https://en.wikipedia.org/wiki/Superheating",
+   "source": "Wikipedia, Superheating",
+   "scene": 29
+  },
+  {
+   "claim": "If the microwave oven is run without an object to absorb the radiation, a standing wave forms; the energy is reflected back and forth between the tube and the cooking chamber, which may cause the tube to overload and burn out.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 32
+  },
+  {
+   "claim": "In Australia, a 2008 market research study found that 95% of kitchens contained a microwave oven and that 83% of them were used daily.",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven",
+   "scene": 39
   }
  ],
  "youtube": {

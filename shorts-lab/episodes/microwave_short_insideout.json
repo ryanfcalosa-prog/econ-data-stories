@@ -1,0 +1,111 @@
+{
+ "title": "Microwaves Don't Cook From the Inside Out",
+ "format": "short",
+ "faces": false,
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "microwave_oven",
+   "title": [
+    "INSIDE OUT?",
+    "NOPE."
+   ],
+   "narration": "People say microwaves cook food from the inside out. They don't. So why is the middle of your leftovers still cold?"
+  },
+  {
+   "template": "mw_plate",
+   "bg": "kitchen",
+   "chapter": "THE PROOF",
+   "title": [
+    "HOT RING,",
+    "COLD CORE"
+   ],
+   "hot": "scalding edge",
+   "cold": "still frozen",
+   "narration": "A thermal camera shows what's really going on: a hot ring around the outside, and a cold core in the middle."
+  },
+  {
+   "template": "mw_depth",
+   "bg": "kitchen",
+   "chapter": "ONLY 1 CM",
+   "title": [
+    "SHALLOW WAVES"
+   ],
+   "depth_label": "about 1 cm",
+   "inner_label": "rest: conduction",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Home microwaves only reach about 1 centimetre into most foods. Everything deeper has to wait for the heat to crawl inward by conduction."
+  },
+  {
+   "template": "mw_ice",
+   "bg": "micro",
+   "chapter": "FROZEN FOOD",
+   "title": [
+    "ICE CAN'T SPIN"
+   ],
+   "ice_text": "ice: locked in place",
+   "water_text": "liquid: spins freely",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "Frozen food is even worse. In ice, the water molecules are locked in place and heat poorly, while liquid water heats far more efficiently."
+  },
+  {
+   "template": "mw_defrost",
+   "bg": "kitchen",
+   "chapter": "THE FIX",
+   "title": [
+    "SLOW WINS"
+   ],
+   "a": "full power",
+   "b": "defrost: on and off",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "That's why defrost runs at low power or switches on and off. It gives heat time to spread into the frozen parts."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "microwave_oven",
+   "title": [
+    "STIR OR",
+    "JUST WAIT?"
+   ],
+   "narration": "So it isn't inside out. It's outside in. Do you stir halfway through, or just wait?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Despite the common misconception that microwaved food cooks from the inside out, 2.45 GHz microwaves can only penetrate approximately 1 cm into most foods; the inside portions of thicker foods are mainly heated by heat conducted from the outer 1 cm.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "Microwave heating is more efficient on liquid water than on frozen water, where the movement of molecules is more restricted.",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "Defrost settings either use low power levels or repeatedly turn the power off and on, to allow time for heat to be conducted within frozen foods.",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  }
+ ],
+ "youtube": {
+  "title": "Microwaves Don't Cook From the Inside Out",
+  "description": "Why your leftovers are scalding on the edges and frozen in the middle. Full video: {LONG_URL}",
+  "hashtags": [
+   "#science",
+   "#microwave",
+   "#shorts"
+  ],
+  "tags": [
+   "microwave",
+   "inside out myth",
+   "why is my food cold in the middle",
+   "kitchen science",
+   "molipedia"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "title": "Measure the Speed of Light With Marshmallows",
+ "format": "short",
+ "faces": false,
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "microwave_oven",
+   "title": [
+    "LIGHT SPEED",
+    "IN A MICROWAVE?"
+   ],
+   "narration": "You can measure the speed of light with a microwave and a plate of marshmallows. No lab, no laser. Here's how it works."
+  },
+  {
+   "template": "mw_wavelength",
+   "bg": "lab",
+   "chapter": "THE WAVES",
+   "title": [
+    "12.2 CM WAVES"
+   ],
+   "value": 12.2,
+   "unit": "cm",
+   "label": "one wavelength",
+   "source": "Wikipedia, Microwave oven",
+   "narration": "A home microwave fills with waves about 12.2 centimetres long. They bounce off the metal walls and settle into a fixed pattern of hot and cold spots."
+  },
+  {
+   "template": "mw_standing",
+   "bg": "kitchen",
+   "chapter": "THE EXPERIMENT",
+   "title": [
+    "NO TURNTABLE"
+   ],
+   "mode": "marshmallow",
+   "spacing_text": "half a wavelength",
+   "source": "Wikipedia, Speed of light",
+   "narration": "Take the turntable out so nothing moves, and lay marshmallows across the floor. Heat them briefly. They melt first at the hot spots."
+  },
+  {
+   "template": "mw_wavelength",
+   "bg": "lab",
+   "chapter": "MEASURE IT",
+   "title": [
+    "ABOUT 6 CM"
+   ],
+   "value": 6.1,
+   "unit": "cm",
+   "label": "half a wavelength",
+   "half": true,
+   "source": "Wikipedia, Speed of light",
+   "narration": "The gap between two melted spots is half a wavelength, about 6 centimetres."
+  },
+  {
+   "template": "mw_light",
+   "bg": "lab",
+   "chapter": "DO THE MATH",
+   "title": [
+    "LIGHT SPEED!"
+   ],
+   "gap": "6.1 cm",
+   "wl": "12.2 cm",
+   "freq": "2.45 GHz",
+   "result": "≈ speed of light",
+   "source": "Wikipedia, Speed of light",
+   "narration": "Double it, then multiply by the frequency on the back of the oven, usually 2.45 gigahertz. You get the speed of light, often within 5 percent."
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "microwave_oven",
+   "title": [
+    "WOULD YOU",
+    "TRY IT?"
+   ],
+   "narration": "So the speed of light was hiding in your kitchen all along. Would you try it?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Consumer ovens work around 2.45 GHz, a wavelength of 12.2 cm; microwaves reflect inside the metal cooking chamber.",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+   "source": "Wikipedia, Microwave oven"
+  },
+  {
+   "claim": "With the turntable removed so that the food does not move, food such as marshmallows cooks fastest at the antinodes, where it begins to melt.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+   "source": "Wikipedia, Speed of light"
+  },
+  {
+   "claim": "The distance between two such spots is half the wavelength of the microwaves (about 6.1 cm for 12.2 cm waves).",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+   "source": "Wikipedia, Speed of light"
+  },
+  {
+   "claim": "Multiplying the wavelength by the microwave frequency (usually displayed on the back of the oven, typically 2450 MHz, i.e. 2.45 GHz) gives the speed of light, often with less than 5% error.",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+   "source": "Wikipedia, Speed of light"
+  }
+ ],
+ "youtube": {
+  "title": "Measure the Speed of Light With Marshmallows",
+  "description": "All you need is a microwave, a tray of marshmallows and a ruler. Full video: {LONG_URL}",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#shorts"
+  ],
+  "tags": [
+   "speed of light",
+   "microwave experiment",
+   "marshmallow experiment",
+   "kitchen science",
+   "molipedia"
+  ]
+ }
+}

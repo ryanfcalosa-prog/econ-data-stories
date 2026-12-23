@@ -155,7 +155,8 @@
     "bg": "bg",
     "chapter": "text",
     "title": "lines",
-    "labels": "text_list"
+    "labels": "text_list",
+    "empty": "bool"
    },
    "custom": true
   },
@@ -212,6 +213,186 @@
     "title": "lines",
     "hole_label": "text",
     "wave_label": "text"
+   },
+   "custom": true
+  },
+  "mw_freq": {
+   "desc": "Microwave: oscilloscope of the field flipping, with the frequency counting up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "num",
+    "unit": "text",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "mw_wavelength": {
+   "desc": "Microwave: one wave laid along a ruler with a bracket marking a wavelength.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "num",
+    "unit": "text",
+    "label": "text",
+    "half": "bool"
+   },
+   "custom": true
+  },
+  "mw_light": {
+   "desc": "Microwave: marshmallow gap x 2 x frequency builds up to the speed of light.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "gap": "text",
+    "wl": "text",
+    "freq": "text",
+    "result": "text"
+   },
+   "custom": true
+  },
+  "mw_power": {
+   "desc": "Microwave: full power vs low power; low just cycles the magnetron on and off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "value": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "mw_leak": {
+   "desc": "Microwave: a leak meter 5 cm from the door, needle under the legal limit; door opens and power cuts.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "limit": "text",
+    "distance": "text"
+   },
+   "custom": true
+  },
+  "mw_radarange": {
+   "desc": "Microwave: the 1947 Radarange cabinet beside a person and a modern oven, with a weighing scale.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "height": "text",
+    "weight": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "mw_polar": {
+   "desc": "Microwave: a water molecule spins with the field while a fat molecule barely moves; heat bars.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mw_defrost": {
+   "desc": "Microwave: full power vs defrost on two frozen blocks; heat maps evolve differently.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mw_spencer": {
+   "desc": "Microwave: 1945 radar lab; waves from the radar melt a candy bar in a shirt pocket.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "year": "text",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "mw_superheat": {
+   "desc": "Microwave: superheated water in a smooth mug stays calm, then erupts when disturbed.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "calm": "text",
+    "burst": "text"
+   },
+   "custom": true
+  },
+  "mw_brown": {
+   "desc": "Microwave: food temperature stuck near 100 C versus the 140-165 C browning zone.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "stuck": "text",
+    "zone": "text"
+   },
+   "custom": true
+  },
+  "mw_susceptor": {
+   "desc": "Microwave: inside a popcorn bag, a metal-film susceptor heats up and radiates onto the kernels.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "film": "text",
+    "ir": "text"
+   },
+   "custom": true
+  },
+  "mw_homes": {
+   "desc": "Microwave: a 100-home grid that fills with microwaves year by year (share of households).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items"
+   },
+   "custom": true
+  },
+  "mw_egg": {
+   "desc": "Microwave: steam pressure builds inside a whole egg until the shell bursts.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "label": "text"
+   },
+   "custom": true
+  },
+  "mw_cookware": {
+   "desc": "Microwave: waves pass through the bowl and heat the food; the food then warms the bowl.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mw_915": {
+   "desc": "Microwave: home 2.45 GHz versus industrial 915 MHz; the longer wave heats deeper.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
    },
    "custom": true
   },

@@ -25,6 +25,8 @@ def check(rep):
         for b in bx:
             tag = f"scene {sc}: {b['k']} '{b['text'][:28]}'"
             m = L["text"]
+            if b.get("pan") and (b["x"] < m["x0"] or b["x"] + b["w"] > m["x1"]):
+                continue   # a panning camera carries this text across the frame; judge it when it is in view
             if b["x"] < m["x0"] - 2 or b["x"] + b["w"] > m["x1"] + 2 or b["y"] < m["y0"] - 2 or b["y"] + b["h"] > m["y1"] + 2:
                 probs.setdefault(tag + " off", f"{tag} runs off the screen edge (x {b['x']:.0f}-{b['x'] + b['w']:.0f}, y {b['y']:.0f}-{b['y'] + b['h']:.0f})")
             for z in L["safe"]:

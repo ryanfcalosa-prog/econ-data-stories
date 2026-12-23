@@ -11,7 +11,7 @@
     // Shorts: the wide stage is shown larger than the screen and the camera pans left to right
     // over the scene, so text stays readable and the story reads in order.
     const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
-    return `<g transform="translate(0 600) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
+    return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 34) => {
     if (k <= 0) return '';
@@ -250,7 +250,7 @@
       if (stir) {
         const cx = X0 + W / 2, cy = Y0 + H / 2;
         s += `<g transform="translate(${cx} ${cy}) rotate(${t * 220})" opacity="0.9">${[0, 1, 2, 3].map(i => `<path transform="rotate(${i * 90})" d="M0,0 C40,-30 150,-40 190,-10 C150,20 40,20 0,0 Z" fill="${lg('#DDE3E8', '#9AA3AE')}" stroke="#3E4650" stroke-width="6"/>`).join('')}<circle r="26" fill="#3E4650"/></g>`;
-        s += lab(cx, Y0 + H + 10, 'stirrer: spinning metal blades', seg(tl, 0.8, 1.3), '#B45309', 28);
+        s += lab(cx, Y0 - 50, 'stirrer: spinning metal blades', seg(tl, 0.8, 1.3), '#B45309', 28);
       } else if (!turn) {
         // a row of marshmallows (turntable removed): the ones sitting on hot spots puff up and melt first
         const by = Y0 + 100, melt = seg(tl, d * 0.3, d * 0.6);
@@ -431,7 +431,7 @@
         const k = eb(seg(tl, 0.4 + i * st * 0.55, 0.9 + i * st * 0.55));
         if (k > 0) {
           const cx = x + ws[i] / 2;
-          s += `<g transform="translate(${cx} ${200 + bob(t, 6, 2, i)}) scale(${k})">${sub ? MK.card(-ws[i] / 2 + 6, -90, ws[i] - 12, 170) : ''}${big(0, 24, txt, sub ? 64 : 70, sub ? '#FF8A1F' : '#FFF')}${sub ? small(0, 66, sub, 26) : ''}</g>`;
+          s += `<g transform="translate(${cx} ${200 + bob(t, 6, 2, i)}) scale(${k})">${sub ? MK.card(-ws[i] / 2 + 6, -90, ws[i] - 12, 170) : ''}${big(0, 10, txt, sub ? 54 : 70, sub ? '#FF8A1F' : '#FFF')}${sub ? small(0, 62, sub, 26) : ''}</g>`;
         }
         x += ws[i] + 20;
       });
@@ -729,6 +729,13 @@
     },
   };
 
+  function gauge(x, y, r, k, label) {
+    const a = lerp(-120, 120, clamp(k)) * Math.PI / 180;
+    let g = MK.card(x - r - 30, y - r - 70, 2 * r + 60, 2 * r + 110) + `<circle cx="${x}" cy="${y}" r="${r}" fill="#FFF" stroke="${INK}" stroke-width="7"/>`;
+    for (let i = 0; i <= 8; i++) { const b = lerp(-120, 120, i / 8) * Math.PI / 180; g += `<line x1="${x + Math.sin(b) * r * 0.82}" y1="${y - Math.cos(b) * r * 0.82}" x2="${x + Math.sin(b) * r * 0.97}" y2="${y - Math.cos(b) * r * 0.97}" stroke="${i > 5 ? '#E0464E' : INK}" stroke-width="5"/>`; }
+    g += `<line x1="${x}" y1="${y}" x2="${x + Math.sin(a) * r * 0.8}" y2="${y - Math.cos(a) * r * 0.8}" stroke="#E0464E" stroke-width="9" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="12" fill="${INK}"/>`;
+    return g + small(x, y - r - 22, label, 26);
+  }
   // ---------------------------------------------------------------- mw_egg
   // An egg in its shell: steam builds inside with nowhere to go, the shell strains, cracks and bursts.
   T.mw_egg = {
@@ -743,7 +750,7 @@
         s += `<g transform="translate(${cx + sh} ${cy}) scale(${sw})"><ellipse rx="170" ry="220" fill="${rg('#FFFFFF', '#FBF3E4', '#E6D3B3')}" stroke="#A8895C" stroke-width="9"/>
           <clipPath id="eggIn"><ellipse rx="150" ry="200"/></clipPath><g clip-path="url(#eggIn)" opacity="0.55"><ellipse cy="40" rx="80" ry="80" fill="#FFC93C"/>${Array.from({ length: 8 }, (_, i) => { const q = (t * (0.5 + pre) + i / 8) % 1; return `<circle cx="${(rnd(i) - 0.5) * 220}" cy="${180 - q * 360}" r="${10 + 16 * pre}" fill="#FFF" stroke="#9FB3C8" stroke-width="3"/>`; }).join('')}</g>
           ${pre > 0.6 ? `<path d="M-60,-150 l30,40 l-20,30 l40,30" fill="none" stroke="#6B4A1E" stroke-width="${8 * (pre - 0.6) * 2.5}" stroke-linecap="round" stroke-linejoin="round"/>` : ''}</g>`;
-        s += `<g transform="translate(1300 160)">${gauge(0, 80, 90, pre, 'steam pressure', '')}</g>`;
+        s += `<g transform="translate(1300 160)">${gauge(0, 80, 90, pre, 'steam pressure')}</g>`;
       } else {
         s += `<circle cx="${cx}" cy="${cy}" r="${100 + 500 * eo(b)}" fill="none" stroke="#FFF" stroke-width="${24 * (1 - b)}" opacity="${1 - b}"/>`;
         for (let i = 0; i < 14; i++) {

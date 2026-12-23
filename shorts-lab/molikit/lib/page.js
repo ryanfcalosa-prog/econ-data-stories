@@ -50,7 +50,7 @@
   }
   // boxes of every text element + the scene index, for the layout checker
   function measure() {
-    return [...document.querySelectorAll('[data-k]')].map(e => { const b = e.getBoundingClientRect(); return { k: e.dataset.k, text: e.textContent, x: b.x, y: b.y, w: b.width, h: b.height }; })
+    return [...document.querySelectorAll('[data-k]')].map(e => { const b = e.getBoundingClientRect(); return { k: e.dataset.k, text: e.textContent, x: b.x, y: b.y, w: b.width, h: b.height, pan: !!e.closest('[data-pan]') }; })
       .filter(b => b.w > 0 && b.h > 0);
   }
   Object.assign(MK, { setup, render, measure });

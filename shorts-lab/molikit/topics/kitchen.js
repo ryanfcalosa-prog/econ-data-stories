@@ -284,7 +284,7 @@
         s += `<ellipse cx="520" cy="400" rx="200" ry="14" fill="none" stroke="#9AA3AE" stroke-width="4"/>` + pan(520, 400 - up, gl * (0.85 + 0.15 * Math.sin(t * 5)));
         const k = eo(seg(tl, 0.8, 2)); s += `<rect x="1050" y="${380 - 300 * k}" width="120" height="${300 * k}" fill="${COLD}" ${st()}/><rect x="1270" y="${380 - 100 * k}" width="120" height="${100 * k}" fill="#F2A93B" ${st()}/>` + small(1110, 470, 'induction', 28, INK) + small(1330, 470, 'gas', 28, INK) + (k > 0.9 ? big(1220, 60, 'up to 3×', 50, '#1F5FB8') : '');
       } else {
-        const g = m === 'pan' ? seg(tl, 0.6, d * 0.6) : 0.6 + 0.3 * Math.sin(t * 3);
+        const g = m === 'pan' ? seg(tl, 0.6, d * 0.6) * (0.75 + 0.25 * Math.sin(t * 4)) : 0.6 + 0.3 * Math.sin(t * 3);
         s += `<ellipse cx="880" cy="400" rx="230" ry="16" fill="none" stroke="#9AA3AE" stroke-width="5"/>` + pan(880, 395, g, 420);
         s += steamW(880, 290, t, 6, 180, '#FFC9A8');
         if (m === 'field') { for (let i = 0; i < 6; i++) { const q = (t * 0.8 + i / 6) % 1; s += `<path d="M${700 + i * 70},${560 - q * 260} q20,-20 0,-40" fill="none" stroke="#7FC8F8" stroke-width="6" opacity="${1 - q}"/>`; } s += `<path d="M640,520 ${[...Array(10)].map((_, i) => `q24,${i % 2 ? 30 : -30} 48,0`).join(' ')}" fill="none" ${st('#C88A3A', 10)}/>`; for (let i = 0; i < 5; i++) s += `<ellipse cx="${720 + i * 80}" cy="350" rx="26" ry="10" fill="none" stroke="#FFE08A" stroke-width="5" stroke-dasharray="20 10" stroke-dashoffset="${-t * 80}"/>`; }

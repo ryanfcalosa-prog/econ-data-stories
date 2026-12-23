@@ -1,0 +1,19 @@
+TITLE
+How Does a Smoke Alarm Know There Is Smoke?
+
+DESCRIPTION
+One kind counts a tiny electric current made by a speck of americium. The other waits for light to bounce off smoke. Both react to particles, which is why dinner can set them off.
+
+Sources:
+• NIST: https://www.nist.gov/node/1876376
+• U.S. NRC: https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html
+• Explain that Stuff: https://www.explainthatstuff.com/smokedetector.html
+• IAFC: https://www.iafc.org/topics-and-tools/resources/resource/understanding-smoke-alarm-technologies
+• NIST: https://www.nist.gov/fire/history/2010s/upgraded-smoke-alarm-performance-standards-2010s
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #smokealarm #howitworks
+
+TAGS
+smoke detector, how smoke alarms work, smoke alarm cooking, molipedia

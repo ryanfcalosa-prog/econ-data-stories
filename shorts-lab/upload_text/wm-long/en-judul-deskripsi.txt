@@ -1,0 +1,20 @@
+TITLE
+It's Not Just the Soap: What a Washing Machine Really Does
+
+DESCRIPTION
+Time, temperature, motion and chemistry share the work. Agitators, impellers and tumbling drums supply the motion, and the spin sends the water off in straight lines.
+
+Sources:
+• Kärcher: https://www.kaercher.com/us/en/home-and-garden/know-how/the-sinners-circle-c3779
+• Whirlpool: https://www.whirlpool.com/blog/washers-and-dryers/impeller-vs-agitator.html
+• Penn State EGEE 102: https://courses.ems.psu.edu/egee102/node/2404
+• ENERGY STAR: https://www.energystar.gov/products/clothes_washers
+• Explain that Stuff: https://explainthatstuff.com/centrifuges.html
+• Tom's Guide: https://www.tomsguide.com/home/home-appliances/how-much-laundry-can-you-fit-into-a-full-load-and-still-get-your-items-clean
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #laundry #howitworks
+
+TAGS
+washing machine, how a washing machine works, laundry science, molipedia

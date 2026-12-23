@@ -145,5 +145,110 @@
   "text": "upload_text/ns-short-egg",
   "kind": "short",
   "long_folder": "20261231-01-nonstick-pan"
+ },
+ {
+  "folder": "20270101-01-falling-cat",
+  "build": "ct-long",
+  "text": "upload_text/ct-long",
+  "kind": "long",
+  "long_folder": "20270101-01-falling-cat"
+ },
+ {
+  "folder": "20270101-02-falling-cat-short1",
+  "build": "ct-short-front",
+  "text": "upload_text/ct-short-front",
+  "kind": "short",
+  "long_folder": "20270101-01-falling-cat"
+ },
+ {
+  "folder": "20270101-03-falling-cat-short2",
+  "build": "ct-short-spin",
+  "text": "upload_text/ct-short-spin",
+  "kind": "short",
+  "long_folder": "20270101-01-falling-cat"
+ },
+ {
+  "folder": "20270102-01-popcorn",
+  "build": "po-long",
+  "text": "upload_text/po-long",
+  "kind": "long",
+  "long_folder": "20270102-01-popcorn"
+ },
+ {
+  "folder": "20270102-02-popcorn-short1",
+  "build": "po-short-jump",
+  "text": "upload_text/po-short-jump",
+  "kind": "short",
+  "long_folder": "20270102-01-popcorn"
+ },
+ {
+  "folder": "20270102-03-popcorn-short2",
+  "build": "po-short-hull",
+  "text": "upload_text/po-short-hull",
+  "kind": "short",
+  "long_folder": "20270102-01-popcorn"
+ },
+ {
+  "folder": "20270103-01-glass",
+  "build": "gs-long",
+  "text": "upload_text/gs-long",
+  "kind": "long",
+  "long_folder": "20270103-01-glass"
+ },
+ {
+  "folder": "20270103-02-glass-short1",
+  "build": "gs-short-clear",
+  "text": "upload_text/gs-short-clear",
+  "kind": "short",
+  "long_folder": "20270103-01-glass"
+ },
+ {
+  "folder": "20270103-03-glass-short2",
+  "build": "gs-short-tempered",
+  "text": "upload_text/gs-short-tempered",
+  "kind": "short",
+  "long_folder": "20270103-01-glass"
+ },
+ {
+  "folder": "20270104-01-smoke-alarm",
+  "build": "sd-long",
+  "text": "upload_text/sd-long",
+  "kind": "long",
+  "long_folder": "20270104-01-smoke-alarm"
+ },
+ {
+  "folder": "20270104-02-smoke-alarm-short1",
+  "build": "sd-short-ion",
+  "text": "upload_text/sd-short-ion",
+  "kind": "short",
+  "long_folder": "20270104-01-smoke-alarm"
+ },
+ {
+  "folder": "20270104-03-smoke-alarm-short2",
+  "build": "sd-short-cooking",
+  "text": "upload_text/sd-short-cooking",
+  "kind": "short",
+  "long_folder": "20270104-01-smoke-alarm"
+ },
+ {
+  "folder": "20270105-01-washing-machine",
+  "build": "wm-long",
+  "text": "upload_text/wm-long",
+  "kind": "long",
+  "long_folder": "20270105-01-washing-machine"
+ },
+ {
+  "folder": "20270105-02-washing-machine-short1",
+  "build": "wm-short-spin",
+  "text": "upload_text/wm-short-spin",
+  "kind": "short",
+  "long_folder": "20270105-01-washing-machine"
+ },
+ {
+  "folder": "20270105-03-washing-machine-short2",
+  "build": "wm-short-circle",
+  "text": "upload_text/wm-short-circle",
+  "kind": "short",
+  "long_folder": "20270105-01-washing-machine"
  }
 ]

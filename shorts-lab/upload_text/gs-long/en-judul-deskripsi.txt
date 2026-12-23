@@ -1,0 +1,21 @@
+TITLE
+Glass Is Made of Sand. So Why Can You See Through It?
+
+DESCRIPTION
+Sand scatters light, glass lets it through. Then why does glass break so easily, and why is phone glass so much tougher? Grains, an energy gap, surface flaws and a squeezed skin explain all three.
+
+Sources:
+• Penn State MATSE 81: https://courses.ems.psu.edu/matse81/node/2154
+• Corning: https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html
+• Explain that Stuff: https://explainthatstuff.com/glass.html
+• Pilkington: https://www.pilkington.com/en/gbl/about-us/pilkington-history/invention-of-float-glass
+• Scientific American: https://www.scientificamerican.com/article/fact-fiction-glass-liquid/
+• Corning: https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html
+• Scientific American: https://www.scientificamerican.com/article/how-is-tempered-glass-mad/
+
+Illustrations include Microsoft Fluent Emoji (MIT License).
+
+#science #glass #physics
+
+TAGS
+glass, why is glass transparent, tempered glass, molipedia

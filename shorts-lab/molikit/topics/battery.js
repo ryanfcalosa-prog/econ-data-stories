@@ -7,7 +7,7 @@
   const { INK, clamp, seg, eo, eio, eb, lerp, bob, rnd, esc, rg, lg } = MK;
   const WS = { w: 1760, h: 600 };
   function wide(L, inner) {
-    if (L.name === 'long') return `<g transform="translate(80 262)">${inner}</g>`;
+    if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
@@ -392,7 +392,7 @@
       const k = seg(tl, 0.5, d * 0.85), X0 = 220, X1 = 1200, Y0 = 520, Y1 = 80;
       const f = u => u < 0.4 ? 80 * (u / 0.4) : 80 + 20 * (1 - Math.exp(-(u - 0.4) * 4)) / (1 - Math.exp(-2.4));
       let s = MK.card(140, 20, 1120, 570) + `<line x1="${X0}" y1="${Y0}" x2="${X1}" y2="${Y0}" stroke="${INK}" stroke-width="5"/><line x1="${X0}" y1="${Y0}" x2="${X0}" y2="${Y1}" stroke="${INK}" stroke-width="5"/>`;
-      s += `<line x1="${X0}" y1="${lerp(Y0, Y1, 0.8)}" x2="${X1}" y2="${lerp(Y0, Y1, 0.8)}" stroke="#E0464E" stroke-width="3" stroke-dasharray="10 10"/>` + small(X0 - 50, lerp(Y0, Y1, 0.8) + 10, '80%', 26, INK) + small(700, 570, 'time', 26, INK);
+      s += `<line x1="${X0}" y1="${lerp(Y0, Y1, 0.8)}" x2="${X1}" y2="${lerp(Y0, Y1, 0.8)}" stroke="#E0464E" stroke-width="3" stroke-dasharray="10 10"/>` + small(X0 - 50, lerp(Y0, Y1, 0.8) + 10, '80%', 26, INK) + small(700, 540, 'time', 26, INK);
       let path = '';
       for (let i = 0; i <= 50; i++) { const u = i / 50 * k; path += (i ? 'L' : 'M') + lerp(X0, X1, u).toFixed(1) + ',' + lerp(Y0, Y1, f(u) / 100).toFixed(1); }
       s += `<path d="${path}" fill="none" stroke="${k < 0.4 ? '#FF8A1F' : '#3E7DD9'}" stroke-width="10" stroke-linecap="round"/>`;

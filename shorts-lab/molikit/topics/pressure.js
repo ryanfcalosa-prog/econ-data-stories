@@ -5,7 +5,7 @@
   const { INK, clamp, seg, eo, eio, eb, lerp, bob, rnd, esc, rg, lg } = MK;
   const WS = { w: 1760, h: 600 };
   function wide(L, inner) {
-    if (L.name === 'long') return `<g transform="translate(80 262)">${inner}</g>`;
+    if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
@@ -229,7 +229,7 @@
         g += `<path d="M${-100 * (1 - lvl)},${-200 + 190 * lvl} L${100 * (1 - lvl)},${-200 + 190 * lvl} L8,-6 L-8,-6 Z" fill="${col}"/>`;
         g += `<path d="M${-100 * lvl},${210 - 180 * lvl} L${100 * lvl},${210 - 180 * lvl} L100,210 L-100,210 Z" fill="${col}"/>`;
         if (lvl < 1) g += `<line x1="0" y1="0" x2="0" y2="${210 - 180 * lvl}" stroke="${col}" stroke-width="5"/>`;
-        return g + `</g>` + small(x, 570, txt, 36, INK);
+        return g + `</g>` + small(x, 548, txt, 34, INK);
       };
 
       let s = glass(420, clamp(k), p.a || '212°F', '#8FC4F5') + glass(900, clamp(k * r), p.b || '250°F', '#FF8A1F');

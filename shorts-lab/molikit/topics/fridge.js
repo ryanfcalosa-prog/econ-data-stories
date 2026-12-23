@@ -8,7 +8,7 @@
   const { INK, clamp, seg, eo, eio, eb, lerp, bob, rnd, esc, rg, lg } = MK;
   const WS = { w: 1760, h: 600 };
   function wide(L, inner) {
-    if (L.name === 'long') return `<g transform="translate(80 262)">${inner}</g>`;
+    if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
@@ -316,8 +316,8 @@
       for (let i = 0; i < 4; i++) s += wisp(260 + i * 70, 260, t, i, 1, '#E3E7EB');
       s += `<path d="M190,520 q20,-40 0,-60 q30,20 30,60 M300,520 q20,-40 0,-60 q30,20 30,60 M410,520 q20,-40 0,-60 q30,20 30,60" fill="#FF8A1F" stroke="#B4501F" stroke-width="4"/>`;
       s += thermo(700, 470, 330, lerp(0.35, 0.95, (temp - 150) / 70), '#E0464E');
-      s += big(700, 90, Math.round(temp) + '°' + (p.unit || 'F'), 70);
-      if (p.note) s += lab(1110, 560, p.note, seg(tl, d * 0.65, d * 0.65 + 0.5), '#2F6FD9', 30);
+      s += big(700, 115, Math.round(temp) + '°' + (p.unit || 'F'), 70);
+      if (p.note) s += lab(1110, 520, p.note, seg(tl, d * 0.65, d * 0.65 + 0.5), '#2F6FD9', 30);
       return out(p, s, tl, L, 'outdoors');
     },
   };

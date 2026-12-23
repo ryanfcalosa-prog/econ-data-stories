@@ -210,23 +210,15 @@
    "source": "Smithsonian, The Ice King Cometh"
   },
   {
-   "template": "compare",
+   "template": "fr_downhill",
    "bg": "kitchen",
    "chapter": "THE BREAKTHROUGH",
    "title": [
     "HEAT ON COMMAND"
    ],
-   "left": {
-    "object": "ice",
-    "label": "buy winter",
-    "good": false
-   },
-   "right": {
-    "object": "fridge",
-    "label": "move heat",
-    "good": true
-   },
-   "narration": "Still, you were buying winter by the block. The real breakthrough was making heat leave on command, with a trick your own body already uses every summer."
+   "narration": "Still, you were buying winter by the block. The real breakthrough was making heat leave on command, with a trick your own body already uses every summer.",
+   "mode": "pump",
+   "a": "heat leaves on command"
   },
   {
    "template": "fr_sweat",

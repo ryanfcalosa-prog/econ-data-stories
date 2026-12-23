@@ -7,7 +7,7 @@
   const WS = { w: 1760, h: 600 };
   // place the wide stage: long = full width under the title; short = scaled into the middle band
   function wide(L, inner) {
-    if (L.name === 'long') return `<g transform="translate(80 262)">${inner}</g>`;
+    if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     // Shorts: the wide stage is shown larger than the screen and the camera pans left to right
     // over the scene, so text stays readable and the story reads in order.
     const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));

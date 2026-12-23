@@ -14,7 +14,8 @@
   function sceneFrame(S, i, tl, t) {
     const { L, spec, tl: TL } = S, p = spec.scenes[i], d = TL.durs[i];
     const tpl = MK.TEMPLATES[p.template];
-    MK.SCENE_K = d > 0 ? Math.min(1, Math.max(0, tl / d)) : 0;   // scene progress, for camera moves
+    MK.SCENE_K = d > 0 ? Math.min(1, Math.max(0, tl / d)) : 0;
+    MK.SCENE_TL = tl;   // scene progress, for camera moves
     const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
     const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
     const bgName = p.bg || r.bg || 'kitchen';
@@ -24,6 +25,11 @@
     s += MK.pill(L, S.chapters[i], p.chapter, seg(tl, 0, 0.3)) + (r.over || '');
     return { s, noText: r.noText };
   }
+  // slow camera for the wide stage in long videos: a gentle push-in plus a sideways sway, so no scene is a still frame
+  MK.wideCam = (inner) => {
+    const tl = MK.SCENE_TL || 0, z = 1 + 0.025 * (MK.SCENE_K || 0), dx = 22 * Math.sin(tl * 0.9), dy = -6 + 6 * Math.sin(tl * 0.6 + 1);
+    return `<g transform="translate(${960 + dx} ${462 + dy}) scale(${z}) translate(-880 -200)">${inner}</g>`;
+  };
   function render(S, t) {
     const durs = S.tl.durs;
     let acc = 0, i = 0;

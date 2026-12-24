@@ -1,0 +1,117 @@
+{
+ "title": "How Fast Does Your Touchscreen See Your Finger?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "How Fast Does Your Touchscreen See Your Finger? #shorts",
+  "description": "A touch controller reports your finger many times per second. Here is why 60 Hz, 150 Hz, 240 Hz and a 35 millisecond latency limit matter.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#touchscreen",
+   "#technology"
+  ],
+  "tags": [
+   "touch report rate",
+   "touchscreen latency",
+   "capacitive touch",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "mood": "think",
+   "title": [
+    "HOW FAST",
+    "DOES IT SEE?"
+   ],
+   "narration": "Your touchscreen reports your finger dozens of times a second. That is why a swipe can feel smooth instead of jumpy or delayed."
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "60 HZ",
+   "title": [
+    "60 REPORTS"
+   ],
+   "mode": "60",
+   "a": "60 Hz",
+   "narration": "Microsoft requires a touch controller to report at least 60 times per second. Each report is a fresh position for the system.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "150 HZ",
+   "title": [
+    "150 REPORTS"
+   ],
+   "mode": "150",
+   "a": "150 Hz",
+   "narration": "Some phone controllers report above 150 Hz. More reports per second give the system fresher position data to work with.",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "240 HZ",
+   "title": [
+    "240 REPORTS"
+   ],
+   "mode": "240",
+   "a": "240 Hz",
+   "narration": "A flexible controller can reach 240 Hz. That helps with fast swipes, quick pinches, and sudden changes in direction.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "LATENCY",
+   "title": [
+    "35 MS"
+   ],
+   "mode": "latency",
+   "a": "35 ms",
+   "narration": "Microsoft caps reporting latency at 35 milliseconds while contacts are present. That keeps the delay between your finger and the image short.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So the screen is not just sensing. It is reporting fast enough to keep up. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The touch controller must be capable of providing accurate touch report updates at a minimum of 60 Hz.",
+   "scene": 2,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "Report rate of >150Hz in Active Mode",
+   "scene": 3,
+   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "claim": "Flexible Report rate of 240Hz",
+   "scene": 4,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "When contacts are present on the touch screen, the reporting latency shall not exceed 35 msec.",
+   "scene": 5,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  }
+ ]
+}

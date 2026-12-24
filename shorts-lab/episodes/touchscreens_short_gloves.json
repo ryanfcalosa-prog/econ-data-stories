@@ -1,0 +1,105 @@
+{
+ "title": "Why a Glove Stops Your Touchscreen",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why a Glove Stops Your Touchscreen #shorts",
+  "description": "A capacitive screen needs a conductive path to your finger. Wool blocks the field, conductive thread restores it, and water can create a false touch.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#touchscreen",
+   "#science"
+  ],
+  "tags": [
+   "touchscreen gloves",
+   "capacitive touch",
+   "water rejection",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "mood": "think",
+   "title": [
+    "WHY GLOVES",
+    "BLOCK IT"
+   ],
+   "narration": "Why does a glove stop your phone screen? The glass is fine. The problem is the electric field."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "GLOVES",
+   "title": [
+    "INSULATOR"
+   ],
+   "mode": "glove",
+   "a": "wool glove",
+   "b": "no field path",
+   "narration": "A wool glove is an insulator. It blocks your finger’s electric field from reaching the sensor grid under the glass, so nothing changes."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "THREAD",
+   "title": [
+    "THREAD BRIDGE"
+   ],
+   "mode": "thread",
+   "a": "conductive thread",
+   "b": "field path",
+   "narration": "Touchscreen gloves use conductive thread in the fingertips. That thread lets the field reach the grid again, so the touch registers."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "WATER",
+   "title": [
+    "FALSE TOUCH"
+   ],
+   "mode": "water",
+   "a": "water drop",
+   "b": "looks like a finger",
+   "narration": "Water is conductive too. A drop can look like a finger and cause a false touch, a jump, or a stuck cursor."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "REJECTION",
+   "title": [
+    "WET FINGER"
+   ],
+   "mode": "reject",
+   "a": "water rejection",
+   "b": "still tracks",
+   "narration": "Better controllers detect water and still track one wet finger, without false touches or broken lines, even in the rain."
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So gloves and water are the same story: the field needs a path. Full video linked below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The device supports multi finger glove operation and 2.5mm passive stylus.",
+   "scene": 2,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "The water rejection algorithm can detect water on the top of the screen and the device can still track one finger moving in the water without false touch or line breaking.",
+   "scene": 5,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  }
+ ]
+}

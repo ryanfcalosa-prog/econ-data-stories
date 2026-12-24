@@ -2376,6 +2376,144 @@
    },
    "custom": true
   },
+  "ts_history": {
+   "desc": "Touchscreen history: a 1965 cathode-ray touch display with wires across its face, one finger, one touch point, and a scan line.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "year": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_stack": {
+   "desc": "Touchscreen stack: cover glass, touch sensor and display; modes add a field, a latency pulse, a crack, a thin-glass arrow, a future in-cell sensor, or a resistive versus capacitive comparison.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ts_glass": {
+   "desc": "Cover glass: a pane dips into a molten salt bath while sodium ions leave and larger potassium ions enter; mode stress adds compression arrows on the surface.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "temp": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_ito": {
+   "desc": "ITO: a transparent conductive pane passes light while electrons move across it; modes brighten the light or bring a 2.5 mm passive stylus tip down to the pane.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_grid": {
+   "desc": "Mutual-capacitance grid: drive rows and sense columns cross; modes show idle nodes, a finger stealing field, row scanning, centroiding, pixel resolution, proximity, or a recap.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ts_report": {
+   "desc": "Report rate: a moving finger with a trail of position reports; 60, 150 and 240 Hz show denser reports, slow shows a sparse trail.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_glove": {
+   "desc": "Gloves and water: a finger over a node grid; modes show an insulating glove, conductive thread, a water drop that looks like a finger, or water rejection that still tracks one wet finger.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ts_noise": {
+   "desc": "Charger noise: a jagged noise wave couples into the sensor; filter mode sends it through a filter box and leaves a smooth touch signal.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_palm": {
+   "desc": "Palm rejection: a large palm contact and a smaller finger contact; modes show a suppressed palm, an accepted finger, or a hovering finger before contact.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ts_multi": {
+   "desc": "Multitouch: ten tracked points, two fingers with a ghost point, or a moving pinch and zoom.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_precision": {
+   "desc": "Touch precision: two fingers with a separation bracket, or a finger near the display edge with an accuracy circle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "ts_clean": {
+   "desc": "Cleaning and interference: a film, case, glove or stylus over the glass, or a cloth wiping smudges away.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "wm_load": {
    "desc": "Washer: a front-loading washer; a white shirt with a green grass stain flies in an arc into the open door. mode spin: the door is shut and the drum turns with clothes inside; clean: the shirt comes back out with no stain.",
    "fields": {

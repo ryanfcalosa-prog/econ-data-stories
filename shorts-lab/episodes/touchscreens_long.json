@@ -1,0 +1,688 @@
+{
+ "title": "How Your Touchscreen Knows Exactly Where You Touched",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Your Touchscreen Knows Exactly Where You Touched",
+  "description": "A touchscreen is a stack of glass, a transparent conductor, and a grid of tiny capacitors. This video follows the signal from your finger to the coordinates on the screen, then explains gloves, water, charger noise, palm rejection and report rate.",
+  "hashtags": [
+   "#science",
+   "#touchscreen",
+   "#technology"
+  ],
+  "tags": [
+   "touchscreen",
+   "capacitive touch",
+   "ITO",
+   "Gorilla Glass",
+   "touch sensor",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "mood": "think",
+   "title": [
+    "WHERE DID YOU",
+    "TOUCH?"
+   ],
+   "narration": "Your phone knows exactly where you touch, even though the glass never moves. It reads a tiny electrical change. How does a sheet of glass become a precise input device?"
+  },
+  {
+   "template": "ts_history",
+   "bg": "lab",
+   "chapter": "THE FIRST TOUCH",
+   "title": [
+    "1965, ONE TOUCH"
+   ],
+   "year": "1965",
+   "a": "one finger only",
+   "narration": "In 1965, E.A. Johnson built a touch display at the Royal Radar Establishment in England. Historians call it the first finger-driven touchscreen, and it could read only one touch at a time.",
+   "source": "Ars Technica, 2013"
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "THE STACK",
+   "title": [
+    "GLASS ON GLASS"
+   ],
+   "mode": "layers",
+   "a": "cover glass",
+   "narration": "A modern touchscreen is a stack of layers: cover glass, a touch sensor, and the display underneath. The top glass is only the window; the sensing happens below it."
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "THE GLASS",
+   "title": [
+    "GLASS ON TOP"
+   ],
+   "mode": "layers",
+   "a": "cover glass",
+   "narration": "The cover glass is toughened, a trick we covered in our glass video. For touch, what matters is simpler: glass doesn't conduct electricity, so the sensor has to work through it.",
+   "b": ""
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "THROUGH GLASS",
+   "title": [
+    "NO PRESS",
+    "NEEDED"
+   ],
+   "mode": "touch",
+   "a": "electric field",
+   "narration": "That's the trick. The sensor's electric field reaches up through the thin glass and a little beyond it. The glass never bends, clicks or conducts. It's just a window.",
+   "b": ""
+  },
+  {
+   "template": "ts_ito",
+   "bg": "lab",
+   "chapter": "THE SENSOR",
+   "title": [
+    "CLEAR METAL"
+   ],
+   "mode": "film",
+   "a": "ITO film",
+   "narration": "The sensor needs a conductor you can see through. Indium tin oxide is a transparent conductor used in touch panels, and it carries the tiny sensing currents without blocking the picture underneath.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ts_ito",
+   "bg": "lab",
+   "chapter": "LIGHT",
+   "title": [
+    "90% GETS THROUGH"
+   ],
+   "mode": "light",
+   "a": "90% light",
+   "narration": "A capacitive screen transmits almost 90 percent of the light from the display. That high clarity is one reason the picture can stay bright while the sensor sits over it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "THE GRID",
+   "title": [
+    "ROWS AND COLUMNS"
+   ],
+   "mode": "idle",
+   "a": "drive rows",
+   "b": "sense columns",
+   "narration": "Under the glass, rows and columns of transparent electrodes cross without touching. Each crossing forms a small capacitor, and the controller watches every one of them across the panel.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "NODES",
+   "title": [
+    "A TINY CAPACITOR"
+   ],
+   "mode": "nodes",
+   "a": "node capacitor",
+   "b": "sense column",
+   "narration": "The controller charges the grid. At every crossing, a small electric field links a drive row to a sense column, making a tiny capacitor the controller can read."
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "THE FINGER",
+   "title": [
+    "FIELD STEALER"
+   ],
+   "mode": "finger",
+   "a": "finger steals field",
+   "b": "lower capacitance",
+   "narration": "Your finger is conductive. Bring it close to the glass and it steals part of that electric field, lowering the capacitance at the node beneath it. That change is the signal."
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "THE SCAN",
+   "title": [
+    "ROW BY ROW"
+   ],
+   "mode": "scan",
+   "a": "scan each row",
+   "b": "read each column",
+   "narration": "The controller pulses rows in turn and reads each column. The node with the biggest capacitance change marks where your finger is, so the scan becomes a coordinate."
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "THE CENTER",
+   "title": [
+    "BETWEEN NODES"
+   ],
+   "mode": "centroid",
+   "a": "several nodes",
+   "b": "center point",
+   "narration": "A finger covers several nodes, not just a single node. The controller compares the changes across those nodes and computes a center point between them. That center becomes the cursor."
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "60 HZ",
+   "title": [
+    "SIXTY TIMES"
+   ],
+   "mode": "60",
+   "a": "60 Hz",
+   "narration": "Microsoft requires a touch controller to report at least 60 times per second. That rate keeps a moving finger from feeling laggy or jumpy on a certified Windows screen.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "FASTER",
+   "title": [
+    "150 HZ"
+   ],
+   "mode": "150",
+   "a": "150 Hz",
+   "narration": "Some phone controllers report above 150 Hz. More reports per second give the system fresher position data, so a fast swipe can be tracked smoothly in real time.",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "EVEN FASTER",
+   "title": [
+    "240 HZ"
+   ],
+   "mode": "240",
+   "a": "240 Hz",
+   "narration": "A flexible controller can report at 240 Hz. That speed helps a screen keep up with a fast swipe, a quick pinch, or a sudden change in direction.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "LATENCY",
+   "title": [
+    "35 MS LIMIT"
+   ],
+   "mode": "latency",
+   "a": "35 ms",
+   "narration": "Microsoft also caps reporting latency at 35 milliseconds while contacts are present. That limit keeps the delay between your finger and the image on the display short, even during a fast swipe.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "RESOLUTION",
+   "title": [
+    "PIXEL ACCURATE"
+   ],
+   "mode": "resolution",
+   "a": "pixel accurate",
+   "b": "display resolution",
+   "narration": "The controller must report touch points at pixel-accurate resolution, equal to or better than the display. That is why a tap can land on a tiny icon without correction.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_multi",
+   "bg": "lab",
+   "chapter": "MULTITOUCH",
+   "title": [
+    "TEN FINGERS"
+   ],
+   "mode": "ten",
+   "a": "10 fingers",
+   "narration": "A modern controller can track 10 fingers at once. The first capacitive touchscreen could handle only one touch at a time, so multitouch was a major step forward.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "question",
+   "bg": "lab",
+   "title": [
+    "WHY DOES A",
+    "GLOVE STOP IT?"
+   ],
+   "object": "mobile_phone",
+   "narration": "So if the glass is an insulator, why does a glove stop the screen from sensing your finger? What changes on a cold morning?"
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "GLOVES",
+   "title": [
+    "INSULATOR"
+   ],
+   "mode": "glove",
+   "a": "wool glove",
+   "b": "no field path",
+   "narration": "A wool glove is an insulator. It keeps your finger’s electric field from reaching the grid, so the node beneath it barely changes and no touch is registered."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "GLOVES THAT WORK",
+   "title": [
+    "THREAD BRIDGE"
+   ],
+   "mode": "thread",
+   "a": "conductive thread",
+   "b": "field bridge",
+   "narration": "Touchscreen gloves weave conductive thread into the fingertips. That thread bridges the gap to the sensor, so the controller still sees a change and registers a touch."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "WATER",
+   "title": [
+    "FALSE TOUCH"
+   ],
+   "mode": "water",
+   "a": "water drop",
+   "b": "false touch",
+   "narration": "A water drop is conductive too. It can couple to the grid and look like a finger, causing a false touch or a jump in the cursor on a wet screen."
+  },
+  {
+   "template": "ts_glove",
+   "bg": "lab",
+   "chapter": "REJECTION",
+   "title": [
+    "WATER REJECTION"
+   ],
+   "mode": "reject",
+   "a": "water rejection",
+   "b": "one wet finger",
+   "narration": "Better controllers detect water on the screen and still track one wet finger. ST says its water rejection works without false touches or broken lines in the rain.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_noise",
+   "bg": "lab",
+   "chapter": "NOISE",
+   "title": [
+    "CHARGER HUM"
+   ],
+   "mode": "noise",
+   "a": "charger noise",
+   "narration": "Plug in a charger and electrical noise can swamp the tiny touch signal. The noise couples through the power supply and into the sensor as a changing voltage.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_noise",
+   "bg": "lab",
+   "chapter": "FILTER",
+   "title": [
+    "CLEAN SIGNAL"
+   ],
+   "mode": "filter",
+   "a": "clean signal",
+   "narration": "The controller subtracts the common-mode noise and keeps the finger signal. That is why touch can recover when the charger settles or you unplug it from the phone."
+  },
+  {
+   "template": "ts_palm",
+   "bg": "lab",
+   "chapter": "PALM",
+   "title": [
+    "BIG CONTACT"
+   ],
+   "mode": "palm",
+   "a": "15 × 30 mm",
+   "b": "suppressed",
+   "narration": "A palm is a big contact. Microsoft says any single touch larger than about 15 by 30 millimeters must be suppressed by the hardware or driver on a touchscreen.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_palm",
+   "bg": "lab",
+   "chapter": "PALM REJECTION",
+   "title": [
+    "FINGER WINS"
+   ],
+   "mode": "accept",
+   "a": "palm rejected",
+   "b": "finger kept",
+   "narration": "The controller rejects the large palm shape and keeps the smaller finger contact. That lets you rest your hand while you tap with a finger on a tablet."
+  },
+  {
+   "template": "ts_multi",
+   "bg": "lab",
+   "chapter": "GHOSTS",
+   "title": [
+    "FALSE POINTS"
+   ],
+   "mode": "ghost",
+   "a": "ghost point",
+   "narration": "With older self-capacitance sensing, multiple fingers can create a ghost point. Mutual sensing reads each crossing, so it can avoid that false point and track both fingers."
+  },
+  {
+   "template": "ts_precision",
+   "bg": "lab",
+   "chapter": "SEPARATION",
+   "title": [
+    "10.5 MM"
+   ],
+   "mode": "separate",
+   "a": "10.5 mm apart",
+   "narration": "Microsoft requires two fingers 10.5 millimeters or more apart to register as separate touches on a small screen. Closer fingers may merge into one contact and confuse the gesture.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_precision",
+   "bg": "lab",
+   "chapter": "EDGES",
+   "title": [
+    "EDGE ACCURACY"
+   ],
+   "mode": "edge",
+   "a": "2.15 mm at edges",
+   "narration": "Near the edges, the allowed error is larger. On a small phone, Microsoft asks for 0.75 millimeters of accuracy in the middle of the screen, but 2.15 millimeters near the edges.",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "template": "ts_ito",
+   "bg": "lab",
+   "chapter": "STYLUS",
+   "title": [
+    "2.5 MM TIP"
+   ],
+   "mode": "stylus",
+   "a": "2.5 mm tip",
+   "narration": "A 2.5 millimeter passive stylus can work on some controllers. The tip must be conductive enough to change the field at the grid without a battery inside it.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "PROXIMITY",
+   "title": [
+    "20 MM AWAY"
+   ],
+   "mode": "proximity",
+   "a": "20 mm away",
+   "b": "before contact",
+   "narration": "Some controllers can even sense a finger about 20 millimeters away, before it touches the glass. Phones can use that kind of hover sensing for extra features.",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "template": "ts_clean",
+   "bg": "lab",
+   "chapter": "CLEANING",
+   "title": [
+    "LINT AND OIL"
+   ],
+   "mode": "film",
+   "a": "film, case, glove",
+   "b": "finger pads",
+   "narration": "Apple says a protective film, case, glove, or stylus can interfere. It also says to touch with finger pads, not fingernails, which are insulators and do not conduct well.",
+   "source": "Apple Support"
+  },
+  {
+   "template": "ts_clean",
+   "bg": "lab",
+   "chapter": "CLEANING",
+   "title": [
+    "DAMP CLOTH"
+   ],
+   "mode": "cloth",
+   "a": "damp cloth",
+   "b": "lint free",
+   "narration": "Apple recommends a soft, slightly damp, lint-free cloth. Cleaning removes the oil and grit that can scatter the field or block contact on the glass surface.",
+   "source": "Apple Support"
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "CRACKS",
+   "title": [
+    "STILL WORKING"
+   ],
+   "mode": "crack",
+   "a": "touch layer",
+   "narration": "A crack damages the cover glass, and sometimes the sensor under it. If the touch layer survives, the screen may still work, but a damaged sensor can leave a dead strip."
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "THIN GLASS",
+   "title": [
+    "THINNER, LIGHTER"
+   ],
+   "mode": "thin",
+   "a": "cover glass",
+   "narration": "Cover glass is thin and lightweight, but it still needs strength. The compressed surface helps it survive daily bumps, drops, and keys without cracking or shattering.",
+   "source": "Corning Gorilla Glass FAQ"
+  },
+  {
+   "template": "myth",
+   "bg": "lab",
+   "chapter": "MYTH",
+   "title": [
+    "IT'S PRESSURE"
+   ],
+   "hero": "mobile_phone",
+   "myth": "Touchscreen = pressure",
+   "fact": "Senses capacitance",
+   "narration": "The screen does not need pressure. It senses a change in capacitance through the glass, so even a feather-light tap from a bare finger registers."
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "RESISTIVE",
+   "title": [
+    "FIELD VS FORCE"
+   ],
+   "mode": "compare",
+   "a": "pressure",
+   "b": "field",
+   "narration": "A resistive screen waits for conductive layers to touch. A capacitive screen senses a field change through glass, so it needs no pressure at all to register."
+  },
+  {
+   "template": "ts_grid",
+   "bg": "lab",
+   "chapter": "RECAP",
+   "title": [
+    "READ THE CHANGE"
+   ],
+   "mode": "recap",
+   "a": "scan grid",
+   "b": "x and y",
+   "narration": "So the glass stays still. The controller scans a grid, finds the changed nodes, and turns them into a point with x and y coordinates that the software can use."
+  },
+  {
+   "template": "ts_stack",
+   "bg": "lab",
+   "chapter": "FUTURE",
+   "title": [
+    "IN-CELL"
+   ],
+   "mode": "future",
+   "a": "touch in display",
+   "narration": "Some screens build the touch sensor into the display itself, instead of on a separate layer. That can make the whole stack thinner and lighter.",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "template": "ts_report",
+   "bg": "lab",
+   "chapter": "WHY IT MATTERS",
+   "title": [
+    "FAST ENOUGH"
+   ],
+   "mode": "slow",
+   "a": "slow reports",
+   "narration": "If reports are too slow, a fast swipe becomes a straight line. Faster reporting preserves the path you drew, including the curves and the speed of the gesture."
+  },
+  {
+   "template": "ts_palm",
+   "bg": "lab",
+   "chapter": "HOVER",
+   "title": [
+    "BEFORE TOUCH"
+   ],
+   "mode": "hover",
+   "a": "proximity wake",
+   "b": "next tap",
+   "narration": "Hover sensing adds options. A phone can notice a finger approaching the glass before contact, and the controller is already tracking it when the tap lands."
+  },
+  {
+   "template": "ts_multi",
+   "bg": "lab",
+   "chapter": "PINCH",
+   "title": [
+    "TWO POINTS"
+   ],
+   "mode": "pinch",
+   "a": "pinch and zoom",
+   "narration": "Separate touches let you pinch, rotate, and zoom. The controller tracks each point independently, so the gesture stays stable as your fingers move across the glass."
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "mobile_phone",
+   "title": [
+    "WHAT NEXT?"
+   ],
+   "narration": "Next time your phone knows exactly where you touched, remember: it read a tiny change in a grid of capacitors. What should Moli explain next, now that you know the trick?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Historians generally consider the first finger-driven touchscreen to have been invented by E.A. Johnson in 1965 at the Royal Radar Establishment in Malvern, United Kingdom.",
+   "scene": 2,
+   "url": "https://arstechnica.com/gadgets/2013/04/from-touch-displays-to-the-surface-a-brief-history-of-touchscreen-technology/",
+   "source": "Ars Technica, 2013"
+  },
+  {
+   "claim": "This layer is typically made of a transparent material, such as indium tin oxide, that can change its electrical properties when touched.",
+   "scene": 6,
+   "url": "https://computer.howstuffworks.com/question716.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "One advantage that the capacitive system has over the resistive system is that it transmits almost 90 percent of the light from the monitor, whereas the resistive system only transmits about 75 percent.",
+   "scene": 7,
+   "url": "https://computer.howstuffworks.com/question716.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The touch controller must be capable of providing accurate touch report updates at a minimum of 60 Hz.",
+   "scene": 13,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "Report rate of >150Hz in Active Mode",
+   "scene": 14,
+   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "claim": "Flexible Report rate of 240Hz",
+   "scene": 15,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "When contacts are present on the touch screen, the reporting latency shall not exceed 35 msec.",
+   "scene": 16,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "The touch controller shall report touch points at a pixel-accurate resolution (a resolution that is greater than or equal to the native resolution of the phone’s display).",
+   "scene": 17,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "Independent XY tracking with 10 simultaneous touches in real time",
+   "scene": 18,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "Johnson’s initial technology could only process one touch at a time, and what we’d describe today as “multitouch” was still somewhat a ways away.",
+   "scene": 18,
+   "url": "https://arstechnica.com/gadgets/2013/04/from-touch-displays-to-the-surface-a-brief-history-of-touchscreen-technology/",
+   "source": "Ars Technica, 2013"
+  },
+  {
+   "claim": "The water rejection algorithm can detect water on the top of the screen and the device can still track one finger moving in the water without false touch or line breaking.",
+   "scene": 23,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "Extremely strong common mode charger noise rejection",
+   "scene": 24,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "Any single screen touch larger than approximately 15 mm × 30 mm, equivalent to a contact size of 450 mm squared or larger, shall be suppressed by hardware, or reported and suppressed in the driver.",
+   "scene": 26,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "If the display diagonal is less than or equal to 3.8 inches, accurate detection of unique fingers 10.5 mm or more apart in the x or y direction is required.",
+   "scene": 29,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "If the display diagonal is less than or equal to 3.8 inches, 0.75 mm or better accuracy is required.",
+   "scene": 30,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  },
+  {
+   "claim": "The device supports multi finger glove operation and 2.5mm passive stylus.",
+   "scene": 31,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "The device supports 20mm stable capacitive proximity.",
+   "scene": 32,
+   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "source": "STMicroelectronics, FTG2-SLP"
+  },
+  {
+   "claim": "Ensure that a protective film, case, glove, or stylus aren’t causing interference.",
+   "scene": 33,
+   "url": "https://support.apple.com/en-za/101964",
+   "source": "Apple Support"
+  },
+  {
+   "claim": "Touch the screen with your finger pads, not your fingernails.",
+   "scene": 33,
+   "url": "https://support.apple.com/en-za/101964",
+   "source": "Apple Support"
+  },
+  {
+   "claim": "Clean the display with a soft, slightly damp, lint-free cloth.",
+   "scene": 34,
+   "url": "https://support.apple.com/en-za/101964",
+   "source": "Apple Support"
+  },
+  {
+   "claim": "It’s thin, lightweight, and cool to the touch",
+   "scene": 36,
+   "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html",
+   "source": "Corning Gorilla Glass FAQ"
+  },
+  {
+   "claim": "Works with flat or curved panels with touch embedded into high resolution displays",
+   "scene": 40,
+   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
+   "source": "STMicroelectronics, FTM5CU56A"
+  },
+  {
+   "claim": "If the display diagonal is less than or equal to 3.8 inches, 2.15 mm or better edge accuracy is required.",
+   "scene": 30,
+   "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
+   "source": "Microsoft, Touch support"
+  }
+ ]
+}

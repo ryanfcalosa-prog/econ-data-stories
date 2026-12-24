@@ -92,13 +92,13 @@
   {
    "claim": "The device supports multi finger glove operation and 2.5mm passive stylus.",
    "scene": 2,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
    "claim": "The water rejection algorithm can detect water on the top of the screen and the device can still track one finger moving in the water without false touch or line breaking.",
    "scene": 5,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   }
  ]

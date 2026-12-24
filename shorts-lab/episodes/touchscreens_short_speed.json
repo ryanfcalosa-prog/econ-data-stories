@@ -4,7 +4,7 @@
  "faces": false,
  "youtube": {
   "title": "How Fast Does Your Touchscreen See Your Finger? #shorts",
-  "description": "A touch controller reports your finger many times per second. Here is why 60 Hz, 150 Hz, 240 Hz and a 35 millisecond latency limit matter.\n\nFull video: {LONG_URL}",
+  "description": "A touch controller reports your finger many times per second. Here is why 60 Hz, 240 Hz and a 35 millisecond latency limit matter.\n\nFull video: {LONG_URL}",
   "hashtags": [
    "#shorts",
    "#touchscreen",
@@ -44,14 +44,13 @@
   {
    "template": "ts_report",
    "bg": "lab",
-   "chapter": "150 HZ",
+   "chapter": "FASTER",
    "title": [
-    "150 REPORTS"
+    "GOING FASTER"
    ],
    "mode": "150",
-   "a": "150 Hz",
-   "narration": "Some phone controllers report above 150 Hz. More reports per second give the system fresher position data to work with.",
-   "source": "STMicroelectronics, FTM5CU56A"
+   "a": "faster",
+   "narration": "Many phones go well past that minimum. More reports per second give the system fresher position data to work with."
   },
   {
    "template": "ts_report",
@@ -96,15 +95,9 @@
    "source": "Microsoft, Touch support"
   },
   {
-   "claim": "Report rate of >150Hz in Active Mode",
-   "scene": 3,
-   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
-   "source": "STMicroelectronics, FTM5CU56A"
-  },
-  {
    "claim": "Flexible Report rate of 240Hz",
    "scene": 4,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {

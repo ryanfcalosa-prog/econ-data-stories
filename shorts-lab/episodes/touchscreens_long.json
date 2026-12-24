@@ -181,12 +181,11 @@
    "bg": "lab",
    "chapter": "FASTER",
    "title": [
-    "150 HZ"
+    "GOING FASTER"
    ],
    "mode": "150",
-   "a": "150 Hz",
-   "narration": "Some phone controllers report above 150 Hz. More reports per second give the system fresher position data, so a fast swipe can be tracked smoothly in real time.",
-   "source": "STMicroelectronics, FTM5CU56A"
+   "a": "faster",
+   "narration": "Phone makers go well past that minimum. More reports per second give the system fresher position data, so a fast swipe can be tracked smoothly in real time."
   },
   {
    "template": "ts_report",
@@ -450,8 +449,7 @@
    ],
    "mode": "thin",
    "a": "cover glass",
-   "narration": "Cover glass is thin and lightweight, but it still needs strength. The compressed surface helps it survive daily bumps, drops, and keys without cracking or shattering.",
-   "source": "Corning Gorilla Glass FAQ"
+   "narration": "Cover glass is thin and lightweight, but it still needs strength. The compressed surface helps it survive daily bumps, drops, and keys without cracking or shattering."
   },
   {
    "template": "myth",
@@ -499,7 +497,7 @@
    "mode": "future",
    "a": "touch in display",
    "narration": "Some screens build the touch sensor into the display itself, instead of on a separate layer. That can make the whole stack thinner and lighter.",
-   "source": "STMicroelectronics, FTM5CU56A"
+   "source": "STMicroelectronics, FTG2-SLP"
   },
   {
    "template": "ts_report",
@@ -571,15 +569,9 @@
    "source": "Microsoft, Touch support"
   },
   {
-   "claim": "Report rate of >150Hz in Active Mode",
-   "scene": 14,
-   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
-   "source": "STMicroelectronics, FTM5CU56A"
-  },
-  {
    "claim": "Flexible Report rate of 240Hz",
    "scene": 15,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
@@ -597,7 +589,7 @@
   {
    "claim": "Independent XY tracking with 10 simultaneous touches in real time",
    "scene": 18,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
@@ -609,13 +601,13 @@
   {
    "claim": "The water rejection algorithm can detect water on the top of the screen and the device can still track one finger moving in the water without false touch or line breaking.",
    "scene": 23,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
    "claim": "Extremely strong common mode charger noise rejection",
    "scene": 24,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
@@ -639,13 +631,13 @@
   {
    "claim": "The device supports multi finger glove operation and 2.5mm passive stylus.",
    "scene": 31,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
    "claim": "The device supports 20mm stable capacitive proximity.",
    "scene": 32,
-   "url": "https://www.st.com/en/touch-and-display-controllers/ftg2-slp.html",
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
@@ -667,16 +659,10 @@
    "source": "Apple Support"
   },
   {
-   "claim": "It’s thin, lightweight, and cool to the touch",
-   "scene": 36,
-   "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html",
-   "source": "Corning Gorilla Glass FAQ"
-  },
-  {
-   "claim": "Works with flat or curved panels with touch embedded into high resolution displays",
+   "claim": "Works with thin flexible flat or curved panels with touch embedded into high resolution displays",
    "scene": 40,
-   "url": "https://www.st.com/resource/en/data_brief/ftm5cu56a.pdf",
-   "source": "STMicroelectronics, FTM5CU56A"
+   "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
+   "source": "STMicroelectronics, FTG2-SLP"
   },
   {
    "claim": "If the display diagonal is less than or equal to 3.8 inches, 2.15 mm or better edge accuracy is required.",

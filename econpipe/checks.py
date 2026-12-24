@@ -104,7 +104,10 @@ def story_allowed(story: dict, history: list[dict], cfg: dict, now: datetime | N
         # weeks starved the daily candidate pool (24 Dec 2026).
         if age < cfg["indicator_cooldown_days"] and set(h.get("indicators", [])[:1]) & set(story["indicators"][:1]):
             return False, f"indicator used {age:.0f}d ago"
-        if age < cfg["country_cooldown_days"] and set(h.get("countries", [])) & set(story["countries"]):
+        # A ranking is about the whole table; its two named countries are incidental, so rankings
+        # neither block nor get blocked by country cooldowns (24 Dec 2026).
+        ranking = "ranking" in (story.get("format"), h.get("format"))
+        if not ranking and age < cfg["country_cooldown_days"] and set(h.get("countries", [])) & set(story["countries"]):
             return False, f"country used {age:.0f}d ago"
     last = [h["format"] for h in history[-cfg["format_no_repeat_last"]:]] if cfg["format_no_repeat_last"] else []
     if story["format"] in last:

@@ -89,6 +89,8 @@ def choose_stories(llm, datasets, pop, regions, cfg, history, seed) -> list[Stor
     summary = [{"index": i, "format": c.format, "working_title": c.working_title,
                 "facts_preview": [f["text"] for f in c.facts[:3]]} for i, c in enumerate(pool)]
     ranking = llm.json(writer.rank_topics_prompt(summary, [h["title"] for h in history[-30:]]), writer.SYSTEM, temperature=0.3)
+    if isinstance(ranking, list):  # Gemini sometimes returns the bare list instead of {"ranking": [...]}
+        ranking = {"ranking": ranking}
     min_surprise = cfg.get("topics", {}).get("min_surprise", 0)
     ranked = [r for r in ranking.get("ranking", []) if isinstance(r.get("index"), int) and 0 <= r["index"] < len(pool)]
     for r in ranked:

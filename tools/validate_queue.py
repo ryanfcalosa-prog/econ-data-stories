@@ -35,6 +35,9 @@ def validate(p: Path, cfg: dict, history: list[dict]) -> list[str]:
     bad = checks.numbers_check(text, story["facts"])
     if bad:
         probs.append(f"numbers not in facts: {bad[:12]}")
+    ov = checks.script_overlap(text, history, cfg["anti_repetition"])
+    if ov > cfg["anti_repetition"]["script_overlap_max"]:
+        probs.append(f"script reuses {ov:.1%} of recent phrasing (max {cfg['anti_repetition']['script_overlap_max']:.0%})")
     pol = checks.policy_check(text + " " + script.get("title", ""))
     if pol:
         probs.append(f"policy: {pol}")

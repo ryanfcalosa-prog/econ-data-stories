@@ -1,11 +1,11 @@
 {
- "at": "2026-12-24T10:42:22Z",
+ "at": "2026-12-24T18:58:23Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
-  "subscribers": 14,
+  "subscribers": 15,
   "subscribers_hidden": false,
-  "views": 727,
+  "views": 749,
   "videos": 41
  },
  "videos": [
@@ -49,7 +49,7 @@
    "type": "short",
    "duration_s": 28,
    "privacy": "public",
-   "views": 4,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -60,8 +60,8 @@
    "type": "long",
    "duration_s": 533,
    "privacy": "public",
-   "views": 18,
-   "likes": 0,
+   "views": 27,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -170,7 +170,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -181,7 +181,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 63,
+   "views": 64,
    "likes": 0,
    "comments": 0
   },
@@ -214,7 +214,7 @@
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -258,7 +258,7 @@
    "type": "short",
    "duration_s": 25,
    "privacy": "public",
-   "views": 32,
+   "views": 35,
    "likes": 0,
    "comments": 0
   },
@@ -496,6 +496,20 @@
  ],
  "runs": [
   {
+   "workflow": "localize",
+   "started": "2026-12-24T15:54:18Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51619208185"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-24T11:55:23Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51579737532"
+  },
+  {
    "workflow": "candidates",
    "started": "2026-12-24T09:20:14Z",
    "event": "workflow_dispatch",
@@ -690,20 +704,6 @@
    "event": "schedule",
    "status": "success",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50475240798"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-19T09:12:04Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50469322443"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-19T08:16:50Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50464306837"
   }
  ],
  "daily": [],

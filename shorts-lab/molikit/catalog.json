@@ -3034,6 +3034,90 @@
    },
    "custom": true
   },
+  "sm_needle": {
+   "desc": "Sewing machine: two needles side by side. On the left a hand-sewing needle with its eye at the blunt end, pulled all the way through the cloth and back; on the right a machine needle with its eye just behind the sharp point, dipping only partway in and out. mode groove: a close-up of the machine needle with a long groove down one side holding the red thread.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_loop": {
+   "desc": "Sewing machine: the needle carries the red top thread down through the cloth; as it starts back up, the thread on one side catches against the cloth and puffs out into a small loop under the fabric.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_hook": {
+   "desc": "Sewing machine: seen from below the cloth. A round shuttle with a pointed hook spins beside the needle; the hook snags the red loop and carries it all the way around the blue bobbin thread in the middle, then lets it go. mode timing: the hook arrives a moment too early, misses the loop, and nothing is caught.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_lock": {
+   "desc": "Sewing machine: the finished seam cut open to show its side. Red top thread and blue bobbin thread run along the top and bottom of the cloth and dip in to twist around each other in the middle of the fabric at every stitch. mode chain: a single red thread making a chain of loops along the underside. mode tension: the twists are pulled up to the top surface because one thread is too tight.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_feed": {
+   "desc": "Sewing machine: side view under the presser foot. Toothed metal feed dogs rise up through slots in the needle plate, grip the cloth against the foot, slide back to pull it along one stitch, drop down below the plate and return forward, over and over, so the cloth moves in even steps.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_drive": {
+   "desc": "Sewing machine: the inside of the arm. An electric motor turns a drive wheel through a belt; the wheel spins a long shaft across the top, and at its end a crank pushes the needle bar up and down while a thread arm bobs beside it. A foot pedal below sets the speed.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sm_history": {
+   "desc": "Sewing machine: an early hand-cranked machine on a wooden table, its wheel turning and the needle bobbing, with a big year from field a beside it. mode spread: a row of small sewing machines popping up one after another, as the machine spreads into homes and workshops.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "sd_ceiling": {
    "desc": "Smoke detector: a ceiling with a round alarm. mode calm: nothing happens but dust drifts; smoke: grey smoke rises and the alarm rings; toast: a toaster below puffs light smoke and the alarm rings.",
    "fields": {

@@ -1,0 +1,24 @@
+{
+ "title": "Wrong End",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why the Eye Is at the Point #shorts", "description": "It never lets go.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how sewing machines work", "sewing machine", "lockstitch", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "living_room", "hero": "thread", "title": ["WRONG", "END?"], "narration": "A sewing machine needle has its eye at the wrong end, right next to the point. That isn't a mistake. It's the whole trick."},
+  {"template": "sm_needle", "bg": "living_room", "chapter": "THE EYE", "title": ["EYE AT", "THE POINT"], "narration": "HowStuffWorks says on a machine needle, the eye is right behind the sharp point. A machine can't let go of the needle the way your hand can.", "source": "HowStuffWorks"},
+  {"template": "sm_loop", "bg": "living_room", "chapter": "THE LOOP", "title": ["A LITTLE", "LOOP"], "narration": "So the needle just pokes the thread down through the cloth. Sailrite says that as it rises again, only one loop forms on one side.", "source": "Sailrite"},
+  {"template": "sm_hook", "bg": "living_room", "chapter": "THE HOOK", "title": ["GRAB AND", "WRAP"], "narration": "HowStuffWorks says a spinning shuttle grips that loop with a hook and pulls it around the thread coming from the bobbin below.", "source": "HowStuffWorks"},
+  {"template": "sm_lock", "bg": "living_room", "chapter": "LOCKED", "title": ["TWO THREADS", "LOCKED"], "narration": "Wikipedia says the two threads lock together, ideally right in the middle of the cloth. Then the needle comes down again.", "source": "Wikipedia"},
+  {"template": "outro", "bg": "living_room", "hero": "thread", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why a sewing machine sometimes skips a stitch. Full video below."}
+ ],
+ "claims": [
+  {"claim": "On a machine needle, the eye is right behind the sharp point, rather than at the end.", "scene": 2, "url": "https://home.howstuffworks.com/sewing-machine.htm", "source": "HowStuffWorks"},
+  {"claim": "While this is easy enough to do by hand, it is extremely difficult to pull off with a machine.", "scene": 2, "url": "https://home.howstuffworks.com/sewing-machine.htm", "source": "HowStuffWorks"},
+  {"claim": "When you engage your sewing machine, the needle is pushed down through the fabric.", "scene": 3, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "Since the thread can slip on that side of the needle, only one loop is created on the opposite side of the groove.", "scene": 3, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "When the needle pushes a loop through the thread, the rotary shuttle grips the loop with a hook.", "scene": 4, "url": "https://home.howstuffworks.com/sewing-machine.htm", "source": "HowStuffWorks"},
+  {"claim": "As the shuttle rotates, it pulls the loop around the thread coming from the bobbin.", "scene": 4, "url": "https://home.howstuffworks.com/sewing-machine.htm", "source": "HowStuffWorks"},
+  {"claim": "The lockstitch uses two threads, an upper and a lower.", "scene": 5, "url": "https://en.wikipedia.org/wiki/Lockstitch", "source": "Wikipedia"},
+  {"claim": "Ideally, the lockstitch is formed in the center of the thickness of the material", "scene": 5, "url": "https://en.wikipedia.org/wiki/Lockstitch", "source": "Wikipedia"}
+ ]
+}

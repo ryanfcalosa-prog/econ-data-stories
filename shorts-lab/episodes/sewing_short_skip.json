@@ -1,0 +1,21 @@
+{
+ "title": "Skipped Stitches",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Sewing Machines Skip Stitches #shorts", "description": "A split second of timing.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how sewing machines work", "sewing machine", "lockstitch", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "living_room", "hero": "thread", "title": ["SKIPPED", "STITCHES?"], "narration": "Ever finished a seam and found gaps where stitches should be? Your sewing machine skipped them, and the reason comes down to a split second."},
+  {"template": "sm_loop", "bg": "living_room", "chapter": "THE LOOP", "title": ["ONE", "LOOP"], "narration": "Each time the needle goes down and starts back up, Sailrite says a single loop of top thread forms under the cloth.", "source": "Sailrite"},
+  {"template": "sm_hook", "bg": "living_room", "chapter": "THE CATCH", "title": ["EXACT", "TIMING"], "narration": "A spinning hook has to catch that loop. Sailrite says this takes exact timing within the machine's movement.", "source": "Sailrite"},
+  {"template": "sm_hook", "bg": "living_room", "chapter": "TOO EARLY", "title": ["A MISSED", "LOOP"], "mode": "timing", "narration": "If the hook reaches the loop too early or too late, Sailrite says, a stitch is not created at all.", "source": "Sailrite"},
+  {"template": "sm_hook", "bg": "living_room", "chapter": "DROPPED", "title": ["GAPS IN", "THE SEAM"], "mode": "timing", "narration": "When the timing goes wrong, it says, the result is dropped stitches or other problems. The hook just swings past nothing.", "source": "Sailrite"},
+  {"template": "outro", "bg": "living_room", "hero": "thread", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know how a machine ties two threads together without ever letting go. Full video below."}
+ ],
+ "claims": [
+  {"claim": "Once the needle reaches its deepest level, it begins its ascent back through the fabric.", "scene": 2, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "Since the thread can slip on that side of the needle, only one loop is created on the opposite side of the groove.", "scene": 2, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "This process requires exact timing within the machine’s movement to successfully create a stitch.", "scene": 3, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "If the hook reaches the loop too early or too late, a stitch is not created.", "scene": 4, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"},
+  {"claim": "When the timing in your sewing machine goes awry, it results in dropped stitches or other problems.", "scene": 5, "url": "https://sailrite.com/How-a-Sewing-Machine-Works", "source": "Sailrite"}
+ ]
+}

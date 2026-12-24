@@ -1,0 +1,912 @@
+1
+00:00:00,000 --> 00:00:00,527
+In 1990,
+
+2
+00:00:00,527 --> 00:00:04,811
+women in Kazakhstan and women in China had almost the same number
+
+3
+00:00:04,811 --> 00:00:06,326
+of children on average.
+
+4
+00:00:06,326 --> 00:00:10,807
+The two countries were close enough that you could barely tell their
+
+5
+00:00:10,807 --> 00:00:11,598
+lines apart.
+
+6
+00:00:11,598 --> 00:00:13,707
+Over the next thirty-four years,
+
+7
+00:00:13,707 --> 00:00:17,529
+one of them moved one way and the other moved the opposite
+
+8
+00:00:17,529 --> 00:00:17,792
+way.
+
+9
+00:00:17,792 --> 00:00:18,320
+By 2024,
+
+10
+00:00:18,320 --> 00:00:20,626
+the two lines had pulled far apart,
+
+11
+00:00:20,626 --> 00:00:23,328
+and this video follows how that happened,
+
+12
+00:00:23,328 --> 00:00:24,712
+one period at a time.
+
+13
+00:00:24,712 --> 00:00:27,677
+We will look at the two halves of the period,
+
+14
+00:00:27,677 --> 00:00:28,666
+the full paths,
+
+15
+00:00:28,666 --> 00:00:29,918
+the median country,
+
+16
+00:00:29,918 --> 00:00:31,433
+and the global ranking.
+
+17
+00:00:31,833 --> 00:00:33,562
+Here is the starting line.
+
+18
+00:00:33,562 --> 00:00:35,823
+The measure is the fertility rate,
+
+19
+00:00:35,823 --> 00:00:38,416
+the average number of births per woman.
+
+20
+00:00:38,416 --> 00:00:38,948
+In 1990,
+
+21
+00:00:38,948 --> 00:00:40,743
+Kazakhstan's rate was 2.75.
+
+22
+00:00:40,743 --> 00:00:41,873
+China's was 2.51.
+
+23
+00:00:41,873 --> 00:00:43,669
+That is a small difference.
+
+24
+00:00:43,669 --> 00:00:45,863
+In a chart covering many decades,
+
+25
+00:00:45,863 --> 00:00:49,387
+two values this close look almost like a single line.
+
+26
+00:00:49,387 --> 00:00:50,717
+Two large countries,
+
+27
+00:00:50,717 --> 00:00:52,180
+starting almost level.
+
+28
+00:00:52,180 --> 00:00:56,369
+If you had to guess which one would be higher thirty-four years
+
+29
+00:00:56,369 --> 00:00:56,767
+later,
+
+30
+00:00:56,767 --> 00:01:00,424
+the numbers on this screen would not give you much of a
+
+31
+00:01:00,424 --> 00:01:00,757
+clue.
+
+32
+00:01:00,757 --> 00:01:02,353
+Keep your guess in mind,
+
+33
+00:01:02,353 --> 00:01:05,544
+because we will come back to it at the very end.
+
+34
+00:01:05,544 --> 00:01:07,539
+And as always on this channel,
+
+35
+00:01:07,539 --> 00:01:11,994
+every number you will hear comes straight from the World Bank data,
+
+36
+00:01:11,994 --> 00:01:14,787
+with no estimates of our own added on top.
+
+37
+00:01:14,787 --> 00:01:15,584
+Two numbers,
+
+38
+00:01:15,584 --> 00:01:16,515
+2.75 and 2.51.
+
+39
+00:01:16,515 --> 00:01:17,579
+Hold on to them,
+
+40
+00:01:17,579 --> 00:01:22,300
+because everything that follows is measured against this starting line.
+
+41
+00:01:22,700 --> 00:01:25,233
+Here are the two countries on the map.
+
+42
+00:01:25,233 --> 00:01:27,233
+We show it only to place them,
+
+43
+00:01:27,233 --> 00:01:28,100
+nothing more.
+
+44
+00:01:28,100 --> 00:01:32,233
+What matters for this story is the starting point we just saw:
+
+45
+00:01:32,233 --> 00:01:32,767
+in 1990,
+
+46
+00:01:32,767 --> 00:01:35,233
+Kazakhstan at 2.75 and China at 2.51,
+
+47
+00:01:35,233 --> 00:01:37,500
+close enough to call almost level.
+
+48
+00:01:37,500 --> 00:01:40,433
+What happened next is where the paths split,
+
+49
+00:01:40,433 --> 00:01:42,700
+and the story comes in two halves.
+
+50
+00:01:42,700 --> 00:01:44,767
+We will cut the period at 2007,
+
+51
+00:01:44,767 --> 00:01:46,700
+almost exactly in the middle,
+
+52
+00:01:46,700 --> 00:01:50,433
+and look at each half on its own before putting the full
+
+53
+00:01:50,433 --> 00:01:51,567
+picture together.
+
+54
+00:01:51,567 --> 00:01:52,433
+From here on,
+
+55
+00:01:52,433 --> 00:01:55,233
+we only look at the numbers on the charts,
+
+56
+00:01:55,233 --> 00:01:57,167
+starting with the first half.
+
+57
+00:01:57,567 --> 00:02:00,433
+The first half runs from 1990 to 2007.
+
+58
+00:02:00,433 --> 00:02:01,640
+Both lines fall.
+
+59
+00:02:01,640 --> 00:02:04,204
+Kazakhstan went from 2.75 to 2.49,
+
+60
+00:02:04,204 --> 00:02:07,674
+an average change of minus 0.6 percent a year.
+
+61
+00:02:07,674 --> 00:02:09,861
+China went from 2.51 to 1.67,
+
+62
+00:02:09,861 --> 00:02:12,803
+an average of minus 2.4 percent a year.
+
+63
+00:02:12,803 --> 00:02:17,177
+So in this first stretch they moved in the same direction,
+
+64
+00:02:17,177 --> 00:02:19,063
+just at different speeds.
+
+65
+00:02:19,063 --> 00:02:19,667
+By 2007,
+
+66
+00:02:19,667 --> 00:02:21,703
+the gap had already opened.
+
+67
+00:02:21,703 --> 00:02:24,796
+Kazakhstan sat at 2.49 and China at 1.67.
+
+68
+00:02:24,796 --> 00:02:25,248
+Still,
+
+69
+00:02:25,248 --> 00:02:26,304
+at this point,
+
+70
+00:02:26,304 --> 00:02:27,963
+both lines had fallen.
+
+71
+00:02:27,963 --> 00:02:33,319
+Nothing yet suggested that they would soon head in opposite directions.
+
+72
+00:02:33,319 --> 00:02:36,864
+Look at the slope of each line in this stretch.
+
+73
+00:02:36,864 --> 00:02:39,579
+Kazakhstan's line tilts down gently.
+
+74
+00:02:39,579 --> 00:02:42,747
+China's line tilts down much more steeply.
+
+75
+00:02:42,747 --> 00:02:43,878
+Same direction,
+
+76
+00:02:43,878 --> 00:02:45,538
+very different angles,
+
+77
+00:02:45,538 --> 00:02:50,063
+and that difference in angle is what opens the first part of
+
+78
+00:02:50,063 --> 00:02:50,667
+the gap.
+
+79
+00:02:51,067 --> 00:02:52,629
+Now the second half,
+
+80
+00:02:52,629 --> 00:02:54,035
+from 2007 to 2024.
+
+81
+00:02:54,035 --> 00:02:58,645
+This is where the two lines turn their backs on each other.
+
+82
+00:02:58,645 --> 00:03:01,301
+Kazakhstan rose from 2.49 to 2.98,
+
+83
+00:03:01,301 --> 00:03:04,269
+an average of plus 1.1 percent a year.
+
+84
+00:03:04,269 --> 00:03:06,535
+China fell from 1.67 to 1.01,
+
+85
+00:03:06,535 --> 00:03:09,582
+an average of minus 2.9 percent a year.
+
+86
+00:03:09,582 --> 00:03:10,910
+One line goes up,
+
+87
+00:03:10,910 --> 00:03:12,472
+the other goes down.
+
+88
+00:03:12,472 --> 00:03:16,925
+Watch the space between them open up as the years tick by
+
+89
+00:03:16,925 --> 00:03:17,941
+on the chart.
+
+90
+00:03:17,941 --> 00:03:21,925
+A small gap in 2007 becomes a very large one by the
+
+91
+00:03:21,925 --> 00:03:22,237
+end.
+
+92
+00:03:22,237 --> 00:03:24,347
+Over these seventeen years,
+
+93
+00:03:24,347 --> 00:03:27,940
+the two averages point in opposite directions:
+
+94
+00:03:27,940 --> 00:03:30,987
+plus 1.1 percent a year for Kazakhstan,
+
+95
+00:03:30,987 --> 00:03:33,721
+minus 2.9 percent a year for China.
+
+96
+00:03:33,721 --> 00:03:35,128
+In the first half,
+
+97
+00:03:35,128 --> 00:03:37,002
+both lines pointed down.
+
+98
+00:03:37,002 --> 00:03:38,565
+In this second half,
+
+99
+00:03:38,565 --> 00:03:41,377
+only China's line still points down.
+
+100
+00:03:41,377 --> 00:03:44,893
+Kazakhstan's line has turned and is climbing,
+
+101
+00:03:44,893 --> 00:03:46,533
+from 2.49 up to 2.98.
+
+102
+00:03:46,933 --> 00:03:49,340
+Put the full paths side by side,
+
+103
+00:03:49,340 --> 00:03:50,694
+from 1990 to 2024.
+
+104
+00:03:50,694 --> 00:03:51,596
+On the left,
+
+105
+00:03:51,596 --> 00:03:54,304
+the two lines start almost together,
+
+106
+00:03:54,304 --> 00:03:55,582
+at 2.75 and 2.51.
+
+107
+00:03:55,582 --> 00:03:59,042
+Watch them drift apart through the first half,
+
+108
+00:03:59,042 --> 00:04:02,051
+and then split completely in the second.
+
+109
+00:04:02,051 --> 00:04:02,652
+By 2024,
+
+110
+00:04:02,652 --> 00:04:05,435
+Kazakhstan's fertility rate was 2.98,
+
+111
+00:04:05,435 --> 00:04:08,293
+slightly higher than where it started.
+
+112
+00:04:08,293 --> 00:04:09,572
+China's was 1.01,
+
+113
+00:04:09,572 --> 00:04:11,978
+far lower than where it started.
+
+114
+00:04:11,978 --> 00:04:13,407
+Same starting line,
+
+115
+00:04:13,407 --> 00:04:14,911
+opposite directions.
+
+116
+00:04:14,911 --> 00:04:16,040
+For Kazakhstan,
+
+117
+00:04:16,040 --> 00:04:17,995
+the first and last values,
+
+118
+00:04:17,995 --> 00:04:19,048
+2.75 and 2.98,
+
+119
+00:04:19,048 --> 00:04:20,402
+are not far apart.
+
+120
+00:04:20,402 --> 00:04:21,154
+For China,
+
+121
+00:04:21,154 --> 00:04:23,109
+the first and last values,
+
+122
+00:04:23,109 --> 00:04:24,162
+2.51 and 1.01,
+
+123
+00:04:24,162 --> 00:04:25,591
+are very far apart.
+
+124
+00:04:25,591 --> 00:04:29,352
+Follow each line from left to right one more time.
+
+125
+00:04:29,352 --> 00:04:34,541
+Kazakhstan dips through the first half and climbs through the second,
+
+126
+00:04:34,541 --> 00:04:36,948
+ending a little above its start.
+
+127
+00:04:36,948 --> 00:04:39,355
+China falls through both halves,
+
+128
+00:04:39,355 --> 00:04:40,633
+and ends at 1.01.
+
+129
+00:04:41,033 --> 00:04:43,373
+To see what normal looks like,
+
+130
+00:04:43,373 --> 00:04:48,519
+here is the median among 126 countries with more than five million
+
+131
+00:04:48,519 --> 00:04:49,065
+people.
+
+132
+00:04:49,065 --> 00:04:49,688
+In 1990,
+
+133
+00:04:49,688 --> 00:04:51,638
+the median rate was 4.05,
+
+134
+00:04:51,638 --> 00:04:54,523
+well above both Kazakhstan and China.
+
+135
+00:04:54,523 --> 00:04:55,146
+By 2024,
+
+136
+00:04:55,146 --> 00:04:57,564
+the median had dropped to 2.21.
+
+137
+00:04:57,564 --> 00:05:00,916
+So the typical country fell a long way too.
+
+138
+00:05:00,916 --> 00:05:03,100
+Against that falling median,
+
+139
+00:05:03,100 --> 00:05:05,985
+Kazakhstan ended up above the middle,
+
+140
+00:05:05,985 --> 00:05:08,636
+while China ended up far below it.
+
+141
+00:05:08,636 --> 00:05:10,975
+Both started under the median.
+
+142
+00:05:10,975 --> 00:05:13,470
+Only one of them is still there.
+
+143
+00:05:13,470 --> 00:05:14,640
+In other words,
+
+144
+00:05:14,640 --> 00:05:17,759
+Kazakhstan did not just hold its ground.
+
+145
+00:05:17,759 --> 00:05:21,657
+It moved from below the global middle to above it,
+
+146
+00:05:21,657 --> 00:05:24,464
+while the middle itself was falling.
+
+147
+00:05:24,464 --> 00:05:29,065
+Look at where each line sits relative to the median line on
+
+148
+00:05:29,065 --> 00:05:29,922
+this chart.
+
+149
+00:05:29,922 --> 00:05:30,546
+In 1990,
+
+150
+00:05:30,546 --> 00:05:32,028
+both were below it.
+
+151
+00:05:32,028 --> 00:05:32,651
+In 2024,
+
+152
+00:05:32,651 --> 00:05:33,509
+Kazakhstan,
+
+153
+00:05:33,509 --> 00:05:34,133
+at 2.98,
+
+154
+00:05:34,133 --> 00:05:36,316
+is above the median of 2.21.
+
+155
+00:05:36,316 --> 00:05:36,784
+China,
+
+156
+00:05:36,784 --> 00:05:37,408
+at 1.01,
+
+157
+00:05:37,408 --> 00:05:38,733
+is well below it.
+
+158
+00:05:39,133 --> 00:05:42,023
+Rankings make the split even clearer.
+
+159
+00:05:42,023 --> 00:05:43,273
+In this ranking,
+
+160
+00:05:43,273 --> 00:05:48,428
+number one means the highest fertility rate among large countries.
+
+161
+00:05:48,428 --> 00:05:49,053
+In 1990,
+
+162
+00:05:49,053 --> 00:05:52,802
+Kazakhstan ranked number 85 and China number 89,
+
+163
+00:05:52,802 --> 00:05:54,755
+right next to each other.
+
+164
+00:05:54,755 --> 00:05:55,380
+By 2024,
+
+165
+00:05:55,380 --> 00:05:58,191
+Kazakhstan had climbed to number 42.
+
+166
+00:05:58,191 --> 00:06:00,691
+China had dropped to number 122.
+
+167
+00:06:00,691 --> 00:06:05,612
+Two countries that once sat close together now sit far apart in
+
+168
+00:06:05,612 --> 00:06:06,393
+the table.
+
+169
+00:06:06,393 --> 00:06:08,345
+Ranks only show position,
+
+170
+00:06:08,345 --> 00:06:09,048
+not size,
+
+171
+00:06:09,048 --> 00:06:12,485
+but here the position alone tells the story.
+
+172
+00:06:12,485 --> 00:06:14,750
+Kazakhstan moved up the list.
+
+173
+00:06:14,750 --> 00:06:16,312
+China moved down it.
+
+174
+00:06:16,312 --> 00:06:18,968
+Follow the two ranks on the chart.
+
+175
+00:06:18,968 --> 00:06:19,593
+In 1990,
+
+176
+00:06:19,593 --> 00:06:21,467
+number 85 and number 89,
+
+177
+00:06:21,467 --> 00:06:22,717
+almost touching.
+
+178
+00:06:22,717 --> 00:06:23,342
+By 2024,
+
+179
+00:06:23,342 --> 00:06:27,091
+Kazakhstan at number 42 and China at number 122,
+
+180
+00:06:27,091 --> 00:06:29,200
+far apart on the same list.
+
+181
+00:06:29,600 --> 00:06:31,343
+So here is the verdict.
+
+182
+00:06:31,343 --> 00:06:31,949
+In 2024,
+
+183
+00:06:31,949 --> 00:06:36,345
+Kazakhstan's fertility rate was 2.98 and China's was 1.01.
+
+184
+00:06:36,345 --> 00:06:37,558
+Put another way,
+
+185
+00:06:37,558 --> 00:06:40,589
+Kazakhstan's value is 2.9 times China's.
+
+186
+00:06:40,589 --> 00:06:42,711
+Remember where they started,
+
+187
+00:06:42,711 --> 00:06:43,999
+at 2.75 and 2.51,
+
+188
+00:06:43,999 --> 00:06:44,985
+almost level.
+
+189
+00:06:44,985 --> 00:06:46,804
+Thirty-four years later,
+
+190
+00:06:46,804 --> 00:06:49,001
+one figure is close to three,
+
+191
+00:06:49,001 --> 00:06:51,275
+and the other is close to one.
+
+192
+00:06:51,275 --> 00:06:55,443
+That is how far two similar starting points can travel.
+
+193
+00:06:55,443 --> 00:06:56,504
+Two countries,
+
+194
+00:06:56,504 --> 00:06:57,414
+one measure,
+
+195
+00:06:57,414 --> 00:06:58,323
+and by 2024,
+
+196
+00:06:58,323 --> 00:07:00,369
+two very different results.
+
+197
+00:07:00,369 --> 00:07:03,249
+And remember the guess from the start.
+
+198
+00:07:03,249 --> 00:07:06,205
+If you picked Kazakhstan to end higher,
+
+199
+00:07:06,205 --> 00:07:07,342
+you were right,
+
+200
+00:07:07,342 --> 00:07:08,933
+and by a wide margin.
+
+201
+00:07:09,333 --> 00:07:10,397
+One last view,
+
+202
+00:07:10,397 --> 00:07:14,196
+the average yearly change across the whole period,
+
+203
+00:07:14,196 --> 00:07:15,564
+from 1990 to 2024.
+
+204
+00:07:15,564 --> 00:07:20,426
+Kazakhstan's rate changed by plus 0.2 percent a year on average.
+
+205
+00:07:20,426 --> 00:07:23,770
+China's changed by minus 2.6 percent a year.
+
+206
+00:07:23,770 --> 00:07:26,049
+Those look like small numbers,
+
+207
+00:07:26,049 --> 00:07:29,620
+and each year on its own barely moves the line.
+
+208
+00:07:29,620 --> 00:07:32,355
+But repeated over thirty-four years,
+
+209
+00:07:32,355 --> 00:07:33,267
+they add up.
+
+210
+00:07:33,267 --> 00:07:36,990
+That is the quiet lesson in so much of this data.
+
+211
+00:07:36,990 --> 00:07:38,890
+Small yearly differences,
+
+212
+00:07:38,890 --> 00:07:40,485
+held for long enough,
+
+213
+00:07:40,485 --> 00:07:42,917
+end up as a gap you cannot miss.
+
+214
+00:07:42,917 --> 00:07:44,056
+For Kazakhstan,
+
+215
+00:07:44,056 --> 00:07:45,880
+plus 0.2 percent a year.
+
+216
+00:07:45,880 --> 00:07:46,640
+For China,
+
+217
+00:07:46,640 --> 00:07:48,539
+minus 2.6 percent a year.
+
+218
+00:07:48,539 --> 00:07:50,287
+Over thirty-four years,
+
+219
+00:07:50,287 --> 00:07:55,225
+those rates took Kazakhstan from 2.75 to 2.98 and China from 2.51
+
+220
+00:07:55,225 --> 00:07:55,833
+to 1.01.
+
+221
+00:07:56,233 --> 00:07:59,172
+This video only describes what the numbers show.
+
+222
+00:07:59,172 --> 00:08:02,539
+The reasons behind these paths are a much bigger story,
+
+223
+00:08:02,539 --> 00:08:04,987
+and the data alone does not settle them.
+
+224
+00:08:04,987 --> 00:08:08,844
+If you enjoy seeing two countries start level and end up worlds
+
+225
+00:08:08,844 --> 00:08:09,211
+apart,
+
+226
+00:08:09,211 --> 00:08:11,354
+subscribe to Median World for more.
+
+227
+00:08:11,354 --> 00:08:13,068
+And tell us in the comments:
+
+228
+00:08:13,068 --> 00:08:15,700
+did your guess at the start turn out right?
+

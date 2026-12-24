@@ -11,12 +11,16 @@ Work in priority order; stop cleanly if the session runs out.
 - Since 21 Dec 2026 a long video goes out **every day** (produce runs daily 08:17 WIB).
 - First count `queue/ready/*.json`. If 7 or more items are already waiting, skip this step
   (only add new items that pass `tools/validate_queue.py` after the existing ones) and go to step 2.
+  **27 Dec 2026:** the queue already holds one Claude-reviewed script per day up to Thu 7 Jan 2027
+  (written 24 Dec). Do NOT write scripts for dates up to 7 Jan; spend the session on step 2 onwards.
+  New scripts, if any, start at 8 Jan, go after the existing files, and must pass `validate_queue.py`.
 - Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
   Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
 - Top the queue up to 7 stories (one per day, Sun-Sat), plus 1 spare if the candidates allow.
   Prefer surprise + audience value (money/living standards; countries US/UK/CA/AU/EU viewers care about).
   Never two of the same `format` in a row; no country or first indicator reused across the week
-  (cooldowns: indicator 21 days, country 14 days). If the candidates cannot fill 7, write what passes
+  (cooldowns: first indicator 18 days, country 10 days; rankings are exempt from the country cooldown;
+  `validate_queue.py` checks each item as of its planned day). If the candidates cannot fill 7, write what passes
   and say so in the report: the produce run falls back to Gemini for the missing days.
 - Write `queue/ready/<YYYYMMDD>_<n>_<slug>.json`, numbered in publish order:
 

@@ -1,0 +1,1774 @@
+{
+ "author": "claude",
+ "story": {
+  "format": "divergence",
+  "working_title": "China and Cambodia: same start, different paths (GDP per person)",
+  "indicators": [
+   "worldbank:NY.GDP.PCAP.KD",
+   "worldbank:SE.TER.ENRR"
+  ],
+  "countries": [
+   "CHN",
+   "KHM"
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "chart": {
+     "type": "stat",
+     "title": "GDP per person, 1990",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "China",
+       "value": "$917"
+      },
+      {
+       "label": "Cambodia",
+       "value": "$824"
+      }
+     ]
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Hook: the two countries started almost level"
+   },
+   {
+    "id": "s2",
+    "chart": {
+     "type": "map",
+     "title": "China and Cambodia",
+     "subtitle": "Same starting point in 1990",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "highlight": [
+      "CHN",
+      "KHM"
+     ],
+     "labels": {
+      "CHN": "China",
+      "KHM": "Cambodia"
+     }
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Where the two countries are on the map (geography only, no other claims)"
+   },
+   {
+    "id": "s3",
+    "chart": {
+     "type": "line",
+     "title": "The first half: 1990–2007",
+     "subtitle": "GDP per person, constant 2015 US$",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         917.187887176951
+        ],
+        [
+         1991,
+         989.585278678579
+        ],
+        [
+         1992,
+         1117.29533882781
+        ],
+        [
+         1993,
+         1258.3414267702
+        ],
+        [
+         1994,
+         1406.97393364545
+        ],
+        [
+         1995,
+         1545.07897848307
+        ],
+        [
+         1996,
+         1681.45741269672
+        ],
+        [
+         1997,
+         1819.07954080783
+        ],
+        [
+         1998,
+         1944.46718626839
+        ],
+        [
+         1999,
+         2076.93180260006
+        ],
+        [
+         2000,
+         2237.30047918352
+        ],
+        [
+         2001,
+         2405.99411857732
+        ],
+        [
+         2002,
+         2610.66275070731
+        ],
+        [
+         2003,
+         2856.8505329272
+        ],
+        [
+         2004,
+         3127.91444891869
+        ],
+        [
+         2005,
+         3465.72767067555
+        ],
+        [
+         2006,
+         3883.27464370408
+        ],
+        [
+         2007,
+         4409.69709445827
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Cambodia",
+       "points": [
+        [
+         1990,
+         824.051655839502
+        ],
+        [
+         1991,
+         850.610221173097
+        ],
+        [
+         1992,
+         862.478030887335
+        ],
+        [
+         1993,
+         845.382004291868
+        ],
+        [
+         1994,
+         513.967147967874
+        ],
+        [
+         1995,
+         520.926883186145
+        ],
+        [
+         1996,
+         511.670349597704
+        ],
+        [
+         1997,
+         496.770551310941
+        ],
+        [
+         1998,
+         499.016649050833
+        ],
+        [
+         1999,
+         552.901492232643
+        ],
+        [
+         2000,
+         598.561915252147
+        ],
+        [
+         2001,
+         632.833573980849
+        ],
+        [
+         2002,
+         662.188341283454
+        ],
+        [
+         2003,
+         719.333494240509
+        ],
+        [
+         2004,
+         775.847139030978
+        ],
+        [
+         2005,
+         866.340290123209
+        ],
+        [
+         2006,
+         947.065220050691
+        ],
+        [
+         2007,
+         1030.23117620792
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F4"
+    ],
+    "brief": "Zoom on 1990–2007: when the gap opened"
+   },
+   {
+    "id": "s4",
+    "chart": {
+     "type": "line",
+     "title": "The second half: 2007–2025",
+     "subtitle": "GDP per person, constant 2015 US$",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "China",
+       "points": [
+        [
+         2007,
+         4409.69709445827
+        ],
+        [
+         2008,
+         4811.34486346255
+        ],
+        [
+         2009,
+         5237.78809981827
+        ],
+        [
+         2010,
+         5764.65012365899
+        ],
+        [
+         2011,
+         6275.71634289104
+        ],
+        [
+         2012,
+         6723.09003743909
+        ],
+        [
+         2013,
+         7197.93731948995
+        ],
+        [
+         2014,
+         7686.37369519732
+        ],
+        [
+         2015,
+         8175.33285077393
+        ],
+        [
+         2016,
+         8679.22528804928
+        ],
+        [
+         2017,
+         9221.35045639275
+        ],
+        [
+         2018,
+         9798.57890566454
+        ],
+        [
+         2019,
+         10356.2924890555
+        ],
+        [
+         2020,
+         10573.3794064182
+        ],
+        [
+         2021,
+         11469.3174514527
+        ],
+        [
+         2022,
+         11830.2987678573
+        ],
+        [
+         2023,
+         12483.979110122
+        ],
+        [
+         2024,
+         13119.1076099481
+        ],
+        [
+         2025,
+         13793.205619693
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Cambodia",
+       "points": [
+        [
+         2007,
+         1030.23117620792
+        ],
+        [
+         2008,
+         1090.57475806147
+        ],
+        [
+         2009,
+         1117.25834194514
+        ],
+        [
+         2010,
+         1155.85236856699
+        ],
+        [
+         2011,
+         1221.38839852454
+        ],
+        [
+         2012,
+         1295.25271477893
+        ],
+        [
+         2013,
+         1376.29557595926
+        ],
+        [
+         2014,
+         1464.53115866927
+        ],
+        [
+         2015,
+         1547.32010444393
+        ],
+        [
+         2016,
+         1645.46671578126
+        ],
+        [
+         2017,
+         1753.93530504662
+        ],
+        [
+         2018,
+         1884.28374817086
+        ],
+        [
+         2019,
+         2008.32094006706
+        ],
+        [
+         2020,
+         1908.63427518336
+        ],
+        [
+         2021,
+         1938.76436741728
+        ],
+        [
+         2022,
+         2011.27433313262
+        ],
+        [
+         2023,
+         2085.05748462122
+        ],
+        [
+         2024,
+         2183.55682401717
+        ],
+        [
+         2025,
+         2273.40169673646
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F5"
+    ],
+    "brief": "Zoom on 2007–2025: when the gap opened"
+   },
+   {
+    "id": "s5",
+    "chart": {
+     "type": "line",
+     "title": "China vs Cambodia, 1990–2025",
+     "subtitle": "GDP per person, constant 2015 US$",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         917.187887176951
+        ],
+        [
+         1991,
+         989.585278678579
+        ],
+        [
+         1992,
+         1117.29533882781
+        ],
+        [
+         1993,
+         1258.3414267702
+        ],
+        [
+         1994,
+         1406.97393364545
+        ],
+        [
+         1995,
+         1545.07897848307
+        ],
+        [
+         1996,
+         1681.45741269672
+        ],
+        [
+         1997,
+         1819.07954080783
+        ],
+        [
+         1998,
+         1944.46718626839
+        ],
+        [
+         1999,
+         2076.93180260006
+        ],
+        [
+         2000,
+         2237.30047918352
+        ],
+        [
+         2001,
+         2405.99411857732
+        ],
+        [
+         2002,
+         2610.66275070731
+        ],
+        [
+         2003,
+         2856.8505329272
+        ],
+        [
+         2004,
+         3127.91444891869
+        ],
+        [
+         2005,
+         3465.72767067555
+        ],
+        [
+         2006,
+         3883.27464370408
+        ],
+        [
+         2007,
+         4409.69709445827
+        ],
+        [
+         2008,
+         4811.34486346255
+        ],
+        [
+         2009,
+         5237.78809981827
+        ],
+        [
+         2010,
+         5764.65012365899
+        ],
+        [
+         2011,
+         6275.71634289104
+        ],
+        [
+         2012,
+         6723.09003743909
+        ],
+        [
+         2013,
+         7197.93731948995
+        ],
+        [
+         2014,
+         7686.37369519732
+        ],
+        [
+         2015,
+         8175.33285077393
+        ],
+        [
+         2016,
+         8679.22528804928
+        ],
+        [
+         2017,
+         9221.35045639275
+        ],
+        [
+         2018,
+         9798.57890566454
+        ],
+        [
+         2019,
+         10356.2924890555
+        ],
+        [
+         2020,
+         10573.3794064182
+        ],
+        [
+         2021,
+         11469.3174514527
+        ],
+        [
+         2022,
+         11830.2987678573
+        ],
+        [
+         2023,
+         12483.979110122
+        ],
+        [
+         2024,
+         13119.1076099481
+        ],
+        [
+         2025,
+         13793.205619693
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Cambodia",
+       "points": [
+        [
+         1990,
+         824.051655839502
+        ],
+        [
+         1991,
+         850.610221173097
+        ],
+        [
+         1992,
+         862.478030887335
+        ],
+        [
+         1993,
+         845.382004291868
+        ],
+        [
+         1994,
+         513.967147967874
+        ],
+        [
+         1995,
+         520.926883186145
+        ],
+        [
+         1996,
+         511.670349597704
+        ],
+        [
+         1997,
+         496.770551310941
+        ],
+        [
+         1998,
+         499.016649050833
+        ],
+        [
+         1999,
+         552.901492232643
+        ],
+        [
+         2000,
+         598.561915252147
+        ],
+        [
+         2001,
+         632.833573980849
+        ],
+        [
+         2002,
+         662.188341283454
+        ],
+        [
+         2003,
+         719.333494240509
+        ],
+        [
+         2004,
+         775.847139030978
+        ],
+        [
+         2005,
+         866.340290123209
+        ],
+        [
+         2006,
+         947.065220050691
+        ],
+        [
+         2007,
+         1030.23117620792
+        ],
+        [
+         2008,
+         1090.57475806147
+        ],
+        [
+         2009,
+         1117.25834194514
+        ],
+        [
+         2010,
+         1155.85236856699
+        ],
+        [
+         2011,
+         1221.38839852454
+        ],
+        [
+         2012,
+         1295.25271477893
+        ],
+        [
+         2013,
+         1376.29557595926
+        ],
+        [
+         2014,
+         1464.53115866927
+        ],
+        [
+         2015,
+         1547.32010444393
+        ],
+        [
+         2016,
+         1645.46671578126
+        ],
+        [
+         2017,
+         1753.93530504662
+        ],
+        [
+         2018,
+         1884.28374817086
+        ],
+        [
+         2019,
+         2008.32094006706
+        ],
+        [
+         2020,
+         1908.63427518336
+        ],
+        [
+         2021,
+         1938.76436741728
+        ],
+        [
+         2022,
+         2011.27433313262
+        ],
+        [
+         2023,
+         2085.05748462122
+        ],
+        [
+         2024,
+         2183.55682401717
+        ],
+        [
+         2025,
+         2273.40169673646
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "brief": "The full paths side by side"
+   },
+   {
+    "id": "s6",
+    "chart": {
+     "type": "line",
+     "title": "Against the global middle",
+     "subtitle": "GDP per person, constant 2015 US$",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         917.187887176951
+        ],
+        [
+         1991,
+         989.585278678579
+        ],
+        [
+         1992,
+         1117.29533882781
+        ],
+        [
+         1993,
+         1258.3414267702
+        ],
+        [
+         1994,
+         1406.97393364545
+        ],
+        [
+         1995,
+         1545.07897848307
+        ],
+        [
+         1996,
+         1681.45741269672
+        ],
+        [
+         1997,
+         1819.07954080783
+        ],
+        [
+         1998,
+         1944.46718626839
+        ],
+        [
+         1999,
+         2076.93180260006
+        ],
+        [
+         2000,
+         2237.30047918352
+        ],
+        [
+         2001,
+         2405.99411857732
+        ],
+        [
+         2002,
+         2610.66275070731
+        ],
+        [
+         2003,
+         2856.8505329272
+        ],
+        [
+         2004,
+         3127.91444891869
+        ],
+        [
+         2005,
+         3465.72767067555
+        ],
+        [
+         2006,
+         3883.27464370408
+        ],
+        [
+         2007,
+         4409.69709445827
+        ],
+        [
+         2008,
+         4811.34486346255
+        ],
+        [
+         2009,
+         5237.78809981827
+        ],
+        [
+         2010,
+         5764.65012365899
+        ],
+        [
+         2011,
+         6275.71634289104
+        ],
+        [
+         2012,
+         6723.09003743909
+        ],
+        [
+         2013,
+         7197.93731948995
+        ],
+        [
+         2014,
+         7686.37369519732
+        ],
+        [
+         2015,
+         8175.33285077393
+        ],
+        [
+         2016,
+         8679.22528804928
+        ],
+        [
+         2017,
+         9221.35045639275
+        ],
+        [
+         2018,
+         9798.57890566454
+        ],
+        [
+         2019,
+         10356.2924890555
+        ],
+        [
+         2020,
+         10573.3794064182
+        ],
+        [
+         2021,
+         11469.3174514527
+        ],
+        [
+         2022,
+         11830.2987678573
+        ],
+        [
+         2023,
+         12483.979110122
+        ],
+        [
+         2024,
+         13119.1076099481
+        ],
+        [
+         2025,
+         13793.205619693
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Cambodia",
+       "points": [
+        [
+         1990,
+         824.051655839502
+        ],
+        [
+         1991,
+         850.610221173097
+        ],
+        [
+         1992,
+         862.478030887335
+        ],
+        [
+         1993,
+         845.382004291868
+        ],
+        [
+         1994,
+         513.967147967874
+        ],
+        [
+         1995,
+         520.926883186145
+        ],
+        [
+         1996,
+         511.670349597704
+        ],
+        [
+         1997,
+         496.770551310941
+        ],
+        [
+         1998,
+         499.016649050833
+        ],
+        [
+         1999,
+         552.901492232643
+        ],
+        [
+         2000,
+         598.561915252147
+        ],
+        [
+         2001,
+         632.833573980849
+        ],
+        [
+         2002,
+         662.188341283454
+        ],
+        [
+         2003,
+         719.333494240509
+        ],
+        [
+         2004,
+         775.847139030978
+        ],
+        [
+         2005,
+         866.340290123209
+        ],
+        [
+         2006,
+         947.065220050691
+        ],
+        [
+         2007,
+         1030.23117620792
+        ],
+        [
+         2008,
+         1090.57475806147
+        ],
+        [
+         2009,
+         1117.25834194514
+        ],
+        [
+         2010,
+         1155.85236856699
+        ],
+        [
+         2011,
+         1221.38839852454
+        ],
+        [
+         2012,
+         1295.25271477893
+        ],
+        [
+         2013,
+         1376.29557595926
+        ],
+        [
+         2014,
+         1464.53115866927
+        ],
+        [
+         2015,
+         1547.32010444393
+        ],
+        [
+         2016,
+         1645.46671578126
+        ],
+        [
+         2017,
+         1753.93530504662
+        ],
+        [
+         2018,
+         1884.28374817086
+        ],
+        [
+         2019,
+         2008.32094006706
+        ],
+        [
+         2020,
+         1908.63427518336
+        ],
+        [
+         2021,
+         1938.76436741728
+        ],
+        [
+         2022,
+         2011.27433313262
+        ],
+        [
+         2023,
+         2085.05748462122
+        ],
+        [
+         2024,
+         2183.55682401717
+        ],
+        [
+         2025,
+         2273.40169673646
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1990,
+         2741.53944249398
+        ],
+        [
+         1991,
+         2741.93908143923
+        ],
+        [
+         1992,
+         2538.85278320313
+        ],
+        [
+         1993,
+         2515.63439077102
+        ],
+        [
+         1994,
+         2240.44365776578
+        ],
+        [
+         1995,
+         2322.59207185194
+        ],
+        [
+         1996,
+         2452.90929820496
+        ],
+        [
+         1997,
+         2323.20642242172
+        ],
+        [
+         1998,
+         2639.87498120997
+        ],
+        [
+         1999,
+         2766.57007135231
+        ],
+        [
+         2000,
+         2739.9554023304
+        ],
+        [
+         2001,
+         2847.38631649938
+        ],
+        [
+         2002,
+         2930.301742216035
+        ],
+        [
+         2003,
+         2957.00760593049
+        ],
+        [
+         2004,
+         3104.575374117325
+        ],
+        [
+         2005,
+         3224.0862353597604
+        ],
+        [
+         2006,
+         3416.351501714385
+        ],
+        [
+         2007,
+         3584.949865329895
+        ],
+        [
+         2008,
+         3569.93031541246
+        ],
+        [
+         2009,
+         3647.67813083756
+        ],
+        [
+         2010,
+         3902.54200118683
+        ],
+        [
+         2011,
+         3784.7412903401
+        ],
+        [
+         2012,
+         3900.04620132702
+        ],
+        [
+         2013,
+         3976.58126941403
+        ],
+        [
+         2014,
+         4021.59954703591
+        ],
+        [
+         2015,
+         4098.11025777847
+        ],
+        [
+         2016,
+         4270.456893944434
+        ],
+        [
+         2017,
+         4385.96650910285
+        ],
+        [
+         2018,
+         4363.7102308270005
+        ],
+        [
+         2019,
+         4455.78188788143
+        ],
+        [
+         2020,
+         4227.23314530167
+        ],
+        [
+         2021,
+         4357.97224978578
+        ],
+        [
+         2022,
+         4383.90326160481
+        ],
+        [
+         2023,
+         4570.801050195655
+        ],
+        [
+         2024,
+         4671.14373836476
+        ],
+        [
+         2025,
+         4808.855151926545
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F6"
+    ],
+    "brief": "Context: how both compare with the median country"
+   },
+   {
+    "id": "s7",
+    "chart": {
+     "type": "line",
+     "title": "Rank among countries with 5M+ people",
+     "subtitle": "1 = highest value",
+     "fmt": "rank",
+     "invert_y": true,
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "China",
+       "points": [
+        [
+         1990,
+         91.0
+        ],
+        [
+         1991,
+         89.0
+        ],
+        [
+         1992,
+         86.0
+        ],
+        [
+         1993,
+         82.0
+        ],
+        [
+         1994,
+         79.0
+        ],
+        [
+         1995,
+         78.0
+        ],
+        [
+         1996,
+         78.0
+        ],
+        [
+         1997,
+         73.0
+        ],
+        [
+         1998,
+         71.0
+        ],
+        [
+         1999,
+         69.0
+        ],
+        [
+         2000,
+         67.0
+        ],
+        [
+         2001,
+         65.0
+        ],
+        [
+         2002,
+         64.0
+        ],
+        [
+         2003,
+         63.0
+        ],
+        [
+         2004,
+         62.0
+        ],
+        [
+         2005,
+         60.0
+        ],
+        [
+         2006,
+         60.0
+        ],
+        [
+         2007,
+         59.0
+        ],
+        [
+         2008,
+         55.0
+        ],
+        [
+         2009,
+         50.0
+        ],
+        [
+         2010,
+         48.0
+        ],
+        [
+         2011,
+         47.0
+        ],
+        [
+         2012,
+         46.0
+        ],
+        [
+         2013,
+         46.0
+        ],
+        [
+         2014,
+         44.0
+        ],
+        [
+         2015,
+         43.0
+        ],
+        [
+         2016,
+         42.0
+        ],
+        [
+         2017,
+         43.0
+        ],
+        [
+         2018,
+         42.0
+        ],
+        [
+         2019,
+         40.0
+        ],
+        [
+         2020,
+         38.0
+        ],
+        [
+         2021,
+         38.0
+        ],
+        [
+         2022,
+         38.0
+        ],
+        [
+         2023,
+         38.0
+        ],
+        [
+         2024,
+         36.0
+        ],
+        [
+         2025,
+         36.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Cambodia",
+       "points": [
+        [
+         1990,
+         96.0
+        ],
+        [
+         1991,
+         95.0
+        ],
+        [
+         1992,
+         92.0
+        ],
+        [
+         1993,
+         93.0
+        ],
+        [
+         1994,
+         107.0
+        ],
+        [
+         1995,
+         107.0
+        ],
+        [
+         1996,
+         108.0
+        ],
+        [
+         1997,
+         109.0
+        ],
+        [
+         1998,
+         110.0
+        ],
+        [
+         1999,
+         108.0
+        ],
+        [
+         2000,
+         107.0
+        ],
+        [
+         2001,
+         107.0
+        ],
+        [
+         2002,
+         106.0
+        ],
+        [
+         2003,
+         104.0
+        ],
+        [
+         2004,
+         104.0
+        ],
+        [
+         2005,
+         101.0
+        ],
+        [
+         2006,
+         99.0
+        ],
+        [
+         2007,
+         97.0
+        ],
+        [
+         2008,
+         97.0
+        ],
+        [
+         2009,
+         97.0
+        ],
+        [
+         2010,
+         98.0
+        ],
+        [
+         2011,
+         97.0
+        ],
+        [
+         2012,
+         94.0
+        ],
+        [
+         2013,
+         92.0
+        ],
+        [
+         2014,
+         89.0
+        ],
+        [
+         2015,
+         88.0
+        ],
+        [
+         2016,
+         87.0
+        ],
+        [
+         2017,
+         87.0
+        ],
+        [
+         2018,
+         86.0
+        ],
+        [
+         2019,
+         83.0
+        ],
+        [
+         2020,
+         84.0
+        ],
+        [
+         2021,
+         85.0
+        ],
+        [
+         2022,
+         84.0
+        ],
+        [
+         2023,
+         85.0
+        ],
+        [
+         2024,
+         84.0
+        ],
+        [
+         2025,
+         82.0
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F7"
+    ],
+    "brief": "Their position in the global ranking over time"
+   },
+   {
+    "id": "s9",
+    "chart": {
+     "type": "stat",
+     "title": "GDP per person, 2025",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "China",
+       "value": "$13,793"
+      },
+      {
+       "label": "Cambodia",
+       "value": "$2,273"
+      },
+      {
+       "label": "Ratio",
+       "value": "6.1x"
+      }
+     ]
+    },
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "brief": "The verdict: where they are now"
+   },
+   {
+    "id": "s10",
+    "chart": {
+     "type": "stat",
+     "title": "Average yearly change, 1990–2025",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "China",
+       "value": "+8.1%"
+      },
+      {
+       "label": "Cambodia",
+       "value": "+2.9%"
+      }
+     ]
+    },
+    "facts": [
+     "F9",
+     "F3"
+    ],
+    "brief": "Recap: small yearly differences compound"
+   }
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "text": "GDP per person in 1990: China $917, Cambodia $824",
+    "numbers": [
+     917.0,
+     824.0
+    ],
+    "years": [
+     1990
+    ]
+   },
+   {
+    "id": "F2",
+    "text": "GDP per person in 2025: China $13,793, Cambodia $2,273",
+    "numbers": [
+     13793.0,
+     2273.0
+    ],
+    "years": [
+     2025
+    ]
+   },
+   {
+    "id": "F3",
+    "text": "In 2025, China's value is 6.1 times Cambodia's",
+    "numbers": [
+     6.1
+    ],
+    "years": [
+     2025
+    ]
+   },
+   {
+    "id": "F4",
+    "text": "1990–2007: China went from $917 to $4,410 (avg +9.7%/yr); Cambodia from $824 to $1,030 (avg +1.3%/yr)",
+    "numbers": [
+     917.0,
+     4410.0,
+     9.7,
+     824.0,
+     1030.0,
+     1.3
+    ],
+    "years": [
+     1990,
+     2007
+    ]
+   },
+   {
+    "id": "F5",
+    "text": "2007–2025: China went from $4,410 to $13,793 (avg +6.5%/yr); Cambodia from $1,030 to $2,273 (avg +4.5%/yr)",
+    "numbers": [
+     4410.0,
+     13793.0,
+     6.5,
+     1030.0,
+     2273.0,
+     4.5
+    ],
+    "years": [
+     2007,
+     2025
+    ]
+   },
+   {
+    "id": "F6",
+    "text": "Median of 118 countries with 5M+ people: $2,742 in 1990, $4,809 in 2025",
+    "numbers": [
+     2742.0,
+     4809.0,
+     118.0
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   },
+   {
+    "id": "F7",
+    "text": "Rank among large countries (1 = highest): China #91 in 1990 -> #36 in 2025; Cambodia #96 -> #82",
+    "numbers": [
+     91.0,
+     36.0,
+     96.0,
+     82.0
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   },
+   {
+    "id": "F8",
+    "text": "Tertiary school enrollment (% gross): China 3.0% in 1990 -> 76.9% in 2024; Cambodia 0.7% in 1990 -> 21.4% in 2024",
+    "numbers": [
+     3.0,
+     76.9,
+     0.7,
+     21.4
+    ],
+    "years": [
+     1990,
+     2024,
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F9",
+    "text": "Average yearly change 1990–2025: China +8.1%, Cambodia +2.9%",
+    "numbers": [
+     8.1,
+     2.9
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   }
+  ],
+  "credits": [
+   "Source: World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0",
+   "Source: World Bank, World Development Indicators (SE.TER.ENRR) · CC BY 4.0"
+  ],
+  "urls": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD",
+   "https://data.worldbank.org/indicator/SE.TER.ENRR"
+  ],
+  "score": 1.8028988699084962,
+  "synthetic": false
+ },
+ "script": {
+  "title": "China and Cambodia Started Almost Equal. Then One Pulled Away",
+  "intro": "In 1990, the average person in China and the average person in Cambodia had almost the same income, at least by one common measure. China's GDP per person was 917 dollars. Cambodia's was 824 dollars. Thirty-five years later, the two countries are in very different places. In this video we follow both lines, year by year, using World Bank figures in constant dollars, so prices are held fixed and only real changes show up. We split the story into two halves, compare both countries with the middle of the world, and track how their ranks moved.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "Here is the starting line. In 1990, GDP per person in China was 917 dollars, and in Cambodia it was 824 dollars. On a chart that later climbs into the thousands, those two dots are almost touching. Both countries were well below the middle of the world at this point, as we will see in a moment. Keep these two numbers in your head: 917 and 824. Everything that follows is measured against them. A quick note on the measure itself: GDP per person is the value of everything an economy produces in a year, divided by its population. It is an average, so it says nothing about how income is shared inside each country, and we will not pretend it does."
+   },
+   {
+    "id": "s2",
+    "narration": "These are the two countries on the map, highlighted so you can find them. In 1990, both had GDP per person below one thousand dollars, China at 917 and Cambodia at 824. From here, the data will speak for itself. We will not guess at reasons, only show what the numbers record. And there is plenty to record, because the two lines that start here, side by side, are about to take very different routes over the next thirty-five years."
+   },
+   {
+    "id": "s3",
+    "narration": "The first half runs from 1990 to 2007. China's GDP per person rose from 917 dollars to 4,410 dollars, an average growth rate of 9.7 percent a year. Cambodia's rose from 824 dollars to 1,030 dollars, an average of 1.3 percent a year. So by 2007, the two lines that began almost together have separated sharply. China's line bends upward year after year, while Cambodia's moves up only slowly. This first half is where the gap first opened. In 1990, China was ahead by a narrow margin. By 2007, China at 4,410 dollars and Cambodia at 1,030 dollars were already on different parts of the chart. A growth rate of 9.7 percent a year, held for seventeen years, is a very fast climb by any standard. A rate of 1.3 percent a year is real growth, but slow growth."
+   },
+   {
+    "id": "s4",
+    "narration": "The second half runs from 2007 to 2025. China kept growing, from 4,410 dollars to 13,793 dollars, at an average of 6.5 percent a year. That rate is lower than in the first half, but it is applied to a much larger starting value. Cambodia sped up. It went from 1,030 dollars to 2,273 dollars, an average of 4.5 percent a year. That is a far faster pace than its 1.3 percent in the first half. So in this second stretch, Cambodia's growth rate moved much closer to China's, at 4.5 percent against 6.5 percent. But because China started this half from a far higher level, the gap in dollars kept widening. This is a pattern worth remembering whenever two countries are compared: a smaller country catching up in growth rate does not mean it is catching up in level, at least not yet."
+   },
+   {
+    "id": "s5",
+    "narration": "Now the full picture, from 1990 to 2025, on one chart. China ends at 13,793 dollars per person. Cambodia ends at 2,273 dollars. The starting points, 917 and 824 dollars, are almost lost at the bottom left of the chart. Both lines rise. Neither country went backwards over the whole period. But one line climbs into the upper part of the chart, while the other stays low. This is what different growth rates, compounded over thirty-five years, look like when you draw them. Trace the two lines with your finger from left to right: they leave the same corner, and by the right edge of the chart there is a wide band of empty space between them."
+   },
+   {
+    "id": "s6",
+    "narration": "To give these numbers some context, here is the median country. Across 118 countries that each have a population of at least five million, the median GDP per person was 2,742 dollars in 1990 and 4,809 dollars in 2025. In 1990, both China and Cambodia were far below that middle line, at 917 and 824 dollars. By 2025, China at 13,793 dollars is far above the median of 4,809. Cambodia, at 2,273 dollars, is still below it, although it has grown. So the two countries started on the same side of the median, and ended on opposite sides. The median itself also rose, from 2,742 to 4,809 dollars, so the middle of the world was not standing still either. Cambodia's 2,273 dollars in 2025 is still lower than the median country's 2,742 dollars back in 1990."
+   },
+   {
+    "id": "s7",
+    "narration": "Ranks tell the same story from a different angle. Here, number one is the country with the highest GDP per person among those 118 large countries. In 1990, China ranked 91st and Cambodia 96th, close neighbours on the list. By 2025, China had climbed to 36th. Cambodia had moved up too, to 82nd. Both countries climbed, which is worth noticing: Cambodia's story is not one of standing still. But China's climb, from 91st to 36th, took it from the lower part of the table into the upper half. Cambodia's climb, from 96th to 82nd, is real progress, but it still leaves the country in the lower part of the table. Two neighbours on the list in 1990 are now far apart on it."
+   },
+   {
+    "id": "s9",
+    "narration": "Here is where the story stands in 2025. GDP per person in China is 13,793 dollars. In Cambodia it is 2,273 dollars. China's value is now 6.1 times Cambodia's. Remember that in 1990, the two figures were 917 and 824 dollars, close enough to be called the same start. Thirty-five years of different growth turned that near tie into a gap of 6.1 times. On the chart, China's 2025 bar towers over Cambodia's, even though Cambodia's own figure in 2025 is well above where it began."
+   },
+   {
+    "id": "s10",
+    "narration": "One last pair of numbers sums up the whole period. From 1990 to 2025, China's GDP per person grew by an average of 8.1 percent a year. Cambodia's grew by an average of 2.9 percent a year. Those two averages, 8.1 percent and 2.9 percent, are the whole story in compressed form. A difference in yearly growth that might look modest in any single year, repeated over thirty-five years, is enough to turn 917 and 824 dollars into 13,793 and 2,273 dollars. And remember the second half: Cambodia's recent pace of 4.5 percent a year is much stronger than its early pace of 1.3 percent."
+   }
+  ],
+  "outro": "Two countries, one starting line, and two very different paths. Which number surprised you most: the 9.7 percent a year in China's first half, or Cambodia's speed-up to 4.5 percent in the second? Tell us in the comments, and suggest another pair of countries for us to compare. Subscribe to Median World for more stories built only from public data."
+ },
+ "meta": {
+  "description": "In 1990, GDP per person was $917 in China and $824 in Cambodia. By 2025 it was $13,793 vs $2,273, so China's value is 6.1 times Cambodia's.\n\nWe split the story in two: 1990–2007 (China +9.7%/yr, Cambodia +1.3%/yr) and 2007–2025 (China +6.5%/yr, Cambodia +4.5%/yr), compare both with the median of 118 large countries, and follow their ranks (China #91 to #36, Cambodia #96 to #82).\n\nData: World Bank WDI, GDP per capita in constant dollars (CC BY 4.0).\n\n#data #economics #china #cambodia",
+  "tags": [
+   "china",
+   "cambodia",
+   "gdp per capita",
+   "economic growth",
+   "same start different paths",
+   "world bank data",
+   "country comparison",
+   "asia economy",
+   "data story",
+   "economics explained"
+  ],
+  "thumbnail_text": "SAME START?",
+  "comment": "In 1990 China and Cambodia had almost the same GDP per person. Which pair of countries should we compare next?"
+ },
+ "shorts": [
+  {
+   "scene_id": "s3",
+   "hook": "Almost equal in 1990",
+   "title": "China vs Cambodia: where the gap opened",
+   "narration": "In 1990, GDP per person was 917 dollars in China and 824 dollars in Cambodia. By 2007, China had reached 4,410 dollars, growing 9.7 percent a year. Cambodia reached 1,030 dollars, growing 1.3 percent a year. The full story is on Median World."
+  },
+  {
+   "scene_id": "s9",
+   "hook": "Same start, 6.1 times apart",
+   "title": "China vs Cambodia in 2025",
+   "narration": "China and Cambodia started 1990 at 917 and 824 dollars per person. In 2025, China is at 13,793 dollars and Cambodia at 2,273. China's value is now 6.1 times Cambodia's. Watch the full comparison on Median World."
+  }
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-24T09:38:58+00:00",
+  "sentences_checked": 89,
+  "notes": "24 Dec, Claude. Off-topic tertiary scene s8/F8 removed. Numbers restate F1-F7, F9; no causes, no geography from map."
+ }
+}

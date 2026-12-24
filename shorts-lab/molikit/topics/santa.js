@@ -8,7 +8,7 @@
   const WS = { w: 1760, h: 600 };
   function wide(L, inner, fixedPan) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
-    const s = 0.86, view = L.W / s, pan = fixedPan != null ? fixedPan + 12 * Math.sin((MK.SCENE_K || 0) * Math.PI) : (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
+    const s = 0.86, view = L.W / s, pan = fixedPan != null ? fixedPan : (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 30) => {
@@ -170,13 +170,14 @@
       if (m === 'pressure') for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 + 0.4, rr = 300 + 10 * Math.sin(t * 4 + i); s += `<path d="M${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)} l${-30 * Math.cos(a)},${-30 * Math.sin(a)}" stroke="${RED}" stroke-width="10" stroke-linecap="round"/><circle cx="${cx + (rr - 34) * Math.cos(a)}" cy="${cy + (rr - 34) * Math.sin(a)}" r="9" fill="${RED}"/>`; }
       s += '</g>';
       // reindeer head with glowing eye
-      s += `<g transform="translate(1380 ${330 + 6 * Math.sin(t * 1.5)})"><path d="M-40,-150 l-30,-70 m15,35 l-40,-10 M40,-150 l30,-70 m-15,35 l40,-10" stroke="#6B3A1E" stroke-width="12" stroke-linecap="round" fill="none"/>
+      s += `<circle cx="${cx}" cy="${cy}" r="${290 + 18 * Math.sin(t * 3)}" fill="none" stroke="${winter ? '#74C0FC' : '#FFE066'}" stroke-width="10" opacity="${0.35 + 0.25 * Math.sin(t * 3)}"/>`;
+      s += `<g transform="translate(1380 ${330 + 14 * Math.sin(t * 1.5)}) rotate(${6 * Math.sin(t * 1.1)})"><path d="M-40,-150 l-30,-70 m15,35 l-40,-10 M40,-150 l30,-70 m-15,35 l40,-10" stroke="#6B3A1E" stroke-width="12" stroke-linecap="round" fill="none"/>
         <ellipse cx="0" cy="-60" rx="110" ry="120" fill="#A0522D" stroke="${INK}" stroke-width="7"/><ellipse cx="0" cy="40" rx="70" ry="60" fill="#D9A574" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="20" rx="26" ry="18" fill="#343A40"/>
         <circle cx="-48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/><circle cx="48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/>
         <circle cx="-48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="-40" cy="-88" r="5" fill="#FFF"/><circle cx="56" cy="-88" r="5" fill="#FFF"/></g>`;
       const sh = L.name !== 'long';  // Shorts: hold the camera so eye + reindeer both stay whole, label in the always-visible middle
       s += lab(sh ? 900 : 360, sh ? 60 : 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1380, 490, p.b, seg(tl, 1.0, 1.5), INK);
-      return out(p, s, tl, L, 'outdoors', sh ? 280 : null);
+      return out(p, s, tl, L, 'outdoors', sh ? 280 + 42 * Math.sin(t * 0.9) : null);
     },
   };
 

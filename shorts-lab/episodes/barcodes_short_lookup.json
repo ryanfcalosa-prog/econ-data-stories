@@ -1,0 +1,36 @@
+{
+  "title": "Your Barcode Does Not Contain the Price",
+  "format": "short",
+  "faces": false,
+  "youtube": {
+    "title": "Your Barcode Doesn't Contain the Price #shorts",
+    "description": "The stripes are an ID number, not a price tag. The register looks the price up in the store's own file.\n\nFull video: {LONG_URL}",
+    "hashtags": ["#shorts", "#barcodes", "#science"],
+    "tags": ["barcode price", "upc", "checkout scanner", "molipedia"]
+  },
+  "scenes": [
+    {"template": "hook", "bg": "city", "hero": "label", "mood": "wow", "title": ["NO PRICE", "IN HERE"],
+     "narration": "There is no price inside this barcode. None at all. Here is what that checkout scanner is actually reading, every time."},
+    {"template": "bc_key", "bg": "city", "chapter": "THE ID", "title": ["A NAME TAG", "IN BARS"], "mode": "id", "a": "ID NUMBER", "b": "NOT A PRICE",
+     "narration": "Those stripes spell out a number, and that number is just an ID, like a license plate for a box of cereal.",
+     "source": "GS1 US, Guide to UPCs"},
+    {"template": "bc_key", "bg": "city", "chapter": "THE LOOKUP", "title": ["ASK THE", "DATABASE"], "mode": "lookup", "a": "PRODUCT FILE", "b": "PRICE BACK",
+     "narration": "The register sends that ID to the store's computer, which keeps a central file of products, prices and stock levels.",
+     "source": "Explain that Stuff, 2025"},
+    {"template": "bc_key", "bg": "city", "chapter": "SALE DAY", "title": ["SAME BARS,", "NEW PRICE"], "mode": "sale", "a": "FILE UPDATED", "b": "LABEL UNCHANGED",
+     "narration": "The file sends back today's price. That is how a whole aisle goes on sale without anybody touching the labels.",
+     "source": "Explain that Stuff, 2025"},
+    {"template": "bc_anatomy", "bg": "lab", "chapter": "THE SYMBOL", "title": ["12 DIGITS"], "mode": "digits", "a": "UPC-A", "b": "12 DIGITS",
+     "narration": "The bars never change. In North America they carry 12 digits, and the last digit is a math check the register redoes.",
+     "source": "GS1 US, Guide to UPCs"},
+    {"template": "outro", "bg": "city", "hero": "label", "title": ["FULL VIDEO", "BELOW"],
+     "narration": "So the price lives in the store, not on the box. The full video is linked below."}
+  ],
+  "claims": [
+    {"claim": "They make up the barcode and often allow systems to properly identify items and look up their price.", "scene": 2, "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs", "source": "GS1 US, Guide to UPCs"},
+    {"claim": "It lets you keep a centralized record on a computer system that tracks products, prices, and stock levels.", "scene": 3, "url": "https://www.explainthatstuff.com/barcodescanners.html", "source": "Explain that Stuff, 2025"},
+    {"claim": "You can change prices as often as you like, without having to put new price tags on all your bottles and boxes.", "scene": 4, "url": "https://www.explainthatstuff.com/barcodescanners.html", "source": "Explain that Stuff, 2025"},
+    {"claim": "A standard UPC-A barcode – the flagship 12–digit format used predominantly by retailers throughout North America – tells a specific story to a scanner.", "scene": 5, "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs", "source": "GS1 US, Guide to UPCs"},
+    {"claim": "The final single digit is calculated using a mathematical formula based on the preceding 11 numbers.", "scene": 5, "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs", "source": "GS1 US, Guide to UPCs"}
+  ]
+}

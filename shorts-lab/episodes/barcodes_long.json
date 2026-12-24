@@ -1,0 +1,1126 @@
+{
+ "title": "How Barcodes and Checkout Scanners Actually Work",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Your Barcode Has No Price In It. Here's What the Scanner Reads",
+  "description": "A barcode is a name tag, not a price tag. We follow the red line from the checkout glass to the store's database, take a UPC apart digit by digit, and find out why the register beeps only when the math agrees.",
+  "hashtags": [
+   "#science",
+   "#barcodes",
+   "#howitworks"
+  ],
+  "tags": [
+   "barcode",
+   "upc",
+   "barcode scanner",
+   "checkout scanner",
+   "check digit",
+   "qr code",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "hero": "label",
+   "mood": "think",
+   "title": [
+    "WHAT'S IN",
+    "THE STRIPES?"
+   ],
+   "narration": "Black stripes on a box. A red line sweeps across, the register beeps, and your cereal suddenly has a price. What is that scanner actually reading?"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "THE BEEP",
+   "title": [
+    "A NAME, NOT",
+    "A PRICE"
+   ],
+   "mode": "id",
+   "a": "ID NUMBER",
+   "b": "NOT A PRICE",
+   "narration": "Here is the surprise. There is no price hiding inside those bars. The stripes spell out a number, and that number is only a name tag.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "THE LOOKUP",
+   "title": [
+    "THE PRICE",
+    "LIVES HERE"
+   ],
+   "mode": "lookup",
+   "a": "PRODUCT FILE",
+   "b": "PRICE BACK",
+   "narration": "That number runs to the store's computer, which keeps a central file of products, prices and stock. It finds the matching row and answers back.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "STOCK COUNT",
+   "title": [
+    "COUNTING",
+    "WHAT GOES"
+   ],
+   "mode": "lookup",
+   "a": "STOCK DROPS",
+   "b": "REORDER",
+   "narration": "The same file also counts what leaves the shelf. As items sell, the stock number drops, and the store knows what to reorder before the shelf empties.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "SALE DAY",
+   "title": [
+    "SAME BARS,",
+    "NEW PRICE"
+   ],
+   "mode": "sale",
+   "a": "FILE UPDATED",
+   "b": "LABEL UNCHANGED",
+   "narration": "Which is how a manager puts a whole aisle on sale without reprinting anything at all. The bars stay exactly as they were; the file behind them changes.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "myth",
+   "bg": "city",
+   "chapter": "THE MYTH",
+   "title": [
+    "MYTH",
+    "BUSTED"
+   ],
+   "hero": "label",
+   "myth": "THE PRICE IS IN THERE",
+   "fact": "IT'S AN ID NUMBER",
+   "narration": "So think license plate, not price tag. The scanner reads the plate, then asks the store's database what that plate costs at this register, today.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "lab",
+   "chapter": "MEET THE UPC",
+   "title": [
+    "12 DIGITS"
+   ],
+   "mode": "digits",
+   "a": "UPC-A",
+   "b": "12 DIGITS",
+   "narration": "In North America the standard symbol is the UPC-A: a strip of bars with 12 digits underneath, and a job for every digit.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "lab",
+   "chapter": "TWO READERS",
+   "title": [
+    "BARS, NOT",
+    "DIGITS"
+   ],
+   "mode": "digits",
+   "a": "FOR PEOPLE",
+   "b": "FOR MACHINES",
+   "narration": "The digits underneath are for people. The bars are for the machine, because printed numbers are easy to confuse when they smudge or turn upside down.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "lab",
+   "chapter": "THE PARTS",
+   "title": [
+    "WHO, WHAT,",
+    "CHECK"
+   ],
+   "mode": "parts",
+   "a": "COMPANY",
+   "b": "ITEM",
+   "c": "CHECK DIGIT",
+   "narration": "The leading digits name the company that owns the brand. The middle digits name this exact item. The final digit is a math check.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "lab",
+   "chapter": "THE SPLIT",
+   "title": [
+    "6 TO 10,",
+    "1 TO 5"
+   ],
+   "mode": "parts",
+   "a": "6 TO 10 DIGITS",
+   "b": "1 TO 5 DIGITS",
+   "c": "CHECK DIGIT",
+   "narration": "The company block runs 6 to 10 digits. The item block is 1 to 5 digits, however many the brand needs to label its whole catalog.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "kitchen",
+   "chapter": "EVERY VERSION",
+   "title": [
+    "EACH GETS",
+    "ITS OWN"
+   ],
+   "mode": "items",
+   "a": "SMALL",
+   "b": "LARGE",
+   "c": "NEW FLAVOR",
+   "narration": "Every variation gets its own number. Same soda, bigger bottle? Different code. Different flavor? Different code again. The register sees them as completely separate products.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_modules",
+   "bg": "lab",
+   "chapter": "BARS ARE DIGITS",
+   "title": [
+    "7 UNITS WIDE"
+   ],
+   "mode": "units",
+   "a": "PER DIGIT",
+   "b": "7 UNITS",
+   "narration": "Zoom right in. Each digit gets the same slice of space, exactly 7 units wide, and every unit is painted either black or white.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_modules",
+   "bg": "lab",
+   "chapter": "THE PATTERN",
+   "title": [
+    "FAT, THIN,",
+    "UNIQUE"
+   ],
+   "mode": "pattern",
+   "a": "FAT AND THIN",
+   "b": "NO LOOKALIKES",
+   "narration": "Inside that slice, a digit becomes a run of fat and thin stripes. No other digit uses that same arrangement, even when you flip it upside down.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_guards",
+   "bg": "lab",
+   "chapter": "GUARD BARS",
+   "title": [
+    "START, MIDDLE,",
+    "END"
+   ],
+   "mode": "guards",
+   "a": "GUARD BARS",
+   "b": "NOT DIGITS",
+   "narration": "Those taller thin bars at the ends and the middle are not digits at all. They are guard bars, marking where the code begins, splits and ends.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_guards",
+   "bg": "lab",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "IT READS",
+    "BACKWARDS"
+   ],
+   "mode": "flip",
+   "a": "LEFT RULES",
+   "b": "RIGHT RULES",
+   "narration": "The left side is colored opposite to the right side. That mismatch tells the scanner it is reading backwards, so it turns the number around.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_beam",
+   "bg": "lab",
+   "chapter": "THE RED LINE",
+   "title": [
+    "A SPINNING",
+    "MIRROR"
+   ],
+   "mode": "laser",
+   "a": "RED BEAM",
+   "b": "SPINNING MIRROR",
+   "narration": "Now the scanner itself. Under the checkout glass, a red beam hits a spinning mirror, and the mirror drags that line across your groceries.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_beam",
+   "bg": "lab",
+   "chapter": "SWEEP AGAIN",
+   "title": [
+    "PASS IT",
+    "THROUGH"
+   ],
+   "mode": "laser",
+   "a": "SWEEP",
+   "b": "AGAIN AND AGAIN",
+   "narration": "The mirror never stops, so the line sweeps the glass again and again. You are not aiming anything; you just pass the box through the light.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_beam",
+   "bg": "lab",
+   "chapter": "RED LIGHT",
+   "title": [
+    "WHY RED?"
+   ],
+   "mode": "laser",
+   "a": "RED LED",
+   "b": "LASER LIGHT",
+   "narration": "The light is red on purpose. These readers shine red LED or laser light at the label, then read what bounces back with a light-sensitive cell.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "THE BOUNCE",
+   "title": [
+    "WHITE TALKS,",
+    "BLACK IS QUIET"
+   ],
+   "mode": "contrast",
+   "a": "REFLECTED",
+   "b": "ABSORBED",
+   "narration": "White paper throws the red light straight back. Black ink swallows it. The scanner never sees stripes at all; it only measures how much light returns.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "THE SENSOR",
+   "title": [
+    "LIGHT INTO",
+    "SIGNAL"
+   ],
+   "mode": "sensor",
+   "a": "PHOTOCELL",
+   "b": "BRIGHTNESS IN",
+   "narration": "Behind the lens sits a photoelectric cell. It turns that flickering brightness into an electrical signal, rising and falling as the bars slide past.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_wave",
+   "bg": "lab",
+   "chapter": "THE WAVEFORM",
+   "title": [
+    "A JAGGED",
+    "SKYLINE"
+   ],
+   "mode": "wave",
+   "a": "WIDTHS MATTER",
+   "b": "HIGH AND LOW",
+   "narration": "Out comes a waveform, a jagged skyline of high and low. The decoder measures how wide each block is and turns those widths back into digits.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_wave",
+   "bg": "lab",
+   "chapter": "BLURRY CODES",
+   "title": [
+    "SMUDGED,",
+    "NOT LOST"
+   ],
+   "mode": "blur",
+   "a": "EDGE DETECTION",
+   "b": "REBUILT",
+   "narration": "Real scans are blurry, not crisp. So the decoder hunts for edges, the sharp places where brightness suddenly flips, and rebuilds the pattern from those transitions.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_omni",
+   "bg": "city",
+   "chapter": "ANY ANGLE",
+   "title": [
+    "A FAN OF",
+    "LINES"
+   ],
+   "a": "ANY ANGLE",
+   "b": "CROSSING LINES",
+   "narration": "Because the mirror spins so fast, the beam is bounced around into a fan of crossing lines. Any line that crosses your code can read it.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_omni",
+   "bg": "city",
+   "chapter": "SELF CHECKOUT",
+   "title": [
+    "YOU DO",
+    "THE SWIPING"
+   ],
+   "a": "MOVING ITEM",
+   "b": "STILL READS",
+   "narration": "At self-checkout you do the swiping yourself, and the item is moving while it reads. The engine copes; it was built for motion.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_ratio",
+   "bg": "kitchen",
+   "chapter": "ANY SIZE",
+   "title": [
+    "SAME CODE,",
+    "ANY SIZE"
+   ],
+   "mode": "scale",
+   "a": "SMALL PRINT",
+   "b": "BIG PRINT",
+   "narration": "The widths are ratios, not measurements. Shrink the whole symbol and every bar shrinks along with it, so the pattern still says the same thing.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_ratio",
+   "bg": "kitchen",
+   "chapter": "THE LIMITS",
+   "title": [
+    "80% TO 200%"
+   ],
+   "mode": "range",
+   "a": "80%",
+   "b": "200%",
+   "narration": "There are limits, though. GS1 rules allow a retail UPC to print between 80 and 200 percent of standard size. Smaller than that stops reading.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_quiet",
+   "bg": "kitchen",
+   "chapter": "THE QUIET ZONE",
+   "title": [
+    "LEAVE A",
+    "MARGIN"
+   ],
+   "mode": "margin",
+   "a": "QUIET ZONE",
+   "b": "CROWDED",
+   "narration": "Every code also needs clear space at both ends, called the quiet zone. Crowd that margin with a logo or a carton seam and the reader struggles.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_quiet",
+   "bg": "kitchen",
+   "chapter": "ROUND BOTTLES",
+   "title": [
+    "CURVES HIDE",
+    "THE ENDS"
+   ],
+   "mode": "curve",
+   "a": "WRAPPED ENDS",
+   "b": "OUT OF SIGHT",
+   "narration": "Curves are a problem too. Wrap a long code around a small bottle and the ends turn away from the scanner, out of the light.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_quiet",
+   "bg": "kitchen",
+   "chapter": "SCRATCHES",
+   "title": [
+    "READ ABOVE",
+    "THE TEAR"
+   ],
+   "mode": "damage",
+   "a": "ANOTHER PATH",
+   "b": "TALL BARS",
+   "narration": "A scratch across the bars is usually survivable. The bars are tall on purpose: the same pattern repeats downward, so the reader finds another path.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "RED ON RED",
+   "title": [
+    "INVISIBLE",
+    "INK"
+   ],
+   "mode": "red",
+   "a": "RED BARS",
+   "b": "LOOKS WHITE",
+   "narration": "Here is a printing trap. Scanners read with red light, and red ink reflects red light much like white paper. A red barcode simply vanishes.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "DARK BACKGROUNDS",
+   "title": [
+    "NO CONTRAST",
+    "LEFT"
+   ],
+   "mode": "dark",
+   "a": "DARK BACKGROUND",
+   "b": "NO CONTRAST",
+   "narration": "Dark backgrounds fail the other way. Deep blue, green or brown soak up red light and look as dark as the bars, so nothing stands out.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "question",
+   "bg": "city",
+   "object": "label",
+   "title": [
+    "SO WHY",
+    "THE BEEP?"
+   ],
+   "narration": "Moli has a question. The scanner already has the number, so what exactly is it checking before it agrees to beep at you?"
+  },
+  {
+   "template": "bc_check",
+   "bg": "lab",
+   "chapter": "THE CHECK DIGIT",
+   "title": [
+    "THE LAST",
+    "DIGIT"
+   ],
+   "mode": "calc",
+   "a": "11 DIGITS",
+   "b": "CHECK DIGIT",
+   "narration": "That final digit is a checksum, calculated from the 11 digits before it. It carries no product information at all; it is purely a trap for mistakes.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_check",
+   "bg": "lab",
+   "chapter": "DO THE MATH",
+   "title": [
+    "ADD, COMPARE,",
+    "REJECT"
+   ],
+   "mode": "verify",
+   "a": "MATCH",
+   "b": "REJECT",
+   "narration": "Every scan redoes that calculation. If the answer disagrees with the printed digit, the read is rejected, and you get silence instead of a beep.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "city",
+   "chapter": "PLAN B",
+   "title": [
+    "TYPE IT IN"
+   ],
+   "mode": "keypad",
+   "a": "KEYED BY HAND",
+   "b": "CHECKED AGAIN",
+   "narration": "And when a label is torn beyond reading, a human types the digits printed underneath. That is exactly where a checksum earns its keep.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_check",
+   "bg": "lab",
+   "chapter": "HOW ACCURATE",
+   "title": [
+    "SCANNER VS",
+    "THUMBS"
+   ],
+   "mode": "score",
+   "a": "394,000",
+   "b": "300",
+   "narration": "An Ohio University study put typical UPC errors between 1 in 394,000 characters and 1 in 800,000. Typing on a keypad? Roughly 1 in 300.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_past",
+   "bg": "city",
+   "chapter": "THE ORIGINAL",
+   "title": [
+    "1952:",
+    "A BULLSEYE"
+   ],
+   "mode": "rings",
+   "a": "RINGS, NOT BARS",
+   "b": "PATENTED",
+   "narration": "The original patented barcode was not stripes at all. Woodland's design was a bullseye of rings, and the patent was granted in 1952.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_past",
+   "bg": "city",
+   "chapter": "STRIPES WIN",
+   "title": [
+    "RINGS FADE",
+    "OUT"
+   ],
+   "mode": "stripes",
+   "a": "RINGS FADE",
+   "b": "STRIPES WIN",
+   "narration": "Rings proved unreliable in the real world of shops and warehouses. The bullseye quietly faded away, and straight stripes became the shape everybody printed.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_past",
+   "bg": "city",
+   "chapter": "THE GUM AISLE",
+   "title": [
+    "JUNE 26, 1974"
+   ],
+   "mode": "gum",
+   "a": "WRIGLEY'S GUM",
+   "b": "TROY, OHIO",
+   "narration": "On June 26, 1974, at a Marsh supermarket in Troy, Ohio, a 10-pack of Wrigley's gum went across the glass and retail scanning began.",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "template": "bc_past",
+   "bg": "city",
+   "chapter": "SLOW START",
+   "title": [
+    "SLOW TO",
+    "SPREAD"
+   ],
+   "mode": "gum",
+   "a": "SLOW START",
+   "b": "STORES COMMIT",
+   "narration": "Scanning existed long before it spread. Stores only really committed in the 1980s and 1990s, once computerized checkout terminals were worth the money.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_past",
+   "bg": "city",
+   "chapter": "EVERY DAY",
+   "title": [
+    "SCANNED",
+    "NONSTOP"
+   ],
+   "mode": "today",
+   "a": "10 BILLION A DAY",
+   "b": "1 BILLION PRODUCTS",
+   "narration": "GS1 US says barcodes are now scanned more than 10 billion times a day, and that they identify over 1 billion different products.",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "template": "bc_anatomy",
+   "bg": "lab",
+   "chapter": "OVERSEAS",
+   "title": [
+    "13 DIGITS"
+   ],
+   "mode": "digits",
+   "wide": true,
+   "a": "EAN-13",
+   "b": "13 DIGITS",
+   "narration": "Outside North America the shelf code is usually EAN-13. Same stripes, same idea, but 13 digits instead of 12. Checkout readers handle both happily.",
+   "source": "GS1 US, Barcode Types"
+  },
+  {
+   "template": "bc_beam",
+   "bg": "lab",
+   "chapter": "CAMERAS NOW",
+   "title": [
+    "TAKE A",
+    "PICTURE"
+   ],
+   "mode": "imager",
+   "a": "CAMERA",
+   "b": "WHOLE LABEL",
+   "narration": "Many lanes have now swapped the laser for a camera. It photographs the whole label in a flash, then software picks the code out of the picture.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_beam",
+   "bg": "lab",
+   "chapter": "LASER'S LIMIT",
+   "title": [
+    "LINES ONLY"
+   ],
+   "mode": "imager",
+   "a": "LASER: LINES",
+   "b": "CAMERA: SQUARES",
+   "narration": "A laser only reads a slice, so it cannot read square codes at all. A camera can, which is part of why lanes are switching.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_qr",
+   "bg": "city",
+   "chapter": "GOING SQUARE",
+   "title": [
+    "ACROSS AND",
+    "DOWN"
+   ],
+   "mode": "code",
+   "a": "2D CODE",
+   "b": "2000 CHARACTERS",
+   "narration": "A square code stores data across and down, not just across. A typical 2D code can hold about 2000 characters in a very small patch.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_qr",
+   "bg": "city",
+   "chapter": "WHY SQUARES",
+   "title": [
+    "TOO LITTLE",
+    "ROOM"
+   ],
+   "mode": "side",
+   "a": "20 CHARACTERS",
+   "b": "1,000 A DAY",
+   "note": "WHY SQUARES",
+   "narration": "Denso Wave built QR codes because ordinary barcodes held only about 20 characters, and factory workers were scanning roughly 1,000 codes a day.",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "template": "bc_qr",
+   "bg": "lab",
+   "chapter": "FINDER SQUARES",
+   "title": [
+    "THREE",
+    "CORNERS"
+   ],
+   "mode": "finder",
+   "a": "1:1:3:1:1",
+   "b": "FINDER PATTERN",
+   "narration": "The three big corner squares are finder patterns. Their bands run in a ratio of 1:1:3:1:1, a shape picked because printed pages rarely contain it.",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "template": "bc_qr",
+   "bg": "city",
+   "chapter": "DIRT AND TEARS",
+   "title": [
+    "STILL",
+    "READS"
+   ],
+   "mode": "damage",
+   "a": "DAMAGED",
+   "b": "STILL READS",
+   "narration": "Square codes also carry spare copies of their own data. Denso Wave says a QR code still reads accurately when part of it is stained or missing.",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "template": "bc_qr",
+   "bg": "city",
+   "chapter": "SUNRISE 2027",
+   "title": [
+    "THE NEXT",
+    "CHECKOUT"
+   ],
+   "mode": "side",
+   "a": "STRIPES",
+   "b": "SQUARES",
+   "note": "2027",
+   "narration": "GS1 US says retailers have set a target date to accept these 2D codes at checkout by 2027. The stripes are not retiring yet.",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "EVERYWHERE ELSE",
+   "title": [
+    "SAME TRICK,",
+    "NEW PLACES"
+   ],
+   "mode": "tags",
+   "a": "PARCELS",
+   "b": "LUGGAGE",
+   "narration": "The same trick tags parcels, luggage, library books and lab samples. Anywhere a thing needs a name a machine can read, you will find stripes.",
+   "source": "GS1 US, Barcode Types"
+  },
+  {
+   "template": "bc_key",
+   "bg": "city",
+   "chapter": "THE WHOLE TRIP",
+   "title": [
+    "STRIPES TO",
+    "PRICE"
+   ],
+   "mode": "lookup",
+   "a": "SCAN",
+   "b": "LOOK UP",
+   "narration": "So the whole trip: light bounces off white, the cell makes a wave, the wave becomes digits, the digits become a lookup, the lookup becomes a price.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_check",
+   "bg": "city",
+   "chapter": "THE BEEP",
+   "title": [
+    "WHY IT",
+    "BEEPS"
+   ],
+   "mode": "verify",
+   "a": "CHECK PASSED",
+   "b": "BEEP",
+   "narration": "And the beep is the machine telling you the checksum agreed. No agreement, no beep at all, just another sweep of that red line.",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "hero": "label",
+   "title": [
+    "WHAT DID IT",
+    "CHECK?"
+   ],
+   "narration": "Next time you hear that beep, what do you think the register just checked? Tell us in the comments, and subscribe for more everyday science."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "They make up the barcode and often allow systems to properly identify items and look up their price.",
+   "scene": 2,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "It lets you keep a centralized record on a computer system that tracks products, prices, and stock levels.",
+   "scene": 3,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "You can instantly see when stock levels of certain items are running low and reorder.",
+   "scene": 4,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "You can change prices as often as you like, without having to put new price tags on all your bottles and boxes.",
+   "scene": 5,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "They make up the barcode and often allow systems to properly identify items and look up their price.",
+   "scene": 6,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "A standard UPC-A barcode – the flagship 12–digit format used predominantly by retailers throughout North America – tells a specific story to a scanner.",
+   "scene": 7,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "We could simply print the number itself, but the trouble with decimal numbers is that they're easy to confuse (a misprinted eight could look like a three to a computer, while six is identical to nine if you turn it upside down—which could cause all sorts of chaos at the checkout if you scanned your cornflakes the wrong way up).",
+   "scene": 8,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "The first 6 to 10 digits are your unique company ID assigned exclusively by GS1.",
+   "scene": 9,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "The next 1 to 5 digits are assigned by you, the brand owner, to identify the specific item.",
+   "scene": 9,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "The final single digit is calculated using a mathematical formula based on the preceding 11 numbers.",
+   "scene": 9,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "The first 6 to 10 digits are your unique company ID assigned exclusively by GS1.",
+   "scene": 10,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "The next 1 to 5 digits are assigned by you, the brand owner, to identify the specific item.",
+   "scene": 10,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "Every single variation, like a different size or flavor, gets its own unique item number.",
+   "scene": 11,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "Each digit in the product number is given the same amount of horizontal space: exactly 7 units.",
+   "scene": 12,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Every number ultimately consists of four fat or thin black and white stripes and its pattern is designed so that, even if you turn it upside down, it can't be confused with any other number.",
+   "scene": 13,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "The guard bars make it easier for the scanner to detect a barcode, figure out which way up it is, and help to identify it when it's blurred (more about this down below).",
+   "scene": 14,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "The black-and-white stripe code is different for the left and right sides of a barcode.",
+   "scene": 15,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "It'll be built into the base of the checkout lane, under a piece of glass, and you may be able to see the laser beam being bounced around at high-speed by a spinning wheel so it reads products (literally) in a flash.",
+   "scene": 16,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "It'll be built into the base of the checkout lane, under a piece of glass, and you may be able to see the laser beam being bounced around at high-speed by a spinning wheel so it reads products (literally) in a flash.",
+   "scene": 17,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "They shine red LED light onto the black and white barcode pattern and then read the pattern of reflected light with a light-sensitive CCD or a string of photoelectric cells.",
+   "scene": 18,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "White areas of the barcode reflect most light; black areas reflect least.",
+   "scene": 19,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Light reflects back off barcode into a light-detecting electronic component called a photoelectric cell.",
+   "scene": 20,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "As the scanner moves past the barcode, the cell generates a pattern of on-off pulses that correspond to the black and white stripes.",
+   "scene": 21,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "An electronic circuit attached to the scanner converts these on-off pulses into digits.",
+   "scene": 21,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Various different computer algorithms can be used to turn these blurred patterns into accurate barcodes, including edge-detection, which looks for sudden changes in brightness where a zero gives way to a one, or vice-versa.",
+   "scene": 22,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "It'll be built into the base of the checkout lane, under a piece of glass, and you may be able to see the laser beam being bounced around at high-speed by a spinning wheel so it reads products (literally) in a flash.",
+   "scene": 23,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "One major complication here is that the barcode (or the scanner) is often moving during the scanning process (think how you swipe items at a self-serve grocery checkout) or it might be so far from the scanner that the code is out of focus.",
+   "scene": 24,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "The X-dimension sets the symbol's overall size.",
+   "scene": 25,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "The GS1 General Specifications allow retail UPC-A and EAN-13 symbols between 80 and 200 percent of nominal size, and shrinking a UPC below that to fit a crowded panel is a common failure.",
+   "scene": 26,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "The quiet zone is the blank margin each symbology defines, and each sets its own, which is why guides seem to disagree.",
+   "scene": 27,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "A label edge, carton seam, border, text, or logo can eat into that space even when the barcode itself prints perfectly.",
+   "scene": 27,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "On tight curves such as small bottles and vials, the ends of a long symbol wrapped around the curve turn away from the scanner.",
+   "scene": 28,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Apart from the length of the bars (which effectively repeat the barcode's information in the vertical direction), there is no duplication of information to guard against a code being misprinted or damaged (such as when a grocery box becomes torn in the store or a parcel label smudges in the rain).",
+   "scene": 29,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "A scanner can often read above or below it.",
+   "scene": 29,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Color matters because many scanners and verifiers read with red light.",
+   "scene": 30,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Red ink reflects red light much like white paper does, so red bars can disappear entirely.",
+   "scene": 30,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Dark blue, green, or brown backgrounds absorb red light and can look as dark as the bars.",
+   "scene": 31,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "The final single digit is calculated using a mathematical formula based on the preceding 11 numbers.",
+   "scene": 33,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "When scanned, the system performs this calculation instantly to verify the GTIN is properly composed and read correctly.",
+   "scene": 34,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "Most products carry a simple barcode known as the UPC (universal product code) —a line of vertical stripes with a set of numbers printed underneath it (so someone can manually key in the product number if the barcode is misprinted or damaged in the store and won't scan through the barcode reader).",
+   "scene": 35,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "According to a study by Ohio University, typical accuracy rates for UPC codes vary between 1 error in 394,000 and 1 error in 800,000.",
+   "scene": 36,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Compare that to typing on a keypad, where you're typically likely to make one error in every 300 characters you type.",
+   "scene": 36,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "In October 1949, the two inventors refine their system to use bullseye patterns and apply for a patent (US Patent #2,612,944), which is granted on October 7, 1952.",
+   "scene": 37,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Work on bullseye barcodes continues, but they prove unreliable and gradually fall by the wayside.",
+   "scene": 38,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "On June 26, 1974, a 10-pack of Wrigley's chewing gum adorned with a UPC was scanned at a Marsh Supermarket in Troy, Ohio, igniting an era of retail and supply chain automation.",
+   "scene": 39,
+   "url": "https://www.gs1us.org/industries-and-insights/media-center/press-releases/gs1-us-celebrates-50-year-barcode-scanniversary",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "claim": "Barcode scanning technology has been around since the early 1970s but only really caught on in the 1980s and 1990s after stores started to invest in sophisticated, computerized electronic point-of-sale (EPOS) checkout terminals.",
+   "scene": 40,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Today, the barcode is used to identify over 1 billion products and is scanned more than 10 billion times daily, serving as a cornerstone of global commerce.",
+   "scene": 41,
+   "url": "https://www.gs1us.org/industries-and-insights/media-center/press-releases/gs1-us-celebrates-50-year-barcode-scanniversary",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "claim": "The EAN-13 barcode is also a linear, or 1D, barcode and is made up of 13 digits.",
+   "scene": 42,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/barcode-types",
+   "source": "GS1 US, Barcode Types"
+  },
+  {
+   "claim": "A UPC-A barcode is a linear, or 1D, barcode and is made up of 12 digits that are used to help identify the product and its manufacturer.",
+   "scene": 42,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/barcode-types",
+   "source": "GS1 US, Barcode Types"
+  },
+  {
+   "claim": "Another technology uses a small video camera to take an instant digital photograph of the barcode.",
+   "scene": 43,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "A computer then analyzes the photograph, picking out only the barcode part of it and converting the pattern of black and white bars into a number.",
+   "scene": 43,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "A 1D laser scanner can't read 2D codes at all.",
+   "scene": 44,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "A typical 2D barcode can represent up to about 2000 characters of information.",
+   "scene": 45,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "However, since each barcode can store only 20 alphabetic characters or so, workers had to scan as many as approximately 1,000 barcodes per day, making the work less efficient, contrary to what was intended.",
+   "scene": 46,
+   "url": "https://www.denso-wave.com/en/technology/vol1.html",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "claim": "Since each QR code has three position detection patterns, its position can be recognized correctly.",
+   "scene": 47,
+   "url": "https://www.denso-wave.com/en/technology/vol1.html",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "claim": "It was 1:1:3:1:1.",
+   "scene": 47,
+   "url": "https://www.denso-wave.com/en/technology/vol1.html",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "claim": "While stained barcodes cannot be read by scanners, QR Code, with an error correction function, can be read accurately even if a code is partially stained/missing.",
+   "scene": 48,
+   "url": "https://www.denso-wave.com/en/technology/vol1.html",
+   "source": "Denso Wave, QR story"
+  },
+  {
+   "claim": "Through industrywide collaboration facilitated by GS1, brands globally are beginning their transition from UPCs to new 2D barcodes, or QR codes, on product packaging, and retailers have set a target date to accept them at checkout by 2027 – a GS1 US initiative labeled Sunrise 2027.",
+   "scene": 49,
+   "url": "https://www.gs1us.org/industries-and-insights/media-center/press-releases/gs1-us-celebrates-50-year-barcode-scanniversary",
+   "source": "GS1 US, 2024"
+  },
+  {
+   "claim": "In addition to products, barcodes can contain information on a location, shipment, returnable asset, document, or other items that need data to be automatically captured and used by systems.",
+   "scene": 50,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/barcode-types",
+   "source": "GS1 US, Barcode Types"
+  },
+  {
+   "claim": "As the scanner moves past the barcode, the cell generates a pattern of on-off pulses that correspond to the black and white stripes.",
+   "scene": 51,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "They make up the barcode and often allow systems to properly identify items and look up their price.",
+   "scene": 51,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  },
+  {
+   "claim": "When scanned, the system performs this calculation instantly to verify the GTIN is properly composed and read correctly.",
+   "scene": 52,
+   "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
+   "source": "GS1 US, Guide to UPCs"
+  }
+ ]
+}

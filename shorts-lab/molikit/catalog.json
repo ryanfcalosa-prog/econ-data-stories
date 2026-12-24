@@ -796,7 +796,7 @@
    "custom": true
   },
   "el_shaft": {
-   "desc": "Elevator: building cutaway with car and counterweight trading height over a sheave; modes ride/top/rails.",
+   "desc": "Elevator: building cutaway, car and counterweight trade height over a sheave; modes ride/top/rails.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -808,7 +808,7 @@
    "custom": true
   },
   "el_sheave": {
-   "desc": "Elevator: motor-driven traction sheave with moving ropes; mode grip shows a groove pinch inset.",
+   "desc": "Elevator: motor-driven sheave; mode spin is direct drive, mode gear shows a gear train.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -820,7 +820,7 @@
    "custom": true
   },
   "el_balance": {
-   "desc": "Elevator: seesaw balance of car and counterweight; modes meet/weight/match/effort/heavy/light tilt the beam.",
+   "desc": "Elevator: seesaw of car and counterweight; heavy sinks the full car, light raises the empty car.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -832,7 +832,7 @@
    "custom": true
   },
   "el_ropes": {
-   "desc": "Elevator: several hoist ropes sharing the load; mode build shows a strand cross-section inset.",
+   "desc": "Elevator: several hoist ropes share the load; mode build shows a strand cross-section.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -844,7 +844,7 @@
    "custom": true
   },
   "el_governor": {
-   "desc": "Elevator: spinning flyweight speed governor; mode trip swings weights wide and clamps the governor rope.",
+   "desc": "Elevator: spinning flyweight governor; mode trip swings weights wide and clamps the governor rope.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -868,7 +868,7 @@
    "custom": true
   },
   "el_brake": {
-   "desc": "Elevator: fail-safe spring brake on the motor shaft; mode on holds pads open with magnets, mode off clamps shut.",
+   "desc": "Elevator: fail-safe spring brake; mode on holds pads open with magnets, mode off clamps shut.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -880,7 +880,7 @@
    "custom": true
   },
   "el_demo": {
-   "desc": "Elevator: Otis safety demo; mode cut cycles rope-cut and catch, bow tips the hat, catch zooms the spring and pawl.",
+   "desc": "Elevator: Otis safety demo; cut cycles rope-cut and catch, bow tips the hat, catch zooms the spring.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -892,18 +892,55 @@
    "custom": true
   },
   "el_layers": {
-   "desc": "Elevator: stacked safety layers with a scanning highlight that cycles through the rows.",
+   "desc": "Elevator: stacked safety layers with a scanning highlight cycling through the rows.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
     "title": "lines",
     "mode": "text",
-    "text_list": "text_list"
+    "a": "text",
+    "b": "text"
    },
    "custom": true
   },
   "el_doors": {
    "desc": "Elevator: car at a floor; mode call pulses the button, mode open slides the doors apart and shut.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_machine": {
+   "desc": "Elevator: machine room above the shaft holding motor, sheave and controller.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_buffer": {
+   "desc": "Elevator: pit shock absorber, a piston in an oil-filled cylinder that cushions the car.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_hydraulic": {
+   "desc": "Elevator: hydraulic ram lifts the car; mode lift fills the cylinder, mode lower opens the valve.",
    "fields": {
     "bg": "bg",
     "chapter": "text",

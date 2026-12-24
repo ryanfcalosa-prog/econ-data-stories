@@ -136,6 +136,15 @@
     <g transform="translate(${o.paw === 'left' ? -60 : 70} ${112 + 4 * Math.sin(t * 2)})" filter="url(#soft)">
       <path d="M-42,30 C-46,-30 46,-30 42,30 C40,62 -40,62 -42,30 Z" fill="${white}" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
       <path d="M-14,-24 v14 M14,-24 v14" stroke="${OL}" stroke-width="5" stroke-linecap="round"/></g>`;
+    if ((o.hat || MK.MOLI_HAT) === 'santa') {
+      // Santa hat sitting between the ears, tip flopping to Moli's left; the pompom swings gently
+      const sw = 6 * Math.sin(t * 2.3);
+      h += `<g transform="rotate(${tilt} 0 60)"><g filter="url(#soft)">
+        <path d="M-96,-78 C-70,-170 40,-200 96,-150 C118,-130 128,-104 132,-86 L110,-74 C96,-120 60,-140 30,-136 C70,-120 88,-96 92,-70 Z" fill="#E03131" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M-96,-78 C-70,-170 40,-200 96,-150 C70,-150 30,-120 -10,-84 Z" fill="#FF6B6B" opacity="0.55"/>
+        <rect x="-112" y="-96" width="216" height="40" rx="20" fill="#FFFFFF" stroke="${OL}" stroke-width="6" transform="rotate(4 0 -76)"/>
+        <g transform="translate(${126 + sw} ${-78 + Math.abs(sw) * 0.4})"><circle r="24" fill="#FFFFFF" stroke="${OL}" stroke-width="6"/></g></g></g>`;
+    }
     const bk = o.bubble || 0;
     if (bk > 0) {
       const bs = eb(clamp(bk)), bx = o.bubbleX || 150, by = o.bubbleY || -230;

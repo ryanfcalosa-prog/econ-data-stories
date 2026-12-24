@@ -1,0 +1,169 @@
+{
+ "title": "Santa's Speed",
+ "format": "short",
+ "faces": false,
+ "moli_hat": "santa",
+ "youtube": {
+  "title": "How Fast Would Santa's Sleigh Have to Go? #shorts",
+  "description": "One famous estimate, done with real math.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#christmas",
+   "#science"
+  ],
+  "tags": [
+   "santa physics",
+   "how fast is santa",
+   "christmas science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "space",
+   "hero": "sled",
+   "title": [
+    "ONE NIGHT,",
+    "EVERY HOME?"
+   ],
+   "narration": "Could Santa really reach every home in one night? Let's run the numbers from one famous estimate and see what the sleigh would need."
+  },
+  {
+   "template": "sa_globe",
+   "bg": "space",
+   "chapter": "THE LIST",
+   "title": [
+    "75 MILLION",
+    "HOMES"
+   ],
+   "value": 75,
+   "unit": "MILLION HOMES",
+   "a": "200 MILLION KIDS",
+   "b": "2.67 PER HOME",
+   "narration": "Popular Science started with about 200 million children. At 2.67 kids per household, that is about 75 million homes to visit.",
+   "source": "Popular Science"
+  },
+  {
+   "template": "sa_globe",
+   "bg": "space",
+   "chapter": "THE ROUTE",
+   "title": [
+    "122 MILLION",
+    "MILES"
+   ],
+   "value": 122,
+   "unit": "MILLION MILES",
+   "a": "1.63 MILES APART",
+   "narration": "Homes sit about 1.63 miles apart on average, so the whole route comes to roughly 122 million miles.",
+   "source": "Popular Science"
+  },
+  {
+   "template": "sa_speed",
+   "bg": "space",
+   "chapter": "THE SPEED",
+   "title": [
+    "5 MILLION",
+    "MPH"
+   ],
+   "value2": 130,
+   "narration": "To fly that in 24 hours, the sleigh would need an average speed of about 5,083,000 miles per hour.",
+   "source": "Popular Science"
+  },
+  {
+   "template": "sa_speed",
+   "bg": "space",
+   "chapter": "VS LIGHT",
+   "title": [
+    "130 TIMES",
+    "SLOWER"
+   ],
+   "value2": 130,
+   "a": "LIGHT",
+   "b": "SLEIGH",
+   "narration": "That sounds impossible, yet it is still about 130 times slower than light itself.",
+   "source": "Popular Science"
+  },
+  {
+   "template": "sa_fleet",
+   "bg": "sky",
+   "chapter": "THE FIX",
+   "title": [
+    "750",
+    "SLEIGHS"
+   ],
+   "value": 750,
+   "value2": 80,
+   "unit": "SLEIGHS",
+   "a": "EACH ONE",
+   "narration": "The article's fix: 750 sleighs working at once. Then each sleigh only needs to travel about 80 miles per hour.",
+   "source": "Popular Science"
+  },
+  {
+   "template": "outro",
+   "bg": "space",
+   "hero": "wrapped_gift",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "How would you split up the route? Moli also wants to know why reindeer eyes turn blue in winter. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Santa has to deliver gifts to around 200 million children spread over 200 million square miles.",
+   "scene": 2,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "Because each household has 2.67 children, there are about 75 million homes to visit",
+   "scene": 2,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "the average distance between homes is about 1.63 miles",
+   "scene": 3,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "Santa needs to cover 122 million miles",
+   "scene": 3,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "To cover that distance in 24 hours on Christmas",
+   "scene": 4,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "would need to travel at a whopping average speed of 5,083,000 mph",
+   "scene": 4,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "130 times more slowly than the speed of light",
+   "scene": 5,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "if Santa and his elves use 750 sleighs to deliver the gifts",
+   "scene": 6,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "each sleigh only needs to travel about 80 mph",
+   "scene": 6,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  }
+ ]
+}

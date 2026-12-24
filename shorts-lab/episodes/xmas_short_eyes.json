@@ -1,0 +1,152 @@
+{
+ "title": "Blue Reindeer Eyes",
+ "format": "short",
+ "faces": false,
+ "moli_hat": "santa",
+ "youtube": {
+  "title": "Why Reindeer Eyes Turn Blue in Winter #shorts",
+  "description": "A mirror inside the eye changes color.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#christmas",
+   "#science"
+  ],
+  "tags": [
+   "reindeer eyes",
+   "reindeer eyes blue winter",
+   "christmas science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "outdoors",
+   "hero": "deer",
+   "title": [
+    "BLUE",
+    "EYES?"
+   ],
+   "narration": "Reindeer eyes change color with the seasons: golden in summer, deep blue in winter. The reason is a mirror hiding inside the eye."
+  },
+  {
+   "template": "sa_eye",
+   "bg": "outdoors",
+   "chapter": "THE MIRROR",
+   "title": [
+    "SUMMER:",
+    "GOLD"
+   ],
+   "mode": "summer",
+   "b": "MIRROR BEHIND RETINA",
+   "narration": "Behind the retina sits a mirrored layer. National Geographic says that in the summer, reindeer eyes are golden.",
+   "source": "National Geographic"
+  },
+  {
+   "template": "sa_eye",
+   "bg": "outdoors",
+   "chapter": "ARCTIC NIGHT",
+   "title": [
+    "MONTHS",
+    "OF DARK"
+   ],
+   "mode": "winter",
+   "a": "PUPILS STAY WIDE",
+   "narration": "Then comes about three months of winter darkness, and their pupils stay wide open for months instead of hours.",
+   "source": "National Geographic"
+  },
+  {
+   "template": "sa_eye",
+   "bg": "outdoors",
+   "chapter": "SQUEEZED",
+   "title": [
+    "PRESSURE",
+    "BUILDS"
+   ],
+   "mode": "pressure",
+   "a": "FIBERS PACK TIGHT",
+   "narration": "Pressure builds up inside the eyeball. The fibers in that mirror get squeezed closer together, and the reflection turns a deep, rich blue.",
+   "source": "National Geographic"
+  },
+  {
+   "template": "sa_eye",
+   "bg": "outdoors",
+   "chapter": "THE PAYOFF",
+   "title": [
+    "MORE",
+    "SENSITIVE"
+   ],
+   "mode": "winter",
+   "a": "BLUE = SENSITIVE",
+   "b": "LESS SHARP",
+   "narration": "A study of reindeer eyes found the blue winter reflection comes with much higher sensitivity to light, at the cost of sharpness.",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "template": "outro",
+   "bg": "outdoors",
+   "hero": "deer",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Would you trade sharp vision for seeing in the dark? Moli has more Christmas facts that sound fake. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "a mirrored layer that sits behind the retina",
+   "scene": 2,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "In the summer, reindeer eyes are golden.",
+   "scene": 2,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "three months of perpetual winter darkness",
+   "scene": 3,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "forces their pupils dilate for months rather than hours",
+   "scene": 3,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "Pressure builds up inside the eyeballs",
+   "scene": 4,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "the fluid between the collagen fibres gets squeezed out, and they become more tightly packed",
+   "scene": 4,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "In the winter, they become a deep, rich blue",
+   "scene": 4,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "The blue reflection in winter is associated with significantly increased retinal sensitivity compared with summer animals.",
+   "scene": 5,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "claim": "Increased sensitivity occurs at the cost of reduced acuity",
+   "scene": 5,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  }
+ ]
+}

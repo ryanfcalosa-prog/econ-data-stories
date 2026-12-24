@@ -3034,6 +3034,96 @@
    },
    "custom": true
   },
+  "sa_globe": {
+   "desc": "Santa physics: a spinning Earth with its night side shaded; house lights switch on one after another along a curving route while a small sleigh pulled by a reindeer loops around the planet. A big counter beside it counts up to value with unit (homes, children, miles, km). a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_speed": {
+   "desc": "Santa physics: a race. A beam of light zips across the whole stage again and again while the sleigh streaks after it with speed lines. Two bars below compare speeds: light (full length) and the sleigh (value2 = how many times slower; the sleigh bar is drawn at least a sliver). value: sleigh speed counter with unit. a: light label, b: sleigh label.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_zones": {
+   "desc": "Santa physics: Earth seen from above the North Pole, split into time-zone wedges, turning slowly; a dark night half stays put while the planet turns under it, and the sleigh rides along the edge of the night, heading west with it. A clock counter beside it counts hours up to value (unit). a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_fleet": {
+   "desc": "Santa physics: one sleigh splits into a whole fleet; rows of little sleighs pop in and cruise slowly across the sky while a counter counts them up to value (unit). A speedometer on the right settles at value2 (mph). a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_eye": {
+   "desc": "Reindeer eyes: a huge cut-away eyeball. Light rays come in through the pupil, cross the retina and hit a mirror layer behind it (the tapetum). mode summer: the mirror is gold, the pupil is small, and rays bounce straight back out. mode winter: the mirror is deep blue, the pupil is wide open, and rays scatter sideways through the retina. mode pressure: the pupil stays wide, the eyeball swells with arrows pushing in, and the striped fibres in the mirror squeeze closer together. A small reindeer head on the right shows the eye colour. a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_radar": {
+   "desc": "Santa tracking: a green radar scope with a sweeping beam; a blip (the sleigh) brightens each time the beam passes and creeps across the screen. Beside it a red desk phone rings and shakes. a: label on the phone side (a year or a word), b: label under the scope.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
   "sm_needle": {
    "desc": "Sewing machine: two needles side by side. On the left a hand-sewing needle with its eye at the blunt end, pulled all the way through the cloth and back; on the right a machine needle with its eye just behind the sharp point, dipping only partway in and out. mode groove: a close-up of the machine needle with a long groove down one side holding the red thread.",
    "fields": {

@@ -438,7 +438,7 @@ def push_extras(yt, p: dict, st: dict, dry: bool) -> None:
     """Thumbnail for long videos and a 'full video' comment on Shorts. Failures are recorded, never fatal;
     `resume` retries them (except quota)."""
     save = (lambda: None) if dry else (lambda: write_state(p["name"], st))
-    if p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok":
+    if p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", ""):
         try:
             yt.set_thumbnail(st["video_id"], p["thumb"]); st["thumb"] = "ok"; print("  thumbnail ok")
         except QuotaExceeded:
@@ -574,7 +574,7 @@ def cmd_resume(a) -> int:
         p["long_url"] = st.get("comment_text", "").split("👉 ")[-1] if due else ""
         if due:
             st["comment"] = ""
-        need_thumb = p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok"
+        need_thumb = p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", "")
         if not need_thumb and not due and all(l in st.get("captions", {}) for l in st.get("subtitles_wanted", p["captions"])):
             continue
         if yt is None:
@@ -601,10 +601,58 @@ def kind_of(d: Path) -> str:
     return meta.get("kind") or package_kind(sorted(d.glob("*.mp4"))[0])
 
 
+def paused() -> bool:
+    """upload/PAUSE stops every slot. If its first line is a time (e.g. 2026-12-24T23:30+07:00) the pause ends
+    by itself then, which survives reboots (unlike a one-shot timer)."""
+    if not PAUSE.exists():
+        return False
+    first = (PAUSE.read_text().strip().splitlines() or [""])[0].strip()
+    if first:
+        try:
+            until = dt.datetime.fromisoformat(first)
+            if until.tzinfo is None:
+                until = until.replace(tzinfo=dt.timezone(dt.timedelta(hours=7)))
+            if dt.datetime.now(dt.timezone.utc) >= until:
+                PAUSE.unlink()
+                print(f"Pause ended at {first}; removed {PAUSE}.")
+                return False
+        except ValueError:
+            pass
+    return True
+
+
+def post_due_comments() -> None:
+    """Post 'full video' comments of scheduled Shorts that have gone public since. Cheap no-op otherwise."""
+    if not STATE.exists():
+        return
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    yt = None
+    for f in sorted(STATE.glob("*.json")):
+        if f.name == "quota.json":
+            continue
+        st = json.loads(f.read_text())
+        if st.get("comment") != "pending" or st.get("publish_at", "") > now:
+            continue
+        try:
+            if yt is None:
+                yt = YouTube(load_creds()); guard(yt)
+            yt.add_comment(st["video_id"], st["comment_text"])
+            st["comment"] = "ok"
+            print(f"  comment posted on {f.stem}")
+        except Exception as e:
+            print(f"  comment on {f.stem} failed: {str(e)[:200]}")
+            if isinstance(e, QuotaExceeded):
+                return
+        write_state(f.stem, st)
+
+
 def cmd_publish_next(a) -> int:
     """Scheduled slot: upload the oldest approved package in queue/ready as Public, then move it to queue/done.
-    Uploads nothing when paused, when the queue is empty, or when the package fails `check`."""
-    if PAUSE.exists():
+    Uploads nothing when paused, when the queue is empty, or when the package fails `check`.
+    Every slot also posts due 'full video' comments of scheduled Shorts."""
+    if not a.dry_run:
+        post_due_comments()
+    if paused():
         print(f"Paused ({PAUSE} exists). Nothing uploaded."); return 0
     ready = sorted(d for d in (QUEUE / "ready").glob("*") if d.is_dir()) if (QUEUE / "ready").exists() else []
     ready = [d for d in ready if not d.name.endswith(".part") and (d / "approved.txt").exists()]
@@ -641,7 +689,7 @@ def cmd_publish_next(a) -> int:
 
 def cmd_status(a) -> int:
     if PAUSE.exists():
-        print("SCHEDULE PAUSED (upload/PAUSE exists)")
+        print(f"SCHEDULE PAUSED (upload/PAUSE: {PAUSE.read_text().strip() or 'until removed'})")
     if (QUEUE / "ready").exists():
         r = sorted(d.name for d in (QUEUE / "ready").glob("*") if d.is_dir())
         print(f"Queue ready: {len(r)} ({sum((QUEUE / 'ready' / x / 'approved.txt').exists() for x in r)} approved)")

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Molipedia schedule switch.  sh upload/schedule.sh on | off | pause | resume | status
 # on/off install or remove the user timers: long video 05:00 WIB, Shorts 08:00 and 23:00 WIB.
-# pause/resume keep the timers but make every slot upload nothing (file upload/PAUSE).
+# pause [UNTIL]/resume keep the timers (UNTIL e.g. 2026-12-24T23:30+07:00 ends the pause by itself) but make every slot upload nothing (file upload/PAUSE).
 set -e
 D="$(cd "$(dirname "$0")" && pwd)"
 U="$HOME/.config/systemd/user"
@@ -14,7 +14,7 @@ case "$1" in
        rm -f "$U"/molipedia-upload@.service "$U"/molipedia-long.timer "$U"/molipedia-short.timer \
              "$U"/molipedia-upload.service "$U"/molipedia-upload.timer
        systemctl --user daemon-reload; echo off ;;
-  pause)  touch "$D/PAUSE"; echo paused ;;
+  pause)  if [ -n "$2" ]; then echo "$2" > "$D/PAUSE"; else : > "$D/PAUSE"; fi; echo "paused ${2:-until resume}" ;;
   resume) rm -f "$D/PAUSE"; echo resumed ;;
   status) systemctl --user list-timers $T --no-pager 2>/dev/null || echo "timers not installed"
           python3 "$D/molipedia_upload.py" status ;;

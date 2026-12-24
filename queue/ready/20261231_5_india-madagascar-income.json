@@ -1732,7 +1732,7 @@
     "narration": "And the final view: average yearly change from 1990 to 2025. India, plus 4.5 percent a year. Madagascar, minus 0.5 percent a year. Neither number looks extraordinary in a single year. A change of 4.5 percent in one year moves the line only a little, and minus 0.5 percent is almost invisible on the chart. But growth compounds. India, growing at 4.5 percent a year on average, went from $2,140 to $10,105. Madagascar, at minus 0.5 percent a year, went from $1,968 to $1,668. That is the whole story of this chart in two numbers: steady compounding on one side, and its absence on the other. A yearly average can look small on paper. Repeated for thirty-five years, it becomes the difference between $10,105 and $1,668."
    }
   ],
-  "outro": "These charts describe how the two paths separated. They do not explain why, and that is a much larger question. Did you expect a gap this wide, or did you guess that India would pull ahead this far? Tell us in the comments, along with two countries you would like us to compare next. And subscribe to Median World for more side-by-side stories built from public data only."
+  "outro": "These charts describe how the two paths separated. They do not explain why, and that is a much larger question. Did you expect a gap this wide, or did you already guess that India would pull ahead this far? Tell us in the comments, along with two countries you would like us to compare next. And subscribe to Median World for more side-by-side stories built from public data only."
  },
  "meta": {
   "description": "In 1990, GDP per person at purchasing power parity was $2,140 in India and $1,968 in Madagascar. By 2025, India reached $10,105 while Madagascar was at $1,668.\n\nWe follow both paths in two stretches, compare them with the median of 116 large countries, and see how their global ranks moved (India #98 to #73, Madagascar #101 to #114). Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #economics #india",
@@ -1767,7 +1767,7 @@
  ],
  "claude_review": {
   "verdict": "pass",
-  "checked_at": "2026-12-24T09:32:39+00:00",
+  "checked_at": "2026-12-24T09:32:47+00:00",
   "sentences_checked": 97,
   "notes": "24 Dec, Claude. Off-topic life expectancy scene s8/F8 removed. Numbers restate F1-F7, F9; no causes."
  }

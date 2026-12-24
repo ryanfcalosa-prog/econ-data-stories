@@ -1,0 +1,2255 @@
+{
+ "author": "claude",
+ "story": {
+  "format": "then_vs_now",
+  "working_title": "How the world changed: Access to electricity, 1995 vs 2024",
+  "indicators": [
+   "worldbank:EG.ELC.ACCS.ZS"
+  ],
+  "countries": [
+   "BGD",
+   "KEN",
+   "ARE",
+   "AUS"
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "chart": {
+     "type": "stat",
+     "title": "The median country: Access to electricity",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "items": [
+      {
+       "label": "1995",
+       "value": "98.3%"
+      },
+      {
+       "label": "2024",
+       "value": "100.0%"
+      }
+     ]
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Hook: the typical country then and now"
+   },
+   {
+    "id": "s2",
+    "chart": {
+     "type": "line",
+     "title": "The spread of countries, 1995–2024",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "band": {
+      "low": [
+       [
+        1995,
+        15.6682720184326
+       ],
+       [
+        1996,
+        11.2801404953003
+       ],
+       [
+        1997,
+        6.803427963256837
+       ],
+       [
+        1998,
+        6.973173789978029
+       ],
+       [
+        1999,
+        7.788877773284917
+       ],
+       [
+        2000,
+        8.78
+       ],
+       [
+        2001,
+        9.5
+       ],
+       [
+        2002,
+        10.940000000000001
+       ],
+       [
+        2003,
+        11.800000000000002
+       ],
+       [
+        2004,
+        13.88
+       ],
+       [
+        2005,
+        14.02
+       ],
+       [
+        2006,
+        14.96
+       ],
+       [
+        2007,
+        15.02
+       ],
+       [
+        2008,
+        14.280000000000001
+       ],
+       [
+        2009,
+        15.3
+       ],
+       [
+        2010,
+        14.2
+       ],
+       [
+        2011,
+        14.7
+       ],
+       [
+        2012,
+        18.1
+       ],
+       [
+        2013,
+        15.899999999999999
+       ],
+       [
+        2014,
+        21.7
+       ],
+       [
+        2015,
+        23.3
+       ],
+       [
+        2016,
+        26.45
+       ],
+       [
+        2017,
+        28.200000000000003
+       ],
+       [
+        2018,
+        35.7
+       ],
+       [
+        2019,
+        34.35
+       ],
+       [
+        2020,
+        35.95
+       ],
+       [
+        2021,
+        38.55
+       ],
+       [
+        2022,
+        40.95
+       ],
+       [
+        2023,
+        43.849999999999994
+       ],
+       [
+        2024,
+        46.4
+       ]
+      ],
+      "high": [
+       [
+        1995,
+        100.0
+       ],
+       [
+        1996,
+        100.0
+       ],
+       [
+        1997,
+        100.0
+       ],
+       [
+        1998,
+        100.0
+       ],
+       [
+        1999,
+        100.0
+       ],
+       [
+        2000,
+        100.0
+       ],
+       [
+        2001,
+        100.0
+       ],
+       [
+        2002,
+        100.0
+       ],
+       [
+        2003,
+        100.0
+       ],
+       [
+        2004,
+        100.0
+       ],
+       [
+        2005,
+        100.0
+       ],
+       [
+        2006,
+        100.0
+       ],
+       [
+        2007,
+        100.0
+       ],
+       [
+        2008,
+        100.0
+       ],
+       [
+        2009,
+        100.0
+       ],
+       [
+        2010,
+        100.0
+       ],
+       [
+        2011,
+        100.0
+       ],
+       [
+        2012,
+        100.0
+       ],
+       [
+        2013,
+        100.0
+       ],
+       [
+        2014,
+        100.0
+       ],
+       [
+        2015,
+        100.0
+       ],
+       [
+        2016,
+        100.0
+       ],
+       [
+        2017,
+        100.0
+       ],
+       [
+        2018,
+        100.0
+       ],
+       [
+        2019,
+        100.0
+       ],
+       [
+        2020,
+        100.0
+       ],
+       [
+        2021,
+        100.0
+       ],
+       [
+        2022,
+        100.0
+       ],
+       [
+        2023,
+        100.0
+       ],
+       [
+        2024,
+        100.0
+       ]
+      ]
+     },
+     "series": [
+      {
+       "label": "Median",
+       "points": [
+        [
+         1995,
+         98.3285980224609
+        ],
+        [
+         1996,
+         96.093624
+        ],
+        [
+         1997,
+         96.2361679077148
+        ],
+        [
+         1998,
+         94.193812
+        ],
+        [
+         1999,
+         94.94805791137696
+        ],
+        [
+         2000,
+         94.4
+        ],
+        [
+         2001,
+         94.6
+        ],
+        [
+         2002,
+         94.9
+        ],
+        [
+         2003,
+         95.0
+        ],
+        [
+         2004,
+         94.8
+        ],
+        [
+         2005,
+         95.8
+        ],
+        [
+         2006,
+         96.7
+        ],
+        [
+         2007,
+         96.1
+        ],
+        [
+         2008,
+         96.7
+        ],
+        [
+         2009,
+         96.65
+        ],
+        [
+         2010,
+         97.4
+        ],
+        [
+         2011,
+         97.65
+        ],
+        [
+         2012,
+         97.8
+        ],
+        [
+         2013,
+         98.25
+        ],
+        [
+         2014,
+         98.6
+        ],
+        [
+         2015,
+         98.4
+        ],
+        [
+         2016,
+         98.80000000000001
+        ],
+        [
+         2017,
+         99.3
+        ],
+        [
+         2018,
+         99.4
+        ],
+        [
+         2019,
+         99.55
+        ],
+        [
+         2020,
+         99.7
+        ],
+        [
+         2021,
+         99.9
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         99.85
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "brief": "The median path and the band holding the middle 80% of countries"
+   },
+   {
+    "id": "s3",
+    "chart": {
+     "type": "dotstrip",
+     "title": "Every country, 1995 and 2024",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "groups": [
+      {
+       "label": "1995",
+       "values": [
+        100.0,
+        93.8344650268555,
+        100.0,
+        100.0,
+        100.0,
+        6.62533283233643,
+        18.3380451202393,
+        100.0,
+        100.0,
+        64.0915298461914,
+        91.728598,
+        3.0,
+        100.0,
+        100.0,
+        95.760383605957,
+        43.6312522888184,
+        36.1477737426758,
+        91.2,
+        100.0,
+        100.0,
+        100.0,
+        84.7909088134766,
+        89.830167,
+        95.5,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        32.4504508972168,
+        100.0,
+        60.8,
+        100.0,
+        66.122022,
+        31.3,
+        100.0,
+        66.86,
+        51.4087753295898,
+        100.0,
+        100.0,
+        100.0,
+        98.3285980224609,
+        100.0,
+        99.9,
+        5.42734336853027,
+        100.0,
+        25.0,
+        56.5,
+        11.0156345367432,
+        95.8944625854492,
+        2.47172713279724,
+        6.2,
+        38.6872520446777,
+        69.8499069213867,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        67.3548355102539,
+        69.1331176757813,
+        100.0,
+        100.0,
+        77.469114,
+        100.0,
+        100.0,
+        100.0,
+        28.8697834014893,
+        28.8571910858154,
+        100.0,
+        76.995504,
+        100.0,
+        100.0,
+        100.0,
+        88.7,
+        4.26906728744507,
+        6.8,
+        100.0,
+        100.0,
+        99.0,
+        43.1935119628906,
+        15.6682720184326,
+        31.948579788208
+       ]
+      },
+      {
+       "label": "2024",
+       "values": [
+        100.0,
+        98.4,
+        100.0,
+        100.0,
+        100.0,
+        34.0,
+        99.5,
+        100.0,
+        100.0,
+        96.6,
+        99.8,
+        18.2,
+        100.0,
+        100.0,
+        99.0,
+        72.9,
+        72.0,
+        98.9,
+        100.0,
+        100.0,
+        100.0,
+        99.5,
+        98.5,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        91.9,
+        100.0,
+        90.9,
+        100.0,
+        95.5,
+        53.9,
+        100.0,
+        99.9,
+        99.9,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        77.0,
+        100.0,
+        96.5,
+        100.0,
+        42.5,
+        99.8,
+        15.6,
+        21.3,
+        62.5,
+        88.7,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        96.5,
+        94.8,
+        100.0,
+        100.0,
+        99.8,
+        100.0,
+        100.0,
+        100.0,
+        66.0,
+        82.9,
+        100.0,
+        98.7,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        52.4,
+        55.3,
+        100.0,
+        100.0,
+        100.0,
+        86.3,
+        53.6,
+        62.0
+       ]
+      }
+     ]
+    },
+    "facts": [
+     "F2"
+    ],
+    "brief": "Each dot is a country: how the whole distribution moved"
+   },
+   {
+    "id": "s4",
+    "chart": {
+     "type": "map",
+     "title": "Access to electricity, 2024",
+     "subtitle": "% of population",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "fmt": "pct",
+     "values": {
+      "ARE": 100.0,
+      "ARG": 98.4,
+      "AUS": 100.0,
+      "AUT": 100.0,
+      "BEL": 100.0,
+      "BFA": 34.0,
+      "BGD": 99.5,
+      "BGR": 100.0,
+      "BLR": 100.0,
+      "BOL": 96.6,
+      "BRA": 99.8,
+      "CAF": 18.2,
+      "CAN": 100.0,
+      "CHE": 100.0,
+      "CHL": 99.0,
+      "CIV": 72.9,
+      "CMR": 72.0,
+      "COL": 98.9,
+      "CZE": 100.0,
+      "DEU": 100.0,
+      "DNK": 100.0,
+      "DOM": 99.5,
+      "ECU": 98.5,
+      "EGY": 100.0,
+      "ESP": 100.0,
+      "FIN": 100.0,
+      "FRA": 100.0,
+      "GBR": 100.0,
+      "GHA": 91.9,
+      "GRC": 100.0,
+      "GTM": 90.9,
+      "HKG": 100.0,
+      "HND": 95.5,
+      "HTI": 53.9,
+      "HUN": 100.0,
+      "IDN": 99.9,
+      "IND": 99.9,
+      "IRL": 100.0,
+      "ISR": 100.0,
+      "ITA": 100.0,
+      "JOR": 100.0,
+      "JPN": 100.0,
+      "KAZ": 100.0,
+      "KEN": 77.0,
+      "KOR": 100.0,
+      "LAO": 96.5,
+      "MAR": 100.0,
+      "MDG": 42.5,
+      "MEX": 99.8,
+      "MWI": 15.6,
+      "NER": 21.3,
+      "NGA": 62.5,
+      "NIC": 88.7,
+      "NLD": 100.0,
+      "NOR": 100.0,
+      "NZL": 100.0,
+      "OMN": 100.0,
+      "PER": 96.5,
+      "PHL": 94.8,
+      "POL": 100.0,
+      "PRT": 100.0,
+      "PRY": 99.8,
+      "ROU": 100.0,
+      "RUS": 100.0,
+      "SAU": 100.0,
+      "SDN": 66.0,
+      "SEN": 82.9,
+      "SGP": 100.0,
+      "SLV": 98.7,
+      "SRB": 100.0,
+      "SVK": 100.0,
+      "SWE": 100.0,
+      "TUN": 100.0,
+      "TZA": 52.4,
+      "UGA": 55.3,
+      "UKR": 100.0,
+      "USA": 100.0,
+      "VEN": 100.0,
+      "YEM": 86.3,
+      "ZMB": 53.6,
+      "ZWE": 62.0
+     }
+    },
+    "facts": [
+     "F2"
+    ],
+    "brief": "The world map coloured by 2024 values (darker = lower, brighter = higher)"
+   },
+   {
+    "id": "s5",
+    "chart": {
+     "type": "slope",
+     "title": "Biggest increases, 1995 → 2024",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "years": [
+      1995,
+      2024
+     ],
+     "lines": [
+      {
+       "label": "Bangladesh",
+       "from": 18.3380451202393,
+       "to": 99.5
+      },
+      {
+       "label": "Kenya",
+       "from": 5.42734336853027,
+       "to": 77.0
+      },
+      {
+       "label": "Laos",
+       "from": 25.0,
+       "to": 96.5
+      },
+      {
+       "label": "Ghana",
+       "from": 32.4504508972168,
+       "to": 91.9
+      },
+      {
+       "label": "Senegal",
+       "from": 28.8571910858154,
+       "to": 82.9
+      },
+      {
+       "label": "Uganda",
+       "from": 6.8,
+       "to": 55.3
+      }
+     ]
+    },
+    "facts": [
+     "F3"
+    ],
+    "brief": "Biggest increases"
+   },
+   {
+    "id": "s6",
+    "chart": {
+     "type": "slope",
+     "title": "Smallest changes or declines, 1995 → 2024",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "years": [
+      1995,
+      2024
+     ],
+     "lines": [
+      {
+       "label": "United Arab Emirates",
+       "from": 100.0,
+       "to": 100.0
+      },
+      {
+       "label": "Australia",
+       "from": 100.0,
+       "to": 100.0
+      },
+      {
+       "label": "Austria",
+       "from": 100.0,
+       "to": 100.0
+      },
+      {
+       "label": "Belgium",
+       "from": 100.0,
+       "to": 100.0
+      },
+      {
+       "label": "Bulgaria",
+       "from": 100.0,
+       "to": 100.0
+      },
+      {
+       "label": "Switzerland",
+       "from": 100.0,
+       "to": 100.0
+      }
+     ]
+    },
+    "facts": [
+     "F4"
+    ],
+    "brief": "Smallest changes or declines"
+   },
+   {
+    "id": "s7",
+    "chart": {
+     "type": "line",
+     "title": "Region by region (median country)",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "series": [
+      {
+       "label": "East Asia & Pacific",
+       "points": [
+        [
+         1995,
+         100.0
+        ],
+        [
+         1996,
+         100.0
+        ],
+        [
+         1997,
+         100.0
+        ],
+        [
+         1998,
+         93.08799362182614
+        ],
+        [
+         1999,
+         93.49721908569336
+        ],
+        [
+         2000,
+         92.45
+        ],
+        [
+         2001,
+         93.7
+        ],
+        [
+         2002,
+         94.1
+        ],
+        [
+         2003,
+         94.5
+        ],
+        [
+         2004,
+         94.95
+        ],
+        [
+         2005,
+         97.0
+        ],
+        [
+         2006,
+         98.5
+        ],
+        [
+         2007,
+         96.3
+        ],
+        [
+         2008,
+         96.8
+        ],
+        [
+         2009,
+         99.0
+        ],
+        [
+         2010,
+         99.5
+        ],
+        [
+         2011,
+         99.3
+        ],
+        [
+         2012,
+         99.1
+        ],
+        [
+         2013,
+         99.4
+        ],
+        [
+         2014,
+         99.5
+        ],
+        [
+         2015,
+         99.6
+        ],
+        [
+         2016,
+         99.9
+        ],
+        [
+         2017,
+         100.0
+        ],
+        [
+         2018,
+         100.0
+        ],
+        [
+         2019,
+         99.9
+        ],
+        [
+         2020,
+         100.0
+        ],
+        [
+         2021,
+         100.0
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         100.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Europe & Central Asia",
+       "points": [
+        [
+         1995,
+         100.0
+        ],
+        [
+         1996,
+         100.0
+        ],
+        [
+         1997,
+         100.0
+        ],
+        [
+         1998,
+         100.0
+        ],
+        [
+         1999,
+         100.0
+        ],
+        [
+         2000,
+         100.0
+        ],
+        [
+         2001,
+         100.0
+        ],
+        [
+         2002,
+         100.0
+        ],
+        [
+         2003,
+         100.0
+        ],
+        [
+         2004,
+         100.0
+        ],
+        [
+         2005,
+         100.0
+        ],
+        [
+         2006,
+         100.0
+        ],
+        [
+         2007,
+         100.0
+        ],
+        [
+         2008,
+         100.0
+        ],
+        [
+         2009,
+         100.0
+        ],
+        [
+         2010,
+         100.0
+        ],
+        [
+         2011,
+         100.0
+        ],
+        [
+         2012,
+         100.0
+        ],
+        [
+         2013,
+         100.0
+        ],
+        [
+         2014,
+         100.0
+        ],
+        [
+         2015,
+         100.0
+        ],
+        [
+         2016,
+         100.0
+        ],
+        [
+         2017,
+         100.0
+        ],
+        [
+         2018,
+         100.0
+        ],
+        [
+         2019,
+         100.0
+        ],
+        [
+         2020,
+         100.0
+        ],
+        [
+         2021,
+         100.0
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         100.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Latin America & Caribbean ",
+       "points": [
+        [
+         1995,
+         81.1300114067383
+        ],
+        [
+         1996,
+         85.90746688842775
+        ],
+        [
+         1997,
+         86.36414947314455
+        ],
+        [
+         1998,
+         87.4171524047852
+        ],
+        [
+         1999,
+         89.75908849999999
+        ],
+        [
+         2000,
+         91.65
+        ],
+        [
+         2001,
+         92.5
+        ],
+        [
+         2002,
+         92.95
+        ],
+        [
+         2003,
+         93.8
+        ],
+        [
+         2004,
+         94.0
+        ],
+        [
+         2005,
+         95.25
+        ],
+        [
+         2006,
+         96.0
+        ],
+        [
+         2007,
+         96.65
+        ],
+        [
+         2008,
+         97.0
+        ],
+        [
+         2009,
+         96.7
+        ],
+        [
+         2010,
+         97.45
+        ],
+        [
+         2011,
+         97.4
+        ],
+        [
+         2012,
+         97.5
+        ],
+        [
+         2013,
+         98.2
+        ],
+        [
+         2014,
+         98.6
+        ],
+        [
+         2015,
+         98.69999999999999
+        ],
+        [
+         2016,
+         98.55000000000001
+        ],
+        [
+         2017,
+         99.2
+        ],
+        [
+         2018,
+         98.80000000000001
+        ],
+        [
+         2019,
+         99.25
+        ],
+        [
+         2020,
+         99.7
+        ],
+        [
+         2021,
+         99.75
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         99.75
+        ],
+        [
+         2024,
+         98.80000000000001
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Middle East, North Africa, Afghanistan & Pakistan",
+       "points": [
+        [
+         1995,
+         98.3285980224609
+        ],
+        [
+         1996,
+         98.4419784545898
+        ],
+        [
+         1997,
+         98.4
+        ],
+        [
+         1998,
+         98.5392990112305
+        ],
+        [
+         1999,
+         98.6231536865234
+        ],
+        [
+         2000,
+         98.25
+        ],
+        [
+         2001,
+         97.75
+        ],
+        [
+         2002,
+         97.94999999999999
+        ],
+        [
+         2003,
+         98.5
+        ],
+        [
+         2004,
+         98.44999999999999
+        ],
+        [
+         2005,
+         98.8
+        ],
+        [
+         2006,
+         99.2
+        ],
+        [
+         2007,
+         98.55000000000001
+        ],
+        [
+         2008,
+         99.35
+        ],
+        [
+         2009,
+         99.1
+        ],
+        [
+         2010,
+         99.4
+        ],
+        [
+         2011,
+         99.45
+        ],
+        [
+         2012,
+         99.5
+        ],
+        [
+         2013,
+         99.65
+        ],
+        [
+         2014,
+         99.75
+        ],
+        [
+         2015,
+         99.55000000000001
+        ],
+        [
+         2016,
+         99.85
+        ],
+        [
+         2017,
+         99.9
+        ],
+        [
+         2018,
+         99.85
+        ],
+        [
+         2019,
+         100.0
+        ],
+        [
+         2020,
+         100.0
+        ],
+        [
+         2021,
+         100.0
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         100.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Sub-Saharan Africa ",
+       "points": [
+        [
+         1995,
+         13.3419532775879
+        ],
+        [
+         1996,
+         14.5
+        ],
+        [
+         1997,
+         10.113158893585204
+        ],
+        [
+         1998,
+         13.429277420043949
+        ],
+        [
+         1999,
+         13.2088918685913
+        ],
+        [
+         2000,
+         13.95
+        ],
+        [
+         2001,
+         15.6
+        ],
+        [
+         2002,
+         15.7
+        ],
+        [
+         2003,
+         17.25
+        ],
+        [
+         2004,
+         18.5
+        ],
+        [
+         2005,
+         18.2
+        ],
+        [
+         2006,
+         20.700000000000003
+        ],
+        [
+         2007,
+         20.25
+        ],
+        [
+         2008,
+         22.45
+        ],
+        [
+         2009,
+         23.85
+        ],
+        [
+         2010,
+         23.75
+        ],
+        [
+         2011,
+         28.55
+        ],
+        [
+         2012,
+         27.6
+        ],
+        [
+         2013,
+         31.5
+        ],
+        [
+         2014,
+         29.95
+        ],
+        [
+         2015,
+         30.35
+        ],
+        [
+         2016,
+         36.2
+        ],
+        [
+         2017,
+         35.099999999999994
+        ],
+        [
+         2018,
+         42.75
+        ],
+        [
+         2019,
+         43.95
+        ],
+        [
+         2020,
+         44.95
+        ],
+        [
+         2021,
+         47.25
+        ],
+        [
+         2022,
+         48.7
+        ],
+        [
+         2023,
+         51.1
+        ],
+        [
+         2024,
+         53.7
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F5"
+    ],
+    "brief": "Regional medians over time"
+   },
+   {
+    "id": "s8",
+    "chart": {
+     "type": "line",
+     "title": "Spotlight: Bangladesh",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Bangladesh",
+       "points": [
+        [
+         1995,
+         18.3380451202393
+        ],
+        [
+         1996,
+         21.1443862915039
+        ],
+        [
+         1997,
+         22.4
+        ],
+        [
+         1998,
+         26.7461929321289
+        ],
+        [
+         1999,
+         29.5402145385742
+        ],
+        [
+         2000,
+         32.0
+        ],
+        [
+         2001,
+         35.0
+        ],
+        [
+         2002,
+         37.8
+        ],
+        [
+         2003,
+         40.5
+        ],
+        [
+         2004,
+         40.6
+        ],
+        [
+         2005,
+         44.2
+        ],
+        [
+         2006,
+         50.5
+        ],
+        [
+         2007,
+         46.5
+        ],
+        [
+         2008,
+         54.3
+        ],
+        [
+         2009,
+         57.1
+        ],
+        [
+         2010,
+         55.3
+        ],
+        [
+         2011,
+         59.6
+        ],
+        [
+         2012,
+         65.5
+        ],
+        [
+         2013,
+         61.5
+        ],
+        [
+         2014,
+         62.4
+        ],
+        [
+         2015,
+         74.0
+        ],
+        [
+         2016,
+         75.9
+        ],
+        [
+         2017,
+         88.0
+        ],
+        [
+         2018,
+         86.9
+        ],
+        [
+         2019,
+         92.2
+        ],
+        [
+         2020,
+         96.2
+        ],
+        [
+         2021,
+         99.0
+        ],
+        [
+         2022,
+         99.4
+        ],
+        [
+         2023,
+         99.5
+        ],
+        [
+         2024,
+         99.5
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1995,
+         98.3285980224609
+        ],
+        [
+         1996,
+         96.093624
+        ],
+        [
+         1997,
+         96.2361679077148
+        ],
+        [
+         1998,
+         94.193812
+        ],
+        [
+         1999,
+         94.94805791137696
+        ],
+        [
+         2000,
+         94.4
+        ],
+        [
+         2001,
+         94.6
+        ],
+        [
+         2002,
+         94.9
+        ],
+        [
+         2003,
+         95.0
+        ],
+        [
+         2004,
+         94.8
+        ],
+        [
+         2005,
+         95.8
+        ],
+        [
+         2006,
+         96.7
+        ],
+        [
+         2007,
+         96.1
+        ],
+        [
+         2008,
+         96.7
+        ],
+        [
+         2009,
+         96.65
+        ],
+        [
+         2010,
+         97.4
+        ],
+        [
+         2011,
+         97.65
+        ],
+        [
+         2012,
+         97.8
+        ],
+        [
+         2013,
+         98.25
+        ],
+        [
+         2014,
+         98.6
+        ],
+        [
+         2015,
+         98.4
+        ],
+        [
+         2016,
+         98.80000000000001
+        ],
+        [
+         2017,
+         99.3
+        ],
+        [
+         2018,
+         99.4
+        ],
+        [
+         2019,
+         99.55
+        ],
+        [
+         2020,
+         99.7
+        ],
+        [
+         2021,
+         99.9
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         99.85
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F6"
+    ],
+    "brief": "Spotlight on Bangladesh against the median"
+   },
+   {
+    "id": "s9",
+    "chart": {
+     "type": "line",
+     "title": "Spotlight: United Arab Emirates",
+     "subtitle": "Access to electricity, % of population",
+     "fmt": "pct",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "series": [
+      {
+       "label": "United Arab Emirates",
+       "points": [
+        [
+         1995,
+         100.0
+        ],
+        [
+         1996,
+         100.0
+        ],
+        [
+         1997,
+         100.0
+        ],
+        [
+         1998,
+         100.0
+        ],
+        [
+         1999,
+         100.0
+        ],
+        [
+         2000,
+         100.0
+        ],
+        [
+         2001,
+         100.0
+        ],
+        [
+         2002,
+         100.0
+        ],
+        [
+         2003,
+         100.0
+        ],
+        [
+         2004,
+         100.0
+        ],
+        [
+         2005,
+         100.0
+        ],
+        [
+         2006,
+         100.0
+        ],
+        [
+         2007,
+         100.0
+        ],
+        [
+         2008,
+         100.0
+        ],
+        [
+         2009,
+         100.0
+        ],
+        [
+         2010,
+         100.0
+        ],
+        [
+         2011,
+         100.0
+        ],
+        [
+         2012,
+         100.0
+        ],
+        [
+         2013,
+         100.0
+        ],
+        [
+         2014,
+         100.0
+        ],
+        [
+         2015,
+         100.0
+        ],
+        [
+         2016,
+         100.0
+        ],
+        [
+         2017,
+         100.0
+        ],
+        [
+         2018,
+         100.0
+        ],
+        [
+         2019,
+         100.0
+        ],
+        [
+         2020,
+         100.0
+        ],
+        [
+         2021,
+         100.0
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         100.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1995,
+         98.3285980224609
+        ],
+        [
+         1996,
+         96.093624
+        ],
+        [
+         1997,
+         96.2361679077148
+        ],
+        [
+         1998,
+         94.193812
+        ],
+        [
+         1999,
+         94.94805791137696
+        ],
+        [
+         2000,
+         94.4
+        ],
+        [
+         2001,
+         94.6
+        ],
+        [
+         2002,
+         94.9
+        ],
+        [
+         2003,
+         95.0
+        ],
+        [
+         2004,
+         94.8
+        ],
+        [
+         2005,
+         95.8
+        ],
+        [
+         2006,
+         96.7
+        ],
+        [
+         2007,
+         96.1
+        ],
+        [
+         2008,
+         96.7
+        ],
+        [
+         2009,
+         96.65
+        ],
+        [
+         2010,
+         97.4
+        ],
+        [
+         2011,
+         97.65
+        ],
+        [
+         2012,
+         97.8
+        ],
+        [
+         2013,
+         98.25
+        ],
+        [
+         2014,
+         98.6
+        ],
+        [
+         2015,
+         98.4
+        ],
+        [
+         2016,
+         98.80000000000001
+        ],
+        [
+         2017,
+         99.3
+        ],
+        [
+         2018,
+         99.4
+        ],
+        [
+         2019,
+         99.55
+        ],
+        [
+         2020,
+         99.7
+        ],
+        [
+         2021,
+         99.9
+        ],
+        [
+         2022,
+         100.0
+        ],
+        [
+         2023,
+         100.0
+        ],
+        [
+         2024,
+         99.85
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F7"
+    ],
+    "brief": "Spotlight on United Arab Emirates against the median"
+   },
+   {
+    "id": "s10",
+    "chart": {
+     "type": "stat",
+     "title": "1995 → 2024, all 81 countries",
+     "source": "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Went up",
+       "value": "43"
+      },
+      {
+       "label": "Went down",
+       "value": "0"
+      }
+     ]
+    },
+    "facts": [
+     "F8"
+    ],
+    "brief": "Recap: how many moved up and down"
+   }
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Median across 81 countries (5M+ people): 98.3% in 1995, 100.0% in 2024 (change +1.7 points)",
+    "numbers": [
+     98.3,
+     100.0,
+     81.0,
+     1.7
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F2",
+    "text": "Middle 80% of countries: 15.7%–100.0% in 1995; 46.4%–100.0% in 2024",
+    "numbers": [
+     15.7,
+     100.0,
+     46.4,
+     100.0
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F3",
+    "text": "Biggest increases 1995–2024: Bangladesh 18.3% -> 99.5% (+81.2 points); Kenya 5.4% -> 77.0% (+71.6 points); Laos 25.0% -> 96.5% (+71.5 points); Ghana 32.5% -> 91.9% (+59.4 points); Senegal 28.9% -> 82.9% (+54.0 points); Uganda 6.8% -> 55.3% (+48.5 points)",
+    "numbers": [
+     18.3,
+     99.5,
+     81.2,
+     5.4,
+     77.0,
+     71.6,
+     25.0,
+     96.5,
+     71.5,
+     32.5,
+     91.9,
+     59.4,
+     28.9,
+     82.9,
+     54.0,
+     6.8,
+     55.3,
+     48.5
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F4",
+    "text": "Smallest changes or declines 1995–2024: United Arab Emirates 100.0% -> 100.0% (+0.0 points); Australia 100.0% -> 100.0% (+0.0 points); Austria 100.0% -> 100.0% (+0.0 points); Belgium 100.0% -> 100.0% (+0.0 points); Bulgaria 100.0% -> 100.0% (+0.0 points); Switzerland 100.0% -> 100.0% (+0.0 points)",
+    "numbers": [
+     100.0,
+     100.0,
+     0.0,
+     100.0,
+     100.0,
+     0.0,
+     100.0,
+     100.0,
+     0.0,
+     100.0,
+     100.0,
+     0.0,
+     100.0,
+     100.0,
+     0.0,
+     100.0,
+     100.0,
+     0.0
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F5",
+    "text": "Median by World Bank region, 1995 -> 2024: East Asia & Pacific: 100.0% -> 100.0%; Europe & Central Asia: 100.0% -> 100.0%; Latin America & Caribbean : 81.1% -> 98.8%; Middle East, North Africa, Afghanistan & Pakistan: 98.3% -> 100.0%; Sub-Saharan Africa : 13.3% -> 53.7%",
+    "numbers": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     81.1,
+     98.8,
+     98.3,
+     100.0,
+     13.3,
+     53.7
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F6",
+    "text": "Bangladesh: 18.3% in 1995, 99.5% in 2024",
+    "numbers": [
+     18.3,
+     99.5
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F7",
+    "text": "United Arab Emirates: 100.0% in 1995, 100.0% in 2024",
+    "numbers": [
+     100.0,
+     100.0
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   },
+   {
+    "id": "F8",
+    "text": "Of 81 countries, 43 rose and 0 fell between 1995 and 2024",
+    "numbers": [
+     81.0,
+     43.0,
+     0.0
+    ],
+    "years": [
+     1995,
+     2024
+    ]
+   }
+  ],
+  "credits": [
+   "Source: World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0"
+  ],
+  "urls": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+  ],
+  "score": 0.016998126802746785,
+  "synthetic": false
+ },
+ "script": {
+  "title": "Lights On: How Bangladesh Went From 18% to 99.5% Electricity",
+  "intro": "In 1995, in a long list of large countries, most people had a light switch that worked. But in some places, the great majority did not. Three decades later, the picture has changed more than almost any other measure we track. This video follows access to electricity, the share of people who have it at home, across eighty-one large countries from 1995 to 2024. We will look at the typical country, at the countries that moved the furthest, at the regions, and at one of the most remarkable single lines in the whole dataset. The figures come from the World Bank.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "Our measure is access to electricity, as a percentage of the population. In this dataset, eighty-one countries with five million people or more have figures for both years. Line them up and pick the one in the middle. In 1995, that median country gave 98.3 percent of its people access to electricity. By 2024, its figure was 100.0 percent, a rise of 1.7 points. So for the typical country, near-universal access was already the norm in 1995. That makes the median a poor guide to this story. The real movement happened further down the list, among the countries that started far below it."
+   },
+   {
+    "id": "s2",
+    "narration": "To see that movement, the median line now sits inside a shaded band. Think of it as the range where most countries sit: it ignores the very lowest tenth and the very highest tenth. In 1995, the band stretched from 15.7 percent at the bottom to 100.0 percent at the top. By 2024, it ran from 46.4 percent to 100.0 percent. The top edge could not move, because it was already at the maximum. The bottom edge, though, rose from 15.7 to 46.4 percent. So the story of these three decades is the lower part of the distribution catching up, while the upper part was already full."
+   },
+   {
+    "id": "s3",
+    "narration": "Now every country appears as a dot, in 1995 on one side and 2024 on the other. In 1995, a large group of dots is packed against the top of the chart, at or near full access, while a long trail of dots stretches far down the scale. By 2024, the group at the top is larger, and the trail has shortened. Many of the countries that were low in 1995 have moved most of the way up. A handful still sit lower down, and those countries are where the remaining gap is concentrated. Picture the 1995 trail as a long tail hanging below the main group. By 2024, much of that tail has been pulled upward. What is left of it is shorter, but it has not disappeared."
+   },
+   {
+    "id": "s4",
+    "narration": "On the world map, every country is shaded by its 2024 value. Bright shades mean close to full access, darker shades mean many people still without electricity. Keep in mind the bottom edge of the band in 2024: 46.4 percent. The darkest countries on this map are below that edge. In a moment we will see where those lower values sit by region."
+   },
+   {
+    "id": "s5",
+    "narration": "First, the biggest increases between 1995 and 2024. Bangladesh leads this list. Its access rate went from 18.3 percent to 99.5 percent, a gain of 81.2 points. Kenya rose from 5.4 percent to 77.0 percent, up 71.6 points. Laos went from 25.0 percent to 96.5 percent, up 71.5 points. Ghana climbed from 32.5 percent to 91.9 percent, Senegal from 28.9 percent to 82.9 percent, and Uganda from 6.8 percent to 55.3 percent. Every one of these six started with fewer than a third of people connected. By 2024, four of them were above eighty percent, and two, Bangladesh and Laos, were close to full access. Uganda had the furthest still to go in 2024, at 55.3 percent, after a rise of 48.5 points. Kenya, which started at just 5.4 percent, ended at 77.0 percent. Two countries that began with very few homes connected now have most of them connected."
+   },
+   {
+    "id": "s6",
+    "narration": "At the other end of the change scale are countries with no change at all, and here that is not bad news. The United Arab Emirates, Australia, Austria, Belgium, Bulgaria and Switzerland each show 100.0 percent in 1995 and 100.0 percent in 2024. Their lines are flat because they were already at the ceiling. So on this chart, the smallest changes belong to the countries that had nothing left to gain. It is a good reminder to read every slope against where it started: a flat line at the top and a flat line at the bottom mean very different things."
+   },
+   {
+    "id": "s7",
+    "narration": "Now split the world into its World Bank regions, and take the middle country of each one. East Asia and the Pacific, and Europe and Central Asia, both stood at 100.0 percent in 1995 and still do in 2024. The group covering the Middle East, North Africa, Afghanistan and Pakistan rose from 98.3 percent to 100.0 percent. In Latin America and the Caribbean, the regional middle went from 81.1 percent to 98.8 percent, close to the top. Sub-Saharan Africa went from 13.3 percent to 53.7 percent. No other region moved nearly as far between the two years. But it also leaves Sub-Saharan Africa as the only region in this chart whose median is still far from full access."
+   },
+   {
+    "id": "s8",
+    "narration": "Let's zoom in on Bangladesh, the biggest climber. In 1995, just 18.3 percent of its people had access to electricity, far below the median line near the top of the chart. Then the Bangladeshi line rises steadily, closing the distance. By 2024, it reaches 99.5 percent, almost touching the median line at 100.0 percent. In 1995, Bangladesh sat near the bottom of this chart. Twenty-nine years later, it sits almost level with the typical country. The data shows the climb. It does not tell us how it was achieved, and we will not guess."
+   },
+   {
+    "id": "s9",
+    "narration": "For contrast, here is the United Arab Emirates. Its line sits at 100.0 percent in 1995 and 100.0 percent in 2024, flat along the top of the chart, right on the median. There is nothing to climb, so the line never moves. Put this next to the Bangladesh chart and you see the two ways a country can end up at the top of this measure: by already being there in 1995, or by climbing there over the following decades."
+   },
+   {
+    "id": "s10",
+    "narration": "Here is the final tally across 81 countries. Between 1995 and 2024, 43 countries saw their access rate rise, and 0 saw it fall. The rest were already at the maximum and stayed there. Nobody on this list lost ground. The median moved from 98.3 percent to 100.0 percent, and the bottom of the central band moved from 15.7 percent to 46.4 percent. So the headline is a world that came much closer to universal access, led by countries like Bangladesh, Kenya and Laos, with the largest remaining gap still in Sub-Saharan Africa."
+   }
+  ],
+  "outro": "Electricity at home is one of those things that is easy to forget until it is missing. Behind every point on these lines are households that either have a working light switch or do not. Which climb on these charts surprised you most? Let us know in the comments. And if you like seeing the world's progress measured honestly, with the gaps left in, subscribe to Median World."
+ },
+ "meta": {
+  "description": "Access to electricity across 81 large countries, 1995 vs 2024. Not one country went backwards: 43 rose and 0 fell. Bangladesh went from 18.3% to 99.5%, Kenya from 5.4% to 77.0%, Laos from 25.0% to 96.5%.\n\nThe biggest regional rise was Sub-Saharan Africa (13.3% to 53.7%), which still has the largest gap. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #electricity #development",
+  "tags": [
+   "access to electricity",
+   "electrification",
+   "bangladesh",
+   "kenya",
+   "energy access",
+   "world bank data",
+   "development data",
+   "then vs now",
+   "data story",
+   "global progress"
+  ],
+  "thumbnail_text": "LIGHTS ON",
+  "comment": "Bangladesh went from 18.3% to 99.5% access to electricity. Which country's climb surprised you most?"
+ },
+ "shorts": [
+  {
+   "scene_id": "s8",
+   "hook": "From 18% to almost everyone",
+   "title": "Bangladesh: electricity access 18.3% to 99.5%",
+   "narration": "In 1995, 18.3 percent of people in Bangladesh had access to electricity. By 2024, it was 99.5 percent, the biggest increase of 81 large countries. Kenya and Laos were close behind. Full story on Median World."
+  },
+  {
+   "scene_id": "s10",
+   "hook": "Not one country went backwards",
+   "title": "Electricity access: 43 up, 0 down",
+   "narration": "Between 1995 and 2024, 43 of 81 large countries increased the share of people with electricity, and 0 saw it fall. The rest were already at 100 percent. Watch the full story on Median World."
+  }
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-24T09:34:59+00:00",
+  "sentences_checked": 87,
+  "notes": "24 Dec, Claude. Numbers restate F1-F8; flat 100% lines explained as ceiling (from the facts); 'under a fifth' ratio removed; no causes."
+ }
+}

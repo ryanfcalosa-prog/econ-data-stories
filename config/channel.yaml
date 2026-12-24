@@ -74,8 +74,8 @@ upload:
   localize_max_videos_per_run: 2
 
 anti_repetition:
-  indicator_cooldown_days: 21    # 27 indicators; 28 days would run dry with a daily video
-  country_cooldown_days: 14
+  indicator_cooldown_days: 18    # main topic only; 21 left 10 topics for 27 Dec-7 Jan (24 Dec)
+  country_cooldown_days: 10     # highlighted countries; 14 blocked most rankings (24 Dec)
   format_no_repeat_last: 1      # never the same story format twice in a row
   title_similarity_max: 0.62    # difflib ratio against the last 80 titles
   script_ngram: 8

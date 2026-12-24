@@ -1,0 +1,1738 @@
+{
+ "author": "claude",
+ "story": {
+  "format": "divergence",
+  "working_title": "Venezuela and Serbia: same start, different paths (Under-5 mortality)",
+  "indicators": [
+   "worldbank:SH.DYN.MORT",
+   "worldbank:NV.AGR.TOTL.ZS"
+  ],
+  "countries": [
+   "VEN",
+   "SRB"
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "chart": {
+     "type": "stat",
+     "title": "Under-5 mortality, 1990",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Venezuela",
+       "value": "29.6 per 1,000"
+      },
+      {
+       "label": "Serbia",
+       "value": "28.0 per 1,000"
+      }
+     ]
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Hook: the two countries started almost level"
+   },
+   {
+    "id": "s2",
+    "chart": {
+     "type": "map",
+     "title": "Venezuela and Serbia",
+     "subtitle": "Same starting point in 1990",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "highlight": [
+      "VEN",
+      "SRB"
+     ],
+     "labels": {
+      "VEN": "Venezuela",
+      "SRB": "Serbia"
+     }
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Where the two countries are on the map (geography only, no other claims)"
+   },
+   {
+    "id": "s3",
+    "chart": {
+     "type": "line",
+     "title": "The first half: 1990–2007",
+     "subtitle": "Under-5 mortality, per 1,000 live births",
+     "fmt": "per1000",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Venezuela",
+       "points": [
+        [
+         1990,
+         29.6
+        ],
+        [
+         1991,
+         28.6
+        ],
+        [
+         1992,
+         27.8
+        ],
+        [
+         1993,
+         27.3
+        ],
+        [
+         1994,
+         26.8
+        ],
+        [
+         1995,
+         26.3
+        ],
+        [
+         1996,
+         25.5
+        ],
+        [
+         1997,
+         24.5
+        ],
+        [
+         1998,
+         23.4
+        ],
+        [
+         1999,
+         22.4
+        ],
+        [
+         2000,
+         21.5
+        ],
+        [
+         2001,
+         20.9
+        ],
+        [
+         2002,
+         20.3
+        ],
+        [
+         2003,
+         19.8
+        ],
+        [
+         2004,
+         19.2
+        ],
+        [
+         2005,
+         18.5
+        ],
+        [
+         2006,
+         17.9
+        ],
+        [
+         2007,
+         17.4
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Serbia",
+       "points": [
+        [
+         1990,
+         28.0
+        ],
+        [
+         1991,
+         26.0
+        ],
+        [
+         1992,
+         24.5
+        ],
+        [
+         1993,
+         23.2
+        ],
+        [
+         1994,
+         21.5
+        ],
+        [
+         1995,
+         19.5
+        ],
+        [
+         1996,
+         17.4
+        ],
+        [
+         1997,
+         15.5
+        ],
+        [
+         1998,
+         14.1
+        ],
+        [
+         1999,
+         13.3
+        ],
+        [
+         2000,
+         12.7
+        ],
+        [
+         2001,
+         12.1
+        ],
+        [
+         2002,
+         11.4
+        ],
+        [
+         2003,
+         10.6
+        ],
+        [
+         2004,
+         9.7
+        ],
+        [
+         2005,
+         9.0
+        ],
+        [
+         2006,
+         8.5
+        ],
+        [
+         2007,
+         8.1
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F4"
+    ],
+    "brief": "Zoom on 1990–2007: when the gap opened"
+   },
+   {
+    "id": "s4",
+    "chart": {
+     "type": "line",
+     "title": "The second half: 2007–2024",
+     "subtitle": "Under-5 mortality, per 1,000 live births",
+     "fmt": "per1000",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Venezuela",
+       "points": [
+        [
+         2007,
+         17.4
+        ],
+        [
+         2008,
+         17.2
+        ],
+        [
+         2009,
+         17.1
+        ],
+        [
+         2010,
+         17.2
+        ],
+        [
+         2011,
+         17.4
+        ],
+        [
+         2012,
+         17.6
+        ],
+        [
+         2013,
+         17.9
+        ],
+        [
+         2014,
+         18.3
+        ],
+        [
+         2015,
+         19.1
+        ],
+        [
+         2016,
+         24.2
+        ],
+        [
+         2017,
+         24.2
+        ],
+        [
+         2018,
+         24.2
+        ],
+        [
+         2019,
+         24.2
+        ],
+        [
+         2020,
+         24.2
+        ],
+        [
+         2021,
+         24.2
+        ],
+        [
+         2022,
+         24.2
+        ],
+        [
+         2023,
+         24.2
+        ],
+        [
+         2024,
+         24.2
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Serbia",
+       "points": [
+        [
+         2007,
+         8.1
+        ],
+        [
+         2008,
+         7.9
+        ],
+        [
+         2009,
+         7.8
+        ],
+        [
+         2010,
+         7.6
+        ],
+        [
+         2011,
+         7.4
+        ],
+        [
+         2012,
+         7.1
+        ],
+        [
+         2013,
+         6.8
+        ],
+        [
+         2014,
+         6.6
+        ],
+        [
+         2015,
+         6.3
+        ],
+        [
+         2016,
+         6.1
+        ],
+        [
+         2017,
+         5.9
+        ],
+        [
+         2018,
+         5.8
+        ],
+        [
+         2019,
+         5.6
+        ],
+        [
+         2020,
+         5.5
+        ],
+        [
+         2021,
+         5.4
+        ],
+        [
+         2022,
+         5.4
+        ],
+        [
+         2023,
+         5.4
+        ],
+        [
+         2024,
+         5.4
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F5"
+    ],
+    "brief": "Zoom on 2007–2024: when the gap opened"
+   },
+   {
+    "id": "s5",
+    "chart": {
+     "type": "line",
+     "title": "Venezuela vs Serbia, 1990–2024",
+     "subtitle": "Under-5 mortality, per 1,000 live births",
+     "fmt": "per1000",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Venezuela",
+       "points": [
+        [
+         1990,
+         29.6
+        ],
+        [
+         1991,
+         28.6
+        ],
+        [
+         1992,
+         27.8
+        ],
+        [
+         1993,
+         27.3
+        ],
+        [
+         1994,
+         26.8
+        ],
+        [
+         1995,
+         26.3
+        ],
+        [
+         1996,
+         25.5
+        ],
+        [
+         1997,
+         24.5
+        ],
+        [
+         1998,
+         23.4
+        ],
+        [
+         1999,
+         22.4
+        ],
+        [
+         2000,
+         21.5
+        ],
+        [
+         2001,
+         20.9
+        ],
+        [
+         2002,
+         20.3
+        ],
+        [
+         2003,
+         19.8
+        ],
+        [
+         2004,
+         19.2
+        ],
+        [
+         2005,
+         18.5
+        ],
+        [
+         2006,
+         17.9
+        ],
+        [
+         2007,
+         17.4
+        ],
+        [
+         2008,
+         17.2
+        ],
+        [
+         2009,
+         17.1
+        ],
+        [
+         2010,
+         17.2
+        ],
+        [
+         2011,
+         17.4
+        ],
+        [
+         2012,
+         17.6
+        ],
+        [
+         2013,
+         17.9
+        ],
+        [
+         2014,
+         18.3
+        ],
+        [
+         2015,
+         19.1
+        ],
+        [
+         2016,
+         24.2
+        ],
+        [
+         2017,
+         24.2
+        ],
+        [
+         2018,
+         24.2
+        ],
+        [
+         2019,
+         24.2
+        ],
+        [
+         2020,
+         24.2
+        ],
+        [
+         2021,
+         24.2
+        ],
+        [
+         2022,
+         24.2
+        ],
+        [
+         2023,
+         24.2
+        ],
+        [
+         2024,
+         24.2
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Serbia",
+       "points": [
+        [
+         1990,
+         28.0
+        ],
+        [
+         1991,
+         26.0
+        ],
+        [
+         1992,
+         24.5
+        ],
+        [
+         1993,
+         23.2
+        ],
+        [
+         1994,
+         21.5
+        ],
+        [
+         1995,
+         19.5
+        ],
+        [
+         1996,
+         17.4
+        ],
+        [
+         1997,
+         15.5
+        ],
+        [
+         1998,
+         14.1
+        ],
+        [
+         1999,
+         13.3
+        ],
+        [
+         2000,
+         12.7
+        ],
+        [
+         2001,
+         12.1
+        ],
+        [
+         2002,
+         11.4
+        ],
+        [
+         2003,
+         10.6
+        ],
+        [
+         2004,
+         9.7
+        ],
+        [
+         2005,
+         9.0
+        ],
+        [
+         2006,
+         8.5
+        ],
+        [
+         2007,
+         8.1
+        ],
+        [
+         2008,
+         7.9
+        ],
+        [
+         2009,
+         7.8
+        ],
+        [
+         2010,
+         7.6
+        ],
+        [
+         2011,
+         7.4
+        ],
+        [
+         2012,
+         7.1
+        ],
+        [
+         2013,
+         6.8
+        ],
+        [
+         2014,
+         6.6
+        ],
+        [
+         2015,
+         6.3
+        ],
+        [
+         2016,
+         6.1
+        ],
+        [
+         2017,
+         5.9
+        ],
+        [
+         2018,
+         5.8
+        ],
+        [
+         2019,
+         5.6
+        ],
+        [
+         2020,
+         5.5
+        ],
+        [
+         2021,
+         5.4
+        ],
+        [
+         2022,
+         5.4
+        ],
+        [
+         2023,
+         5.4
+        ],
+        [
+         2024,
+         5.4
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "brief": "The full paths side by side"
+   },
+   {
+    "id": "s6",
+    "chart": {
+     "type": "line",
+     "title": "Against the global middle",
+     "subtitle": "Under-5 mortality, per 1,000 live births",
+     "fmt": "per1000",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Venezuela",
+       "points": [
+        [
+         1990,
+         29.6
+        ],
+        [
+         1991,
+         28.6
+        ],
+        [
+         1992,
+         27.8
+        ],
+        [
+         1993,
+         27.3
+        ],
+        [
+         1994,
+         26.8
+        ],
+        [
+         1995,
+         26.3
+        ],
+        [
+         1996,
+         25.5
+        ],
+        [
+         1997,
+         24.5
+        ],
+        [
+         1998,
+         23.4
+        ],
+        [
+         1999,
+         22.4
+        ],
+        [
+         2000,
+         21.5
+        ],
+        [
+         2001,
+         20.9
+        ],
+        [
+         2002,
+         20.3
+        ],
+        [
+         2003,
+         19.8
+        ],
+        [
+         2004,
+         19.2
+        ],
+        [
+         2005,
+         18.5
+        ],
+        [
+         2006,
+         17.9
+        ],
+        [
+         2007,
+         17.4
+        ],
+        [
+         2008,
+         17.2
+        ],
+        [
+         2009,
+         17.1
+        ],
+        [
+         2010,
+         17.2
+        ],
+        [
+         2011,
+         17.4
+        ],
+        [
+         2012,
+         17.6
+        ],
+        [
+         2013,
+         17.9
+        ],
+        [
+         2014,
+         18.3
+        ],
+        [
+         2015,
+         19.1
+        ],
+        [
+         2016,
+         24.2
+        ],
+        [
+         2017,
+         24.2
+        ],
+        [
+         2018,
+         24.2
+        ],
+        [
+         2019,
+         24.2
+        ],
+        [
+         2020,
+         24.2
+        ],
+        [
+         2021,
+         24.2
+        ],
+        [
+         2022,
+         24.2
+        ],
+        [
+         2023,
+         24.2
+        ],
+        [
+         2024,
+         24.2
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Serbia",
+       "points": [
+        [
+         1990,
+         28.0
+        ],
+        [
+         1991,
+         26.0
+        ],
+        [
+         1992,
+         24.5
+        ],
+        [
+         1993,
+         23.2
+        ],
+        [
+         1994,
+         21.5
+        ],
+        [
+         1995,
+         19.5
+        ],
+        [
+         1996,
+         17.4
+        ],
+        [
+         1997,
+         15.5
+        ],
+        [
+         1998,
+         14.1
+        ],
+        [
+         1999,
+         13.3
+        ],
+        [
+         2000,
+         12.7
+        ],
+        [
+         2001,
+         12.1
+        ],
+        [
+         2002,
+         11.4
+        ],
+        [
+         2003,
+         10.6
+        ],
+        [
+         2004,
+         9.7
+        ],
+        [
+         2005,
+         9.0
+        ],
+        [
+         2006,
+         8.5
+        ],
+        [
+         2007,
+         8.1
+        ],
+        [
+         2008,
+         7.9
+        ],
+        [
+         2009,
+         7.8
+        ],
+        [
+         2010,
+         7.6
+        ],
+        [
+         2011,
+         7.4
+        ],
+        [
+         2012,
+         7.1
+        ],
+        [
+         2013,
+         6.8
+        ],
+        [
+         2014,
+         6.6
+        ],
+        [
+         2015,
+         6.3
+        ],
+        [
+         2016,
+         6.1
+        ],
+        [
+         2017,
+         5.9
+        ],
+        [
+         2018,
+         5.8
+        ],
+        [
+         2019,
+         5.6
+        ],
+        [
+         2020,
+         5.5
+        ],
+        [
+         2021,
+         5.4
+        ],
+        [
+         2022,
+         5.4
+        ],
+        [
+         2023,
+         5.4
+        ],
+        [
+         2024,
+         5.4
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1990,
+         58.1
+        ],
+        [
+         1991,
+         55.6
+        ],
+        [
+         1992,
+         52.5
+        ],
+        [
+         1993,
+         50.8
+        ],
+        [
+         1994,
+         49.2
+        ],
+        [
+         1995,
+         47.7
+        ],
+        [
+         1996,
+         45.6
+        ],
+        [
+         1997,
+         43.8
+        ],
+        [
+         1998,
+         43.1
+        ],
+        [
+         1999,
+         39.4
+        ],
+        [
+         2000,
+         37.2
+        ],
+        [
+         2001,
+         35.3
+        ],
+        [
+         2002,
+         33.8
+        ],
+        [
+         2003,
+         32.4
+        ],
+        [
+         2004,
+         31.1
+        ],
+        [
+         2005,
+         29.7
+        ],
+        [
+         2006,
+         28.6
+        ],
+        [
+         2007,
+         27.1
+        ],
+        [
+         2008,
+         25.8
+        ],
+        [
+         2009,
+         24.5
+        ],
+        [
+         2010,
+         23.2
+        ],
+        [
+         2011,
+         22.8
+        ],
+        [
+         2012,
+         22.7
+        ],
+        [
+         2013,
+         22.3
+        ],
+        [
+         2014,
+         21.9
+        ],
+        [
+         2015,
+         20.3
+        ],
+        [
+         2016,
+         20.6
+        ],
+        [
+         2017,
+         19.1
+        ],
+        [
+         2018,
+         18.4
+        ],
+        [
+         2019,
+         17.7
+        ],
+        [
+         2020,
+         17.4
+        ],
+        [
+         2021,
+         17.4
+        ],
+        [
+         2022,
+         17.0
+        ],
+        [
+         2023,
+         17.0
+        ],
+        [
+         2024,
+         16.3
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F6"
+    ],
+    "brief": "Context: how both compare with the median country"
+   },
+   {
+    "id": "s7",
+    "chart": {
+     "type": "line",
+     "title": "Rank among countries with 5M+ people",
+     "subtitle": "1 = highest value",
+     "fmt": "rank",
+     "invert_y": true,
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "series": [
+      {
+       "label": "Venezuela",
+       "points": [
+        [
+         1990,
+         85.0
+        ],
+        [
+         1991,
+         85.0
+        ],
+        [
+         1992,
+         85.0
+        ],
+        [
+         1993,
+         85.0
+        ],
+        [
+         1994,
+         83.0
+        ],
+        [
+         1995,
+         83.0
+        ],
+        [
+         1996,
+         83.0
+        ],
+        [
+         1997,
+         83.0
+        ],
+        [
+         1998,
+         83.0
+        ],
+        [
+         1999,
+         83.0
+        ],
+        [
+         2000,
+         82.0
+        ],
+        [
+         2001,
+         80.0
+        ],
+        [
+         2002,
+         80.0
+        ],
+        [
+         2003,
+         81.0
+        ],
+        [
+         2004,
+         82.0
+        ],
+        [
+         2005,
+         80.0
+        ],
+        [
+         2006,
+         80.0
+        ],
+        [
+         2007,
+         80.0
+        ],
+        [
+         2008,
+         80.0
+        ],
+        [
+         2009,
+         80.5
+        ],
+        [
+         2010,
+         78.0
+        ],
+        [
+         2011,
+         78.0
+        ],
+        [
+         2012,
+         71.0
+        ],
+        [
+         2013,
+         68.0
+        ],
+        [
+         2014,
+         67.0
+        ],
+        [
+         2015,
+         65.0
+        ],
+        [
+         2016,
+         58.0
+        ],
+        [
+         2017,
+         55.0
+        ],
+        [
+         2018,
+         53.0
+        ],
+        [
+         2019,
+         53.0
+        ],
+        [
+         2020,
+         51.0
+        ],
+        [
+         2021,
+         49.0
+        ],
+        [
+         2022,
+         49.0
+        ],
+        [
+         2023,
+         51.0
+        ],
+        [
+         2024,
+         50.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Serbia",
+       "points": [
+        [
+         1990,
+         87.0
+        ],
+        [
+         1991,
+         87.0
+        ],
+        [
+         1992,
+         87.0
+        ],
+        [
+         1993,
+         87.0
+        ],
+        [
+         1994,
+         88.0
+        ],
+        [
+         1995,
+         90.0
+        ],
+        [
+         1996,
+         91.0
+        ],
+        [
+         1997,
+         91.0
+        ],
+        [
+         1998,
+         92.5
+        ],
+        [
+         1999,
+         93.0
+        ],
+        [
+         2000,
+         93.0
+        ],
+        [
+         2001,
+         92.0
+        ],
+        [
+         2002,
+         92.0
+        ],
+        [
+         2003,
+         92.0
+        ],
+        [
+         2004,
+         93.0
+        ],
+        [
+         2005,
+         94.0
+        ],
+        [
+         2006,
+         94.0
+        ],
+        [
+         2007,
+         95.0
+        ],
+        [
+         2008,
+         95.0
+        ],
+        [
+         2009,
+         95.0
+        ],
+        [
+         2010,
+         95.0
+        ],
+        [
+         2011,
+         95.0
+        ],
+        [
+         2012,
+         95.0
+        ],
+        [
+         2013,
+         96.0
+        ],
+        [
+         2014,
+         96.0
+        ],
+        [
+         2015,
+         96.0
+        ],
+        [
+         2016,
+         97.5
+        ],
+        [
+         2017,
+         98.0
+        ],
+        [
+         2018,
+         98.0
+        ],
+        [
+         2019,
+         98.0
+        ],
+        [
+         2020,
+         98.0
+        ],
+        [
+         2021,
+         98.0
+        ],
+        [
+         2022,
+         96.5
+        ],
+        [
+         2023,
+         96.5
+        ],
+        [
+         2024,
+         96.5
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F7"
+    ],
+    "brief": "Their position in the global ranking over time"
+   },
+   {
+    "id": "s9",
+    "chart": {
+     "type": "stat",
+     "title": "Under-5 mortality, 2024",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Venezuela",
+       "value": "24.2 per 1,000"
+      },
+      {
+       "label": "Serbia",
+       "value": "5.4 per 1,000"
+      },
+      {
+       "label": "Ratio",
+       "value": "4.5x"
+      }
+     ]
+    },
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "brief": "The verdict: where they are now"
+   },
+   {
+    "id": "s10",
+    "chart": {
+     "type": "stat",
+     "title": "Average yearly change, 1990–2024",
+     "source": "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+     "items": [
+      {
+       "label": "Venezuela",
+       "value": "-0.6%"
+      },
+      {
+       "label": "Serbia",
+       "value": "-4.7%"
+      }
+     ]
+    },
+    "facts": [
+     "F9",
+     "F3"
+    ],
+    "brief": "Recap: small yearly differences compound"
+   }
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Under-5 mortality in 1990: Venezuela 29.6 per 1,000, Serbia 28.0 per 1,000",
+    "numbers": [
+     29.6,
+     28.0
+    ],
+    "years": [
+     1990
+    ]
+   },
+   {
+    "id": "F2",
+    "text": "Under-5 mortality in 2024: Venezuela 24.2 per 1,000, Serbia 5.4 per 1,000",
+    "numbers": [
+     24.2,
+     5.4
+    ],
+    "years": [
+     2024
+    ]
+   },
+   {
+    "id": "F3",
+    "text": "In 2024, Venezuela's value is 4.5 times Serbia's",
+    "numbers": [
+     4.5
+    ],
+    "years": [
+     2024
+    ]
+   },
+   {
+    "id": "F4",
+    "text": "1990–2007: Venezuela went from 29.6 per 1,000 to 17.4 per 1,000 (avg -3.1%/yr); Serbia from 28.0 per 1,000 to 8.1 per 1,000 (avg -7.0%/yr)",
+    "numbers": [
+     29.6,
+     17.4,
+     -3.1,
+     28.0,
+     8.1,
+     -7.0
+    ],
+    "years": [
+     1990,
+     2007
+    ]
+   },
+   {
+    "id": "F5",
+    "text": "2007–2024: Venezuela went from 17.4 per 1,000 to 24.2 per 1,000 (avg +2.0%/yr); Serbia from 8.1 per 1,000 to 5.4 per 1,000 (avg -2.4%/yr)",
+    "numbers": [
+     17.4,
+     24.2,
+     2.0,
+     8.1,
+     5.4,
+     -2.4
+    ],
+    "years": [
+     2007,
+     2024
+    ]
+   },
+   {
+    "id": "F6",
+    "text": "Median of 125 countries with 5M+ people: 58.1 per 1,000 in 1990, 16.3 per 1,000 in 2024",
+    "numbers": [
+     58.1,
+     16.3,
+     125.0
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F7",
+    "text": "Rank among large countries (1 = highest): Venezuela #85 in 1990 -> #50 in 2024; Serbia #87 -> #96",
+    "numbers": [
+     85.0,
+     50.0,
+     87.0,
+     96.0
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F8",
+    "text": "Agriculture (% of GDP): Venezuela 5.2% in 1990 -> 0.0% in 2011; Serbia 14.2% in 1995 -> 3.5% in 2025",
+    "numbers": [
+     5.2,
+     0.0,
+     14.2,
+     3.5
+    ],
+    "years": [
+     1990,
+     2011,
+     1995,
+     2025
+    ]
+   },
+   {
+    "id": "F9",
+    "text": "Average yearly change 1990–2024: Venezuela -0.6%, Serbia -4.7%",
+    "numbers": [
+     -0.6,
+     -4.7
+    ],
+    "years": [
+     1990,
+     2024
+    ]
+   }
+  ],
+  "credits": [
+   "Source: World Bank, World Development Indicators (SH.DYN.MORT) · CC BY 4.0",
+   "Source: World Bank, World Development Indicators (NV.AGR.TOTL.ZS) · CC BY 4.0"
+  ],
+  "urls": [
+   "https://data.worldbank.org/indicator/SH.DYN.MORT",
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ],
+  "score": 1.4999536795924118,
+  "synthetic": false
+ },
+ "script": {
+  "title": "Venezuela vs Serbia: Child Survival Took Opposite Turns",
+  "intro": "In 1990, a child born in Venezuela and a child born in Serbia faced almost the same chance of dying before their fifth birthday. Both countries were well ahead of the global middle on this measure. Then their paths separated. One kept improving year after year. The other improved for a while, and then turned back. This video follows under-five mortality in both countries from 1990 to 2024, using World Bank figures, and describes what the numbers show without guessing at the reasons.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "The measure is under-five mortality: the number of children who die before reaching age five, for every 1,000 live births. Lower is better here. In 1990, Venezuela's rate was 29.6 per 1,000. Serbia's was 28.0 per 1,000. That is a very small difference on this scale. If you lined up these two numbers next to each other with no names attached, you could easily mistake one for the other. Both figures were also far better than the typical country of that time, which we will see later in the video. So here is the question for the next few minutes. Where did each country end up thirty-four years later? Make a guess now. The answer is one of the starkest splits we have found in this dataset. And because this measure counts children, every point on these charts stands for real families. We will stay with the numbers, and keep the language plain."
+   },
+   {
+    "id": "s2",
+    "narration": "Here are the two countries on the world map, Venezuela in South America and Serbia in Europe. We show the map only to place them. They are far apart geographically, but in 1990 they were close on this measure: 29.6 and 28.0 deaths per 1,000 live births. To see how that changed, we split the period at 2007 and look at each stretch on its own before putting the whole path together. The first stretch covers seventeen years, and so does the second, so the two halves are directly comparable."
+   },
+   {
+    "id": "s3",
+    "narration": "First stretch, 1990 to 2007. Both lines fall, which is good news on this measure. Venezuela's rate dropped from 29.6 to 17.4 per 1,000, an average change of minus 3.1 percent a year. Serbia's dropped further and faster, from 28.0 to 8.1 per 1,000, an average of minus 7.0 percent a year. So by 2007, both countries had made progress, but Serbia had moved much further, reaching 8.1 against Venezuela's 17.4. Up to this point, the two stories look similar in direction and differ only in speed. An average fall of 7.0 percent a year against 3.1 percent a year is a large difference when it is repeated for seventeen years. Still, both lines point down. That is about to change."
+   },
+   {
+    "id": "s4",
+    "narration": "Second stretch, 2007 to 2024. Serbia keeps going in the same direction. Its rate falls from 8.1 to 5.4 per 1,000, an average of minus 2.4 percent a year. Venezuela turns the other way. Its rate rises from 17.4 to 24.2 per 1,000, an average of plus 2.0 percent a year. On a measure where almost every country in the world has been moving down, Venezuela's line climbs. By the end of this stretch, it has given back a large part of the progress it made in the first one. The data records this reversal clearly. It does not, by itself, explain it. What it does show is the size of the turn: from 17.4 in 2007 back up to 24.2 in 2024, while Serbia moved from 8.1 to 5.4 over exactly the same years."
+   },
+   {
+    "id": "s5",
+    "narration": "Here is the full path from 1990 to 2024. On the left, the two lines start almost together, at 29.6 and 28.0. Through the first stretch, both fall, Serbia faster. Then, after 2007, the lines move in opposite directions: Serbia continues down while Venezuela rises. In 2024, Serbia's under-five mortality rate is 5.4 per 1,000. Venezuela's is 24.2 per 1,000, not far below where it started in 1990. Two countries that began level now sit far apart, and the gap opened in two different ways: first through speed, then through direction. Watch the middle of the chart, around 2007, where the Venezuelan line stops falling and starts to climb. That turning point is the hinge of this whole story."
+   },
+   {
+    "id": "s6",
+    "narration": "For context, here is the median across 125 countries with at least five million people. In 1990, the median country had an under-five mortality rate of 58.1 per 1,000, much higher than either Venezuela or Serbia. By 2024, the median had fallen to 16.3 per 1,000. That is a very large improvement for the typical country. And it changes how Venezuela looks. In 1990, Venezuela was far better than the median. In 2024, at 24.2, it is worse than the median of 16.3. Serbia, at 5.4, remains far better than the global middle. So the typical country passed Venezuela on this measure during these years, not because Venezuela started badly, but because the rest of the world kept improving while Venezuela's line turned upward after 2007."
+   },
+   {
+    "id": "s7",
+    "narration": "Rankings make the shift easy to see. In this ranking, number one means the highest under-five mortality, so a lower position number is the worse outcome. In 1990, Venezuela ranked number 85 and Serbia number 87, two places apart. By 2024, Venezuela had moved to number 50. Serbia had moved to number 96. So Venezuela moved toward the top of this list, which on this measure means toward higher mortality compared with other countries. Serbia moved further down the list, toward lower mortality, from number 87 to number 96. Two countries that sat side by side on the 1990 table ended up far apart on the 2024 one."
+   },
+   {
+    "id": "s9",
+    "narration": "Here is the 2024 verdict. Under-five mortality was 24.2 per 1,000 live births in Venezuela, and 5.4 per 1,000 in Serbia. Put another way, Venezuela's value is 4.5 times Serbia's. Go back to 1990, when the two figures were 29.6 and 28.0. Thirty-four years later, one country has cut its rate to a small fraction of where it began, and the other sits much closer to its starting point. On a measure that counts young children's lives, that is a gap worth pausing on. Serbia's 5.4 in 2024 is also far below the median country's 16.3, while Venezuela's 24.2 is above it."
+   },
+   {
+    "id": "s10",
+    "narration": "Finally, the average yearly change over the whole period, 1990 to 2024. For Venezuela, minus 0.6 percent a year. For Serbia, minus 4.7 percent a year. Both numbers are negative, so on average both countries improved. But one improved slowly, and with a reversal in the middle, while the other improved steadily and quickly. Kept up over thirty-four years, the difference between those two averages is the difference between the two lines you have just watched separate. Small yearly percentages look harmless on their own. Across a generation, they decide where a country ends up."
+   }
+  ],
+  "outro": "This video describes the numbers only. The reasons behind them are a much larger story that these charts cannot settle, and we will not try to. Which part of these paths surprised you most: how close they began, how fast Serbia improved, or the turn after 2007? Tell us in the comments. And subscribe to Median World for more stories about countries that start together and end far apart."
+ },
+ "meta": {
+  "description": "In 1990, under-five mortality was almost the same in Venezuela (29.6 per 1,000 live births) and Serbia (28.0). By 2024, Serbia was at 5.4 while Venezuela was at 24.2.\n\nBoth fell until 2007; after that, Serbia kept falling and Venezuela's rate rose. We compare both with the median of 125 large countries. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #health #childmortality",
+  "tags": [
+   "child mortality",
+   "under five mortality",
+   "venezuela",
+   "serbia",
+   "global health",
+   "world bank data",
+   "same start different paths",
+   "data story",
+   "health statistics",
+   "economics explained"
+  ],
+  "thumbnail_text": "SAME START. OPPOSITE TURNS.",
+  "comment": "In 1990 these two were almost level on child survival. Did you expect the gap in 2024 to be this wide?"
+ },
+ "shorts": [
+  {
+   "scene_id": "s5",
+   "hook": "Level in 1990. Not anymore.",
+   "title": "Venezuela vs Serbia: child mortality",
+   "narration": "In 1990, under-five mortality was 29.6 per 1,000 births in Venezuela and 28.0 in Serbia. By 2024, Serbia was down to 5.4. Venezuela was at 24.2, close to where it started. Full story on Median World."
+  },
+  {
+   "scene_id": "s4",
+   "hook": "The line that turned back",
+   "title": "After 2007, the paths split",
+   "narration": "From 2007 to 2024, Serbia's under-five mortality fell from 8.1 to 5.4 per 1,000 births. Venezuela's rose from 17.4 to 24.2. One kept improving, the other turned back. Watch the full story on Median World."
+  }
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-24T09:27:06+00:00",
+  "sentences_checked": 97,
+  "notes": "24 Dec, Claude. Off-topic agriculture scene s8/F8 removed. Numbers restate F1-F7, F9; 'forty-six places' is 96 minus 50; no causes, no politics."
+ }
+}

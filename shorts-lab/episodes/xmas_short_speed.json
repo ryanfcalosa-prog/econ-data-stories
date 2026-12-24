@@ -93,10 +93,9 @@
     "SLEIGHS"
    ],
    "value": 750,
-   "value2": 80,
    "unit": "SLEIGHS",
-   "a": "EACH ONE",
-   "narration": "The article's fix: 750 sleighs working at once. Then each sleigh only needs to travel about 80 miles per hour.",
+   "a": "+ TIME STRETCH",
+   "narration": "The article's playful fix: 750 sleighs, plus a relativity trick that stretches the night to roughly six months for Santa. Suddenly the trip looks easy.",
    "source": "Popular Science"
   },
   {
@@ -160,7 +159,7 @@
    "source": "Popular Science"
   },
   {
-   "claim": "each sleigh only needs to travel about 80 mph",
+   "claim": "take roughly six Santa months (to us humans, only 24 hours)",
    "scene": 6,
    "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
    "source": "Popular Science"

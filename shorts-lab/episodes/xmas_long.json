@@ -594,24 +594,23 @@
     "SLEIGHS"
    ],
    "value": 750,
-   "value2": 80,
    "unit": "SLEIGHS",
-   "a": "EACH ONE",
+   "a": "TEAMWORK",
    "source": "Popular Science",
-   "narration": "Popular Science's fix was teamwork. If Santa and his elves use 750 sleighs, each sleigh only needs to travel about 80 miles per hour."
+   "narration": "Popular Science's playful fix starts with teamwork: if Santa and his elves use 750 sleighs, each one only has to cover a small slice of the planet."
   },
   {
    "template": "sa_fleet",
    "chapter": "SANTA MATH",
    "title": [
-    "HIGHWAY",
-    "SPEED"
+    "SIX SANTA",
+    "MONTHS"
    ],
    "value": 750,
-   "value2": 80,
    "unit": "SLEIGHS",
    "source": "Popular Science",
-   "narration": "That is roughly highway speed, something reindeer could almost picture. Split the job, and the impossible night suddenly looks like a very busy one."
+   "narration": "Then add a relativity trick, where the night lasts roughly six months for Santa but only 24 hours for us. Split the job and stretch the time, and the impossible night looks merely busy.",
+   "a": "+ TIME STRETCH"
   },
   {
    "template": "sa_eye",
@@ -953,24 +952,6 @@
    "source": "BBC Science Focus"
   },
   {
-   "claim": "if Santa and his elves use 750 sleighs to deliver the gifts",
-   "scene": 50,
-   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
-   "source": "Popular Science"
-  },
-  {
-   "claim": "each sleigh only needs to travel about 80 mph",
-   "scene": 50,
-   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
-   "source": "Popular Science"
-  },
-  {
-   "claim": "each sleigh only needs to travel about 80 mph",
-   "scene": 51,
-   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
-   "source": "Popular Science"
-  },
-  {
    "claim": "In the winter, they become a deep, rich blue",
    "scene": 52,
    "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
@@ -1017,6 +998,18 @@
    "scene": 12,
    "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
    "source": "UCL"
+  },
+  {
+   "claim": "if Santa and his elves use 750 sleighs to deliver the gifts",
+   "scene": 50,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "take roughly six Santa months (to us humans, only 24 hours)",
+   "scene": 51,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
   }
  ]
 }

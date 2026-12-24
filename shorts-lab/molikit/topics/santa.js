@@ -130,11 +130,11 @@
       const n = Math.round(24 * eo(k));
       for (let i = 0; i < n; i++) { const row = Math.floor(i / 6), col = i % 6; s += sleigh(140 + col * 150 + ((t * 30 + row * 40) % 150), 120 + row * 120 + 6 * Math.sin(t * 2 + i), 0.55, t + i, false); }
       s += big(560, 555, fmt((p.value || 0) * eo(k)) + ' ' + (p.unit || 'SLEIGHS'), 56, '#FFD43B');
-      const sp = (p.value2 || 0) * eo(seg(tl, 0.5, 1.4)), max = Math.max(1, (p.value2 || 1) * 1.5), ang = -120 + 240 * (sp / max) + 2 * Math.sin(t * 7);
+      const sp = (p.value2 || 0) * eo(seg(tl, 0.5, 1.4)), max = p.value2 ? p.value2 * 1.5 : 1, ang = p.value2 ? -120 + 240 * (sp / max) + 2 * Math.sin(t * 7) : -90 + 25 * Math.sin(t * 1.3) - 40 * eo(seg(tl, 0.3, 1.2));
       s += `<g transform="translate(1340 330)"><path d="M-170,90 A190,190 0 1 1 170,90" fill="#FFF" stroke="${INK}" stroke-width="8"/>`;
       for (let i = 0; i <= 8; i++) { const a = (-120 + i * 30) * Math.PI / 180; s += `<line x1="${150 * Math.sin(a)}" y1="${-150 * Math.cos(a)}" x2="${172 * Math.sin(a)}" y2="${-172 * Math.cos(a)}" stroke="${INK}" stroke-width="6"/>`; }
       s += `<line x1="0" y1="0" x2="${140 * Math.sin(ang * Math.PI / 180)}" y2="${-140 * Math.cos(ang * Math.PI / 180)}" stroke="${RED}" stroke-width="12" stroke-linecap="round"/><circle r="16" fill="${INK}"/></g>`;
-      s += big(1340, 520, fmt(sp) + ' MPH', 56, '#FFFFFF');
+      if (p.value2) s += big(1340, 520, fmt(sp) + ' MPH', 56, '#FFFFFF');
       s += lab(1340, 80, p.a, seg(tl, 0.6, 1.0), RED) + lab(560, 40, p.b, seg(tl, 1.0, 1.5), '#1971C2');
       return out(p, s, tl, L, 'sky');
     },
@@ -174,7 +174,7 @@
         <ellipse cx="0" cy="-60" rx="110" ry="120" fill="#A0522D" stroke="${INK}" stroke-width="7"/><ellipse cx="0" cy="40" rx="70" ry="60" fill="#D9A574" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="20" rx="26" ry="18" fill="#343A40"/>
         <circle cx="-48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/><circle cx="48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/>
         <circle cx="-48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="-40" cy="-88" r="5" fill="#FFF"/><circle cx="56" cy="-88" r="5" fill="#FFF"/></g>`;
-      s += lab(360, 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1000, 575, p.b, seg(tl, 1.0, 1.5), INK);
+      s += lab(360, 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1380, 490, p.b, seg(tl, 1.0, 1.5), INK);
       return out(p, s, tl, L, 'outdoors');
     },
   };
@@ -228,7 +228,7 @@
       // brain with snowflake
       s += `<g transform="translate(1440 290)"><path d="M-120,20 C-140,-80 -40,-130 20,-110 C100,-130 160,-40 130,30 C150,90 70,130 0,110 C-80,130 -140,80 -120,20 Z" fill="#FFC9E3" stroke="${INK}" stroke-width="7"/><path d="M-60,-40 q30,20 0,50 M20,-70 q-20,40 20,70 M70,-20 q30,30 0,60" fill="none" stroke="#E64980" stroke-width="5"/>
         <g transform="translate(0 -190) scale(${1 + 0.1 * Math.sin(t * 4)})" stroke="#4DABF7" stroke-width="9" stroke-linecap="round">${[0, 1, 2].map(i => `<path d="M${-40 * Math.cos(i * 1.047)},${-40 * Math.sin(i * 1.047)} L${40 * Math.cos(i * 1.047)},${40 * Math.sin(i * 1.047)}"/>`).join('')}</g></g>`;
-      s += lab(320, 80, p.a || (m === 'cold' ? 'REAL COLD' : m === 'water' ? 'SIP OF WATER' : 'ROOM TEMPERATURE'), seg(tl, 0.5, 0.9), m === 'menthol' ? RED : '#1971C2') + lab(900, 560, p.b, seg(tl, 1.0, 1.5), '#5F3DC4');
+      s += lab(320, 80, p.a || (m === 'cold' ? 'REAL COLD' : m === 'water' ? 'SIP OF WATER' : 'ROOM TEMPERATURE'), seg(tl, 0.5, 0.9), m === 'menthol' ? RED : '#1971C2') + lab(1180, 470, p.b, seg(tl, 1.0, 1.5), '#5F3DC4');
       return out(p, s, tl, L, 'kitchen');
     },
   };

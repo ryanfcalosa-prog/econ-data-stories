@@ -914,6 +914,90 @@
    },
    "custom": true
   },
+  "af_cast": {
+   "desc": "Aluminum foil: the start of the process. A ladle pours glowing molten aluminum that sets into a thick, hot slab; the slab slides between two big rolls and comes out thinner and longer, still glowing orange, and winds onto a coil. mode coil: the hot rolled strip winds onto a fat coil while the next slab arrives.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_roll": {
+   "desc": "Aluminum foil: a cold rolling mill drawn large. A sheet of aluminum feeds between two small work rolls, each backed by a bigger backup roll pressing on it; the sheet leaves thinner and faster than it came in, with a mist of lubricant. mode double: two sheets go through the rolls together, then peel apart on the far side; their outer faces come out bright with glints and the faces that touched each other come out dull and grey.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_sides": {
+   "desc": "Aluminum foil: a big sheet of foil turning slowly in the air, one face bright with moving glints and the other face dull grey. mode cook: a pan lined with foil under an oven element; red heat arrows reach the foil and bounce back the same on a shiny side and a dull side, shown side by side.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_thin": {
+   "desc": "Aluminum foil: how thin it is. A magnifier sweeps over the cut edge of a foil sheet; inside the lens the edge is blown up into a thin bar beside a short scale marked in millimeters, with the thickness from field a written large.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_oxide": {
+   "desc": "Aluminum foil: the surface of the metal seen very close. Oxygen specks from the air land on the aluminum and join into a thin, clear skin that covers it; new specks bounce off the skin instead of reaching the metal. mode iron: for contrast, a piece of iron in damp air grows a thick, brown-red, crumbly crust of rust that keeps flaking off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_barrier": {
+   "desc": "Aluminum foil: a sandwich wrapped tightly in foil. Yellow light rays, blue water drops and grey gas specks fly at the wrapper from all sides and bounce off; nothing gets through. mode cold: the same parcel beside a frost-blue box, with heat arrows passing quickly through the thin foil to show it carries heat well.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "af_fold": {
+   "desc": "Aluminum foil: a sheet of foil pressed around a bowl, then lifted away; it keeps the shape of the bowl and stays put, folded edges and all. mode recycle: crumpled foil balls drop into a furnace, melt into a glowing pool, and come back out as a fresh shiny sheet, around and around.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "fr_door": {
    "desc": "Fridge: door opens at night, light floods out, cold air spills to the floor, then a label.",
    "fields": {

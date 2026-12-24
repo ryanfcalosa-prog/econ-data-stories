@@ -285,6 +285,8 @@ def check(spec, fmt="short"):
     RACE = r"\braces?\b(?=.*\b(people|human|skin|genetic|population|ancestr))|\b(people|human|skin|genetic|population|ancestr)\w*\b.*\braces?\b"
     for i, s in enumerate(sc, 1):
         blob = json.dumps(s).lower()
+        # organization names ("European Commission", "European Aluminium Foil Association") are not about people
+        blob = re.sub(r"\beuropean (commission|union|aluminium|aluminum|space|central|parliament|food|chemicals|medicines|environment)", "eu-org", blob)
         if re.search(ETH, blob) or re.search(RACE, blob):
             errs.append(f"scene {i}: compares ethnic groups or ancestry; Molipedia does not do that, explain the mechanism instead")
         L, R = s.get("left") or {}, s.get("right") or {}

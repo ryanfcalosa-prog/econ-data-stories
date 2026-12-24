@@ -1,0 +1,19 @@
+{
+ "title": "No Rust",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Foil Doesn't Rust #shorts", "description": "It wears an invisible skin.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#kitchen"], "tags": ["how aluminum foil is made", "aluminum foil", "shiny side dull side", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "shallow_pan_of_food", "title": ["NO", "RUST?"], "narration": "Leave an iron nail out in the rain and it turns orange. Leave a sheet of foil out in the same rain and it stays silver. So what's the difference?"},
+  {"template": "af_oxide", "bg": "micro", "chapter": "FAST REACTION", "title": ["IT REACTS", "FAST"], "narration": "CORDIS, the European Commission's research news service, says aluminum reacts very quickly with oxygen in the air.", "source": "CORDIS"},
+  {"template": "af_oxide", "bg": "micro", "chapter": "A THIN SKIN", "title": ["A CLEAR", "SKIN"], "narration": "That reaction makes a thin layer of aluminum oxide on the surface, like a clear skin over the metal.", "source": "CORDIS"},
+  {"template": "af_oxide", "bg": "micro", "chapter": "A SHIELD", "title": ["IT", "PROTECTS"], "narration": "CORDIS says the skin stops more oxygen from reaching the metal, so the aluminum underneath is protected.", "source": "CORDIS"},
+  {"template": "af_oxide", "bg": "micro", "chapter": "IRON RUSTS", "title": ["IRON", "CRUMBLES"], "mode": "iron", "narration": "Iron gets no such shield. CORDIS says that in moisture and oxygen it becomes caked in brown-red brittle rust.", "source": "CORDIS"},
+  {"template": "outro", "bg": "kitchen", "hero": "shallow_pan_of_food", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why every roll of foil has one shiny side and one dull side. Full video below."}
+ ],
+ "claims": [
+  {"claim": "Aluminium reacts very quickly to oxygen, creating a thin layer of aluminium oxide on its outer surface", "scene": 2, "url": "https://cordis.europa.eu/article/id/442618-why-doesn-t-aluminium-rust", "source": "CORDIS"},
+  {"claim": "which stops more oxygen from reaching the metal, so protecting it", "scene": 4, "url": "https://cordis.europa.eu/article/id/442618-why-doesn-t-aluminium-rust", "source": "CORDIS"},
+  {"claim": "When iron is exposed to moisture and oxygen, it becomes caked in the brown-red brittle substance we call rust.", "scene": 5, "url": "https://cordis.europa.eu/article/id/442618-why-doesn-t-aluminium-rust", "source": "CORDIS"}
+ ]
+}

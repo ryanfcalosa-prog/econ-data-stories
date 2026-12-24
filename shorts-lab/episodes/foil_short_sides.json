@@ -1,0 +1,21 @@
+{
+ "title": "Shiny and Dull",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Foil Has a Dull Side #shorts", "description": "Blame the last trip through the rolls.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#kitchen"], "tags": ["how aluminum foil is made", "aluminum foil", "shiny side dull side", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "shallow_pan_of_food", "title": ["SHINY AND", "DULL"], "narration": "Every roll of foil has a shiny side and a dull side. It isn't a secret cooking trick you need to learn. It's simply a fingerprint left behind by the factory."},
+  {"template": "af_roll", "bg": "kitchen", "chapter": "POLISHED ROLLS", "title": ["SHINY", "FROM ROLLS"], "narration": "How Products Are Made says foil gets its bright finish where it touches the polished work rolls.", "source": "How Products Are Made"},
+  {"template": "af_roll", "bg": "kitchen", "chapter": "TWO AT ONCE", "title": ["TWO", "LAYERS"], "mode": "double", "narration": "For the thinnest foils, the foil association says two layers are rolled at the same time.", "source": "EAFA"},
+  {"template": "af_roll", "bg": "kitchen", "chapter": "FACE TO FACE", "title": ["DULL", "INSIDE"], "mode": "double", "narration": "How Products Are Made says the sides that touch each other end up with a matte finish. Then the layers are separated.", "source": "How Products Are Made / EAFA"},
+  {"template": "af_sides", "bg": "kitchen", "chapter": "SAME HEAT", "title": ["EITHER", "WAY"], "mode": "cook", "narration": "And for cooking, Reynolds says both sides reflect heat and heat food at virtually identical rates, so either side can face your dinner.", "source": "Reynolds"},
+  {"template": "outro", "bg": "kitchen", "hero": "shallow_pan_of_food", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why foil never rusts the way iron does. Full video below."}
+ ],
+ "claims": [
+  {"claim": "The bright finish is produced when the foil comes in contact with the work roll surfaces.", "scene": 2, "url": "https://madehow.com/Volume-1/Aluminum-Foil.html", "source": "How Products Are Made"},
+  {"claim": "To obtain the very thinnest foils, two layers are rolled simultaneously", "scene": 3, "url": "https://www.alufoil.org/Alufoil-Production", "source": "EAFA"},
+  {"claim": "the sides that are touching each other end up with a matte finish.", "scene": 4, "url": "https://madehow.com/Volume-1/Aluminum-Foil.html", "source": "How Products Are Made"},
+  {"claim": "The two layers of alufoil are then separated", "scene": 4, "url": "https://www.alufoil.org/Alufoil-Production", "source": "EAFA"},
+  {"claim": "Both sides of aluminum foil reflect heat and heat foods at virtually identical rates.", "scene": 5, "url": "https://reynoldsbrands.com/tips-and-how-tos/aluminum-foil-guide", "source": "Reynolds"}
+ ]
+}

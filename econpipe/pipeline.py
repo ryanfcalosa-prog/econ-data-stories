@@ -60,9 +60,9 @@ def candidate_pool(datasets, pop, regions, cfg, history, seed, limit: int = 10, 
         if hit:
             log(f"[topic] skip '{c.working_title}': sensitive country {sorted(hit)}")
             continue
-        rules = dict(cfg["anti_repetition"], format_no_repeat_last=0, max_long_videos_per_week=99) if weekly_pool \
-            else cfg["anti_repetition"]
-        allowed, why = checks.story_allowed(c.to_dict(), history, rules)
+        # Weekly pool: no cooldowns here. Items publish over the next days, and tools/validate_queue.py
+        # checks each one as of its planned day.
+        allowed, why = (True, "ok") if weekly_pool else checks.story_allowed(c.to_dict(), history, cfg["anti_repetition"])
         if allowed and len(c.scenes) >= 7:
             ok.append(c)
         else:
@@ -470,7 +470,12 @@ def make_candidates(n: int = 24, scale: int = 3) -> str:
     state = st_mod.load()
     datasets, pop, regions = load_data(False)
     seed = int(checks.utcnow().strftime("%Y%m%d"))
-    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=scale, weekly_pool=True)
+    pool, seen = [], set()
+    for s in (seed, seed + 1, seed + 2):  # different seeds pick different country pairs and highlights
+        for c in candidate_pool(datasets, pop, regions, cfg, state["history"], s, limit=n, quota_scale=scale, weekly_pool=True):
+            if c.working_title not in seen:
+                seen.add(c.working_title)
+                pool.append(c)
     path = q.write_candidates(pool)
     return f"{len(pool)} candidates -> {path.relative_to(ROOT)}"
 

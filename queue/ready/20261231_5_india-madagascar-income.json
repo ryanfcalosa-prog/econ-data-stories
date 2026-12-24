@@ -1,0 +1,1774 @@
+{
+ "author": "claude",
+ "story": {
+  "format": "divergence",
+  "working_title": "India and Madagascar: same start, different paths (GDP per person (PPP))",
+  "indicators": [
+   "worldbank:NY.GDP.PCAP.PP.KD",
+   "worldbank:SP.DYN.LE00.IN"
+  ],
+  "countries": [
+   "IND",
+   "MDG"
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "chart": {
+     "type": "stat",
+     "title": "GDP per person (PPP), 1990",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "India",
+       "value": "$2,140"
+      },
+      {
+       "label": "Madagascar",
+       "value": "$1,968"
+      }
+     ]
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Hook: the two countries started almost level"
+   },
+   {
+    "id": "s2",
+    "chart": {
+     "type": "map",
+     "title": "India and Madagascar",
+     "subtitle": "Same starting point in 1990",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "highlight": [
+      "IND",
+      "MDG"
+     ],
+     "labels": {
+      "IND": "India",
+      "MDG": "Madagascar"
+     }
+    },
+    "facts": [
+     "F1"
+    ],
+    "brief": "Where the two countries are on the map (geography only, no other claims)"
+   },
+   {
+    "id": "s3",
+    "chart": {
+     "type": "line",
+     "title": "The first half: 1990–2007",
+     "subtitle": "GDP per person (PPP), constant 2021 international $",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "India",
+       "points": [
+        [
+         1990,
+         2139.82749174412
+        ],
+        [
+         1991,
+         2116.06939247053
+        ],
+        [
+         1992,
+         2185.04046178432
+        ],
+        [
+         1993,
+         2241.28535930184
+        ],
+        [
+         1994,
+         2342.15609261422
+        ],
+        [
+         1995,
+         2469.35162923832
+        ],
+        [
+         1996,
+         2603.24632971495
+        ],
+        [
+         1997,
+         2655.92939426777
+        ],
+        [
+         1998,
+         2766.11048857956
+        ],
+        [
+         1999,
+         2954.06885600894
+        ],
+        [
+         2000,
+         3010.42156145303
+        ],
+        [
+         2001,
+         3097.16224019158
+        ],
+        [
+         2002,
+         3157.26903767347
+        ],
+        [
+         2003,
+         3346.88829025709
+        ],
+        [
+         2004,
+         3551.04731210122
+        ],
+        [
+         2005,
+         3770.39653169953
+        ],
+        [
+         2006,
+         4011.08647581681
+        ],
+        [
+         2007,
+         4253.82139042366
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Madagascar",
+       "points": [
+        [
+         1990,
+         1968.27239771424
+        ],
+        [
+         1991,
+         1789.84169366249
+        ],
+        [
+         1992,
+         1757.29459775259
+        ],
+        [
+         1993,
+         1740.29513594203
+        ],
+        [
+         1994,
+         1686.34190833351
+        ],
+        [
+         1995,
+         1661.27062467061
+        ],
+        [
+         1996,
+         1643.32579628891
+        ],
+        [
+         1997,
+         1649.44809006306
+        ],
+        [
+         1998,
+         1658.88849253066
+        ],
+        [
+         1999,
+         1681.35933226493
+        ],
+        [
+         2000,
+         1701.44320253582
+        ],
+        [
+         2001,
+         1748.50350929178
+        ],
+        [
+         2002,
+         1486.43429741771
+        ],
+        [
+         2003,
+         1584.74925232364
+        ],
+        [
+         2004,
+         1620.11953793293
+        ],
+        [
+         2005,
+         1648.17631554009
+        ],
+        [
+         2006,
+         1686.86335460016
+        ],
+        [
+         2007,
+         1731.61751794976
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F4"
+    ],
+    "brief": "Zoom on 1990–2007: when the gap opened"
+   },
+   {
+    "id": "s4",
+    "chart": {
+     "type": "line",
+     "title": "The second half: 2007–2025",
+     "subtitle": "GDP per person (PPP), constant 2021 international $",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "India",
+       "points": [
+        [
+         2007,
+         4253.82139042366
+        ],
+        [
+         2008,
+         4322.48378979103
+        ],
+        [
+         2009,
+         4595.37990749088
+        ],
+        [
+         2010,
+         4913.87639718654
+        ],
+        [
+         2011,
+         5098.67458770203
+        ],
+        [
+         2012,
+         5303.50197762203
+        ],
+        [
+         2013,
+         5567.49439412995
+        ],
+        [
+         2014,
+         5905.10618198563
+        ],
+        [
+         2015,
+         6301.67346961758
+        ],
+        [
+         2016,
+         6741.14883178417
+        ],
+        [
+         2017,
+         7116.03659178081
+        ],
+        [
+         2018,
+         7492.62576747443
+        ],
+        [
+         2019,
+         7702.1763480404
+        ],
+        [
+         2020,
+         7186.86447092291
+        ],
+        [
+         2021,
+         7818.65701749467
+        ],
+        [
+         2022,
+         8366.36130949241
+        ],
+        [
+         2023,
+         8900.19979257477
+        ],
+        [
+         2024,
+         9455.8677103707
+        ],
+        [
+         2025,
+         10105.155260538
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Madagascar",
+       "points": [
+        [
+         2007,
+         1731.61751794976
+        ],
+        [
+         2008,
+         1794.40235887329
+        ],
+        [
+         2009,
+         1673.15551466723
+        ],
+        [
+         2010,
+         1635.24511473059
+        ],
+        [
+         2011,
+         1614.55137773785
+        ],
+        [
+         2012,
+         1617.79082882481
+        ],
+        [
+         2013,
+         1610.6023078966
+        ],
+        [
+         2014,
+         1620.357889066
+        ],
+        [
+         2015,
+         1627.5806134224
+        ],
+        [
+         2016,
+         1648.91226979296
+        ],
+        [
+         2017,
+         1669.72764267278
+        ],
+        [
+         2018,
+         1678.78623269491
+        ],
+        [
+         2019,
+         1707.83153830039
+        ],
+        [
+         2020,
+         1545.72714379204
+        ],
+        [
+         2021,
+         1577.43246056529
+        ],
+        [
+         2022,
+         1602.42805197529
+        ],
+        [
+         2023,
+         1629.6055225489
+        ],
+        [
+         2024,
+         1659.15030770194
+        ],
+        [
+         2025,
+         1668.4770824349
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F5"
+    ],
+    "brief": "Zoom on 2007–2025: when the gap opened"
+   },
+   {
+    "id": "s5",
+    "chart": {
+     "type": "line",
+     "title": "India vs Madagascar, 1990–2025",
+     "subtitle": "GDP per person (PPP), constant 2021 international $",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "India",
+       "points": [
+        [
+         1990,
+         2139.82749174412
+        ],
+        [
+         1991,
+         2116.06939247053
+        ],
+        [
+         1992,
+         2185.04046178432
+        ],
+        [
+         1993,
+         2241.28535930184
+        ],
+        [
+         1994,
+         2342.15609261422
+        ],
+        [
+         1995,
+         2469.35162923832
+        ],
+        [
+         1996,
+         2603.24632971495
+        ],
+        [
+         1997,
+         2655.92939426777
+        ],
+        [
+         1998,
+         2766.11048857956
+        ],
+        [
+         1999,
+         2954.06885600894
+        ],
+        [
+         2000,
+         3010.42156145303
+        ],
+        [
+         2001,
+         3097.16224019158
+        ],
+        [
+         2002,
+         3157.26903767347
+        ],
+        [
+         2003,
+         3346.88829025709
+        ],
+        [
+         2004,
+         3551.04731210122
+        ],
+        [
+         2005,
+         3770.39653169953
+        ],
+        [
+         2006,
+         4011.08647581681
+        ],
+        [
+         2007,
+         4253.82139042366
+        ],
+        [
+         2008,
+         4322.48378979103
+        ],
+        [
+         2009,
+         4595.37990749088
+        ],
+        [
+         2010,
+         4913.87639718654
+        ],
+        [
+         2011,
+         5098.67458770203
+        ],
+        [
+         2012,
+         5303.50197762203
+        ],
+        [
+         2013,
+         5567.49439412995
+        ],
+        [
+         2014,
+         5905.10618198563
+        ],
+        [
+         2015,
+         6301.67346961758
+        ],
+        [
+         2016,
+         6741.14883178417
+        ],
+        [
+         2017,
+         7116.03659178081
+        ],
+        [
+         2018,
+         7492.62576747443
+        ],
+        [
+         2019,
+         7702.1763480404
+        ],
+        [
+         2020,
+         7186.86447092291
+        ],
+        [
+         2021,
+         7818.65701749467
+        ],
+        [
+         2022,
+         8366.36130949241
+        ],
+        [
+         2023,
+         8900.19979257477
+        ],
+        [
+         2024,
+         9455.8677103707
+        ],
+        [
+         2025,
+         10105.155260538
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Madagascar",
+       "points": [
+        [
+         1990,
+         1968.27239771424
+        ],
+        [
+         1991,
+         1789.84169366249
+        ],
+        [
+         1992,
+         1757.29459775259
+        ],
+        [
+         1993,
+         1740.29513594203
+        ],
+        [
+         1994,
+         1686.34190833351
+        ],
+        [
+         1995,
+         1661.27062467061
+        ],
+        [
+         1996,
+         1643.32579628891
+        ],
+        [
+         1997,
+         1649.44809006306
+        ],
+        [
+         1998,
+         1658.88849253066
+        ],
+        [
+         1999,
+         1681.35933226493
+        ],
+        [
+         2000,
+         1701.44320253582
+        ],
+        [
+         2001,
+         1748.50350929178
+        ],
+        [
+         2002,
+         1486.43429741771
+        ],
+        [
+         2003,
+         1584.74925232364
+        ],
+        [
+         2004,
+         1620.11953793293
+        ],
+        [
+         2005,
+         1648.17631554009
+        ],
+        [
+         2006,
+         1686.86335460016
+        ],
+        [
+         2007,
+         1731.61751794976
+        ],
+        [
+         2008,
+         1794.40235887329
+        ],
+        [
+         2009,
+         1673.15551466723
+        ],
+        [
+         2010,
+         1635.24511473059
+        ],
+        [
+         2011,
+         1614.55137773785
+        ],
+        [
+         2012,
+         1617.79082882481
+        ],
+        [
+         2013,
+         1610.6023078966
+        ],
+        [
+         2014,
+         1620.357889066
+        ],
+        [
+         2015,
+         1627.5806134224
+        ],
+        [
+         2016,
+         1648.91226979296
+        ],
+        [
+         2017,
+         1669.72764267278
+        ],
+        [
+         2018,
+         1678.78623269491
+        ],
+        [
+         2019,
+         1707.83153830039
+        ],
+        [
+         2020,
+         1545.72714379204
+        ],
+        [
+         2021,
+         1577.43246056529
+        ],
+        [
+         2022,
+         1602.42805197529
+        ],
+        [
+         2023,
+         1629.6055225489
+        ],
+        [
+         2024,
+         1659.15030770194
+        ],
+        [
+         2025,
+         1668.4770824349
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "brief": "The full paths side by side"
+   },
+   {
+    "id": "s6",
+    "chart": {
+     "type": "line",
+     "title": "Against the global middle",
+     "subtitle": "GDP per person (PPP), constant 2021 international $",
+     "fmt": "usd",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "India",
+       "points": [
+        [
+         1990,
+         2139.82749174412
+        ],
+        [
+         1991,
+         2116.06939247053
+        ],
+        [
+         1992,
+         2185.04046178432
+        ],
+        [
+         1993,
+         2241.28535930184
+        ],
+        [
+         1994,
+         2342.15609261422
+        ],
+        [
+         1995,
+         2469.35162923832
+        ],
+        [
+         1996,
+         2603.24632971495
+        ],
+        [
+         1997,
+         2655.92939426777
+        ],
+        [
+         1998,
+         2766.11048857956
+        ],
+        [
+         1999,
+         2954.06885600894
+        ],
+        [
+         2000,
+         3010.42156145303
+        ],
+        [
+         2001,
+         3097.16224019158
+        ],
+        [
+         2002,
+         3157.26903767347
+        ],
+        [
+         2003,
+         3346.88829025709
+        ],
+        [
+         2004,
+         3551.04731210122
+        ],
+        [
+         2005,
+         3770.39653169953
+        ],
+        [
+         2006,
+         4011.08647581681
+        ],
+        [
+         2007,
+         4253.82139042366
+        ],
+        [
+         2008,
+         4322.48378979103
+        ],
+        [
+         2009,
+         4595.37990749088
+        ],
+        [
+         2010,
+         4913.87639718654
+        ],
+        [
+         2011,
+         5098.67458770203
+        ],
+        [
+         2012,
+         5303.50197762203
+        ],
+        [
+         2013,
+         5567.49439412995
+        ],
+        [
+         2014,
+         5905.10618198563
+        ],
+        [
+         2015,
+         6301.67346961758
+        ],
+        [
+         2016,
+         6741.14883178417
+        ],
+        [
+         2017,
+         7116.03659178081
+        ],
+        [
+         2018,
+         7492.62576747443
+        ],
+        [
+         2019,
+         7702.1763480404
+        ],
+        [
+         2020,
+         7186.86447092291
+        ],
+        [
+         2021,
+         7818.65701749467
+        ],
+        [
+         2022,
+         8366.36130949241
+        ],
+        [
+         2023,
+         8900.19979257477
+        ],
+        [
+         2024,
+         9455.8677103707
+        ],
+        [
+         2025,
+         10105.155260538
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Madagascar",
+       "points": [
+        [
+         1990,
+         1968.27239771424
+        ],
+        [
+         1991,
+         1789.84169366249
+        ],
+        [
+         1992,
+         1757.29459775259
+        ],
+        [
+         1993,
+         1740.29513594203
+        ],
+        [
+         1994,
+         1686.34190833351
+        ],
+        [
+         1995,
+         1661.27062467061
+        ],
+        [
+         1996,
+         1643.32579628891
+        ],
+        [
+         1997,
+         1649.44809006306
+        ],
+        [
+         1998,
+         1658.88849253066
+        ],
+        [
+         1999,
+         1681.35933226493
+        ],
+        [
+         2000,
+         1701.44320253582
+        ],
+        [
+         2001,
+         1748.50350929178
+        ],
+        [
+         2002,
+         1486.43429741771
+        ],
+        [
+         2003,
+         1584.74925232364
+        ],
+        [
+         2004,
+         1620.11953793293
+        ],
+        [
+         2005,
+         1648.17631554009
+        ],
+        [
+         2006,
+         1686.86335460016
+        ],
+        [
+         2007,
+         1731.61751794976
+        ],
+        [
+         2008,
+         1794.40235887329
+        ],
+        [
+         2009,
+         1673.15551466723
+        ],
+        [
+         2010,
+         1635.24511473059
+        ],
+        [
+         2011,
+         1614.55137773785
+        ],
+        [
+         2012,
+         1617.79082882481
+        ],
+        [
+         2013,
+         1610.6023078966
+        ],
+        [
+         2014,
+         1620.357889066
+        ],
+        [
+         2015,
+         1627.5806134224
+        ],
+        [
+         2016,
+         1648.91226979296
+        ],
+        [
+         2017,
+         1669.72764267278
+        ],
+        [
+         2018,
+         1678.78623269491
+        ],
+        [
+         2019,
+         1707.83153830039
+        ],
+        [
+         2020,
+         1545.72714379204
+        ],
+        [
+         2021,
+         1577.43246056529
+        ],
+        [
+         2022,
+         1602.42805197529
+        ],
+        [
+         2023,
+         1629.6055225489
+        ],
+        [
+         2024,
+         1659.15030770194
+        ],
+        [
+         2025,
+         1668.4770824349
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Median country",
+       "points": [
+        [
+         1990,
+         8006.62143735736
+        ],
+        [
+         1991,
+         7483.089143730605
+        ],
+        [
+         1992,
+         7861.51576645108
+        ],
+        [
+         1993,
+         7584.37337197533
+        ],
+        [
+         1994,
+         7350.65600471494
+        ],
+        [
+         1995,
+         7645.365612607815
+        ],
+        [
+         1996,
+         7967.08816843861
+        ],
+        [
+         1997,
+         8217.768718679534
+        ],
+        [
+         1998,
+         8458.530923607696
+        ],
+        [
+         1999,
+         8634.40021945916
+        ],
+        [
+         2000,
+         8770.40815272307
+        ],
+        [
+         2001,
+         8771.15927218783
+        ],
+        [
+         2002,
+         8901.54046462168
+        ],
+        [
+         2003,
+         8351.47581333234
+        ],
+        [
+         2004,
+         8710.01997561397
+        ],
+        [
+         2005,
+         9099.7275067528
+        ],
+        [
+         2006,
+         9586.17542124896
+        ],
+        [
+         2007,
+         10434.708722522
+        ],
+        [
+         2008,
+         11150.0262166889
+        ],
+        [
+         2009,
+         11202.8654418496
+        ],
+        [
+         2010,
+         11665.6978598204
+        ],
+        [
+         2011,
+         11404.917983558
+        ],
+        [
+         2012,
+         12217.9343812958
+        ],
+        [
+         2013,
+         12587.9950645596
+        ],
+        [
+         2014,
+         12824.0028914441
+        ],
+        [
+         2015,
+         12926.6637306967
+        ],
+        [
+         2016,
+         13586.5160772568
+        ],
+        [
+         2017,
+         14018.360593453
+        ],
+        [
+         2018,
+         14488.2094340483
+        ],
+        [
+         2019,
+         14297.9200576647
+        ],
+        [
+         2020,
+         12388.5449268131
+        ],
+        [
+         2021,
+         12757.0746440204
+        ],
+        [
+         2022,
+         13249.0650505326
+        ],
+        [
+         2023,
+         13712.3746427937
+        ],
+        [
+         2024,
+         14042.7924966641
+        ],
+        [
+         2025,
+         14737.9132355486
+        ]
+       ],
+       "highlight": false,
+       "dashed": true
+      }
+     ]
+    },
+    "facts": [
+     "F6"
+    ],
+    "brief": "Context: how both compare with the median country"
+   },
+   {
+    "id": "s7",
+    "chart": {
+     "type": "line",
+     "title": "Rank among countries with 5M+ people",
+     "subtitle": "1 = highest value",
+     "fmt": "rank",
+     "invert_y": true,
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "series": [
+      {
+       "label": "India",
+       "points": [
+        [
+         1990,
+         98.0
+        ],
+        [
+         1991,
+         97.0
+        ],
+        [
+         1992,
+         95.0
+        ],
+        [
+         1993,
+         95.0
+        ],
+        [
+         1994,
+         93.0
+        ],
+        [
+         1995,
+         95.0
+        ],
+        [
+         1996,
+         95.0
+        ],
+        [
+         1997,
+         95.0
+        ],
+        [
+         1998,
+         95.0
+        ],
+        [
+         1999,
+         94.0
+        ],
+        [
+         2000,
+         94.0
+        ],
+        [
+         2001,
+         94.0
+        ],
+        [
+         2002,
+         92.0
+        ],
+        [
+         2003,
+         91.0
+        ],
+        [
+         2004,
+         91.0
+        ],
+        [
+         2005,
+         90.0
+        ],
+        [
+         2006,
+         87.0
+        ],
+        [
+         2007,
+         86.0
+        ],
+        [
+         2008,
+         85.0
+        ],
+        [
+         2009,
+         84.0
+        ],
+        [
+         2010,
+         83.0
+        ],
+        [
+         2011,
+         83.0
+        ],
+        [
+         2012,
+         84.0
+        ],
+        [
+         2013,
+         84.0
+        ],
+        [
+         2014,
+         80.0
+        ],
+        [
+         2015,
+         79.0
+        ],
+        [
+         2016,
+         79.0
+        ],
+        [
+         2017,
+         79.0
+        ],
+        [
+         2018,
+         77.0
+        ],
+        [
+         2019,
+         77.0
+        ],
+        [
+         2020,
+         77.0
+        ],
+        [
+         2021,
+         76.0
+        ],
+        [
+         2022,
+         75.0
+        ],
+        [
+         2023,
+         74.0
+        ],
+        [
+         2024,
+         73.0
+        ],
+        [
+         2025,
+         73.0
+        ]
+       ],
+       "highlight": true
+      },
+      {
+       "label": "Madagascar",
+       "points": [
+        [
+         1990,
+         101.0
+        ],
+        [
+         1991,
+         106.0
+        ],
+        [
+         1992,
+         105.0
+        ],
+        [
+         1993,
+         103.0
+        ],
+        [
+         1994,
+         103.0
+        ],
+        [
+         1995,
+         106.0
+        ],
+        [
+         1996,
+         105.0
+        ],
+        [
+         1997,
+         105.0
+        ],
+        [
+         1998,
+         105.0
+        ],
+        [
+         1999,
+         106.0
+        ],
+        [
+         2000,
+         107.0
+        ],
+        [
+         2001,
+         107.0
+        ],
+        [
+         2002,
+         113.0
+        ],
+        [
+         2003,
+         111.0
+        ],
+        [
+         2004,
+         111.0
+        ],
+        [
+         2005,
+         112.0
+        ],
+        [
+         2006,
+         112.0
+        ],
+        [
+         2007,
+         112.0
+        ],
+        [
+         2008,
+         111.0
+        ],
+        [
+         2009,
+         113.0
+        ],
+        [
+         2010,
+         113.0
+        ],
+        [
+         2011,
+         113.0
+        ],
+        [
+         2012,
+         114.0
+        ],
+        [
+         2013,
+         114.0
+        ],
+        [
+         2014,
+         114.0
+        ],
+        [
+         2015,
+         114.0
+        ],
+        [
+         2016,
+         114.0
+        ],
+        [
+         2017,
+         113.0
+        ],
+        [
+         2018,
+         113.0
+        ],
+        [
+         2019,
+         113.0
+        ],
+        [
+         2020,
+         116.0
+        ],
+        [
+         2021,
+         116.0
+        ],
+        [
+         2022,
+         116.0
+        ],
+        [
+         2023,
+         115.0
+        ],
+        [
+         2024,
+         114.0
+        ],
+        [
+         2025,
+         114.0
+        ]
+       ],
+       "highlight": true
+      }
+     ]
+    },
+    "facts": [
+     "F7"
+    ],
+    "brief": "Their position in the global ranking over time"
+   },
+   {
+    "id": "s9",
+    "chart": {
+     "type": "stat",
+     "title": "GDP per person (PPP), 2025",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "India",
+       "value": "$10,105"
+      },
+      {
+       "label": "Madagascar",
+       "value": "$1,668"
+      },
+      {
+       "label": "Ratio",
+       "value": "6.1x"
+      }
+     ]
+    },
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "brief": "The verdict: where they are now"
+   },
+   {
+    "id": "s10",
+    "chart": {
+     "type": "stat",
+     "title": "Average yearly change, 1990–2025",
+     "source": "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+     "items": [
+      {
+       "label": "India",
+       "value": "+4.5%"
+      },
+      {
+       "label": "Madagascar",
+       "value": "-0.5%"
+      }
+     ]
+    },
+    "facts": [
+     "F9",
+     "F3"
+    ],
+    "brief": "Recap: small yearly differences compound"
+   }
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "text": "GDP per person (PPP) in 1990: India $2,140, Madagascar $1,968",
+    "numbers": [
+     2140.0,
+     1968.0
+    ],
+    "years": [
+     1990
+    ]
+   },
+   {
+    "id": "F2",
+    "text": "GDP per person (PPP) in 2025: India $10,105, Madagascar $1,668",
+    "numbers": [
+     10105.0,
+     1668.0
+    ],
+    "years": [
+     2025
+    ]
+   },
+   {
+    "id": "F3",
+    "text": "In 2025, India's value is 6.1 times Madagascar's",
+    "numbers": [
+     6.1
+    ],
+    "years": [
+     2025
+    ]
+   },
+   {
+    "id": "F4",
+    "text": "1990–2007: India went from $2,140 to $4,254 (avg +4.1%/yr); Madagascar from $1,968 to $1,732 (avg -0.8%/yr)",
+    "numbers": [
+     2140.0,
+     4254.0,
+     4.1,
+     1968.0,
+     1732.0,
+     -0.8
+    ],
+    "years": [
+     1990,
+     2007
+    ]
+   },
+   {
+    "id": "F5",
+    "text": "2007–2025: India went from $4,254 to $10,105 (avg +4.9%/yr); Madagascar from $1,732 to $1,668 (avg -0.2%/yr)",
+    "numbers": [
+     4254.0,
+     10105.0,
+     4.9,
+     1732.0,
+     1668.0,
+     -0.2
+    ],
+    "years": [
+     2007,
+     2025
+    ]
+   },
+   {
+    "id": "F6",
+    "text": "Median of 116 countries with 5M+ people: $8,007 in 1990, $14,738 in 2025",
+    "numbers": [
+     8007.0,
+     14738.0,
+     116.0
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   },
+   {
+    "id": "F7",
+    "text": "Rank among large countries (1 = highest): India #98 in 1990 -> #73 in 2025; Madagascar #101 -> #114",
+    "numbers": [
+     98.0,
+     73.0,
+     101.0,
+     114.0
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   },
+   {
+    "id": "F8",
+    "text": "Life expectancy at birth (years): India 58.6 years in 1990 -> 72.2 years in 2024; Madagascar 52.1 years in 1990 -> 63.8 years in 2024",
+    "numbers": [
+     58.6,
+     72.2,
+     52.1,
+     63.8
+    ],
+    "years": [
+     1990,
+     2024,
+     1990,
+     2024
+    ]
+   },
+   {
+    "id": "F9",
+    "text": "Average yearly change 1990–2025: India +4.5%, Madagascar -0.5%",
+    "numbers": [
+     4.5,
+     -0.5
+    ],
+    "years": [
+     1990,
+     2025
+    ]
+   }
+  ],
+  "credits": [
+   "Source: World Bank, World Development Indicators (NY.GDP.PCAP.PP.KD) · CC BY 4.0",
+   "Source: World Bank, World Development Indicators (SP.DYN.LE00.IN) · CC BY 4.0"
+  ],
+  "urls": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+   "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+  ],
+  "score": 1.8011344317768712,
+  "synthetic": false
+ },
+ "script": {
+  "title": "India vs Madagascar: Almost Equal in 1990. Then This.",
+  "intro": "In 1990, the average income in India and in Madagascar, adjusted for local prices, was almost the same. Both sat in the lower part of the world table, and only a small gap separated them. Thirty-five years later, one of them is in a very different league. This video follows GDP per person in both countries from 1990 to 2025, in two stretches, and compares them with the typical country in the world. Every figure comes from the World Bank, and we will describe the paths without claiming to know their causes. India is one of the largest countries in the world by population, and Madagascar is much smaller, but this measure is an average per person, so the comparison is about living standards, not about the size of each economy.",
+  "scenes": [
+   {
+    "id": "s1",
+    "narration": "The measure here is GDP per person at purchasing power parity, in constant international dollars. It is designed to compare living standards across countries and across years. In 1990, India's GDP per person was $2,140. Madagascar's was $1,968. On a chart that later climbs past ten thousand dollars, these two starting points look almost identical. India had a small lead, but nothing that would let you predict what came next. So before we watch the lines move, make a guess. By 2025, how far apart will they be? Will India still be just ahead, or will one of them break away? Hold that thought, because the first stretch already gives a strong hint."
+   },
+   {
+    "id": "s2",
+    "narration": "Here are both countries on the world map. The map only shows where they are. What links them in this story is the starting point, $2,140 and $1,968 in 1990. We will split the next thirty-five years at 2007 and look at each stretch in turn, then put the whole picture together at the end. Each stretch is roughly half of the period, so you can compare the two halves directly and see whether the pattern of the first one continued into the second."
+   },
+   {
+    "id": "s3",
+    "narration": "Stretch one, 1990 to 2007. India's GDP per person rose from $2,140 to $4,254, an average gain of 4.1 percent a year. Madagascar's fell, from $1,968 to $1,732, an average change of minus 0.8 percent a year. So the two lines immediately moved in opposite directions. India roughly doubled its starting figure in these seventeen years, while Madagascar ended the stretch lower than it began. By 2007, the small gap of 1990 had already become a wide one, $4,254 against $1,732. And notice that the median country, which we will see shortly, was still far above both of them at this point. Neither country was close to the global middle yet."
+   },
+   {
+    "id": "s4",
+    "narration": "Stretch two, 2007 to 2025. India's growth did not slow. It sped up. GDP per person rose from $4,254 to $10,105, an average of 4.9 percent a year. Madagascar's figure moved from $1,732 to $1,668, an average of minus 0.2 percent a year. So for a second stretch in a row, Madagascar's line was close to flat or slightly down, while India's line climbed steeply. The gap that opened in the first stretch did not just persist. It grew much larger. These are averages over many years, and each line has ups and downs within it, but the overall direction of each is clear. India rose in both halves. Madagascar fell in both halves, slowly, but in both."
+   },
+   {
+    "id": "s5",
+    "narration": "Here is the full picture from 1990 to 2025. At the left edge, the two lines start almost together, at $2,140 and $1,968. Then India's line rises through both stretches and ends at $10,105. Madagascar's line stays low and ends at $1,668, slightly below its 1990 level. Look at the space between the two lines on the right side of the chart. That space did not exist in 1990. It was created over thirty-five years, by one country growing at a steady pace and the other barely moving. In 2007, halfway through, India stood at $4,254 and Madagascar at $1,732. By the end, the distance between the lines on the right edge of the chart is far larger than at any earlier point."
+   },
+   {
+    "id": "s6",
+    "narration": "To see what typical looks like, here is the median across 116 countries with at least five million people. In 1990, the median country had GDP per person of $8,007, far above both India and Madagascar. By 2025, the median had reached $14,738. So both countries started well below the global middle. India, at $10,105 in 2025, is now above where the median stood in 1990, though still below today's median. Madagascar, at $1,668, is further below the median now than it was at the start, because the median rose while Madagascar's figure did not. In 1990, Madagascar stood at $1,968 against a median of $8,007. In 2025, it stood at $1,668 against a median of $14,738."
+   },
+   {
+    "id": "s7",
+    "narration": "The rankings show the split in positions rather than dollars. Here, number one is the highest GDP per person among large countries. In 1990, India ranked number 98 and Madagascar number 101, three places apart. By 2025, India had climbed to number 73. Madagascar had moved down to number 114, near the bottom of the table. So India moved up the table over these years, while Madagascar moved down it. Two countries that began as neighbours on the table now sit far apart on it, with India in the middle part of the list and Madagascar near its lower end."
+   },
+   {
+    "id": "s9",
+    "narration": "Here is the 2025 result. GDP per person at purchasing power parity was $10,105 in India and $1,668 in Madagascar. Put another way, India's value is 6.1 times Madagascar's. In 1990, the two figures were close enough to be mistaken for each other. Today, India is above ten thousand dollars per person, and Madagascar is still below two thousand. In 1990, India's lead was small. In 2025, it is measured in multiples. Two starting points that were close in 1990 are now separated by a very wide gap. Remember the guess you made at the start. If you expected the lines to stay close, the data says otherwise."
+   },
+   {
+    "id": "s10",
+    "narration": "And the final view: average yearly change from 1990 to 2025. India, plus 4.5 percent a year. Madagascar, minus 0.5 percent a year. Neither number looks extraordinary in a single year. A change of 4.5 percent in one year moves the line only a little, and minus 0.5 percent is almost invisible on the chart. But growth compounds. India, growing at 4.5 percent a year on average, went from $2,140 to $10,105. Madagascar, at minus 0.5 percent a year, went from $1,968 to $1,668. That is the whole story of this chart in two numbers: steady compounding on one side, and its absence on the other. A yearly average can look small on paper. Repeated for thirty-five years, it becomes the difference between $10,105 and $1,668."
+   }
+  ],
+  "outro": "These charts describe how the two paths separated. They do not explain why, and that is a much larger question. Did you expect a gap this wide, or did you guess that India would pull ahead this far? Tell us in the comments, along with two countries you would like us to compare next. And subscribe to Median World for more side-by-side stories built from public data only."
+ },
+ "meta": {
+  "description": "In 1990, GDP per person at purchasing power parity was $2,140 in India and $1,968 in Madagascar. By 2025, India reached $10,105 while Madagascar was at $1,668.\n\nWe follow both paths in two stretches, compare them with the median of 116 large countries, and see how their global ranks moved (India #98 to #73, Madagascar #101 to #114). Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #economics #india",
+  "tags": [
+   "india economy",
+   "madagascar",
+   "gdp per capita",
+   "ppp",
+   "economic growth",
+   "world bank data",
+   "same start different paths",
+   "data story",
+   "income per person",
+   "economics explained"
+  ],
+  "thumbnail_text": "ALMOST EQUAL. THEN THIS.",
+  "comment": "In 1990 India and Madagascar were almost level. Which two countries should we compare next?"
+ },
+ "shorts": [
+  {
+   "scene_id": "s5",
+   "hook": "Almost equal in 1990",
+   "title": "India vs Madagascar: income per person",
+   "narration": "In 1990, GDP per person at purchasing power parity was $2,140 in India and $1,968 in Madagascar. By 2025, India reached $10,105. Madagascar was at $1,668, slightly below its 1990 level. Full story on Median World."
+  },
+  {
+   "scene_id": "s7",
+   "hook": "Three places apart, then this",
+   "title": "How India and Madagascar's ranks split",
+   "narration": "Among large countries, India ranked number 98 for income per person in 1990, and Madagascar number 101. By 2025, India had climbed to number 73, while Madagascar had dropped to number 114. Watch the full story on Median World."
+  }
+ ],
+ "claude_review": {
+  "verdict": "pass",
+  "checked_at": "2026-12-24T09:32:39+00:00",
+  "sentences_checked": 97,
+  "notes": "24 Dec, Claude. Off-topic life expectancy scene s8/F8 removed. Numbers restate F1-F7, F9; no causes."
+ }
+}

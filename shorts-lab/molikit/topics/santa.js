@@ -174,7 +174,7 @@
         <ellipse cx="0" cy="-60" rx="110" ry="120" fill="#A0522D" stroke="${INK}" stroke-width="7"/><ellipse cx="0" cy="40" rx="70" ry="60" fill="#D9A574" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="20" rx="26" ry="18" fill="#343A40"/>
         <circle cx="-48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/><circle cx="48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/>
         <circle cx="-48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="-40" cy="-88" r="5" fill="#FFF"/><circle cx="56" cy="-88" r="5" fill="#FFF"/></g>`;
-      s += lab(360, 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1380, 560, p.b, seg(tl, 1.0, 1.5), INK);
+      s += lab(360, 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1000, 575, p.b, seg(tl, 1.0, 1.5), INK);
       return out(p, s, tl, L, 'outdoors');
     },
   };

@@ -38,9 +38,9 @@
     "GOLD"
    ],
    "mode": "summer",
-   "b": "MIRROR BEHIND RETINA",
    "narration": "Behind the retina sits a mirrored layer. National Geographic says that in the summer, reindeer eyes are golden.",
-   "source": "National Geographic"
+   "source": "National Geographic",
+   "a": "MIRROR BEHIND RETINA"
   },
   {
    "template": "sa_eye",
@@ -77,8 +77,7 @@
     "SENSITIVE"
    ],
    "mode": "winter",
-   "a": "BLUE = SENSITIVE",
-   "b": "LESS SHARP",
+   "a": "MORE SENSITIVE",
    "narration": "A study of reindeer eyes found the blue winter reflection comes with much higher sensitivity to light, at the cost of sharpness.",
    "source": "Proc. Royal Society B"
   },

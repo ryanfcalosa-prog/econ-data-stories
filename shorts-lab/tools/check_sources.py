@@ -41,7 +41,9 @@ def status(url):
 
 
 def strip_html(html):
-    html = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", html)
+    html = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", html)
+    # drop nav/header/footer chrome only when it is small: some page builders (Elementor) wrap the whole article in <header>
+    html = re.sub(r"(?is)<(nav|header|footer)[^>]*>.*?</\1>", lambda m: " " if len(m.group(0)) < 20000 else m.group(0), html)
     txt = re.sub(r"(?s)<[^>]+>", " ", html)
     txt = re.sub(r"&[a-z#0-9]+;", " ", txt)
     return re.sub(r"\s+", " ", txt).strip()

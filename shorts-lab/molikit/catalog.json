@@ -914,6 +914,90 @@
    },
    "custom": true
   },
+  "mm_press": {
+   "desc": "Memory foam: a hand presses down into a thick slab of memory foam and lifts away; the handprint stays in the foam and fills back in slowly over several seconds. mode spring: a slab of ordinary foam beside it pops back the instant the hand lifts, so the two can be compared.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_cells": {
+   "desc": "Memory foam: the inside of the foam seen very close, a web of open bubbles (cells) with holes between them. The web is squeezed flat and blue air dots rush out; when it is let go, the air dots drift back in slowly through the holes and the cells reopen bit by bit. mode sticky: two squeezed cell walls cling together and peel apart slowly.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_heat": {
+   "desc": "Memory foam: a slab with an arm resting on it. Where the warm arm touches, the foam turns red-warm, softens and slowly sinks around it; the cooler foam farther away stays blue and firm. mode cold: in a cold room the whole slab is blue and stiff, and a pressing hand barely dents it. mode hot: in a hot room the foam springs back quickly like ordinary foam.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_spread": {
+   "desc": "Memory foam: a simple side view of a resting figure. On a flat, firm board only a few points touch and the red pressure arrows there are big; on memory foam the surface has flowed into the shape of the figure and many small, even arrows spread the weight along the whole contact. The figure breathes gently.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_seat": {
+   "desc": "Memory foam: an airplane seat with a thick foam cushion. The cabin jolts, the seat shakes, and the cushion squashes and soaks up the bump, then slowly rises again; a big year from field a floats beside it. mode uses: a row of things padded with the foam today, a mattress, a couch cushion, a helmet and a shoe, each pressing in and slowly recovering.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_visco": {
+   "desc": "Memory foam: what viscoelastic means. On the left, thick honey oozes slowly from a spoon (viscous: it flows). On the right, a spring is pressed and pops back (elastic: it returns). In the middle, a foam block does a bit of both: it slowly gives way under a weight, then slowly comes back after the weight lifts.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mm_make": {
+   "desc": "Memory foam: how the bubbles get in. A pipe feeds gas into a thick, gooey plastic mixture in a tray; bubbles form and grow, the mixture rises like bread dough into a block, and the bubbles become the open cells of the foam.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "af_cast": {
    "desc": "Aluminum foil: the start of the process. A ladle pours glowing molten aluminum that sets into a thick, hot slab; the slab slides between two big rolls and comes out thinner and longer, still glowing orange, and winds onto a coil. mode coil: the hot rolled strip winds onto a fat coil while the next slab arrives.",
    "fields": {

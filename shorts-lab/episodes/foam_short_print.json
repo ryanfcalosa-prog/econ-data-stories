@@ -1,0 +1,22 @@
+{
+ "title": "It Remembers",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why Memory Foam Keeps Your Handprint #shorts", "description": "Three brakes on the bounce.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how memory foam works", "memory foam", "viscoelastic foam", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "kitchen", "hero": "thermometer", "title": ["IT", "REMEMBERS?"], "narration": "Press your hand into memory foam and pull it away. Your handprint stays for a few seconds, like the foam is remembering you. Here's what's really going on."},
+  {"template": "mm_press", "bg": "kitchen", "chapter": "PUSHING BACK", "title": ["IT PUSHES", "BACK"], "narration": "Wikipedia says the foam does push back. Something called the network effect works to restore its shape after it's squashed.", "source": "Wikipedia"},
+  {"template": "mm_cells", "bg": "micro", "chapter": "AIR", "title": ["AIR", "SEEPS IN"], "narration": "But three effects slow that push. The first is air: it takes time for air to flow back into the foam's tiny pores.", "source": "Wikipedia"},
+  {"template": "mm_cells", "bg": "micro", "chapter": "STICKY", "title": ["A LITTLE", "STICKY"], "mode": "sticky", "narration": "The second is stickiness. Wikipedia says the surfaces inside the foam cling together, so squashed cell walls peel apart slowly.", "source": "Wikipedia"},
+  {"template": "mm_visco", "bg": "kitchen", "chapter": "SLOW CHANGE", "title": ["NO", "RUSHING"], "narration": "The third, and strongest, is relaxation. The foam sits near its glass transition temperature, so every change happens gradually.", "source": "Wikipedia"},
+  {"template": "outro", "bg": "kitchen", "hero": "thermometer", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why the same foam feels hard as a board in a cold room. Full video below."}
+ ],
+ "claims": [
+  {"claim": "The network effect is the force working to restore the foam's structure when it is deformed.", "scene": 2, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
+  {"claim": "Three effects work against the network effect, slowing the regeneration of the foam's original structure:", "scene": 3, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
+  {"claim": "The pneumatic effect, caused by the time it takes air to flow into the foam's porous structure.", "scene": 3, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
+  {"claim": "The adhesive effect, or adhesion, caused by the stickiness of the surfaces within the foam,", "scene": 4, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
+  {"claim": "The relaxation effect (the strongest of the three forces working against expansion),", "scene": 5, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
+  {"claim": "the foam's material being near its glass transition temperature", "scene": 5, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"}
+ ]
+}

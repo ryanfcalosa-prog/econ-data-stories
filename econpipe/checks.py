@@ -95,9 +95,11 @@ def _days_ago(iso_ts: str) -> float:
     return (datetime.now(timezone.utc) - ts).total_seconds() / 86400
 
 
-def story_allowed(story: dict, history: list[dict], cfg: dict) -> tuple[bool, str]:
+def story_allowed(story: dict, history: list[dict], cfg: dict, now: datetime | None = None) -> tuple[bool, str]:
+    """now: check as of a future publish time (tools/validate_queue.py plans one queue item per day)."""
+    shift = ((now - datetime.now(timezone.utc)).total_seconds() / 86400) if now else 0.0
     for h in history:
-        age = _days_ago(h["created_at"])
+        age = _days_ago(h["created_at"]) + shift
         # Compare main topics only: a country profile lists 8 indicators, and blocking all of them for
         # weeks starved the daily candidate pool (24 Dec 2026).
         if age < cfg["indicator_cooldown_days"] and set(h.get("indicators", [])[:1]) & set(story["indicators"][:1]):
@@ -107,7 +109,7 @@ def story_allowed(story: dict, history: list[dict], cfg: dict) -> tuple[bool, st
     last = [h["format"] for h in history[-cfg["format_no_repeat_last"]:]] if cfg["format_no_repeat_last"] else []
     if story["format"] in last:
         return False, "same format as last video"
-    week = [h for h in history if _days_ago(h["created_at"]) < 7]
+    week = [h for h in history if 0 <= _days_ago(h["created_at"]) + shift < 7]
     if len(week) >= cfg["max_long_videos_per_week"]:
         return False, "weekly cap reached"
     return True, "ok"

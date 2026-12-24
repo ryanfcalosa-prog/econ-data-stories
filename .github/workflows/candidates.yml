@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: "0 23 * * 6"   # Saturday 23:00 UTC (Sunday 06:00 WIB), before the Sunday Claude session
   workflow_dispatch:
+    inputs:
+      n: {description: "max candidates", default: "36"}
+      scale: {description: "per-format quota multiplier", default: "3"}
 
 permissions:
   contents: write
@@ -26,7 +29,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m econpipe candidates --n 36
+      - run: python -m econpipe candidates --n ${{ inputs.n || 36 }} --scale ${{ inputs.scale || 3 }}
       - name: Commit candidates
         run: |
           git config user.name "pipeline-bot"

@@ -16,11 +16,11 @@ from econpipe.config import settings  # noqa: E402
 from econpipe.pipeline import full_text  # noqa: E402
 
 
-def validate(p: Path, cfg: dict, history: list[dict]) -> list[str]:
+def validate(p: Path, cfg: dict, history: list[dict], when=None) -> list[str]:
     item = json.loads(p.read_text(encoding="utf-8"))
     story, script = item["story"], item["script"]
     probs = []
-    ok, why = checks.story_allowed(story, history, cfg["anti_repetition"])
+    ok, why = checks.story_allowed(story, history, cfg["anti_repetition"], now=when)
     if not ok:
         probs.append(f"story not allowed now: {why}")
     ids = {s["id"] for s in story["scenes"]}
@@ -69,14 +69,23 @@ def main() -> int:
     cfg["anti_repetition"] = {**cfg["anti_repetition"], "max_long_videos_per_week": 99}  # runs spread over the week
     history = state.load()["history"]
     files = [Path(a) for a in sys.argv[1:]] or sorted(Path("queue/ready").glob("*.json"))
+    # One queue item per day, in file order. Day 0 is today unless today's video is already up.
+    from datetime import timedelta
+    now = checks.utcnow()
+    today = now.strftime("%Y-%m-%d")
+    start = now + timedelta(days=1) if any(h.get("created_at", "")[:10] == today for h in history) else now
     failed = 0
-    for p in files:
-        probs = validate(p, cfg, history)
-        # later items are checked as if the earlier ones were already published (cooldowns, format alternation)
-        st = json.loads(p.read_text(encoding="utf-8"))["story"]
-        history = history + [{"created_at": checks.utcnow().isoformat(), "title": json.loads(p.read_text())["script"].get("title", ""),
-                              "format": st["format"], "indicators": st["indicators"], "countries": st["countries"]}]
-        print(f"{'OK  ' if not probs else 'FAIL'} {p}")
+    for i, p in enumerate(files):
+        when = start + timedelta(days=i)
+        probs = validate(p, cfg, history, when=when)
+        # later items are checked as if the earlier ones were published on their planned day
+        item = json.loads(p.read_text(encoding="utf-8"))
+        st = item["story"]
+        history = history + [{"created_at": when.isoformat(), "title": item["script"].get("title", ""),
+                              "format": st["format"], "indicators": st["indicators"], "countries": st["countries"],
+                              "ngram_hashes": sorted(checks.gram_hashes(full_text(item["script"]),
+                                                                        cfg["anti_repetition"]["script_ngram"]))}]
+        print(f"{'OK  ' if not probs else 'FAIL'} {when:%a %d %b}  {p}")
         for x in probs:
             print("     -", x)
         failed += bool(probs)

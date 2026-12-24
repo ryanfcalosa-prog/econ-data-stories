@@ -463,14 +463,14 @@ def veto_poll() -> dict:
     return {"commands": cmds, "vetoed": done}
 
 
-def make_candidates(n: int = 24) -> str:
+def make_candidates(n: int = 24, scale: int = 3) -> str:
     """For the weekly Claude session: real data -> stories with computed facts, saved to queue/candidates."""
     from . import queue as q
     cfg = settings()
     state = st_mod.load()
     datasets, pop, regions = load_data(False)
     seed = int(checks.utcnow().strftime("%Y%m%d"))
-    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=3, weekly_pool=True)
+    pool = candidate_pool(datasets, pop, regions, cfg, state["history"], seed, limit=n, quota_scale=scale, weekly_pool=True)
     path = q.write_candidates(pool)
     return f"{len(pool)} candidates -> {path.relative_to(ROOT)}"
 

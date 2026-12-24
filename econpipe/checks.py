@@ -98,7 +98,9 @@ def _days_ago(iso_ts: str) -> float:
 def story_allowed(story: dict, history: list[dict], cfg: dict) -> tuple[bool, str]:
     for h in history:
         age = _days_ago(h["created_at"])
-        if age < cfg["indicator_cooldown_days"] and set(h.get("indicators", [])) & set(story["indicators"][:1]):
+        # Compare main topics only: a country profile lists 8 indicators, and blocking all of them for
+        # weeks starved the daily candidate pool (24 Dec 2026).
+        if age < cfg["indicator_cooldown_days"] and set(h.get("indicators", [])[:1]) & set(story["indicators"][:1]):
             return False, f"indicator used {age:.0f}d ago"
         if age < cfg["country_cooldown_days"] and set(h.get("countries", [])) & set(story["countries"]):
             return False, f"country used {age:.0f}d ago"

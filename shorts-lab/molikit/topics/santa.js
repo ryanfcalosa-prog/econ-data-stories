@@ -6,9 +6,9 @@
 (function (MK) {
   const { INK, clamp, seg, eo, eio, eb, lerp, rnd, esc } = MK;
   const WS = { w: 1760, h: 600 };
-  function wide(L, inner) {
+  function wide(L, inner, fixedPan) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
-    const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
+    const s = 0.86, view = L.W / s, pan = fixedPan != null ? fixedPan + 12 * Math.sin((MK.SCENE_K || 0) * Math.PI) : (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 30) => {
@@ -18,7 +18,7 @@
   };
   const big = (x, y, text, size = 84, col = '#FFD43B') => `<text x="${x}" y="${y}" text-anchor="middle" font-weight="900" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size / 9}" paint-order="stroke" data-k="widget">${esc(text)}</text>`;
   const T = MK.TEMPLATES;
-  const out = (p, s, tl, L, bg) => ({ bg: p.bg || bg || 'space', stage: '', over: wide(L, s) + MK.title(L, p.title, seg(tl, 0.1, 0.45)) });
+  const out = (p, s, tl, L, bg, fixedPan) => ({ bg: p.bg || bg || 'space', stage: '', over: wide(L, s, fixedPan) + MK.title(L, p.title, seg(tl, 0.1, 0.45)) });
   const F = { bg: 'bg', chapter: 'text', title: 'lines', mode: 'text', a: 'text', b: 'text', value: 'num', value2: 'num', unit: 'text' };
   const RED = '#E03131', REDL = '#FF6B6B', GOLD = '#FFC93C', SEA = '#4DABF7', LAND = '#69DB7C';
   const fmt = v => Math.round(v).toLocaleString('en-US');
@@ -174,8 +174,9 @@
         <ellipse cx="0" cy="-60" rx="110" ry="120" fill="#A0522D" stroke="${INK}" stroke-width="7"/><ellipse cx="0" cy="40" rx="70" ry="60" fill="#D9A574" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="20" rx="26" ry="18" fill="#343A40"/>
         <circle cx="-48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/><circle cx="48" cy="-80" r="26" fill="${mir}" stroke="${INK}" stroke-width="5"/>
         <circle cx="-48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="48" cy="-80" r="${winter ? 16 : 8}" fill="#111"/><circle cx="-40" cy="-88" r="5" fill="#FFF"/><circle cx="56" cy="-88" r="5" fill="#FFF"/></g>`;
-      s += lab(360, 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1380, 490, p.b, seg(tl, 1.0, 1.5), INK);
-      return out(p, s, tl, L, 'outdoors');
+      const sh = L.name !== 'long';  // Shorts: hold the camera so eye + reindeer both stay whole, label in the always-visible middle
+      s += lab(sh ? 900 : 360, sh ? 60 : 70, p.a || (winter ? 'WINTER: BLUE' : 'SUMMER: GOLD'), seg(tl, 0.5, 0.9), winter ? '#1971C2' : '#E67700') + lab(1380, 490, p.b, seg(tl, 1.0, 1.5), INK);
+      return out(p, s, tl, L, 'outdoors', sh ? 280 : null);
     },
   };
 

@@ -1,0 +1,112 @@
+{
+ "title": "The Smoke Trick",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why You Can Relight a Candle Through Its Smoke #shorts",
+  "description": "The smoke is still fuel.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#candles"
+  ],
+  "tags": [
+   "how candles work",
+   "candle flame",
+   "candle science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "THE SMOKE",
+    "TRICK"
+   ],
+   "narration": "Blow out a candle and watch the wick closely. A ribbon of white smoke rises from it and drifts away. That smoke isn't finished yet, and there's a neat way to prove it."
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "STILL FUEL",
+   "title": [
+    "WAX",
+    "VAPOR"
+   ],
+   "narration": "HowStuffWorks says that white stream is paraffin vapor that has condensed into a visible form, and it keeps forming while the wick is hot.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "FIRE RUNS DOWN",
+   "title": [
+    "RELIT"
+   ],
+   "mode": "relight",
+   "narration": "It says if you touch a lit match to the stream, a flame runs down it and relights the wick.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE REAL FUEL",
+   "title": [
+    "VAPOR",
+    "BURNS"
+   ],
+   "narration": "That's because the wax vapor is what really burns.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE REAL FUEL",
+   "title": [
+    "VAPOR",
+    "BURNS"
+   ],
+   "narration": "HowStuffWorks says the flame's heat vaporizes the wax, and it's that vapor, not the wick, that is the fuel.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why a candle flame is shaped like a teardrop. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "This stream is paraffin vapor that has condensed into a visible form.",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It continues to form as long as the wick is hot enough to vaporize paraffin.",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "If you touch a lit match to the stream, a flame will run down it and re-light the wick.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The heat of the flame vaporizes the wax, and it is the wax vapor that burns.",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  }
+ ]
+}

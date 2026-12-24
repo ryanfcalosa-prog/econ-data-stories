@@ -1,0 +1,121 @@
+{
+ "title": "Why It Splits",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Zippers Split Open Behind the Slider #shorts",
+  "description": "Blame the slider.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#zipper"
+  ],
+  "tags": [
+   "how zippers work",
+   "zipper",
+   "zipper slider",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "zipper",
+   "title": [
+    "WHY DOES",
+    "IT SPLIT?"
+   ],
+   "narration": "You zip up your jacket, and the teeth pop open right behind the slider. Annoying, right? The problem usually isn't the teeth at all. It's the slider."
+  },
+  {
+   "template": "zp_wedge",
+   "bg": "kitchen",
+   "chapter": "A BOX OF WEDGES",
+   "title": [
+    "SQUEEZED",
+    "TOGETHER"
+   ],
+   "mode": "together",
+   "narration": "HowStuffWorks says the slider is a collection of wedges.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "zp_wedge",
+   "bg": "kitchen",
+   "chapter": "A BOX OF WEDGES",
+   "title": [
+    "SQUEEZED",
+    "TOGETHER"
+   ],
+   "mode": "together",
+   "narration": "Its inclined edges push the two rows of teeth toward each other as they pass through.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "zp_worn",
+   "bg": "kitchen",
+   "chapter": "WORN OUT",
+   "title": [
+    "A WORN",
+    "SLIDER"
+   ],
+   "narration": "Wikipedia says a zipper most often fails to close because of a worn or bent slider, which no longer properly lines up and joins the teeth.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "zp_worn",
+   "bg": "kitchen",
+   "chapter": "A SQUEEZE",
+   "title": [
+    "SQUEEZE",
+    "THE BACK"
+   ],
+   "mode": "fix",
+   "narration": "It says this can sometimes be fixed by carefully squeezing the back of the slider with small pliers, so it pushes the teeth together again.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "zipper",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why you can't just yank a closed zipper apart. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The latching mechanism, called the slide, is just a collection of wedges.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "As the strips move through the slide, the slide's inclined edges push the teeth toward each other.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Most often, the zipper fails to close due to a worn or bent slider",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Zipper",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Problems often lie with the zipper slider; when it becomes worn it does not properly align and join the alternating teeth.",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Zipper",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This problem can sometimes be redressed by using small pliers to carefully squeeze the back part of the slider",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Zipper",
+   "source": "Wikipedia"
+  }
+ ]
+}

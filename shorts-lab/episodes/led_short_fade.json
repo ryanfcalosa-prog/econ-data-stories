@@ -1,0 +1,121 @@
+{
+ "title": "No More Pop",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why LED Bulbs Don't Burn Out #shorts",
+  "description": "They fade instead.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#led"
+  ],
+  "tags": [
+   "led",
+   "light bulb",
+   "how do led bulbs work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "NO MORE",
+    "POP"
+   ],
+   "narration": "Old light bulbs died with a pop, usually right when you needed them. LED bulbs almost never do. They don't really burn out at all. They just fade, very slowly, over a long time."
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "NO WIRE",
+   "title": [
+    "SNAP!"
+   ],
+   "mode": "life",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "An old bulb's thin glowing wire eventually burns out and breaks, and that's the end of the bulb.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "NO WIRE",
+   "title": [
+    "SNAP!"
+   ],
+   "mode": "life",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "HowStuffWorks says LEDs don't have filaments that burn out.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "SLOW FADE",
+   "title": [
+    "DOWN",
+    "30%"
+   ],
+   "a": "old bulb",
+   "b": "LED",
+   "narration": "Instead, ENERGY STAR says an LED's brightness dims slowly over time. Its lifetime is set by when the light drops by 30 percent.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE FINS",
+   "title": [
+    "THE",
+    "FINS"
+   ],
+   "mode": "heat",
+   "a": "tiny chips",
+   "b": "heat sink",
+   "narration": "The enemy is heat. ENERGY STAR says LED bulbs use heat sinks, those metal fins, to pull heat away from the chips and into the air.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know how one chip can make light without any glowing wire. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "But unlike incandescent bulbs, they don't have filaments that burn out",
+   "scene": 2,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "Instead, they experience 'lumen depreciation', wherein the brightness of the LED dims slowly over time.",
+   "scene": 4,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Unlike incandescent bulbs, LED \"lifetime\" is established on a prediction of when the light output decreases by 30 percent.",
+   "scene": 4,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "LEDs use heat sinks to absorb the heat produced by the LED and dissipate it into the surrounding environment.",
+   "scene": 5,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  }
+ ]
+}

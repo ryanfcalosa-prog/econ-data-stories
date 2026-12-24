@@ -1,0 +1,940 @@
+{
+ "title": "How an LED Bulb Works",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Does an LED Light Bulb Make Light Without a Hot Wire?",
+  "description": "Electrons drop into holes inside a tiny chip, a yellow coating turns the color white, metal fins carry away the heat, and the light fades instead of burning out.",
+  "hashtags": [
+   "#science",
+   "#led",
+   "#physics"
+  ],
+  "tags": [
+   "led",
+   "light bulb",
+   "how do led bulbs work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "NO WIRE?",
+    "NO FIRE?"
+   ],
+   "narration": "Flip a switch and an LED bulb lights up instantly, runs cooler than the old kind and lasts a very long time. There's no glowing wire inside. So where does the light come from?"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "THE OLD WAY",
+   "title": [
+    "GLOWING",
+    "WIRE"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "Start with the old way. A classic bulb pushes electricity through a thin wire until it gets so hot that it glows. The light is really a side effect of heat.",
+   "source": "ENERGY STAR / HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "THE OLD WAY",
+   "title": [
+    "MOSTLY",
+    "HEAT"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "That's why the old bulb burns your fingers. ENERGY STAR says incandescent bulbs release 90 percent of their energy as heat.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bars",
+   "bg": "kitchen",
+   "chapter": "THE OLD WAY",
+   "title": [
+    "90%",
+    "HEAT"
+   ],
+   "items": [
+    {
+     "label": "heat",
+     "val": 90
+    },
+    {
+     "label": "light",
+     "val": 10
+    }
+   ],
+   "a": "percent of the energy",
+   "narration": "HowStuffWorks says the same thing: 90 percent of an incandescent bulb's energy is given off as heat. Only the small rest becomes the light you wanted.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "THE OLD WAY",
+   "title": [
+    "A LONG",
+    "HISTORY"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "Bulbs like that have lit up our homes since the 1800s. They worked, but most of what you paid for warmed the room.",
+   "source": "HowStuffWorks (LED bulbs) / ENERGY STAR"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "A NEW WAY",
+   "title": [
+    "A NEW",
+    "WAY"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "An LED makes light a completely different way. It doesn't heat anything until it glows. It turns electricity into light more directly, inside a tiny chip.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "A NEW WAY",
+   "title": [
+    "CUT IT",
+    "OPEN"
+   ],
+   "mode": "parts",
+   "a": "tiny chips",
+   "b": "metal fins",
+   "narration": "Let's open one up. Under the white dome sit a few tiny chips. Those chips are the actual LEDs. Below them are metal fins and the screw base.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "A NEW WAY",
+   "title": [
+    "CURRENT",
+    "IN"
+   ],
+   "mode": "on",
+   "a": "tiny chips",
+   "b": "current",
+   "narration": "ENERGY STAR describes it simply: an electrical current passes through a microchip, which lights up the tiny light sources we call LEDs.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "INSIDE THE CHIP",
+   "title": [
+    "A",
+    "DIODE"
+   ],
+   "mode": "off",
+   "narration": "To see how a chip makes light, zoom way in. An LED is a kind of diode. HowStuffWorks calls a diode the simplest sort of semiconductor device.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "INSIDE THE CHIP",
+   "title": [
+    "EXTRA",
+    "ELECTRONS"
+   ],
+   "mode": "off",
+   "narration": "The chip has two layers. One side is N-type material, which has extra electrons, tiny particles with a negative charge.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "INSIDE THE CHIP",
+   "title": [
+    "EXTRA",
+    "HOLES"
+   ],
+   "mode": "off",
+   "b": "holes",
+   "narration": "The other side is P-type material. It has extra holes, gaps where an electron could sit, and those act like positive charges.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "INSIDE THE CHIP",
+   "title": [
+    "A QUIET",
+    "ZONE"
+   ],
+   "mode": "off",
+   "narration": "Where the two sides meet, there's a thin zone with almost nothing moving. With no power, the electrons stay on their side and the chip stays dark.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "SWITCH ON",
+   "title": [
+    "SWITCH",
+    "ON"
+   ],
+   "mode": "on",
+   "narration": "Now switch it on. HowStuffWorks says that zone disappears, and charge moves across the diode. Electrons rush from the negative side toward the holes.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "SWITCH ON",
+   "title": [
+    "KEEP",
+    "FLOWING"
+   ],
+   "mode": "on",
+   "narration": "Each electron that crosses gives off a flash, then the power supply pushes the next one in. As long as current flows, the flashes keep coming.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "SWITCH ON",
+   "title": [
+    "INTO THE",
+    "HOLES"
+   ],
+   "mode": "on",
+   "narration": "And here's the magic moment. HowStuffWorks says those excited electrons emit light as they flow into the positively charged holes.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE DROP",
+   "title": [
+    "A TINY",
+    "DROP"
+   ],
+   "mode": "red",
+   "a": "red light",
+   "narration": "Think of it as a drop. The electron falls from a higher energy level to a lower one, and the energy it loses comes out as a tiny packet of light, a photon.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE DROP",
+   "title": [
+    "STRAIGHT",
+    "TO LIGHT"
+   ],
+   "mode": "red",
+   "a": "red light",
+   "narration": "That's a big difference from the old bulb. There, light came from heating a whole wire. Here, each bit of light comes straight from one electron giving up a little energy.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE DROP",
+   "title": [
+    "OVER AND",
+    "OVER"
+   ],
+   "mode": "red",
+   "a": "red light",
+   "narration": "Every flash is one electron landing in one hole. Huge numbers of them, all the time, add up to the steady glow you see.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE COLOR",
+   "title": [
+    "GAP SETS",
+    "COLOR"
+   ],
+   "mode": "red",
+   "a": "small gap, red",
+   "narration": "The size of the drop matters. HowStuffWorks says the size of the gap determines the color of the light. A smaller drop gives redder light.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE COLOR",
+   "title": [
+    "BIGGER GAP,",
+    "BLUER"
+   ],
+   "mode": "blue",
+   "a": "big gap, blue",
+   "narration": "A bigger drop releases more energy, which means bluer light. So the gap built into a chip decides which color it shines.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE COLOR",
+   "title": [
+    "TOO SMALL",
+    "TO SEE"
+   ],
+   "mode": "ir",
+   "a": "tiny gap, unseen",
+   "narration": "Ordinary silicon diodes have a tiny gap. HowStuffWorks says their light has such a low frequency that it's invisible to the human eye.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE COLOR",
+   "title": [
+    "INVISIBLE",
+    "LIGHT"
+   ],
+   "mode": "ir",
+   "a": "tiny gap, unseen",
+   "narration": "That's why an ordinary silicon diode doesn't seem to glow at all. The light it gives off is a color our eyes simply can't see.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "ONE COLOR",
+    "EACH"
+   ],
+   "b": "nearly one color",
+   "narration": "Which leads to a puzzle. The Department of Energy says LEDs are not naturally white light sources. Each chip gives off nearly a single color.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "A YELLOW",
+    "COAT"
+   ],
+   "a": "blue chip",
+   "b": "white",
+   "narration": "So how does a bulb end up white? The most common trick is a coating. ENERGY STAR says phosphor is a yellowish material that covers some LEDs.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "TWO",
+    "OPTIONS"
+   ],
+   "a": "blue chip",
+   "b": "white",
+   "narration": "ENERGY STAR puts both options in one line: to produce white light, different color LEDs are combined or covered with a phosphor material.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "MIX TO",
+    "WHITE"
+   ],
+   "a": "blue chip",
+   "b": "white",
+   "narration": "The Department of Energy calls this phosphor conversion. The coating turns part of the chip's colored light into other colors, and together they look white.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "RED, GREEN",
+    "AND BLUE"
+   ],
+   "mode": "rgb",
+   "narration": "The other way is to mix chips. The Department of Energy says light from red, green and blue LEDs can be mixed together to make white.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "GREAT FOR",
+    "COLOR"
+   ],
+   "mode": "rgb",
+   "narration": "Mixing chips is handy for colored lighting. The Department of Energy notes that because LEDs give off nearly one color, they're highly efficient for colored light.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "MAKING WHITE",
+   "title": [
+    "BOTH",
+    "AT ONCE"
+   ],
+   "mode": "rgb",
+   "narration": "Some lights even use both methods at once, coated chips plus single-color chips, which the Department of Energy calls a hybrid method.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "light_bulb",
+   "title": [
+    "FINS?",
+    "BURN OUT?"
+   ],
+   "narration": "So an LED is a chip where electrons fall into holes and give off light. Moli has two more questions. Why does the bulb need metal fins, and why doesn't it burn out?"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "THE HEAT",
+   "title": [
+    "RELATIVELY",
+    "COOL"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "Compared with the old glowing wire, LEDs stay cool. HowStuffWorks says LEDs generate very little heat, relatively speaking.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE HEAT",
+   "title": [
+    "THE",
+    "FINS"
+   ],
+   "mode": "heat",
+   "a": "tiny chips",
+   "b": "heat sink",
+   "narration": "But very little isn't zero, and the heat collects in a tiny chip. ENERGY STAR says LED bulbs use heat sinks to absorb that heat and spread it into the air.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE HEAT",
+   "title": [
+    "A WARM",
+    "BASE"
+   ],
+   "mode": "heat",
+   "a": "tiny chips",
+   "b": "heat sink",
+   "narration": "If an LED bulb's base feels warm after a while, that's the heat sink doing its job, moving heat out of the chips.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE HEAT",
+   "title": [
+    "MORE",
+    "SURFACE"
+   ],
+   "mode": "heat",
+   "a": "tiny chips",
+   "b": "heat sink",
+   "narration": "Those metal fins are the heat sink. They give the heat a big surface to escape from, so the chips don't cook themselves.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE HEAT",
+   "title": [
+    "KEEP IT",
+    "COOL"
+   ],
+   "mode": "heat",
+   "a": "tiny chips",
+   "b": "heat sink",
+   "narration": "ENERGY STAR calls thermal management generally the single most important factor in how well an LED performs over its lifetime.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_beam",
+   "bg": "kitchen",
+   "chapter": "ONE DIRECTION",
+   "title": [
+    "ONE",
+    "DIRECTION"
+   ],
+   "mode": "led",
+   "b": "LED",
+   "narration": "LEDs also aim their light. ENERGY STAR says they're directional light sources, which means they emit light in a specific direction.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_beam",
+   "bg": "kitchen",
+   "chapter": "ONE DIRECTION",
+   "title": [
+    "WHERE YOU",
+    "NEED IT"
+   ],
+   "mode": "led",
+   "b": "LED",
+   "narration": "That's useful in a ceiling spotlight or under a cabinet, where you want light on the counter, not wasted up on the ceiling.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_beam",
+   "bg": "kitchen",
+   "chapter": "ONE DIRECTION",
+   "title": [
+    "EVERY",
+    "WAY"
+   ],
+   "mode": "all",
+   "b": "old bulb",
+   "narration": "A glowing wire shines in every direction at once, up at the ceiling as much as down at your table.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_beam",
+   "bg": "kitchen",
+   "chapter": "ONE DIRECTION",
+   "title": [
+    "AIMED",
+    "LIGHT"
+   ],
+   "mode": "led",
+   "b": "LED",
+   "narration": "HowStuffWorks adds that each LED sits in a plastic bulb that concentrates the light in a particular direction. So an LED puts its light where it's pointed.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "NO BURNOUT",
+   "title": [
+    "SNAP!"
+   ],
+   "mode": "life",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "Now the burning out. The old bulb's thin glowing wire eventually burns out. One day it breaks, and the bulb goes dark for good.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "NO BURNOUT",
+   "title": [
+    "NO WIRE",
+    "TO BREAK"
+   ],
+   "mode": "life",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "HowStuffWorks points out that LEDs don't have filaments that burn out. There's simply no hot wire to break.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "FADING SLOWLY",
+   "title": [
+    "FADE, NOT",
+    "FAIL"
+   ],
+   "narration": "ENERGY STAR says LEDs typically don't burn out or fail. Instead, they slowly get dimmer over time, which it calls lumen depreciation.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "FADING SLOWLY",
+   "title": [
+    "ALL OR",
+    "NOTHING"
+   ],
+   "a": "old bulb",
+   "b": "LED",
+   "narration": "Compare the old bulb. It shines at full strength right up until its wire breaks, and then it gives no light at all.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "FADING SLOWLY",
+   "title": [
+    "DOWN",
+    "30%"
+   ],
+   "a": "old bulb",
+   "b": "LED",
+   "narration": "So an LED's lifetime is counted differently. ENERGY STAR says it's based on a prediction of when the light output drops by 30 percent.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "FADING SLOWLY",
+   "title": [
+    "STILL",
+    "SHINING"
+   ],
+   "narration": "In other words, an LED counts as worn out once it has lost that 30 percent of its brightness, even though it's still shining.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "FADING SLOWLY",
+   "title": [
+    "A BIT",
+    "DIMMER"
+   ],
+   "mode": "life",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "So you rarely see an LED bulb die. You're more likely to notice, much later, that the room seems a little dimmer than it used to.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_bars",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "25,000",
+    "HOURS"
+   ],
+   "items": [
+    {
+     "label": "old bulb",
+     "val": 1000
+    },
+    {
+     "label": "LED",
+     "val": 25000
+    }
+   ],
+   "a": "hours, in theory",
+   "narration": "How long is that? HowStuffWorks says a good-quality LED bulb can in theory last 25,000 hours or more, while incandescent bulbs last about 1,000 hours.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_bars",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "BEST",
+    "CASE"
+   ],
+   "items": [
+    {
+     "label": "old bulb",
+     "val": 1000
+    },
+    {
+     "label": "LED",
+     "val": 25000
+    }
+   ],
+   "a": "hours, in theory",
+   "narration": "Those are best-case numbers for good bulbs. ENERGY STAR says heat control is the biggest factor in how well an LED holds up, which is why the fins matter.",
+   "source": "HowStuffWorks (LED bulbs) / ENERGY STAR"
+  },
+  {
+   "template": "ld_race",
+   "bg": "kitchen",
+   "chapter": "HOW LONG",
+   "title": [
+    "MORE",
+    "LIGHT"
+   ],
+   "mode": "heat",
+   "a": "glowing wire",
+   "b": "LED",
+   "narration": "And because less energy turns into heat, more of it becomes light. The Department of Energy says LEDs now have the highest efficiency of any light source.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "ld_bulb",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TINY",
+    "CHIPS"
+   ],
+   "mode": "on",
+   "a": "tiny chips",
+   "b": "current",
+   "narration": "So here's the answer. Inside the dome, current flows through tiny chips, and nothing in there has to glow from heat.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_diode",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ELECTRONS",
+    "DROP"
+   ],
+   "mode": "on",
+   "narration": "In each chip, electrons cross from one layer into the holes of the other, and each one that drops in gives off a little light.",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "GAP AND",
+    "COATING"
+   ],
+   "mode": "blue",
+   "a": "big gap, blue",
+   "narration": "The size of that drop sets the color, and a yellow coating or a mix of chips turns it into white.",
+   "source": "HowStuffWorks (LEDs) / ENERGY STAR"
+  },
+  {
+   "template": "ld_dim",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "FINS AND",
+    "FADING"
+   ],
+   "narration": "Metal fins carry away the small amount of heat, and instead of snapping like a wire, the light just fades very slowly.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "ANY",
+    "COLOR?"
+   ],
+   "narration": "Here's one for you. If each LED chip makes just one color, how do you think a color-changing smart bulb picks the color you ask for? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "As a result, incandescent bulbs release 90% of their energy as heat.",
+   "scene": 2,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "But unlike incandescent bulbs, they don't have filaments that burn out",
+   "scene": 2,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "The inefficient incandescent, where 90 percent of its energy is given off as heat,",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "The light bulb that has lit up our homes since the 1800s",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "An LED produces light when electrons move around within its semiconductor structure.",
+   "scene": 6,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "An electrical current passes through a microchip, which illuminates the tiny light sources we call LEDs",
+   "scene": 7,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "A diode is the simplest sort of semiconductor device.",
+   "scene": 9,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "A semiconductor with extra electrons is called N-type material, since it has extra negatively charged particles.",
+   "scene": 10,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "A semiconductor with extra holes is called P-type material, since it effectively has extra positively charged particles.",
+   "scene": 11,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "The depletion zone disappears, and charge moves across the diode.",
+   "scene": 12,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "Electrons can jump from hole to hole, moving from a negatively charged area to a positively charged area.",
+   "scene": 13,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "Those excited electrons emit light as they flow into the positively charged holes.",
+   "scene": 15,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "This involves a drop from the conduction band to a lower orbital, so the electrons release energy in the form of photons.",
+   "scene": 16,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "The size of the gap determines the frequency of the photon – in other words, it determines the color of the light.",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "As a result, the photon's frequency is so low that it's invisible to the human eye",
+   "scene": 21,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "Unlike incandescent lamps, LEDs are not inherently white light sources.",
+   "scene": 23,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "claim": "Instead, LEDs emit nearly monochromatic light, making them highly efficient for colored light applications",
+   "scene": 23,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "claim": "Phosphor is a yellowish material that covers some LEDs.",
+   "scene": 24,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "To produce white light, different color LEDs are combined or covered with a phosphor material",
+   "scene": 25,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Phosphor conversion, in which a phosphor is used on or near the LED to convert the colored light to white light",
+   "scene": 26,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "claim": "Color-mixed systems, in which light from multiple monochromatic LEDs (e.g., red, green, and blue) is mixed",
+   "scene": 27,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "claim": "A hybrid method, which uses both phosphor-converted (PC) and monochromatic LEDs.",
+   "scene": 29,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "claim": "LEDs generate very little heat, relatively speaking.",
+   "scene": 31,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "LEDs use heat sinks to absorb the heat produced by the LED and dissipate it into the surrounding environment.",
+   "scene": 32,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Thermal management is generally the single most important factor in the successful performance of an LED over its lifetime.",
+   "scene": 35,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "LEDs are \"directional\" light sources, which means they emit light in a specific direction,",
+   "scene": 36,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Additionally, they are housed in a plastic bulb that concentrates the light in a particular direction.",
+   "scene": 39,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "LEDs typically do not \"burn out\" or fail.",
+   "scene": 42,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Instead, they experience 'lumen depreciation', wherein the brightness of the LED dims slowly over time.",
+   "scene": 42,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Unlike incandescent bulbs, LED \"lifetime\" is established on a prediction of when the light output decreases by 30 percent.",
+   "scene": 44,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "A good-quality LED bulb theoretically can have a life span of 25,000 hours or more,",
+   "scene": 47,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "while incandescent bulbs have a 1,000-hour life span.",
+   "scene": 47,
+   "url": "https://science.howstuffworks.com/led-light-bulb.htm",
+   "source": "HowStuffWorks (LED bulbs)"
+  },
+  {
+   "claim": "LED lighting technology now offers the highest luminous efficacies (and efficiencies) of any light-source technology",
+   "scene": 49,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  }
+ ]
+}

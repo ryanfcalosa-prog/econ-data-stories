@@ -422,6 +422,114 @@
    },
    "custom": true
   },
+  "cd_burn": {
+   "desc": "Candles: a candle cut open down the middle with its flame. A shallow pool of melted wax sits on top; yellow drops of liquid wax climb up the wick, turn into pale vapor at the top of the wick and stream into the flame. mode melt: the pool starts empty and spreads as the flame heats the top. mode heat: orange arcs of heat spread out from the flame and back down onto the wax, which keeps melting. mode start: a just-lit candle whose small flame flickers and gives off a little smoke before it settles.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_wick": {
+   "desc": "Candles: a wick shown very large as twisted strands of fiber, standing in a pool of liquid wax. Yellow wax creeps up through the tiny gaps between the fibers, wetting the wick from the bottom up. mode towel: the corner of a towel dipped in a bowl of water, with the wet patch climbing up the cloth the same way. mode cup: a paper cup of water held over a flame; the water inside keeps the paper from burning, and a matching wick beside it stays cool inside its coat of wax vapor.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_flame": {
+   "desc": "Candles: one candle flame drawn very large on the top of a short candle, split into its zones: a blue cup at the base, a small dark orange-brown region just above the wick, the big bright yellow region, and a faint blue edge (the veil) around the outside. The zone named in field a (blue, dark, yellow or veil) glows and pulses while the others dim; field b can show its temperature beside it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_soot": {
+   "desc": "Candles: a large flame with tiny particles of carbon (soot) forming in the dark region above the wick. As they rise they heat up and glow, first dull red, then bright yellow, and they burn away near the tip of the flame. mode smoke: the flame flickers and flares, and some dark particles escape out of the top as a thin wisp of smoke.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_air": {
+   "desc": "Candles: a candle flame with the air around it. Blue arrows of cool air flow in from both sides at the base of the flame, and orange arrows of warm air rise above it, stretching the flame into a tall teardrop. mode space: the same candle in microgravity, floating in a space station: there are no arrows, and the flame is a round, dim, blue-tinged ball.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_puff": {
+   "desc": "Candles: a candle that has just been blown out. A ribbon of white smoke rises and wavers from the hot wick. mode relight: a lit match is held up in the smoke a little above the wick; a small flame runs down the white ribbon and relights the wick, and the candle burns again.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_react": {
+   "desc": "Candles: what happens to the wax in the flame, shown with ball-and-stick molecules. On the left, a chain of black carbon and white hydrogen atoms (wax) drifts into a flame together with red oxygen molecules from the air; on the right, small molecules of water (one red, two white) and carbon dioxide (one black, two red) float up and away, with light rays and heat waves spreading out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_trim": {
+   "desc": "Candles: a modern wick that bends over as it burns, so its tip curls out to the edge of the flame, glows and burns away, trimming itself. mode old: an old-style straight wick that grows long, making the flame tall, ragged and smoky, until a pair of candle scissors snips the end off and the flame calms down.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cd_old": {
+   "desc": "Candles: three candles side by side, made of tallow, beeswax and paraffin, each with a small flame and the material named underneath; the one named in field a glows. mode clock: a tall candle clock with hour marks along its side, slowly burning down past one mark after another.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "ct_drop": {
    "desc": "Cats: on a loop, a cat is let go upside down above a cushion; its front half rolls over first, then its back half, and it lands on its feet and squashes softly. mode low: a short drop, and the cat is only halfway round when it reaches the cushion; kitten: a small kitten does the same turn beside a calendar page; notail: the same turn by a cat with no tail; cushion: a lab drop next to a ruler marked about 1 m.",
    "fields": {
@@ -998,6 +1106,102 @@
    },
    "custom": true
   },
+  "nc_wave": {
+   "desc": "Headphones: sound as squeezed air. A speaker cone on the left pushes back and forth; rows of air dots in front of it bunch together (squeezes) and spread apart, and those bands travel right toward an ear. A wavy line above the dots shows the same pattern. mode loud: the cone moves further, the bunches are tighter and the wave is taller.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_cancel": {
+   "desc": "Headphones: three stacked tracks. Top: the noise wave in orange, rolling right. Middle: the anti-noise wave in blue, its exact mirror image. Bottom: the two added together, which comes out flat and green. mode shift: the blue wave slides along until it lines up as the mirror image, and the bottom line shrinks from big wiggles to flat. mode off: no blue wave, and the bottom line is just the noise.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_cup": {
+   "desc": "Headphones: one ear cup cut open over an ear, with an outside microphone, a chip and a speaker inside. An orange noise wave rolls in from the left. mode passive: the cushion squashes the noise a bit, but a smaller wave still reaches the ear. mode active: the microphone lights up, the chip pulses and the speaker sends out a blue mirror-image wave; where they meet inside the cup the line goes flat by the ear. mode feedback: a second microphone inside the cup lights up and a little loop arrow runs back to the chip.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_mix": {
+   "desc": "Headphones: two noises heading for the same ear. Top: a smooth, steady engine hum (orange, even wave) coming from a jet engine. Bottom: a spiky, stop-start voice (purple, bursts) coming from a speech bubble. mode hum: a blue mirror wave meets the hum and it goes flat before the ear. mode voice: the blue wave tries to follow the spikes but lags, and the bursts still reach the ear.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_seal": {
+   "desc": "Headphones: a side view of an ear cushion pressing on the head, with fast, tight high-pitched wiggles arriving from outside. mode gap: the cushion sits loose with a gap, and the wiggles slip through it to the ear. mode tight: the cushion squashes down to a tight seal and the wiggles bounce off and fade.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_path": {
+   "desc": "Headphones: the path the noise takes inside the electronics, left to right: microphone, chip, speaker. An orange wave travels from the microphone along a wire into the chip, flips upside down inside it, and comes out blue toward the speaker, again and again. mode fast: little pulses race along the wires and a stopwatch hand spins.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_switch": {
+   "desc": "Headphones: a pair of over-ear headphones with a battery gauge and a mode switch. mode battery: the switch reads ON, blue waves pulse inside the cups and the battery bar slowly drains, then refills on a loop. mode aware: the switch flips to AWARE, the microphones light up and some outside sounds (small orange wiggles) are let through into the cups.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "nc_phone": {
+   "desc": "Headphones: an old candlestick telephone with a crackly orange wave coming out of its earpiece, beside a big year from field a; a modern pair of headphones fades in on the right, rocking gently.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "ka_row": {
    "desc": "Kitchen list: a counter with 13 appliance outlines; a glow sweeps along lighting each one (mode cards: one card flips up big; mode end: all lit, the oven glows and pulses; value text above the oven).",
    "fields": {
@@ -1133,6 +1337,185 @@
     "chapter": "text",
     "title": "lines",
     "items": "items"
+   },
+   "custom": true
+  },
+  "ld_race": {
+   "desc": "LED: an old glowing-wire bulb on the left and an LED bulb on the right, both switched on. mode heat: orange heat wiggles pour off the old bulb while its heat meter fills high and its light meter stays low; the LED bulb gives the same glow with only faint heat. mode life: a clock spins; the old bulb's wire snaps and it goes dark, then a fresh bulb pops in, while the LED keeps glowing and fades only a little.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_bulb": {
+   "desc": "LED: one big LED bulb cut open, slowly turning: a white dome on top, small yellow chips on a board, metal fins below and the screw base. mode parts: the parts light up one after another, dome, chips, fins, base. mode heat: little orange dots flow from the chips down into the fins and drift out into the air. mode on: electricity zips up from the base as a blue spark and the chips light up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_diode": {
+   "desc": "LED: a close-up of the chip as two blocks side by side. The left block (N) is crowded with blue electrons, the right block (P) with empty white holes, and a thin zone between them. mode off: everything jiggles in place and nothing crosses the zone. mode on: a battery pushes, the zone shrinks, electrons stream across, drop into holes and each one gives off a yellow flash of light.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_drop": {
+   "desc": "LED: two shelves, a high one and a low one, with a gap between. An electron on the high shelf drops to the low shelf and a wavy light ray shoots out sideways, again and again. mode red: a small gap and a long red wave; mode blue: a big gap and a short blue wave; mode ir: a tiny gap and a long grey wave that fades out, light we can't see.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_white": {
+   "desc": "LED: a blue chip shining up into a yellow coating. Blue rays leave the chip; part of them turn yellow as they pass through the coating, and blue and yellow together reach a white circle that pulses. mode rgb: three chips, red, green and blue, shine into one spot and their colors overlap to make white in the middle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_beam": {
+   "desc": "LED: light rays streaming out of a bulb. mode led: an LED bulb pointing down sends its rays out in one wide cone toward the floor, with a bright pool where they land. mode all: an old glowing-wire bulb sends rays out in every direction, up, sideways and down, and the ceiling glows too.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_dim": {
+   "desc": "LED: a brightness-over-time chart. A line marked 70% runs across. As a clock-hand sweep moves right, the old bulb's line stays flat and then drops straight to zero, while the LED's line sinks slowly and finally touches the 70% line, which flashes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "ld_bars": {
+   "desc": "LED: a small LED bulb glowing beside bars (items: label, val) that grow to their values; unit text from a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "items": "items",
+    "a": "text"
+   },
+   "custom": true
+  },
+  "lk_cut": {
+   "desc": "Locks: a cylinder lock cut open from the side: the outer housing, the plug along the bottom, and five pin stacks, each with a spring, a red driver pin and a blue key pin of a different length, with the shear line dashed across. mode none: no key; the springs push the red pins down so they cross the dashed line, and the plug only shudders when it tries to turn. mode key: a key slides in, each blue pin rises until every gap sits exactly on the line, the line turns green and the plug drops a little as it turns. mode wrong: a different key lifts the pins to the wrong heights, some red pins still cross the line, it stays red and the plug only shudders.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_pin": {
+   "desc": "Locks: one pin stack up close: a spring on top, a red driver pin, a blue key pin, and the dashed shear line where the plug meets the housing. Below, a key edge rises and falls. mode low: the key lifts too little and the red pin still crosses the line; mode high: it lifts too much and the blue pin crosses it; mode right: it lifts exactly enough, the gap between the pins lands on the line and the line flashes green.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_key": {
+   "desc": "Locks: a key with five cuts of different depths, and above it a row of five blue pins of matching lengths. On a loop the key slides in under the pins from the left; each pin bobs up and down as the ridges pass under it, and more pins move the further the key goes, until all five settle. mode compare: two keys sit one above the other with different cut patterns, and their outlines are traced back and forth to show how they differ.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_turn": {
+   "desc": "Locks: the front of a lock, with the round plug and its keyway inside the housing, beside a cutaway of a door edge with a bolt. On a loop the plug turns a quarter turn, a cam behind it swings, and the bolt slides out into the door frame, then back. mode locked: no key; the plug only shudders and the bolt stays where it is.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_try": {
+   "desc": "Locks: one lock and a ring of three keys. One by one, each key slides toward the lock: two get a red cross and slide away, and the third gets a green tick and turns. The row of pins above the lock lines up only for that third key.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_pad": {
+   "desc": "Locks: a padlock cut open: the body, the U-shaped shackle with a notch on each leg, two latches with angled ends pressed outward into the notches by a spring between them, a spring under the long leg, and the key cylinder with a cam at the bottom. mode locked: the latches sit in the notches and the shackle only jiggles. mode open: the key turns, the cam pulls the latches inward out of the notches, and the spring under the long leg pops the shackle up. mode close: the shackle is pushed down, its legs slide past the angled ends, pushing the latches in, and they snap back out into the notches.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lk_wood": {
+   "desc": "Locks: a big wooden lock in a doorway: a wooden bolt with holes, wooden pins dropping into the holes to hold it, and a large wooden key with pegs that slides in under the pins, lifts them and lets the bolt slide; a big year from field a floats beside it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
    },
    "custom": true
   },
@@ -2620,6 +3003,126 @@
     "b": "text"
    },
    "custom": true
+  },
+  "zp_parts": {
+   "desc": "Zippers: a whole zipper lying across the scene: two strips of fabric tape, the two rows of teeth along their edges, the slider with its pull tab, two small top stops at the right end and one bottom stop at the left end. On a loop the slider runs right, meshing the teeth behind it, then back left, opening them; the part named in field a glows. mode separating: the left end shows a jacket-style separating zipper: the insertion pin on the lower half slides into the pin box on the upper half before the slider moves.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_teeth": {
+   "desc": "Zippers: two rows of teeth up close, seen from the front, set half a tooth apart. mode join: the rows close up from left to right, and each tooth slips into the space between two teeth on the other side, one after another, each flashing green as it seats. mode apart: the rows sit open and drift; each tooth shows its bump (the hook) on its tip.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_tooth": {
+   "desc": "Zippers: a few teeth seen side on, very large: each tooth has a rounded hook on top and a hollow underneath. mode lock: a tooth from the other row tips in and its hook settles into the hollow of the next one, so the stack nests snugly. mode open: a wedge pushes on the slanted edge of a hook, and the tooth pivots up off the tooth below it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_wedge": {
+   "desc": "Zippers: a simple wedge, a block with a slanted face, sliding forward. mode apart: it drives into the gap between two blocks and pushes them sideways, one up and one down, at right angles to the way the wedge moves, like a plow pushing snow aside. mode together: two slanted walls form a narrowing channel, and two blocks pushed through it are squeezed toward each other.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_slide": {
+   "desc": "Zippers: the slider cut open from above, showing its Y-shaped channel: two arms on the right where the open rows come in at an angle, and one exit on the left. mode close: the rows feed through, the slanted inner walls push them together and they leave the exit meshed. mode open: the rows feed the other way, and a plow-shaped wedge in the middle of the Y splits the meshed rows apart into the two arms.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_pull": {
+   "desc": "Zippers: a closed zipper with two big arrows pulling the two tapes apart sideways. On a loop the arrows strain, the teeth flex a little and spring back, but the rows stay meshed and a green tick appears. Then the slider glides along and opens them easily.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_types": {
+   "desc": "Zippers: three short zipper samples side by side, each with its slider gliding up and down: a coil zipper whose teeth are the windings of a plastic spiral, a metal zipper with separate brass-colored teeth, and a molded plastic zipper with chunky colored teeth. The kind named in field a glows (coil, metal or plastic). mode hidden: a fourth sample shows a zipper whose teeth are tucked behind the tape, so only a seam shows.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_worn": {
+   "desc": "Zippers: a zipper with a worn slider whose back end has spread a little too wide. On a loop the slider moves along, but the teeth behind it fail to mesh and the zipper gapes open behind it, marked red. mode fix: a pair of small pliers gently squeezes the back of the slider, then the slider runs again and the teeth mesh behind it, marked green.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_lock": {
+   "desc": "Zippers: a slider seen side on with its pull tab. A short pin sticks out under the tab. On a loop the tab lies flat and the pin pokes down between two teeth, so a tug on the tape does not move the slider (red); then the tab is lifted, the pin rises out of the teeth, the slider glides along (green), and when the tab is let go the pin drops back between the teeth.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "zp_boot": {
+   "desc": "Zippers: an old rubber boot (a galosh) with a zipper up its side; the slider runs up and down, opening and closing the boot, beside a big year from field a. mode jacket: a leather jacket with a long zipper down the front instead.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
   }
  },
  "field_types": {
@@ -2677,7 +3180,8 @@
   "popcorn_puff": "one popped popcorn flake",
   "smoke_alarm": "ceiling smoke alarm (side view, beeping)",
   "thermos": "vacuum flask / thermos (cut-away, hot drink inside)",
-  "washing_machine": "front-loading washing machine (front view)"
+  "washing_machine": "front-loading washing machine (front view)",
+  "zipper": "zipper (half closed, slider and pull tab)"
  },
  "moods": [
   "smile",

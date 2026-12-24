@@ -1,0 +1,108 @@
+{
+ "title": "Sound Plus Sound",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "How Two Sounds Can Add Up to Silence #shorts",
+  "description": "The mirror-wave trick.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#headphones"
+  ],
+  "tags": [
+   "noise cancelling headphones",
+   "active noise cancellation",
+   "how do noise cancelling headphones work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "SOUND",
+    "PLUS SOUND"
+   ],
+   "narration": "Here's something strange. Your noise-cancelling headphones make the world quieter by playing more sound into your ears. It sounds backwards, but two sounds really can add up to almost nothing."
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "IN",
+    "ANTIPHASE"
+   ],
+   "narration": "Start with the noise, then make a second wave that's its exact mirror image, with a dip for every peak.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE MIRROR",
+   "title": [
+    "IN",
+    "ANTIPHASE"
+   ],
+   "narration": "Explain that Stuff says two waves reversed like this are in antiphase.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "ADD THEM UP",
+   "title": [
+    "THEY",
+    "CANCEL"
+   ],
+   "mode": "shift",
+   "narration": "Add them together, and HowStuffWorks says the opposing waves cancel each other out through a process called destructive interference.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_path",
+   "bg": "kitchen",
+   "chapter": "THE FLIP",
+   "title": [
+    "FLIP",
+    "IT"
+   ],
+   "b": "speaker",
+   "narration": "Your headphones do this live. Explain that Stuff says their circuit inverts the noise picked up by a microphone and plays it into the loudspeaker over your ear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why that trick fails on voices. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Two waves that are precisely reversed in this way are said to be in antiphase.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "When these opposing sound waves meet, they cancel each other out through a process called destructive interference",
+   "scene": 4,
+   "url": "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The circuit inverts (reverses) the noise and plays it into the loudspeaker that covers your ear.",
+   "scene": 5,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  }
+ ]
+}

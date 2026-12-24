@@ -1,0 +1,123 @@
+{
+ "title": "Why a Teardrop",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Candle Flames Are Shaped Like Teardrops #shorts",
+  "description": "Blame rising air.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#candles"
+  ],
+  "tags": [
+   "how candles work",
+   "candle flame",
+   "candle science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "WHY A",
+    "TEARDROP?"
+   ],
+   "narration": "Every candle flame on Earth points up in the same familiar teardrop shape, whatever the candle's size. But light one in space, and the flame turns into a ball. Here's why."
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "RISING AIR",
+   "title": [
+    "AIR",
+    "ON THE MOVE"
+   ],
+   "narration": "The National Candle Association says the flame heats the air around it, the warm air rises, and cooler air rushes in at the bottom.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "STRETCHED",
+   "title": [
+    "TEARDROP"
+   ],
+   "narration": "That rising loop of air is called a convection current.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "STRETCHED",
+   "title": [
+    "TEARDROP"
+   ],
+   "narration": "It says this steady upward flow is what stretches the flame into its long, elongated teardrop shape.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "IN SPACE",
+   "title": [
+    "A ROUND",
+    "FLAME"
+   ],
+   "mode": "space",
+   "narration": "Without gravity, it says, warm air has no up to rise toward. So in microgravity, a candle flame comes out round instead of long and pointed.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know what's really burning in a candle. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "When a candle burns, the flame heats the nearby air and starts to rise.",
+   "scene": 2,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "As this warm air moves up, cooler air and oxygen rush in at the bottom of the flame to replace it.",
+   "scene": 2,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "This creates a continual cycle of upward moving air around the flame (a convection current),",
+   "scene": 3,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "which gives the flame its elongated or teardrop shape.",
+   "scene": 3,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Without gravity, there's no \"up\" direction for warm air to rise and create a convection current.",
+   "scene": 5,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "a candle flame in the microgravity is spherical instead of its elongated shape on Earth.",
+   "scene": 5,
+   "url": "https://www.candles.org/candle-science",
+   "source": "National Candle Association"
+  }
+ ]
+}

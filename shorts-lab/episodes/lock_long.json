@@ -1,0 +1,859 @@
+{
+ "title": "How Locks and Keys Work",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does Only YOUR Key Open Your Door?",
+  "description": "A row of tiny pins holds the plug until the right key lifts every one to the shear point. Padlocks add angled latches and a spring that pops the shackle.",
+  "hashtags": [
+   "#science",
+   "#locks",
+   "#howitworks"
+  ],
+  "tags": [
+   "how locks work",
+   "pin tumbler lock",
+   "padlock",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "WHY ONLY",
+    "YOUR KEY?"
+   ],
+   "narration": "Your house key and your neighbor's key look almost the same. Yet yours opens your door and theirs doesn't. The secret is a row of tiny pins you never see."
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "A TURNING",
+    "CORE"
+   ],
+   "mode": "locked",
+   "a": "the plug",
+   "narration": "Start with the outside. Explain that Stuff says the heart of a lock like this is a sturdy metal cylinder that can swivel inside an equally sturdy housing.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "THE",
+    "PLUG"
+   ],
+   "mode": "locked",
+   "a": "the plug",
+   "narration": "That turning part is called the plug. Wikipedia says the plug sits in a cylindrical hole in an outer casing, and has a slot at one end, the keyway, where the key goes in.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "TURN OR",
+    "DON'T"
+   ],
+   "mode": "locked",
+   "a": "the plug",
+   "narration": "If the plug can turn, the lock opens. If it can't, the lock stays shut. Everything else inside exists to decide which.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "CAM AND",
+    "BOLT"
+   ],
+   "a": "plug turns",
+   "narration": "At the back, Wikipedia says the plug may have a cam or lever that works a mechanism to pull back the locking bolt.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "THE",
+    "BOLT"
+   ],
+   "a": "plug turns",
+   "narration": "Explain that Stuff says the bolt slides from side to side when you turn the key one way or the other. That bolt is what actually holds the door.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE CYLINDER",
+   "title": [
+    "ONE",
+    "JOB"
+   ],
+   "mode": "locked",
+   "a": "the plug",
+   "narration": "So the whole job of the lock is to control one thing: whether that plug is allowed to turn. Let's see what stops it.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE PINS",
+   "title": [
+    "A ROW OF",
+    "HOLES"
+   ],
+   "mode": "none",
+   "narration": "Now cut the lock open from the side. Wikipedia says a row of holes, typically five or six, is drilled straight down into the plug.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE PINS",
+   "title": [
+    "TWO",
+    "SETS"
+   ],
+   "mode": "none",
+   "narration": "Each hole holds a stack of pins. Explain that Stuff says there are two separate sets of pins, an upper set and a lower set.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE PINS",
+   "title": [
+    "KEY",
+    "PINS"
+   ],
+   "mode": "none",
+   "a": "key pins",
+   "narration": "The lower ones are key pins. Wikipedia says they come in various lengths, and they're rounded so the key can slide over them easily.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE PINS",
+   "title": [
+    "DRIVER",
+    "PINS"
+   ],
+   "mode": "none",
+   "a": "driver pins",
+   "narration": "Above each key pin sits a driver pin. Wikipedia says each driver pin is spring-loaded, pushed down from above.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE PINS",
+   "title": [
+    "THE",
+    "SPRINGS"
+   ],
+   "mode": "none",
+   "narration": "Explain that Stuff says a set of small springs just above the pins keeps them in place. Wikipedia says the springs push the pins down into the plug.",
+   "source": "Explain that Stuff / Wikipedia"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "THE SHEAR POINT",
+   "title": [
+    "THE SHEAR",
+    "POINT"
+   ],
+   "mode": "low",
+   "narration": "Here's the key idea. Wikipedia says the point where the plug and the outer cylinder meet is called the shear point.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE SHEAR POINT",
+   "title": [
+    "PINS",
+    "IN THE WAY"
+   ],
+   "mode": "none",
+   "narration": "With no key in, the springs push the pins down so they cross that line. Wikipedia says the pins straddle the shear point, which stops the plug from rotating.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE SHEAR POINT",
+   "title": [
+    "ONE IS",
+    "ENOUGH"
+   ],
+   "mode": "none",
+   "narration": "Think of each pin stack as a little bolt across the gap. As long as even one pin crosses the line, the plug is pinned in place.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE SHEAR POINT",
+   "title": [
+    "STAYS",
+    "SHUT"
+   ],
+   "mode": "locked",
+   "a": "no key",
+   "narration": "So without a key, the plug just can't spin. Explain that Stuff says the cylinder refuses to turn and the lock stays shut.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_key",
+   "bg": "kitchen",
+   "chapter": "THE KEY",
+   "title": [
+    "RIDGES AND",
+    "DIPS"
+   ],
+   "narration": "Now look at the key. Its edge has a pattern of ridges and dips. Explain that Stuff says every key has a slightly different profile of raised areas.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_key",
+   "bg": "kitchen",
+   "chapter": "THE KEY",
+   "title": [
+    "LIFTING",
+    "PINS"
+   ],
+   "narration": "As the key slides in, its ridges push the key pins up. Explain that Stuff says the further in you push the key, the more pins it lifts.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_key",
+   "bg": "kitchen",
+   "chapter": "THE KEY",
+   "title": [
+    "ONE CUT,",
+    "ONE PIN"
+   ],
+   "b": "each cut, one pin",
+   "narration": "Each cut on the key is lined up with one pin stack. A deep dip lets a long pin sit low. A high ridge pushes a short pin up.",
+   "source": "Wikipedia / Explain that Stuff"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "THE RIGHT KEY",
+   "title": [
+    "EXACTLY",
+    "RIGHT"
+   ],
+   "mode": "right",
+   "narration": "With the right key, each pin stack is lifted by exactly the right amount. Wikipedia says the pins rise and align exactly at the shear point.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "THE RIGHT KEY",
+   "title": [
+    "GAP ON",
+    "THE LINE"
+   ],
+   "mode": "right",
+   "narration": "That means the gap between the key pin and the driver pin lands right on the line. Nothing crosses it anymore.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE RIGHT KEY",
+   "title": [
+    "ALL",
+    "LINED UP"
+   ],
+   "mode": "key",
+   "narration": "When every stack lines up at once, the plug is free. Wikipedia says the correct key aligns the pins precisely, allowing the plug to rotate freely.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE RIGHT KEY",
+   "title": [
+    "NOTHING IN",
+    "THE WAY"
+   ],
+   "mode": "key",
+   "narration": "Explain that Stuff puts it simply: when you turn the key, there's nothing to stop the cylinder rotating, so the lock opens.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE RIGHT KEY",
+   "title": [
+    "BOLT",
+    "SLIDES"
+   ],
+   "a": "plug turns",
+   "narration": "The plug turns, the cam at the back swings around, and the bolt slides back out of the door frame.",
+   "source": "Wikipedia / Explain that Stuff"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "TOO",
+    "LOW"
+   ],
+   "mode": "low",
+   "narration": "Now try a key that's slightly off. If a ridge is too low, the pin isn't lifted enough, and the driver pin still crosses the line.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "TOO",
+    "HIGH"
+   ],
+   "mode": "high",
+   "narration": "If a ridge is too high, it pushes the key pin itself up across the line. Either way, something still blocks the plug.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "STILL",
+    "BLOCKED"
+   ],
+   "mode": "wrong",
+   "narration": "Wikipedia says that if the wrong key is used, the pins remain misaligned, which prevents the plug from turning.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_try",
+   "bg": "kitchen",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "ONE KEY,",
+    "ONE LOCK"
+   ],
+   "narration": "That's why a key fits only its own lock. Explain that Stuff says each key's profile is different so it fits only the lock it's intended for.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_key",
+   "bg": "kitchen",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "NEARLY",
+    "IDENTICAL"
+   ],
+   "mode": "compare",
+   "b": "different cuts",
+   "narration": "Two keys can look nearly identical at a glance. The difference is in tiny changes in the depth of each cut.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "FIVE",
+    "GATES"
+   ],
+   "mode": "wrong",
+   "narration": "Picture five gates in a row. The right key opens all five at the same moment. A wrong key might open four, but the fifth still holds.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_try",
+   "bg": "kitchen",
+   "chapter": "THE WRONG KEY",
+   "title": [
+    "ALL OR",
+    "NOTHING"
+   ],
+   "narration": "Even one cut that's a little off is enough. Every pin stack has to line up at the same time, or the plug stays put.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "locked_with_key",
+   "title": [
+    "PADLOCKS?",
+    "HOW OLD?"
+   ],
+   "narration": "So a door lock is a plug held by pins until the right key lines them up. Moli has two more questions. How does a padlock snap shut, and how old is this idea?"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE PADLOCK",
+   "title": [
+    "A TINY",
+    "CYLINDER"
+   ],
+   "mode": "locked",
+   "narration": "A padlock uses the same pin trick. Explain that Stuff calls key padlocks essentially portable, miniaturized versions with super-small cylinders and pin tumblers.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE PADLOCK",
+   "title": [
+    "THE",
+    "SHACKLE"
+   ],
+   "mode": "locked",
+   "narration": "The Engineering Mindset notes that the most noticeable feature of a padlock is the U-shaped shackle at the top. That's the loop that holds the gate or locker shut.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE PADLOCK",
+   "title": [
+    "TWO",
+    "NOTCHES"
+   ],
+   "mode": "locked",
+   "narration": "It says that on the inside surface of the shackle, you'll find two notches. Those two notches are exactly where the shackle gets held tight.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE PADLOCK",
+   "title": [
+    "TWO",
+    "LATCHES"
+   ],
+   "mode": "locked",
+   "b": "latches",
+   "narration": "Inside the body sit two latches. The Engineering Mindset says their outer ends are angled and fit into the notches of the shackle.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE PADLOCK",
+   "title": [
+    "PUSHED",
+    "OUTWARD"
+   ],
+   "mode": "locked",
+   "b": "latches",
+   "narration": "A spring sits between them. It says this spring pushes against each latch, forcing it outward, so the latches stay pressed into the notches.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "OPENING IT",
+   "title": [
+    "KEY",
+    "IN"
+   ],
+   "mode": "open",
+   "narration": "The key cylinder sits below, with a cam on the end. The Engineering Mindset says the plug is free to rotate once the correct key is inserted.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "OPENING IT",
+   "title": [
+    "LATCHES",
+    "PULL IN"
+   ],
+   "mode": "open",
+   "b": "latches",
+   "narration": "As the plug turns, so does the cam. It says the cam's shape pulls the latch arms inward against the spring, out of the notches.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "OPENING IT",
+   "title": [
+    "A SPRING",
+    "BELOW"
+   ],
+   "mode": "open",
+   "narration": "And there's one more spring. The Engineering Mindset says a spring sits under the longest end of the shackle, inside the main body.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "OPENING IT",
+   "title": [
+    "THE",
+    "POP"
+   ],
+   "mode": "open",
+   "narration": "It says that spring pushes the shackle out, making the lock easier to use. That's the little pop you feel when a padlock opens.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "CLOSING IT",
+   "title": [
+    "JUST",
+    "PUSH"
+   ],
+   "mode": "close",
+   "narration": "Closing needs no key at all. The Engineering Mindset says you simply line up the end of the shackle with the hole in the body and push them together.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "CLOSING IT",
+   "title": [
+    "SLIDE",
+    "PAST"
+   ],
+   "mode": "close",
+   "b": "latches",
+   "narration": "The angled latch ends are the trick. Because of that slope, the shackle can push its way past the latches as you press it down.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "CLOSING IT",
+   "title": [
+    "CLICK"
+   ],
+   "mode": "close",
+   "b": "latches",
+   "narration": "Then the spring forces the angled latches into the notches with a click. The shackle is held again until the right key turns the cam.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "CLOSING IT",
+   "title": [
+    "SAME",
+    "PINS"
+   ],
+   "mode": "key",
+   "narration": "Inside the padlock's tiny cylinder, the same rules apply. The Engineering Mindset describes holes in the plug, each with a small metal key pin.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_wood",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "WOODEN",
+    "LOCKS"
+   ],
+   "a": "2000 BCE",
+   "narration": "The pin idea is very old. Explain that Stuff says the first pin-and-tumbler locks, made entirely from wood, were developed in ancient Egypt, around 2000 BCE.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_wood",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "LIFT THE",
+    "PINS"
+   ],
+   "a": "2000 BCE",
+   "narration": "Even those early locks used the same basic idea: pins that hold a bolt in place until a key lifts them out of the way.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_wood",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "SAME IDEA,",
+    "SMALLER"
+   ],
+   "a": "2000 BCE",
+   "narration": "Today's locks shrink the same idea into a small metal cylinder, with springs pushing the pins down and a key that lifts each one to just the right height.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_turn",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A TURNING",
+    "PLUG"
+   ],
+   "a": "plug turns",
+   "narration": "So here's the answer. A lock is a plug that turns inside a housing, and turning it moves the bolt that holds the door.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "PINS",
+    "BLOCK IT"
+   ],
+   "mode": "none",
+   "narration": "Pairs of pins sit across the line where plug and housing meet, and springs keep them there, so the plug can't turn.",
+   "source": "Wikipedia / Explain that Stuff"
+  },
+  {
+   "template": "lk_key",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "RIDGES",
+    "LIFT"
+   ],
+   "narration": "The right key's ridges lift every pin stack by just the right amount, so every gap lands on that line at once.",
+   "source": "Wikipedia / Explain that Stuff"
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ONLY",
+    "YOURS"
+   ],
+   "mode": "key",
+   "narration": "Then nothing blocks the plug, and it turns. Any other key leaves at least one pin in the way.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "MASTER",
+    "KEY?"
+   ],
+   "narration": "Here's one for you. If every key needs its own pin pattern, how do you think a master key can open many different locks in one building? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The heart of a lock like this is a sturdy metal cylinder that can swivel inside an equally sturdy metal housing.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The plug has a straight-shaped slot known as the keyway at one end to allow the key to enter the plug",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "In this type of lock, an outer casing has a cylindrical hole in which the plug is housed.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "without the key (or with the wrong key inserted), the cylinder refuses to turn and the lock stays shut.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "When you turn the key, there's nothing to stop the cylinder rotating, so the lock opens.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the other end may have a cam or lever, which activates a mechanism to retract a locking bolt.",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The bolt slides from side to side when you turn a key clockwise or anticlockwise.",
+   "scene": 6,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "A series of holes, typically five or six of them, are drilled vertically into the plug.",
+   "scene": 8,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "In fact, there are two separate sets of pins, an upper set (3, colored red here) and a lower set (4, colored blue).",
+   "scene": 9,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "These holes contain key pins of various lengths, which are rounded to permit the key to slide over them easily.",
+   "scene": 10,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Above each key pin is one or more spring-loaded driver pins.",
+   "scene": 11,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "A set of small springs (2) just above the pins keeps them in place.",
+   "scene": 12,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "When the plug and outer casing are assembled, the pins are pushed down into the plug by the springs.",
+   "scene": 12,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The point where the plug and cylinder meet is called the shear point.",
+   "scene": 13,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "When the key is not in the lock, the pins straddle the shear point, preventing the plug from rotating.",
+   "scene": 14,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Every key has a slightly different profile of raised areas so it fits only the lock it's intended to.",
+   "scene": 17,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The further in you push the key, the more pins it lifts.",
+   "scene": 18,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the pins will rise causing them to align exactly at the shear point.",
+   "scene": 20,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "When the correct key is inserted the pins align precisely, allowing the plug within the lock cylinder to rotate freely",
+   "scene": 22,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "If the wrong key is used, the pins remain misaligned, preventing the plug from turning",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Padlocks operated by keys are essentially portable, miniaturized Yale locks with super-small cylinders and pin tumblers.",
+   "scene": 33,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "When we look at a padlock the most noticeable feature is the U-shaped shackle at the top.",
+   "scene": 34,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "On the inside surface of the shackle we will find two notches.",
+   "scene": 35,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "The outermost ends of the latches are angled and will fit into the notches of the shackle.",
+   "scene": 36,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "A spring sits inside the lock and will push against each latch, forcing it outwards.",
+   "scene": 37,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "With the correct key inserted the plug is free to rotate.",
+   "scene": 38,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "When the cam rotates its shape causes the latch arms to pull inwards against the spring,",
+   "scene": 39,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "a spring is placed under the longest end of the shackle, within the lock main body.",
+   "scene": 40,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "This will push the shackle out making it easier to use.",
+   "scene": 41,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "To lock the padlock we simply align the end of the shackle with the hole in the lock body and push these together.",
+   "scene": 42,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "and rotate the key until it releases the shackle.",
+   "scene": 44,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "The plug has a number of holes in the top, within each hole there is a small metal cylinder known as a key pin.",
+   "scene": 45,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "~2000 BCE: The first pin-and-tumbler locks, made entirely from wood, are developed in ancient Egypt.",
+   "scene": 46,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  }
+ ]
+}

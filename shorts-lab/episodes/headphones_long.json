@@ -1,0 +1,915 @@
+{
+ "title": "How Noise-Cancelling Headphones Work",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Do Noise-Cancelling Headphones Erase Sound With Sound?",
+  "description": "Sound is squeezed air. Headphones listen with microphones, flip the noise into its mirror image and let the two cancel, which works best on steady hums.",
+  "hashtags": [
+   "#science",
+   "#headphones",
+   "#physics"
+  ],
+  "tags": [
+   "noise cancelling headphones",
+   "active noise cancellation",
+   "how do noise cancelling headphones work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "SOUND VS",
+    "SOUND"
+   ],
+   "narration": "Put on noise-cancelling headphones on a plane and the engine roar seems to drain away. But nothing is plugging your ears shut. The headphones fight sound with more sound."
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "AIR",
+    "PRESSURE"
+   ],
+   "narration": "To see how, start with what sound is. Explain that Stuff puts it simply: sound travels by making the air pressure change.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "SQUEEZE AND",
+    "SPREAD"
+   ],
+   "narration": "A speaker or an engine pushes on the air. Little regions get squeezed together, then spread apart, and that pattern ripples outward until it reaches your ear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "DRAW IT AS",
+    "A WAVE"
+   ],
+   "b": "the wave",
+   "narration": "We draw that pattern as a wave. The peaks are the squeezes and the dips are the stretched-out gaps between them.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "BIGGER",
+    "IS LOUDER"
+   ],
+   "mode": "loud",
+   "b": "big amplitude",
+   "narration": "SoundGuys says the size of those pressure changes is called the amplitude. The larger the amplitude, the louder the sound.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "FAST IS",
+    "HIGH"
+   ],
+   "b": "the wave",
+   "narration": "And the faster the changes come, the higher the pitch. A deep engine hum is slow, wide waves. A squeal is fast, tight ones.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "WHAT SOUND IS",
+   "title": [
+    "YOUR",
+    "EAR"
+   ],
+   "b": "the wave",
+   "narration": "Your ear works by feeling those pressure changes. If the squeezes and stretches never arrive, there's simply nothing for your ear to hear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "BLOCKING IT",
+   "title": [
+    "A",
+    "BARRIER"
+   ],
+   "mode": "tight",
+   "narration": "There are two ways to quiet the world. The first is simple. Sonos says passive noise cancellation creates a physical barrier between you and unwanted noise.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "BLOCKING IT",
+   "title": [
+    "MIND THE",
+    "GAP"
+   ],
+   "mode": "gap",
+   "narration": "How well that works depends on the fit. Sonos says the noise blocked depends largely on how tight the seal is around your ears.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "BLOCKING IT",
+   "title": [
+    "SEAL IT",
+    "OFF"
+   ],
+   "mode": "gap",
+   "narration": "HowStuffWorks agrees that the earpieces work best when they seal off your ear entirely. Any small gap lets sound slip around the cushion.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "BLOCKING IT",
+   "title": [
+    "GOOD FOR",
+    "HIGH SOUNDS"
+   ],
+   "mode": "tight",
+   "narration": "That kind of blocking is best at high-pitched sounds. Sonos says passive methods, like ear muffs, are best at drowning out high-frequency sounds.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "BLOCKING IT",
+   "title": [
+    "THE HUM",
+    "GETS IN"
+   ],
+   "mode": "passive",
+   "narration": "But deep, low sounds are harder to stop with padding alone. Sonos says that's where the electronics do best, so with padding only, a smaller hum still reaches your ear.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "WAVE",
+    "INTERFERENCE"
+   ],
+   "mode": "off",
+   "narration": "That's where the second way comes in, active noise cancellation. HowStuffWorks says it works on the principle of sound wave interference.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "A MIRROR",
+    "WAVE"
+   ],
+   "narration": "Here's the idea. Take a wave, and make a second one that's its mirror image, with a dip wherever the first has a peak.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "OPPOSITE",
+    "PUSHES"
+   ],
+   "narration": "Picture two people pushing a swing from opposite sides at the same moment. Each push is real, but together they leave the swing almost still.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "IN",
+    "ANTIPHASE"
+   ],
+   "narration": "Explain that Stuff says two waves that are precisely reversed like this are said to be in antiphase.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "ADD THEM",
+    "UP"
+   ],
+   "narration": "Now add them together. Where one pushes the air, the other pulls. Explain that Stuff says, in theory, the two sounds would completely cancel each other out.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "ANTI-",
+    "NOISE"
+   ],
+   "narration": "SoundGuys calls the mirror wave anti-noise, made with a trick called phase inversion. Squeeze plus stretch leaves an amplitude of zero.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "TIMING",
+    "IS EVERYTHING"
+   ],
+   "mode": "shift",
+   "narration": "The timing matters. If the anti-noise lines up with the noise instead of mirroring it, the two add up and the sound gets louder.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE TRICK",
+   "title": [
+    "DESTRUCTIVE",
+    "INTERFERENCE"
+   ],
+   "mode": "shift",
+   "narration": "Slide it into the mirror position and the result shrinks to almost nothing. HowStuffWorks calls this destructive interference.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "A",
+    "MICROPHONE"
+   ],
+   "mode": "active",
+   "narration": "So the headphones need to know what the noise sounds like. Explain that Stuff says they have a small microphone, sometimes called a reference microphone.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "ALWAYS",
+    "LISTENING"
+   ],
+   "mode": "active",
+   "narration": "SoundGuys says the headphones must constantly monitor and sample the noise around you using tiny built-in microphones.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_path",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "TO THE",
+    "CHIP"
+   ],
+   "narration": "Then the sound goes to the brains. Explain that Stuff says the microphone feeds the background noise to an electronic circuit inside the headphone case.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_path",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "A SOUND",
+    "PROCESSOR"
+   ],
+   "narration": "HowStuffWorks says the same: the microphone sends the signal to a sound processor.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_path",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "FLIP",
+    "IT"
+   ],
+   "b": "speaker",
+   "narration": "Inside, the noise gets flipped. Explain that Stuff says the circuit inverts, or reverses, the noise and plays it into the loudspeaker that covers your ear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "TWO SOUNDS,",
+    "LESS NOISE"
+   ],
+   "mode": "active",
+   "narration": "So your ear gets two sounds at once: the noise leaking in from outside, and its mirror image from the speaker. Together, they mostly cancel.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "THE EXACT",
+    "OPPOSITE"
+   ],
+   "mode": "active",
+   "narration": "Sonos describes the same loop: tiny microphones analyze the sound around you, then the headphones create a soundwave that's the exact opposite.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "SAME",
+    "SPEAKER"
+   ],
+   "mode": "active",
+   "narration": "The anti-noise comes out of the very same loudspeaker that plays your music, right there over your ear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "A SECOND",
+    "MIC"
+   ],
+   "mode": "feedback",
+   "narration": "Some headphones double-check their work. Explain that Stuff says some also have a separate error microphone that samples the final sound and sends feedback to the circuit.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "CHECK AND",
+    "ADJUST"
+   ],
+   "mode": "feedback",
+   "narration": "That inner microphone hears what's actually reaching your ear, so the circuit can adjust its anti-noise when something is left over.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_path",
+   "bg": "kitchen",
+   "chapter": "INSIDE THE CUP",
+   "title": [
+    "NONSTOP"
+   ],
+   "mode": "fast",
+   "narration": "All of this has to happen constantly. The noise keeps changing, so the microphones keep sampling and the circuit keeps flipping, nonstop.",
+   "source": "Explain that Stuff / SoundGuys"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "headphone",
+   "title": [
+    "WHY NOT",
+    "VOICES?"
+   ],
+   "narration": "So the headphones listen, flip the sound and play it back. Moli has two more questions. Why does it work on engines but not voices, and what does it cost?"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT IT CANCELS",
+   "title": [
+    "STEADY",
+    "AND LOW"
+   ],
+   "mode": "hum",
+   "narration": "Noise cancelling is best at one kind of sound. Explain that Stuff says it's best for continuous, low-frequency, constant-tone sounds.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT IT CANCELS",
+   "title": [
+    "THE PLANE",
+    "HUM"
+   ],
+   "mode": "hum",
+   "narration": "Sonos says active cancelling excels at blocking low-frequency sounds, like the hum of an airplane or the drone of an engine.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT IT CANCELS",
+   "title": [
+    "EASY TO",
+    "PREDICT"
+   ],
+   "mode": "hum",
+   "narration": "SoundGuys explains why. Constant noises, like the low hum of jet engines, are easier for headphones to recognize and cancel.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT IT CANCELS",
+   "title": [
+    "SAME SHAPE",
+    "AGAIN"
+   ],
+   "mode": "hum",
+   "narration": "A steady hum repeats the same shape over and over. Once the headphones know it, making its mirror image is easy.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT IT CANCELS",
+   "title": [
+    "HOURS OF",
+    "DRONE"
+   ],
+   "mode": "hum",
+   "narration": "Think of the plane's engines. They drone at the same deep pitch for hours, which makes them the perfect target for noise cancelling.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT GETS THROUGH",
+   "title": [
+    "SUDDEN",
+    "SOUNDS"
+   ],
+   "mode": "voice",
+   "narration": "Voices are different. SoundGuys says sudden, random sounds like people talking are harder to cancel than a constant hum.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT GETS THROUGH",
+   "title": [
+    "NOT FOR",
+    "VOICES"
+   ],
+   "mode": "voice",
+   "narration": "Explain that Stuff says these headphones are designed to reduce predictable, steady noises like airplane engine hum, not complex varying sounds like voices.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT GETS THROUGH",
+   "title": [
+    "TOO",
+    "QUICK"
+   ],
+   "mode": "voice",
+   "narration": "Sharp sounds are tricky too. Sonos says they're more difficult to block because the sound is often gone before the headphones can respond.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "WHAT GETS THROUGH",
+   "title": [
+    "ALWAYS",
+    "CHANGING"
+   ],
+   "mode": "voice",
+   "narration": "A voice changes every split second, with new pitches and pauses. By the time the headphones have its shape, the shape has already changed.",
+   "source": "SoundGuys / Sonos"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "TEAMWORK",
+   "title": [
+    "THE CUSHION",
+    "HELPS"
+   ],
+   "mode": "tight",
+   "narration": "That's where the cushion helps again. Voices and squeals are higher sounds, and a good seal blocks those better than the electronics do.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "TEAMWORK",
+   "title": [
+    "BOTH",
+    "TOGETHER"
+   ],
+   "mode": "active",
+   "narration": "So the best headphones use both. The seal handles much of the high, sudden noise, and the electronics handle the low, steady rumble.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "TEAMWORK",
+   "title": [
+    "FIT",
+    "MATTERS"
+   ],
+   "mode": "gap",
+   "narration": "That's also why a loose fit hurts noise cancelling. Through a gap, extra high sounds leak in that the electronics were never good at stopping.",
+   "source": "HowStuffWorks / Sonos"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "TEAMWORK",
+   "title": [
+    "FAR FROM",
+    "PERFECT"
+   ],
+   "mode": "shift",
+   "narration": "Even then, it's not magic. SoundGuys says that in practice, noise cancelling is hard to do and far from perfect.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "TEAMWORK",
+   "title": [
+    "NOT",
+    "SILENCE"
+   ],
+   "mode": "voice",
+   "narration": "Explain that Stuff is clear about it: these headphones don't remove all noise. You'll still hear a bit of the world, just quieter.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_switch",
+   "bg": "kitchen",
+   "chapter": "THE COST",
+   "title": [
+    "NEEDS",
+    "POWER"
+   ],
+   "mode": "battery",
+   "narration": "And there's a cost. Explain that Stuff calls one of the big drawbacks the need for batteries to power the electronics.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_switch",
+   "bg": "kitchen",
+   "chapter": "THE COST",
+   "title": [
+    "NO FREE",
+    "QUIET"
+   ],
+   "mode": "battery",
+   "narration": "Plain earmuffs need no power at all. The active part, the listening and flipping, is what drinks from the battery.",
+   "source": "Explain that Stuff / Sonos"
+  },
+  {
+   "template": "nc_switch",
+   "bg": "kitchen",
+   "chapter": "THE COST",
+   "title": [
+    "BATTERY",
+    "DRAIN"
+   ],
+   "mode": "battery",
+   "narration": "Microphones, a circuit and a speaker all working nonstop take energy. When the battery runs out, the cancelling stops.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_switch",
+   "bg": "kitchen",
+   "chapter": "LETTING SOUND IN",
+   "title": [
+    "AWARE",
+    "MODE"
+   ],
+   "mode": "aware",
+   "narration": "Some headphones can also do the opposite. Sonos says its Aware Mode lets in some ambient sounds, so you're always in tune with your surroundings.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_switch",
+   "bg": "kitchen",
+   "chapter": "LETTING SOUND IN",
+   "title": [
+    "LET IT",
+    "THROUGH"
+   ],
+   "mode": "aware",
+   "narration": "The same microphones that capture noise can pass some of it through instead, handy when you need to hear an announcement.",
+   "source": "Sonos / SoundGuys"
+  },
+  {
+   "template": "nc_phone",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "AN OLD",
+    "IDEA"
+   ],
+   "a": "1878",
+   "narration": "The idea of cancelling sound with sound isn't new. Explain that Stuff says one researcher traces it back to experiments with telephones in 1878.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_phone",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "SAME",
+    "RECIPE"
+   ],
+   "a": "1878",
+   "narration": "The basic recipe hasn't changed since then: hear the noise, flip it upside down and play it back, so the two sounds cancel.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_phone",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "SMALLER",
+    "CHIPS"
+   ],
+   "a": "1878",
+   "narration": "Today, tiny built-in microphones and a small circuit do that flipping right inside a pair of headphones.",
+   "source": "SoundGuys / Explain that Stuff"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "AN OLD IDEA",
+   "title": [
+    "ALL IN",
+    "ONE CUP"
+   ],
+   "mode": "active",
+   "narration": "Today the whole system fits inside each ear cup: microphone, circuit and speaker, working together around your ear.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_wave",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SQUEEZED",
+    "AIR"
+   ],
+   "mode": "loud",
+   "b": "the wave",
+   "narration": "So here's the answer. Sound is a pattern of squeezed and stretched air, and the size of those changes sets how loud it is.",
+   "source": "Explain that Stuff / SoundGuys"
+  },
+  {
+   "template": "nc_cup",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "LISTEN AND",
+    "FLIP"
+   ],
+   "mode": "active",
+   "narration": "Noise-cancelling headphones listen to the noise with microphones, flip it in a circuit and play the mirror image from the speaker.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_cancel",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THEY",
+    "CANCEL"
+   ],
+   "narration": "The noise and the anti-noise meet in your ear and mostly cancel out, through destructive interference.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "HUMS, NOT",
+    "VOICES"
+   ],
+   "mode": "hum",
+   "narration": "It works best on steady, low hums, while the cushion's seal handles more of the higher, sudden sounds like voices.",
+   "source": "Explain that Stuff / Sonos"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "A QUIET",
+    "CAR?"
+   ],
+   "narration": "Here's one for you. If headphones can erase the hum of an engine, could a whole car cancel its own road noise the same way? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In other words, sound travels by making the air pressure change.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "We call the measure of these changes in air pressure amplitude.",
+   "scene": 5,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "The larger the amplitude, the louder the sound. The faster the changes, the higher the pitch.",
+   "scene": 5,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "Passive noise cancellation works by creating a physical barrier between you and any unwanted noise.",
+   "scene": 8,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "the degree in which noise is blocked depends largely on how tight the seal is around your ears",
+   "scene": 9,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "The earpieces work best when they seal off your ear entirely.",
+   "scene": 10,
+   "url": "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "passive noise blocking methods (like ear muffs) are best at drowning out high-frequency sounds",
+   "scene": 11,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "ANC excels at blocking low-frequency sounds, like the hum of an airplane or drone of an engine.",
+   "scene": 12,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "Noise cancellation works on the principle of sound wave interference.",
+   "scene": 13,
+   "url": "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Two waves that are precisely reversed in this way are said to be in antiphase.",
+   "scene": 14,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Adding an original sound and the same sound in antiphase would, in theory, make the two sounds completely cancel each other out",
+   "scene": 15,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Your headphones cancel ambient noise by using a trick called \"phase inversion\" to create \"anti-noise.\"",
+   "scene": 18,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "result in compression waves with an amplitude of 0—canceling out the sound.",
+   "scene": 18,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "When these opposing sound waves meet, they cancel each other out through a process called destructive interference",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Headphones like this have a small microphone (sometimes called a \"reference\" microphone) built into their case.",
+   "scene": 21,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "In order to create anti-noise, headphones must constantly monitor and sample ambient noise using tiny built-in microphones.",
+   "scene": 22,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "The microphone constantly samples the background noise and feeds it to an electronic circuit inside the headphone case.",
+   "scene": 23,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The microphone sends the signal to a sound processor.",
+   "scene": 24,
+   "url": "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The circuit inverts (reverses) the noise and plays it into the loudspeaker that covers your ear.",
+   "scene": 25,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "tiny microphones inside the ear cups to continuously analyse the sound of your surrounding environment",
+   "scene": 27,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "Then ANC uses this information to create a soundwave that's the exact opposite.",
+   "scene": 27,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "Some also have a separate (\"error\") microphone to sample the final sound output and send feedback to the noise-reduction circuit.",
+   "scene": 29,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "They don't remove all noise; they're best for reducing continuous, low-frequency, constant-tone sounds.",
+   "scene": 33,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Constant noises like the low hums of jet engines on airplanes are easier for headphones to recognize and cancel",
+   "scene": 35,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "designed to reduce predictable, steady noises like airplane engine hum, not complex varying sounds like voices",
+   "scene": 36,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "when compared to sudden, random sounds like people talking.",
+   "scene": 38,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "more difficult for ANC technology to block because the sound is often gone",
+   "scene": 40,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "In practice, noise cancelation is hard to do and far from perfect.",
+   "scene": 45,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "One of the big drawbacks of noise-cancelling headphones is that they need batteries to power their",
+   "scene": 47,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Aware Mode lets in some ambient sounds so you're always in tune with your environment",
+   "scene": 50,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  },
+  {
+   "claim": "Hansen traces it back to experiments with telephones in 1878",
+   "scene": 52,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  }
+ ]
+}

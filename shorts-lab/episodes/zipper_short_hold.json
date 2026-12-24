@@ -1,0 +1,132 @@
+{
+ "title": "Pull All You Like",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why You Can't Pull a Zipper Apart #shorts",
+  "description": "Hooks, hollows and one wedge.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#zipper"
+  ],
+  "tags": [
+   "how zippers work",
+   "zipper",
+   "zipper slider",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "zipper",
+   "title": [
+    "PULL ALL",
+    "YOU LIKE"
+   ],
+   "narration": "Grab both sides of a closed zipper and pull as hard as you like. It holds. But one little slider opens it in about a second. Here's why that works."
+  },
+  {
+   "template": "zp_teeth",
+   "bg": "kitchen",
+   "chapter": "HOOKED IN",
+   "title": [
+    "HOOK AND",
+    "HOLLOW"
+   ],
+   "narration": "HowStuffWorks says every tooth combines a hook and a hollow, and the two rows are offset, so each hook settles into a hollow on the other side.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "zp_pull",
+   "bg": "kitchen",
+   "chapter": "IT HOLDS",
+   "title": [
+    "VERY",
+    "SECURE"
+   ],
+   "narration": "It says the interlocking teeth form an incredibly secure bond, and it's very difficult to separate them by pulling the two strips apart.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "zp_tooth",
+   "bg": "micro",
+   "chapter": "THE TRICK",
+   "title": [
+    "TIP IT",
+    "OFF"
+   ],
+   "mode": "open",
+   "narration": "The slider wins with a wedge.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "zp_tooth",
+   "bg": "micro",
+   "chapter": "THE TRICK",
+   "title": [
+    "TIP IT",
+    "OFF"
+   ],
+   "mode": "open",
+   "narration": "HowStuffWorks says it pushes on the slanted edges of the hooks, pivoting each tooth off the tooth below it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "zipper",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know what's inside the slider that closes it again. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A zipper track is made up of dozens of teeth, each of which combines a hook and a hollow.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The strips are offset from each other, so each hollow settles onto a hook in sequence.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In a well-made zipper, the interlocking teeth form an incredibly secure bond",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "it is very difficult to separate the teeth by pulling the two strips apart.",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "But the slide can easily separate the teeth, using a simple plow-shaped wedge.",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When the slide is pulled down, the wedge pushes against the slanted edges of the hooks,",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "pivoting each tooth off of the tooth below it.",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "source": "HowStuffWorks"
+  }
+ ]
+}

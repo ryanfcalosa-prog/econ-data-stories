@@ -126,7 +126,7 @@
     desc: 'Mid-video second question that opens the next half. Big object, Moli asks.',
     fields: { bg: 'bg', title: 'lines', object: 'object' },
     draw(p, tl, d, t, L) {
-      let st = `<circle cx="540" cy="360" r="${300 + 20 * Math.sin(t * 3)}" fill="url(#burst)"/>` + obj(p.object, 540, 360, 380 * eb(seg(tl, 0, 0.35)), { t, mood: 'sly' });
+      let st = `<circle cx="540" cy="360" r="${300 + 20 * Math.sin(t * 3)}" fill="url(#burst)"/>` + `<g transform="rotate(${7 * Math.sin(t * 2.1)} 540 360) translate(${20 * Math.sin(t * 2.9 + 1)} ${16 * Math.sin(t * 1.7)})">` + obj(p.object, 540, 360, 380 * eb(seg(tl, 0, 0.35)), { t, mood: 'sly' }) + '</g>';
       st += MK.qmarks(t, [[110, 230, 130], [900, 180, 110]]);
       const over = moliAt(L, t, { k: seg(tl, 0.05, 0.6), look: [0, -16], tilt: 8, brow: 6, bubble: seg(tl, 0.5, 0.9), bubbleX: 70, bubbleY: -290 })
         + MK.title(L, p.title, seg(tl, 0, 0.3), { grad: 'titleQ' });

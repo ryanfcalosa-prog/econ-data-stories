@@ -1,0 +1,116 @@
+{
+ "title": "Why Not Voices?",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Noise Cancelling Can't Stop Voices #shorts",
+  "description": "Steady hum vs sudden talk.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#headphones"
+  ],
+  "tags": [
+   "noise cancelling headphones",
+   "active noise cancellation",
+   "how do noise cancelling headphones work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "WHY NOT",
+    "VOICES?"
+   ],
+   "narration": "Noise-cancelling headphones can make a jet engine almost disappear, yet you can still hear the person next to you talking. That's not a flaw. It's simply how the trick works."
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "STEADY HUM",
+   "title": [
+    "MADE FOR",
+    "HUM"
+   ],
+   "mode": "hum",
+   "narration": "Explain that Stuff says these headphones are designed for predictable, steady noises like airplane engine hum, not complex varying sounds like voices.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "nc_mix",
+   "bg": "kitchen",
+   "chapter": "SUDDEN VOICES",
+   "title": [
+    "TOO",
+    "RANDOM"
+   ],
+   "mode": "voice",
+   "narration": "SoundGuys says constant noises are much easier for headphones to recognize and cancel than sudden, random sounds like people talking nearby.",
+   "source": "SoundGuys"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "THE SEAL",
+   "title": [
+    "THE",
+    "CUSHION"
+   ],
+   "mode": "tight",
+   "narration": "So higher, sudden sounds are left mostly to the cushion around your ear.",
+   "source": "Sonos"
+  },
+  {
+   "template": "nc_seal",
+   "bg": "kitchen",
+   "chapter": "THE SEAL",
+   "title": [
+    "THE",
+    "CUSHION"
+   ],
+   "mode": "tight",
+   "narration": "Sonos says passive blocking, like ear muffs, is best at drowning out high-frequency sounds.",
+   "source": "Sonos"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "headphone",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know how a tiny speaker can make the world quieter by adding even more sound. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "designed to reduce predictable, steady noises like airplane engine hum, not complex varying sounds like voices",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Constant noises like the low hums of jet engines on airplanes are easier for headphones to recognize and cancel",
+   "scene": 3,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "when compared to sudden, random sounds like people talking.",
+   "scene": 3,
+   "url": "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380",
+   "source": "SoundGuys"
+  },
+  {
+   "claim": "passive noise blocking methods (like ear muffs) are best at drowning out high-frequency sounds",
+   "scene": 4,
+   "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
+   "source": "Sonos"
+  }
+ ]
+}

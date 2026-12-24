@@ -1,0 +1,137 @@
+{
+ "title": "Push to Lock",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "How a Padlock Snaps Shut Without a Key #shorts",
+  "description": "Angled latches and a spring.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#locks"
+  ],
+  "tags": [
+   "how locks work",
+   "pin tumbler lock",
+   "padlock",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "PUSH TO",
+    "LOCK"
+   ],
+   "narration": "You can snap a padlock shut with one push, no key needed. But opening it again takes the right key. Here's what's happening inside that little metal body."
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE LATCHES",
+   "title": [
+    "NOTCHES AND",
+    "LATCHES"
+   ],
+   "mode": "locked",
+   "b": "latches",
+   "narration": "The Engineering Mindset says the shackle has two notches, and two latches with angled ends fit into them, pushed outward by a spring.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "CLICK",
+   "title": [
+    "CLICK"
+   ],
+   "mode": "close",
+   "b": "latches",
+   "narration": "Push the shackle down and, thanks to those angled ends, it can slide past the latches until the spring forces them into the notches.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE KEY",
+   "title": [
+    "THE",
+    "POP"
+   ],
+   "mode": "open",
+   "b": "latches",
+   "narration": "To open it, the right key turns a small cam.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "lk_pad",
+   "bg": "kitchen",
+   "chapter": "THE KEY",
+   "title": [
+    "THE",
+    "POP"
+   ],
+   "mode": "open",
+   "b": "latches",
+   "narration": "It says the cam pulls the latch arms inward, and a spring under the long end pushes the shackle out.",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why only one key can turn that lock. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "On the inside surface of the shackle we will find two notches.",
+   "scene": 2,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "The outermost ends of the latches are angled and will fit into the notches of the shackle.",
+   "scene": 2,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "A spring sits inside the lock and will push against each latch, forcing it outwards.",
+   "scene": 2,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "To lock the padlock we simply align the end of the shackle with the hole in the lock body and push these together.",
+   "scene": 3,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "When the cam rotates its shape causes the latch arms to pull inwards against the spring,",
+   "scene": 4,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "a spring is placed under the longest end of the shackle, within the lock main body.",
+   "scene": 4,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  },
+  {
+   "claim": "This will push the shackle out making it easier to use.",
+   "scene": 4,
+   "url": "https://theengineeringmindset.com/how-padlocks-work/",
+   "source": "The Engineering Mindset"
+  }
+ ]
+}

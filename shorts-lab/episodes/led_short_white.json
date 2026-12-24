@@ -1,0 +1,113 @@
+{
+ "title": "Not Really White",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why No LED Chip Is Actually White #shorts",
+  "description": "One color per chip.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#led"
+  ],
+  "tags": [
+   "led",
+   "light bulb",
+   "how do led bulbs work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "NOT REALLY",
+    "WHITE"
+   ],
+   "narration": "An LED bulb looks white, but no chip inside it is naturally white. Each tiny chip shines in nearly a single color of its own. So where does the white come from?"
+  },
+  {
+   "template": "ld_drop",
+   "bg": "micro",
+   "chapter": "ONE COLOR",
+   "title": [
+    "GAP SETS",
+    "COLOR"
+   ],
+   "mode": "blue",
+   "a": "big gap, blue",
+   "narration": "Each chip's color comes from a tiny drop. HowStuffWorks says the size of the gap an electron falls across determines the color of the light.",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "THE COATING",
+   "title": [
+    "A YELLOW",
+    "COAT"
+   ],
+   "a": "blue chip",
+   "b": "white",
+   "narration": "So bulbs use a coating.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "THE COATING",
+   "title": [
+    "A YELLOW",
+    "COAT"
+   ],
+   "a": "blue chip",
+   "b": "white",
+   "narration": "ENERGY STAR says phosphor is a yellowish material that covers some LEDs, turning part of the light into other colors.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "ld_white",
+   "bg": "kitchen",
+   "chapter": "THE MIX",
+   "title": [
+    "RED, GREEN",
+    "AND BLUE"
+   ],
+   "mode": "rgb",
+   "narration": "The other trick is mixing. The Department of Energy says light from red, green and blue LEDs can be mixed together.",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "light_bulb",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why that same white bulb never burns out like the old ones. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The size of the gap determines the frequency of the photon – in other words, it determines the color of the light.",
+   "scene": 2,
+   "url": "https://electronics.howstuffworks.com/led.htm",
+   "source": "HowStuffWorks (LEDs)"
+  },
+  {
+   "claim": "Phosphor is a yellowish material that covers some LEDs.",
+   "scene": 3,
+   "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+   "source": "ENERGY STAR"
+  },
+  {
+   "claim": "Color-mixed systems, in which light from multiple monochromatic LEDs (e.g., red, green, and blue) is mixed",
+   "scene": 5,
+   "url": "https://www.energy.gov/eere/ssl/led-basics",
+   "source": "U.S. Department of Energy"
+  }
+ ]
+}

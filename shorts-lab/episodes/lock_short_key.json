@@ -1,0 +1,107 @@
+{
+ "title": "Only Your Key",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Only Your Key Opens Your Lock #shorts",
+  "description": "The pins decide.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#locks"
+  ],
+  "tags": [
+   "how locks work",
+   "pin tumbler lock",
+   "padlock",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "ONLY",
+    "YOUR KEY"
+   ],
+   "narration": "Your key and your neighbor's key look almost the same, but only yours opens your door. The reason is hidden deep inside the lock, in a neat row of tiny spring-loaded pins."
+  },
+  {
+   "template": "lk_cut",
+   "bg": "kitchen",
+   "chapter": "PINS IN THE WAY",
+   "title": [
+    "BLOCKED"
+   ],
+   "mode": "none",
+   "narration": "With no key in, Wikipedia says the pins straddle the shear point, where the plug meets the casing, so the plug can't rotate.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_pin",
+   "bg": "micro",
+   "chapter": "JUST RIGHT",
+   "title": [
+    "EXACTLY",
+    "RIGHT"
+   ],
+   "mode": "right",
+   "narration": "The right key lifts each pin stack exactly enough. Wikipedia says the pins rise and align exactly at the shear point.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "lk_try",
+   "bg": "kitchen",
+   "chapter": "ONE KEY",
+   "title": [
+    "ONE KEY,",
+    "ONE LOCK"
+   ],
+   "narration": "That's why keys are cut differently.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "lk_try",
+   "bg": "kitchen",
+   "chapter": "ONE KEY",
+   "title": [
+    "ONE KEY,",
+    "ONE LOCK"
+   ],
+   "narration": "Explain that Stuff says every key has a slightly different profile of raised areas, so it fits only the lock it's meant for.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "locked",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know how a padlock snaps shut without a key. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "When the key is not in the lock, the pins straddle the shear point, preventing the plug from rotating.",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the pins will rise causing them to align exactly at the shear point.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Every key has a slightly different profile of raised areas so it fits only the lock it's intended to.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/yalelock.html",
+   "source": "Explain that Stuff"
+  }
+ ]
+}

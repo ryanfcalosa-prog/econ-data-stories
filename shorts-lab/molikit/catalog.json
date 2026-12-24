@@ -1360,6 +1360,90 @@
    },
    "custom": true
   },
+  "wh_tank": {
+   "desc": "Water heaters: a tank water heater cut open and drawn large. A foam-lined steel tank holds water: hot (red) on top, cold (blue) at the bottom. A dip tube carries cold water from the top inlet down to the floor of the tank, a short heat-out pipe takes water from the very top, a gas burner glows under the tank with a flue up the middle, and an anode rod hangs in the water. Default: the burner heats the bottom and warm blobs rise to the top. mode draw: a tap is open; hot water leaves from the top toward a shower head while cold water pours in at the bottom, so the blue layer climbs until the shower turns blue. mode standby: nothing flows; heat leaks out through the tank wall as faint wisps and the burner flicks back on. mode parts: small tags name the dip tube, heat-out pipe, anode rod and relief valve.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_heat": {
+   "desc": "Water heaters: the heat source drawn close up. Default (gas): blue burner flames under the curved floor of the tank, heat arrows rising into the water, and exhaust puffs climbing a flue pipe up the middle of the tank. mode elec: no flame; two electric heating elements poke in from the side of the tank at different heights, each glowing red in turn, with warm halos around them.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_thermo": {
+   "desc": "Water heaters: a big thermostat dial on the side of the tank. The dial runs from low to high with the setting from field a (in °F) shown as a big number; the needle wobbles toward the setting. A small burner icon beside it glows while the water is below the setting and goes dark once it gets there, then lights again as the water cools.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_anode": {
+   "desc": "Water heaters: inside the tank, drawn close. A long anode rod (magnesium or aluminum around a steel core wire) hangs in the water beside the steel tank wall. Small rust-red specks drift through the water and go for the rod, not the wall: the rod gets pitted and thinner while the wall stays clean. mode worn: the rod is eaten down to its bare core wire, so the specks start landing on the tank wall instead and rust spots grow there.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_sediment": {
+   "desc": "Water heaters: the floor of the tank drawn close, with the burner flame underneath. Grains of sediment settle out of the water and pile up on the tank floor. Heat arrows from the flame climb through the floor; above a thin layer most reach the water, while mode thick shows a deep layer that blocks many of them, like a blanket between the flame and the water.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_tankless": {
+   "desc": "Water heaters: a tankless heater for contrast: a slim box on a wall with a pipe that zigzags through a glowing heater. Blue water enters at the bottom, turns red as it passes the heater and leaves at the top in a steady stream; there is no stored tank of water.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wh_size": {
+   "desc": "Water heaters: a tank in outline filling up, layer by layer, with plain one-gallon jugs, beside a big number from field a (the size in gallons).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "ka_row": {
    "desc": "Kitchen list: a counter with 13 appliance outlines; a glow sweeps along lighting each one (mode cards: one card flips up big; mode end: all lit, the oven glows and pulses; value text above the oven).",
    "fields": {
@@ -3416,6 +3500,7 @@
   "blob_brown": "round brown particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "blob_teal": "round teal particle with a face: use for any molecule, chemical, enzyme, cell, germ or atom (give it a label)",
   "fridge": "refrigerator, front view (freezer on top)",
+  "water_heater": "tank water heater (tall white tank, pipes on top, burner glow below)",
   "microwave_oven": "countertop microwave oven (front view)",
   "corn_kernel": "raw popcorn kernel (unpopped corn seed)",
   "corn_kernel_dry": "dried-out, wrinkled corn kernel",

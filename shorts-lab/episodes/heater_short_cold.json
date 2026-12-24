@@ -1,0 +1,108 @@
+{
+  "title": "Why It Goes Cold",
+  "format": "short",
+  "faces": false,
+  "youtube": {
+    "title": "Why Your Hot Shower Turns Cold #shorts",
+    "description": "The cold water is climbing.\n\nFull video: {LONG_URL}",
+    "hashtags": [
+      "#shorts",
+      "#science",
+      "#home"
+    ],
+    "tags": [
+      "how water heaters work",
+      "water heater",
+      "hot water",
+      "molipedia"
+    ]
+  },
+  "scenes": [
+    {
+      "template": "hook",
+      "bg": "kitchen",
+      "hero": "water_heater",
+      "title": [
+        "WHY IT",
+        "GOES COLD"
+      ],
+      "narration": "You're halfway through a great hot shower, and then, without warning, the water goes cold."
+    },
+    {
+      "template": "question",
+      "bg": "kitchen",
+      "object": "water_heater",
+      "title": [
+        "DID IT",
+        "BREAK?"
+      ],
+      "narration": "Your water heater didn't break. It simply ran out of hot water for now. So how does a full tank run out?"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT OUT THE TOP",
+      "title": [
+        "OUT THE",
+        "TOP"
+      ],
+      "mode": "draw",
+      "narration": "HowStuffWorks says hot water leaves the tank from a heat-out pipe near the top, where the hottest water collects.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD IN BELOW",
+      "title": [
+        "IN AT THE",
+        "BOTTOM"
+      ],
+      "mode": "draw",
+      "narration": "Penn State says that as hot water is used, cold water comes in through a dip tube and fills the bottom of the tank.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE COLD CLIMBS",
+      "title": [
+        "THE COLD",
+        "ARRIVES"
+      ],
+      "mode": "draw",
+      "narration": "So the cold layer keeps rising as you shower. When it reaches that pipe at the top, cold water is what comes out of your shower head.",
+      "source": "Penn State / HowStuffWorks"
+    },
+    {
+      "template": "outro",
+      "bg": "kitchen",
+      "hero": "water_heater",
+      "title": [
+        "FULL VIDEO",
+        "BELOW"
+      ],
+      "narration": "Moli also wants to know about the metal rod inside the tank that slowly rots away on purpose. Full video below."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Suspended toward the top of the tank's interior, the heat-out pipe allows the hot water to exit the water heater.",
+      "scene": 3,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Water exiting the water heater at the top is always the hottest in the tank at any given moment",
+      "scene": 3,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "When hot water is used, cold water enters through a dip tube and fills the bottom of the tank.",
+      "scene": 4,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    }
+  ]
+}

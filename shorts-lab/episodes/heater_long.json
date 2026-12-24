@@ -1,0 +1,909 @@
+{
+  "title": "How Water Heaters Work",
+  "format": "long",
+  "faces": false,
+  "youtube": {
+    "title": "How Does a Water Heater Keep Hot Water Ready?",
+    "description": "Cold water goes in at the bottom, hot water leaves from the top, and a metal rod corrodes so the tank does not. Plus why the hot water runs out.",
+    "hashtags": [
+      "#science",
+      "#home",
+      "#howitworks"
+    ],
+    "tags": [
+      "how water heaters work",
+      "water heater",
+      "hot water",
+      "molipedia"
+    ]
+  },
+  "scenes": [
+    {
+      "template": "hook",
+      "bg": "kitchen",
+      "hero": "water_heater",
+      "title": [
+        "HOT WATER",
+        "ON TAP"
+      ],
+      "narration": "Turn on the hot tap and it's there in seconds, ready and waiting. Somewhere in your basement or garage, a big metal can has been keeping it hot all day."
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE TANK",
+      "title": [
+        "A DRUM",
+        "OF WATER"
+      ],
+      "mode": "parts",
+      "narration": "HowStuffWorks keeps it simple: a water heater is basically a drum filled with water, with a heating mechanism on the bottom or inside.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE TANK",
+      "title": [
+        "ALWAYS",
+        "READY"
+      ],
+      "narration": "Wikipedia describes the storage kind as a cylindrical container that keeps water continuously hot and ready to use. That's the whole promise: hot water before you ask.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "wh_size",
+      "bg": "kitchen",
+      "chapter": "THE TANK",
+      "title": [
+        "A LOT OF",
+        "WATER"
+      ],
+      "a": "40-60",
+      "narration": "And it's not a small drum. HowStuffWorks says a typical tank holds 40 to 60 gallons of hot water, waiting for the next shower or sink full of dishes.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_size",
+      "bg": "kitchen",
+      "chapter": "THE TANK",
+      "title": [
+        "HOT AND",
+        "COLD"
+      ],
+      "narration": "That's a lot of water to keep warm around the clock. The clever part is how the tank keeps the hot water and the cold water from simply mixing."
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE TANK",
+      "title": [
+        "GAS OR",
+        "ELECTRIC"
+      ],
+      "narration": "The heat can come from different places. HowStuffWorks lists electricity, burner oil and natural gas as common energy sources for heating the water.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD GOES IN",
+      "title": [
+        "THE DIP",
+        "TUBE"
+      ],
+      "mode": "draw",
+      "narration": "Start with the cold water. HowStuffWorks says water enters the heater through the dip tube, which starts at the top of the tank.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD GOES IN",
+      "title": [
+        "STRAIGHT",
+        "TO THE FLOOR"
+      ],
+      "mode": "draw",
+      "narration": "But it doesn't stay at the top. HowStuffWorks says the dip tube feeds cold water from your home's lines all the way down to the bottom of the tank.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD GOES IN",
+      "title": [
+        "DOWN THE",
+        "TUBE"
+      ],
+      "mode": "draw",
+      "narration": "iFixit says the same thing: incoming cold water gets channeled directly to the bottom of the tank through that long tube.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD GOES IN",
+      "title": [
+        "HEATED",
+        "FIRST"
+      ],
+      "mode": "draw",
+      "narration": "Why go all the way down? iFixit says it makes sure the new cold water gets heated thoroughly before it eventually leaves out the top.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "COLD GOES IN",
+      "title": [
+        "FILL FROM",
+        "BELOW"
+      ],
+      "mode": "draw",
+      "narration": "Penn State puts it in one line: when hot water is used, cold water comes in through the dip tube and fills the bottom of the tank.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "FIRE",
+        "BELOW"
+      ],
+      "narration": "Now the heat. iFixit says gas water heaters are powered by a burner at the bottom of the tank, right underneath that fresh cold water.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "BURNER AND",
+        "CHIMNEY"
+      ],
+      "narration": "HowStuffWorks calls it a burner and chimney system. The flame heats the floor of the tank, and the burned gases need a way out.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "UP THE",
+        "MIDDLE"
+      ],
+      "narration": "iFixit says the exhaust gases leave through a vent pipe that runs up the center of the tank, straight through the water.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "THE FLUE",
+        "VENT"
+      ],
+      "narration": "Penn State describes the sequence: the main burner ignites, and the exhaust fumes rise up through the flue vent toward the chimney.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "OUT THE",
+        "TOP"
+      ],
+      "narration": "It says that at the top, an outlet to the chimney connects to the flue, so the exhaust gases have a clear path to escape from the heater.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "NO",
+        "FLAME"
+      ],
+      "mode": "elec",
+      "narration": "Electric tanks skip the flame. HowStuffWorks says electric water heaters have heating elements inside the tank, sitting right in the water.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "DIFFERENT",
+        "HEIGHTS"
+      ],
+      "mode": "elec",
+      "narration": "iFixit says there are usually two or three electric coils, inserted into the side of the tank at different heights.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_heat",
+      "bg": "micro",
+      "chapter": "THE HEAT",
+      "title": [
+        "ONE EACH"
+      ],
+      "mode": "elec",
+      "narration": "HowStuffWorks adds that some electric water heaters give each element its own thermostat, so each coil can switch on when its part of the tank cools.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_thermo",
+      "bg": "kitchen",
+      "chapter": "THE THERMOSTAT",
+      "title": [
+        "THE",
+        "BOSS"
+      ],
+      "a": "120",
+      "narration": "Something has to decide when to heat. HowStuffWorks says the thermostat controls the temperature of the water inside the tank.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_thermo",
+      "bg": "kitchen",
+      "chapter": "THE THERMOSTAT",
+      "title": [
+        "A SETTING"
+      ],
+      "a": "180",
+      "narration": "It says you can normally set it anywhere between 120 and 180 degrees Fahrenheit, which is 49 to 82 degrees Celsius.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_thermo",
+      "bg": "kitchen",
+      "chapter": "THE THERMOSTAT",
+      "title": [
+        "ON UNTIL",
+        "HOT"
+      ],
+      "a": "120",
+      "narration": "Then the rule is simple. HowStuffWorks says the burner or element stays on until the water reaches that temperature, and then it switches off.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE THERMOSTAT",
+      "title": [
+        "AND",
+        "WAIT"
+      ],
+      "mode": "standby",
+      "narration": "After that, the tank just sits and waits. When the water cools a little, the heat comes back on, and the cycle repeats all day long.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "question",
+      "bg": "kitchen",
+      "object": "water_heater",
+      "title": [
+        "WHY DOES IT",
+        "RUN OUT?"
+      ],
+      "narration": "So cold water goes in at the bottom and the heat comes from below. Moli wonders: how does only hot water come out, and why does it ever run out?"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "IT",
+        "RISES"
+      ],
+      "narration": "Here's the key. HowStuffWorks says that as the water heats, it rises to the top of the tank. The warmest water ends up floating above the cooler water.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "IN",
+        "LAYERS"
+      ],
+      "narration": "So the tank sorts itself out: hot water on top, cold water at the bottom, and the change from one to the other somewhere in between.",
+      "source": "HowStuffWorks / Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "THE EXIT",
+        "IS UP TOP"
+      ],
+      "mode": "parts",
+      "narration": "That's where the exit is. HowStuffWorks says the heat-out pipe hangs toward the top of the tank and lets the hot water leave the heater.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "IT DOES",
+        "THE REST"
+      ],
+      "narration": "It says the position of the heat-out pipe at the top of the tank does the rest. No pump is needed to sort hot from cold.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "HOTTEST",
+        "ON TOP"
+      ],
+      "narration": "HowStuffWorks says the water leaving at the top is always the hottest water in the tank at any given moment.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "HOT RISES",
+      "title": [
+        "PUSHED",
+        "UP"
+      ],
+      "mode": "draw",
+      "narration": "iFixit adds that cold water coming in at the bottom pushes the already-hot water up to the top, where the outlet is waiting.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "RUNNING OUT",
+      "title": [
+        "A LONG",
+        "SHOWER"
+      ],
+      "mode": "draw",
+      "narration": "Now take a long shower. Hot water leaves from the top, and the same amount of cold water pours in at the bottom to replace it.",
+      "source": "HowStuffWorks / Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "RUNNING OUT",
+      "title": [
+        "THE COLD",
+        "CLIMBS"
+      ],
+      "mode": "draw",
+      "narration": "The cold layer keeps climbing. Leave the tap open long enough and it reaches the heat-out pipe at the top, and that's when your shower turns cold.",
+      "source": "Penn State / HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "RUNNING OUT",
+      "title": [
+        "HEATING",
+        "BACK UP"
+      ],
+      "narration": "Then the burner or element keeps working until the whole tank reaches its setting again, and the hot water comes back.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "STANDING BY",
+      "title": [
+        "LEAKING",
+        "HEAT"
+      ],
+      "mode": "standby",
+      "narration": "Even when nobody's using it, the tank is working. Wikipedia says heat escapes through the tank wall, the water cools, and the heating system kicks in again.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "STANDING BY",
+      "title": [
+        "STANDBY",
+        "LOSSES"
+      ],
+      "mode": "standby",
+      "narration": "Penn State says these standby losses make up 10 to 20 percent of a household's yearly water heating costs.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "STANDING BY",
+      "title": [
+        "A FOAM",
+        "COAT"
+      ],
+      "mode": "standby",
+      "a": "foam coat",
+      "narration": "To slow that down, HowStuffWorks says the outside of the tank is covered in an insulating material like polyurethane foam.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "STANDING BY",
+      "title": [
+        "SLOWER",
+        "COOLING"
+      ],
+      "mode": "standby",
+      "narration": "iFixit says that layer of insulation keeps the hot water from cooling down quickly, so the burner doesn't have to fire up as often.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_tankless",
+      "bg": "kitchen",
+      "chapter": "NO TANK",
+      "title": [
+        "HEAT AS",
+        "IT FLOWS"
+      ],
+      "narration": "Some homes skip the tank. Wikipedia says tankless heaters are high-power units that heat water instantly as it flows through the device.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "wh_tankless",
+      "bg": "kitchen",
+      "chapter": "NO TANK",
+      "title": [
+        "NOTHING",
+        "STORED"
+      ],
+      "narration": "With nothing stored, there's no big tank sitting there cooling off between showers. The water only gets hot when a tap is open.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "A ROD",
+        "INSIDE"
+      ],
+      "narration": "Back to the tank. A steel can full of water all day sounds like a rust problem. HowStuffWorks says an anode rod hangs in the tank to help slow corrosion.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "WHAT IT'S",
+        "MADE OF"
+      ],
+      "narration": "HowStuffWorks says the rod is made of magnesium or aluminum, wrapped around a steel core wire that holds it together.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "LESS",
+        "NOBLE"
+      ],
+      "narration": "iFixit says the rod is made of a less noble metal than steel, such as aluminum, magnesium or zinc. That means it gives up its metal more easily.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "ROD",
+        "FIRST"
+      ],
+      "narration": "So the water goes after the rod first. iFixit says that leaves the tank's inner lining alone, at least while the rod lasts.",
+      "source": "iFixit"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "A METAL",
+        "BODYGUARD"
+      ],
+      "narration": "Penn State says the anode attracts the corrosive elements in the water, sacrificing itself to protect the tank. It's a bodyguard made of metal.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "SACRIFICIAL",
+        "ANODE"
+      ],
+      "narration": "Engineers have a name for this kind of part. Wikipedia calls it a sacrificial anode, and says magnesium ones are used in water heaters.",
+      "source": "Wikipedia"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "YEARS, NOT",
+        "FOREVER"
+      ],
+      "mode": "worn",
+      "narration": "Penn State says most anode rods last four to six years, depending on the pH and purity of the water in your area.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANODE ROD",
+      "title": [
+        "USED",
+        "UP"
+      ],
+      "mode": "worn",
+      "narration": "Once the rod is eaten down to its core, there's nothing left to take the hit, and the water starts working on the steel tank instead.",
+      "source": "iFixit / Penn State"
+    },
+    {
+      "template": "wh_sediment",
+      "bg": "micro",
+      "chapter": "THE BOTTOM",
+      "title": [
+        "SEDIMENT"
+      ],
+      "narration": "Something else collects at the bottom: sediment. HowStuffWorks says the drain valve near the bottom of the tank can be used to empty it and remove sediment.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_sediment",
+      "bg": "micro",
+      "chapter": "THE BOTTOM",
+      "title": [
+        "A GRITTY",
+        "BLANKET"
+      ],
+      "mode": "thick",
+      "narration": "Penn State says that if too much sediment builds up, it acts as an insulator and reduces the efficiency. The flame has to heat through a layer of grit first.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "ONE MORE PART",
+      "title": [
+        "A RELIEF",
+        "VALVE"
+      ],
+      "mode": "parts",
+      "narration": "One more part sits on top. HowStuffWorks says the pressure-relief valve is a safety device that keeps the pressure inside the tank within safe limits.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "ONE MORE PART",
+      "title": [
+        "THE SAFETY",
+        "VALVE"
+      ],
+      "mode": "parts",
+      "narration": "Penn State calls the temperature and pressure relief valve by far the most important safety device on a water heater.",
+      "source": "Penn State"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE ANSWER",
+      "title": [
+        "IN LOW,",
+        "OUT HIGH"
+      ],
+      "mode": "draw",
+      "narration": "So here's the answer. Cold water goes down the dip tube to the bottom, and hot water leaves from a pipe at the very top.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_tank",
+      "bg": "kitchen",
+      "chapter": "THE ANSWER",
+      "title": [
+        "HOT",
+        "RISES"
+      ],
+      "narration": "Heat comes from below, the hot water rises, and a thermostat switches the heat on and off to hold your setting.",
+      "source": "HowStuffWorks"
+    },
+    {
+      "template": "wh_anode",
+      "bg": "micro",
+      "chapter": "THE ANSWER",
+      "title": [
+        "THE ROD",
+        "TAKES IT"
+      ],
+      "narration": "And hidden inside, a metal rod quietly corrodes so the tank around it doesn't have to.",
+      "source": "Penn State"
+    },
+    {
+      "template": "outro",
+      "bg": "kitchen",
+      "hero": "water_heater",
+      "title": [
+        "TANK OR",
+        "TANKLESS?"
+      ],
+      "narration": "Here's one for you. Which do you think wastes more heat, a full tank sitting hot all night, or a tankless heater? Tell us in the comments."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "it's basically a drum filled with water and equipped with a heating mechanism on the bottom or inside",
+      "scene": 2,
+      "url": "https://home.howstuffworks.com/water-heater.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "These consist of a cylindrical vessel or container that keeps water continuously hot and ready to use.",
+      "scene": 3,
+      "url": "https://en.wikipedia.org/wiki/Water_heating",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "holds 40 to 60 gallons (151 to 227 liters) of hot water",
+      "scene": 4,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Common energy sources for heating up water include electricity, burner oil and natural gas",
+      "scene": 6,
+      "url": "https://home.howstuffworks.com/water-heater.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Water enters the water heater through the dip tube at the top of the tank",
+      "scene": 7,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The dip tube feeds cold water from your home's water lines to the bottom of the tank's interior",
+      "scene": 8,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Incoming cold water gets directly channeled to the bottom of the tank via a dip tube",
+      "scene": 9,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "it ensures that incoming cold water is heated thoroughly before it eventually exits out the top",
+      "scene": 10,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "When hot water is used, cold water enters through a dip tube and fills the bottom of the tank.",
+      "scene": 11,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "Gas water heaters are powered by a burner at the bottom of the tank",
+      "scene": 12,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "Gas water heaters use a burner and chimney system instead.",
+      "scene": 13,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The exhaust gases produced by the burner get expelled through a vent pipe that runs up the center of the tank",
+      "scene": 14,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "The main burner ignites, and the exhaust fumes rise up through the flue vent.",
+      "scene": 15,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "At the top, an outlet to the chimney is connected to a flue, allowing exhaust gases to escape.",
+      "scene": 16,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "Electric water heaters have heating elements inside the tank to heat the water.",
+      "scene": 17,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "two or three electric coils that are inserted into the side of the tank at varying heights",
+      "scene": 18,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "Some electric water heaters have a separate thermostat for each element.",
+      "scene": 19,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "A water heater's thermostat controls the temperature of the water inside the tank.",
+      "scene": 20,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Normally, you can set the temperature anywhere between 120 and 180 degrees Fahrenheit (49 to 82 degrees Celsius).",
+      "scene": 21,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The heating mechanism, either a burner or an element, stays on until the water reaches temperature.",
+      "scene": 22,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "heat escapes through the tank wall and the water cools down, activating the heating system to heat the water back up.",
+      "scene": 23,
+      "url": "https://en.wikipedia.org/wiki/Water_heating",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "As the water heats, it rises to the top of the tank.",
+      "scene": 25,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Suspended toward the top of the tank's interior, the heat-out pipe allows the hot water to exit the water heater.",
+      "scene": 27,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The position of the heat-out pipe at the top of the tank does the rest.",
+      "scene": 28,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Water exiting the water heater at the top is always the hottest in the tank at any given moment",
+      "scene": 29,
+      "url": "https://home.howstuffworks.com/water-heater2.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "it forces the already-hot water to the top where the outlet is",
+      "scene": 30,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "These standby losses represent 10 to 20 percent of a household's annual water heating costs.",
+      "scene": 35,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "The exterior of the tank is covered in an insulating material like polyurethane foam.",
+      "scene": 36,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "A layer of insulation built around the tank keeps the hot water from rapidly cooling down",
+      "scene": 37,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "These high-power water heaters instantly heat water as it flows through the device.",
+      "scene": 38,
+      "url": "https://en.wikipedia.org/wiki/Water_heating",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "suspended in the water heater tank to help retard corrosion",
+      "scene": 40,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "Made of magnesium or aluminum with a steel core",
+      "scene": 41,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The rod is made out of a less noble metal than steel (aluminium, magnesium, or zinc)",
+      "scene": 42,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "which results in the water attacking the anode rod first, leaving the inner lining alone.",
+      "scene": 43,
+      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+      "source": "iFixit"
+    },
+    {
+      "claim": "Like a lighting rod the anode attracts the corrosive elements in the water, sacrificing itself to protect the tank.",
+      "scene": 44,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "A galvanic anode, or sacrificial anode, is the main component of a galvanic",
+      "scene": 45,
+      "url": "https://en.wikipedia.org/wiki/Galvanic_anode",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "although it is also used on boats in fresh water and in water heaters",
+      "scene": 45,
+      "url": "https://en.wikipedia.org/wiki/Galvanic_anode",
+      "source": "Wikipedia"
+    },
+    {
+      "claim": "Most anode rods will last 4 - 6 years, but this depends on the pH and purity of the water.",
+      "scene": 46,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "Located near the bottom of the exterior housing, the drain valve makes it easy to empty the tank",
+      "scene": 48,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "to replace the elements, remove sediment or move the tank to another location",
+      "scene": 48,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "If too much sediment builds up it will act as an insulator reducing the efficiency.",
+      "scene": 49,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    },
+    {
+      "claim": "This safety device keeps the pressure inside the water heater within safe limits.",
+      "scene": 50,
+      "url": "https://home.howstuffworks.com/water-heater1.htm",
+      "source": "HowStuffWorks"
+    },
+    {
+      "claim": "The temperature and pressure relief valve is by far the most important safety device in water heaters.",
+      "scene": 51,
+      "url": "https://courses.ems.psu.edu/egee102/node/2348",
+      "source": "Penn State"
+    }
+  ]
+}

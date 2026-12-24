@@ -1,0 +1,17 @@
+{
+  "title": "The Counterweight Does the Lifting",
+  "format": "short",
+  "faces": false,
+  "youtube": {"title": "The Elevator Motor Barely Lifts You #shorts", "description": "A heavy counterweight balances the car, so the motor only moves the difference. Full video: {LONG_URL}", "hashtags": ["#shorts", "#physics", "#elevators"], "tags": ["counterweight", "elevator", "molipedia"]},
+  "scenes": [
+    {"template": "hook", "bg": "city", "title": ["THE MOTOR", "IS LAZY"], "hero": "elevator", "mood": "sly", "narration": "Plot twist: the motor barely lifts you. Something heavy is doing most of the work."},
+    {"template": "el_shaft", "bg": "city", "chapter": "LOOK UP", "title": ["A HEAVY", "PARTNER"], "mode": "top", "a": "COUNTERWEIGHT", "b": "HOIST ROPES", "narration": "Above the car, ropes run over a wheel and down to a stack of iron blocks: the counterweight, riding its own rails in the shaft.", "source": "HowStuffWorks"},
+    {"template": "el_balance", "bg": "lab", "chapter": "BALANCE", "title": ["A LEVEL", "SEESAW"], "mode": "match", "a": "NEARLY EVEN", "b": "AVERAGE CROWD", "narration": "It is sized to nearly match the car with an average crowd aboard. Car up, weight down. They trade places like a seesaw."},
+    {"template": "el_balance", "bg": "lab", "chapter": "THE SAVINGS", "title": ["ONLY THE", "DIFFERENCE"], "mode": "effort", "a": "SMALL PUSH", "b": "PLUS FRICTION", "narration": "So the motor only fights the difference between the sides, plus friction. That is why a modest motor can move a room full of people."},
+    {"template": "el_balance", "bg": "lab", "chapter": "FULL CAR", "title": ["HEAVY SIDE", "SINKS"], "mode": "heavy", "a": "MOTOR LIFTS", "b": "WEIGHT SINKS", "narration": "Pack the car and the motor really lifts. Empty it, and the sinking counterweight helps haul the car up. Gravity is the unpaid intern."},
+    {"template": "outro", "bg": "city", "title": ["WHO LIFTS", "YOU?"], "hero": "elevator", "narration": "Next ride, thank the iron blocks. Moli wants the full story? It is linked below."}
+  ],
+  "claims": [
+    {"claim": "The ropes that lift the car are also connected to a counterweight.", "scene": 2, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"}
+  ]
+}

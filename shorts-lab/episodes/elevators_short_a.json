@@ -1,0 +1,18 @@
+{
+  "title": "Why an Elevator Can't Just Fall",
+  "format": "short",
+  "faces": false,
+  "youtube": {"title": "Why an Elevator Can't Just Fall #shorts", "description": "Several ropes, a spring-applied brake, a speed governor, and rail-gripping safeties. Full video: {LONG_URL}", "hashtags": ["#shorts", "#engineering", "#elevators"], "tags": ["elevator safety", "elevator brake", "molipedia"]},
+  "scenes": [
+    {"template": "hook", "bg": "city", "title": ["CAN IT", "FALL?"], "hero": "elevator", "mood": "wow", "narration": "Ever wonder what holds this box up? It is not a lone rope and a prayer."},
+    {"template": "el_ropes", "bg": "lab", "chapter": "MANY ROPES", "title": ["SEVERAL", "STEEL ROPES"], "mode": "share", "a": "SHARED LOAD", "b": "STEEL ROPES", "narration": "The car hangs from several steel ropes sharing the load. The rope system itself is the front line of defense, with backups behind it.", "source": "HowStuffWorks"},
+    {"template": "el_brake", "bg": "lab", "chapter": "THE BRAKE", "title": ["SPRINGS", "CLAMP SHUT"], "mode": "off", "a": "SPRINGS WIN", "b": "POWER: OPEN", "narration": "At the machine, springs clamp a brake onto the motor shaft. Electricity only holds it open, so a power cut clamps it shut automatically.", "source": "HowStuffWorks"},
+    {"template": "el_governor", "bg": "lab", "chapter": "TOO FAST?", "title": ["A SPEED", "REFEREE"], "mode": "trip", "a": "GOVERNOR TRIPS", "b": "SAFETIES READY", "narration": "If the car ever moves too fast, a spinning governor trips steel jaws called safeties, ready to bite the guide rails."},
+    {"template": "el_safety", "bg": "lab", "chapter": "THE GRIP", "title": ["JAWS ON", "RAILS"], "mode": "grab", "a": "RAILS HOLD", "b": "CAR STOPS", "narration": "The jaws grab rails bolted to the building, not the ropes, so the car can stop even with no ropes at all."},
+    {"template": "outro", "bg": "city", "title": ["FULL VIDEO", "BELOW"], "hero": "elevator", "narration": "Ropes, springs, and jaws, all watching out for you. Moli rides happy. Full story below."}
+  ],
+  "claims": [
+    {"claim": "The first line of defense is the rope system itself.", "scene": 2, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
+    {"claim": "With this design, the brakes will automatically clamp shut if the elevator loses power.", "scene": 3, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"}
+  ]
+}

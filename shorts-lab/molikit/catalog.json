@@ -795,6 +795,125 @@
    },
    "custom": true
   },
+  "el_shaft": {
+   "desc": "Elevator: building cutaway with car and counterweight trading height over a sheave; modes ride/top/rails.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_sheave": {
+   "desc": "Elevator: motor-driven traction sheave with moving ropes; mode grip shows a groove pinch inset.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_balance": {
+   "desc": "Elevator: seesaw balance of car and counterweight; modes meet/weight/match/effort/heavy/light tilt the beam.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_ropes": {
+   "desc": "Elevator: several hoist ropes sharing the load; mode build shows a strand cross-section inset.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_governor": {
+   "desc": "Elevator: spinning flyweight speed governor; mode trip swings weights wide and clamps the governor rope.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_safety": {
+   "desc": "Elevator: rail-gripping safety jaws; mode ride rolls freely, mode grab clamps the guide rail.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_brake": {
+   "desc": "Elevator: fail-safe spring brake on the motor shaft; mode on holds pads open with magnets, mode off clamps shut.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_demo": {
+   "desc": "Elevator: Otis safety demo; mode cut cycles rope-cut and catch, bow tips the hat, catch zooms the spring and pawl.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "el_layers": {
+   "desc": "Elevator: stacked safety layers with a scanning highlight that cycles through the rows.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "text_list": "text_list"
+   },
+   "custom": true
+  },
+  "el_doors": {
+   "desc": "Elevator: car at a floor; mode call pulses the button, mode open slides the doors apart and shut.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "fr_door": {
    "desc": "Fridge: door opens at night, light floods out, cold air spills to the floor, then a label.",
    "fields": {

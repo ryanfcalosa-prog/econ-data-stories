@@ -1588,6 +1588,90 @@
    },
    "custom": true
   },
+  "gp_orbit": {
+   "desc": "GPS: Earth in the middle with tilted orbit rings around it and satellites gliding along them, each going round twice a day. mode view: a phone on the ground with four satellites above it, a dashed line from each one down to the phone.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_signal": {
+   "desc": "GPS: one satellite high on the left sends a stream of signal pulses down to a phone on the right; each pulse carries a little tag with a clock face (the time it was sent) and a dot (where the satellite was). mode listen: the phone only receives, a crossed-out arrow shows it needs to send nothing back, and many phones nearby pick up the same pulses.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_time": {
+   "desc": "GPS: a pulse leaves a satellite on the left while a stopwatch starts; it races along a long ruler to a phone on the right, the stopwatch stops when it lands, and the travel time times the speed of light turns into the distance shown on the ruler.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_clock": {
+   "desc": "GPS: on the left, a satellite carrying a big gold atomic clock that ticks perfectly evenly; on the right, a phone with a small quartz clock whose hand wobbles a little fast or slow. mode reset: each time a new signal arrives, the phone clock is nudged back into line with the satellite clock.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_sphere": {
+   "desc": "GPS: the idea of trilateration, drawn flat. A distance from one satellite puts you somewhere on a big circle around it; a second circle from another satellite crosses it; a third circle narrows it to one spot, where a pin drops. mode two: only two satellites, so the circles cross at two points, one high in space and one on the ground, and the ground one is picked.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_error": {
+   "desc": "GPS: what blurs the fix. A pulse comes down from a satellite and slows as it crosses a thick hazy band of atmosphere, the dashes bunching up. mode city: in a street of tall buildings, one pulse goes straight to the phone and a second bounces off a tower and arrives late, and the map pin jitters between two spots.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "gp_relat": {
+   "desc": "GPS: Einstein and the satellite clocks. A satellite clock high up and an identical clock on the ground tick side by side; the satellite hand creeps ahead a little more each turn. mode fix: before launch the satellite clock is set to run a touch slow, so in orbit the two stay together. mode drift: with no fix, a map pin slides farther from the true spot as a day goes by.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "nc_wave": {
    "desc": "Headphones: sound as squeezed air. A speaker cone on the left pushes back and forth; rows of air dots in front of it bunch together (squeezes) and spread apart, and those bands travel right toward an ear. A wavy line above the dots shows the same pattern. mode loud: the cone moves further, the bunches are tighter and the wave is taller.",
    "fields": {

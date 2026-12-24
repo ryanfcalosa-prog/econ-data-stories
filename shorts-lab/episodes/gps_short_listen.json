@@ -1,0 +1,24 @@
+{
+ "title": "It Only Listens",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Your Phone Never Talks to GPS Satellites #shorts", "description": "It just listens.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#tech"], "tags": ["how gps works", "gps", "satellites", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "space", "hero": "satellite", "title": ["IT NEVER", "TALKS BACK"], "narration": "Your phone finds you with GPS without sending the satellites a single message. It doesn't need to talk to them at all. So how does it know where you are?"},
+  {"template": "gp_signal", "bg": "space", "chapter": "LISTENING", "title": ["IT JUST", "LISTENS"], "mode": "listen", "narration": "NIST says GPS satellites constantly broadcast signals carrying their time and position. Explain that Stuff calls it a broadcast system: the receiver just listens.", "source": "NIST / Explain that Stuff"},
+  {"template": "gp_signal", "bg": "space", "chapter": "EVERYONE", "title": ["NO LIMIT", "ON USERS"], "mode": "listen", "narration": "That's why any number of people can use it at once. A broadcast can't get overloaded, just like a radio station.", "source": "Explain that Stuff"},
+  {"template": "gp_time", "bg": "space", "chapter": "TIME IT", "title": ["TIME IS", "DISTANCE"], "narration": "The phone times how long each signal took to arrive, then multiplies by the speed of light to get how far away each satellite is.", "source": "HowStuffWorks"},
+  {"template": "gp_sphere", "bg": "space", "chapter": "WHERE THEY MEET", "title": ["THAT", "IS YOU"], "narration": "HowStuffWorks calls the next step trilateration: the distances from several satellites only meet at one spot, and that's you.", "source": "HowStuffWorks"},
+  {"template": "outro", "bg": "space", "hero": "satellite", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why GPS would drift miles off every day without a fix from Einstein. Full video below."}
+ ],
+ "claims": [
+  {"claim": "The GPS satellites are constantly broadcasting signals with their time and position over Earth.", "scene": 2, "url": "https://www.nist.gov/node/1875741", "source": "NIST"},
+  {"claim": "a broadcast system", "scene": 2, "url": "https://explainthatstuff.com/howgpsworks.html", "source": "Explain that Stuff"},
+  {"claim": "The receiver \"listens out\" for these signals", "scene": 2, "url": "https://explainthatstuff.com/howgpsworks.html", "source": "Explain that Stuff"},
+  {"claim": "any number of people can use it at once, anywhere they happen to be.", "scene": 3, "url": "https://explainthatstuff.com/howgpsworks.html", "source": "Explain that Stuff"},
+  {"claim": "The receiver can figure out how far the GPS signal has traveled by timing how long it took the signal to arrive.", "scene": 4, "url": "https://electronics.howstuffworks.com/gps.htm", "source": "HowStuffWorks"},
+  {"claim": "The receiver multiplies this time by the speed of light to determine how far the signal traveled.", "scene": 4, "url": "https://electronics.howstuffworks.com/gps.htm", "source": "HowStuffWorks"},
+  {"claim": "This operation is based on a simple mathematical principle called trilateration.", "scene": 5, "url": "https://electronics.howstuffworks.com/gps.htm", "source": "HowStuffWorks"},
+  {"claim": "If you know the distance to a third satellite, you get a third sphere, which intersects with this circle at two points.", "scene": 5, "url": "https://electronics.howstuffworks.com/gps.htm", "source": "HowStuffWorks"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Thanks Einstein",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "Why GPS Needs Einstein #shorts", "description": "Satellite clocks run fast.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#tech"], "tags": ["how gps works", "gps", "satellites", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "space", "hero": "satellite", "title": ["THANKS,", "EINSTEIN"], "narration": "Your phone's map only works because someone took Einstein seriously. Without his relativity, GPS would put you in the wrong place within a day."},
+  {"template": "gp_clock", "bg": "space", "chapter": "PERFECT CLOCKS", "title": ["ATOMIC", "CLOCKS"], "narration": "GPS runs on time. NIST says each satellite carries several atomic clocks that keep time to within three billionths of a second.", "source": "NIST"},
+  {"template": "gp_relat", "bg": "space", "chapter": "RUNNING FAST", "title": ["TIME RUNS", "FASTER"], "narration": "But Physics Today says the weaker gravity up there makes satellite clocks run faster than identical clocks on the ground. Time really does pass differently.", "source": "Physics Today"},
+  {"template": "gp_relat", "bg": "space", "chapter": "ONE DAY", "title": ["MILES", "OFF"], "mode": "drift", "narration": "Left alone, it says, errors building up in just one day would throw navigation off by more than 11 kilometers.", "source": "Physics Today"},
+  {"template": "gp_relat", "bg": "space", "chapter": "THE FIX", "title": ["SET", "SLOW"], "mode": "fix", "narration": "So every satellite clock has its rate adjusted before launch, set to run slow on purpose so it matches clocks on the ground.", "source": "Physics Today"},
+  {"template": "outro", "bg": "space", "hero": "satellite", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know how your phone finds you without ever talking to a satellite. Full video below."}
+ ],
+ "claims": [
+  {"claim": "Each of these satellites has several atomic clocks aboard.", "scene": 2, "url": "https://www.nist.gov/node/1875741", "source": "NIST"},
+  {"claim": "These clocks keep time very accurately (to within three billionths of a second)", "scene": 2, "url": "https://www.nist.gov/node/1875741", "source": "NIST"},
+  {"claim": "causes clocks in GPS satellites to run faster than otherwise identical clocks on the ground", "scene": 3, "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system", "source": "Physics Today"},
+  {"claim": "satellite clock errors building up in just one day would cause navigational errors of more than 11 km,", "scene": 4, "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system", "source": "Physics Today"},
+  {"claim": "Nowadays the rate of every orbiting GPS clock is adjusted by this", "scene": 5, "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system", "source": "Physics Today"},
+  {"claim": "So the net frequency correction for a GPS satellite is negative,", "scene": 5, "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system", "source": "Physics Today"}
+ ]
+}

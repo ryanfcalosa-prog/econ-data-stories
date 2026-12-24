@@ -3631,6 +3631,90 @@
    },
    "custom": true
   },
+  "vc_straw": {
+   "desc": "Vacuum cleaner: the straw idea. A glass of soda with a straw; when the air at the top of the straw is lowered, the blue air dots outside press down on the drink and push it up the straw. mode vac: the same idea with a vacuum hose over a carpet, where outside air pushes crumbs into the low-pressure hose.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_fan": {
+   "desc": "Vacuum cleaner: a cutaway of the body. An electric motor spins a fan with angled blades; the fan shoves air out of the exhaust port on the right, so the space behind it has fewer air dots (lower pressure) than the crowded room outside, and air rushes in through the intake on the left to fill the gap. mode ports: the intake and exhaust openings glow and are labeled.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_bag": {
+   "desc": "Vacuum cleaner: the bag as a filter. Dirty air flows into a cloth bag; brown dirt specks stay inside while clean blue air dots pass through the woven wall and out. mode full: the bag is packed with dirt, the air arrows going in shrink and slow down, and the flow out becomes a trickle.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_brush": {
+   "desc": "Vacuum cleaner: the brush roll seen from the side. A belt from a small motor spins a roller with bristles over carpet fibers; the bristles flick dirt up out of the pile and the airflow carries it into the vacuum head.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_cyclone": {
+   "desc": "Vacuum cleaner: a bagless cyclone bin, a clear cone. Dirty air enters at the top and whirls round in a spiral; the heavier dust is flung outward to the wall, slides down into the bin, and the cleaner air leaves through the middle at the top. mode multi: a row of several small cones spinning faster beside one big one.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_nozzle": {
+   "desc": "Vacuum cleaner: why the narrow attachment pulls harder. On the left, a wide floor head with slow, spread-out air arrows; on the right, a thin crevice tool where the same air squeezes through a small gap, so the arrows bunch up and race, lifting crumbs out of a tight corner.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_history": {
+   "desc": "Vacuum cleaner: early machines. A big horse-drawn cleaning wagon parked outside a house with long hoses snaking in through a window, and a big year from field a beside it. mode bellows: an older hand-pumped cleaner, a person squeezing bellows up and down to make suction.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "wm_load": {
    "desc": "Washer: a front-loading washer; a white shirt with a green grass stain flies in an arc into the open door. mode spin: the door is shut and the drum turns with clothes inside; clean: the shirt comes back out with no stain.",
    "fields": {

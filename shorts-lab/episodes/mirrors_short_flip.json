@@ -1,0 +1,121 @@
+{
+ "title": "Why Mirrors Flip Front to Back",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does Text Look Backward in a Mirror? #shorts",
+  "description": "A mirror does not reverse left and right. It reverses front and back. Here is the paper test.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#mirrors",
+   "#physics"
+  ],
+  "tags": [
+   "why mirrors reverse text",
+   "mirror front back",
+   "how mirrors work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "WHY DOES",
+    "TEXT FLIP?"
+   ],
+   "narration": "Your shirt text looks backward in the mirror. But your head is still on top. What is the mirror actually flipping?"
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "FRONT TO BACK",
+   "title": [
+    "NOT LEFT",
+    "OR RIGHT"
+   ],
+   "mode": "flip",
+   "a": "front",
+   "b": "back",
+   "narration": "It is not flipping left and right. A mirror switches front and back, like a rubber stamp pressed on paper."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "THE PAPER TEST",
+   "title": [
+    "HOLD IT",
+    "UP"
+   ],
+   "mode": "rotate",
+   "a": "front",
+   "b": "back",
+   "narration": "Write your name on paper and hold it up. The mirror shows the back of the sheet, so the letters look reversed."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "SEE THE BACK",
+   "title": [
+    "THROUGH THE",
+    "PAPER"
+   ],
+   "mode": "translucent",
+   "a": "front of sheet",
+   "b": "back of sheet",
+   "narration": "With thin paper, you are seeing the back of the letters. That is why text looks backward in the glass."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "living_room",
+   "chapter": "SAME SIDE",
+   "title": [
+    "RIGHT HAND",
+    "STAYS RIGHT"
+   ],
+   "mode": "left",
+   "a": "your right",
+   "b": "image right",
+   "narration": "Raise your right hand. The image raises the hand on the same side of the mirror. Nothing crossed over."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "VIRTUAL IMAGE",
+   "title": [
+    "BEHIND THE",
+    "GLASS"
+   ],
+   "mode": "virtual",
+   "a": "virtual",
+   "b": "behind glass",
+   "narration": "The image is virtual. It sits behind the glass because your brain traces the reflected rays back to where they seem to meet."
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "WHAT DO YOU",
+    "SEE?"
+   ],
+   "narration": "So the mirror is not flipping left and right. It is showing you the other side of the light. What do you see?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The truth is that a mirror doesn't really reverse left and right. What mirrors switch is front and back, like a printing press or a rubber stamp.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror2.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "The image behind the mirror is called a virtual image because it cannot be projected onto a screen.",
+   "scene": 6,
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+   "source": "OpenStax University Physics"
+  }
+ ]
+}

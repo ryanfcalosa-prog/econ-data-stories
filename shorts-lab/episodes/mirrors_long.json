@@ -1,0 +1,836 @@
+{
+ "title": "How Does a Mirror Actually Work?",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Mirrors Work (It's Not Left and Right)",
+  "description": "A mirror is glass plus a thin metal layer, but that simple stack creates a virtual image, flips front to back, and can even make a two-way window. Here is the physics behind the bathroom mirror.",
+  "hashtags": [
+   "#science",
+   "#mirrors",
+   "#physics"
+  ],
+  "tags": [
+   "how mirrors work",
+   "mirror physics",
+   "virtual image",
+   "two-way mirror",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "WHY DOES A",
+    "MIRROR FLIP?"
+   ],
+   "narration": "You look in a mirror and your shirt text is backward. But your head is still on top. What is the mirror actually doing?"
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "THE BACKING",
+   "title": [
+    "GLASS PLUS",
+    "METAL"
+   ],
+   "mode": "back",
+   "a": "glass",
+   "b": "metal backing",
+   "narration": "A common mirror is a sheet of glass with a thin metallic backing. Light comes through the glass, hits the metal, and comes back."
+  },
+  {
+   "template": "mi_scatter",
+   "bg": "lab",
+   "chapter": "SMOOTH VS ROUGH",
+   "title": [
+    "WHY A",
+    "CLEAR IMAGE"
+   ],
+   "mode": "diffuse",
+   "a": "smooth",
+   "b": "rough",
+   "narration": "A mirror is smooth enough that light reflects in a predictable direction. A rough wall scatters light, so it shows no clear image."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "lab",
+   "chapter": "THE LAW",
+   "title": [
+    "ANGLE IN",
+    "ANGLE OUT"
+   ],
+   "mode": "law",
+   "a": "angle in",
+   "b": "angle out",
+   "narration": "The law of reflection says the angle coming in always equals the angle going out. Both angles are measured from an imaginary line."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "lab",
+   "chapter": "THE NORMAL",
+   "title": [
+    "MEASURE FROM",
+    "THE NORMAL"
+   ],
+   "mode": "normal",
+   "a": "normal line",
+   "b": "angles",
+   "narration": "That imaginary line is called the normal. It sticks straight out from the surface, so the two angles can be compared fairly."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "SAME SIZE",
+   "title": [
+    "SAME SIZE",
+    "AS YOU"
+   ],
+   "mode": "size",
+   "a": "object",
+   "b": "image",
+   "narration": "A flat mirror makes an image that is upright and the same size as the object. It does not make you taller or wider."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "SAME DISTANCE",
+   "title": [
+    "AS FAR BEHIND"
+   ],
+   "mode": "distance",
+   "a": "object distance",
+   "b": "image distance",
+   "narration": "The image appears as far behind the mirror as you stand in front of it. Move closer, and the image moves closer too."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "lab",
+   "chapter": "VIRTUAL IMAGE",
+   "title": [
+    "RAYS ONLY",
+    "SEEM TO MEET"
+   ],
+   "mode": "virtual",
+   "a": "real rays",
+   "b": "virtual image",
+   "narration": "The reflected rays spread out toward your eye. Your brain traces them back, and they seem to meet behind the glass. That is a virtual image."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "lab",
+   "chapter": "TRACE IT BACK",
+   "title": [
+    "WHERE THE",
+    "IMAGE SITS"
+   ],
+   "mode": "trace",
+   "a": "trace back",
+   "b": "behind glass",
+   "narration": "Trace each reflected ray straight back behind the mirror. The lines cross at the same spot. That spot is where the image appears to be."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "FRONT TO BACK",
+   "title": [
+    "NOT LEFT",
+    "OR RIGHT"
+   ],
+   "mode": "flip",
+   "a": "front",
+   "b": "back",
+   "narration": "The mirror does not really reverse left and right. What it switches is front and back, like a rubber stamp pressed onto paper."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "TURN THE PAGE",
+   "title": [
+    "TURN IT",
+    "AROUND"
+   ],
+   "mode": "rotate",
+   "a": "front",
+   "b": "back",
+   "narration": "Write your name on paper and hold it up. The mirror shows the back of the sheet. Turn the paper around and the letters look backward."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "SEE THE BACK",
+   "title": [
+    "THROUGH THE",
+    "PAPER"
+   ],
+   "mode": "translucent",
+   "a": "front of sheet",
+   "b": "back of sheet",
+   "narration": "With thin paper, the mirror shows the back of the letters. That is why text looks reversed. You are seeing the sheet from the other side."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "living_room",
+   "chapter": "LEFT OR RIGHT",
+   "title": [
+    "SAME SIDE",
+    "STILL"
+   ],
+   "mode": "left",
+   "a": "your left",
+   "b": "image left",
+   "narration": "Raise your left hand. The image raises the hand that is on the same side of the mirror as your real left hand. The apparent swap comes from turning around to face the glass."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "living_room",
+   "chapter": "UP AND DOWN",
+   "title": [
+    "UP STAYS",
+    "UP"
+   ],
+   "mode": "upside",
+   "a": "up",
+   "b": "down",
+   "narration": "Up and down do not reverse. Your head stays above your feet. The mirror only changes the direction that points into and out of the glass."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "FLAT MIRROR",
+   "title": [
+    "SIMPLE RULES"
+   ],
+   "mode": "compare",
+   "a": "plane mirror",
+   "b": "virtual image",
+   "narration": "A flat mirror is simple: same size, same distance, upright, and virtual. Those rules describe nearly every bathroom mirror you use."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "FLAT CHECK",
+   "title": [
+    "FOUR RULES",
+    "TO CHECK"
+   ],
+   "mode": "compare",
+   "a": "upright",
+   "b": "virtual",
+   "narration": "You can check a flat mirror with simple questions: Is the image upright? Is it the same size? Is it the same distance? Is it virtual?"
+  },
+  {
+   "template": "mi_scatter",
+   "bg": "lab",
+   "chapter": "SPECULAR",
+   "title": [
+    "SMOOTH",
+    "REFLECTION"
+   ],
+   "mode": "specular",
+   "a": "smooth",
+   "b": "clear image",
+   "narration": "A mirror gives specular reflection. The surface is smooth enough that light reflects without scattering, so the image stays clear."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "SAME SIDE",
+   "title": [
+    "HOLD UP",
+    "YOUR HAND"
+   ],
+   "mode": "hand",
+   "a": "right hand",
+   "b": "same side",
+   "narration": "Raise your right hand in front of a mirror. The image raises the hand on the same side of the mirror as your right hand. Nothing crossed over."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "WHY IT FEELS",
+   "title": [
+    "YOU TURNED",
+    "TO FACE IT"
+   ],
+   "mode": "rotate",
+   "a": "you face mirror",
+   "b": "image faces you",
+   "narration": "It feels like a swap because you turned around to face the mirror. Your image is facing back toward you, not standing behind you."
+  },
+  {
+   "template": "myth",
+   "bg": "living_room",
+   "chapter": "THE MYTH",
+   "title": [
+    "MIRRORS FLIP",
+    "LEFT AND RIGHT"
+   ],
+   "hero": "mirror",
+   "myth": "Flips left and right",
+   "fact": "Flips front and back",
+   "narration": "The myth is that a mirror reverses left and right. The fact is that it reverses front and back, and your brain does the rest."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "PLANE RULES",
+   "title": [
+    "UPRIGHT,",
+    "SAME SIZE"
+   ],
+   "mode": "size",
+   "a": "upright",
+   "b": "same size",
+   "narration": "Back to a flat mirror. It is upright, the same size as the object, and as far behind the glass as the object is in front."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "VIRTUAL AGAIN",
+   "title": [
+    "NO REAL",
+    "RAYS BEHIND"
+   ],
+   "mode": "virtual",
+   "a": "virtual",
+   "b": "same distance",
+   "narration": "The image is virtual because no real light rays meet behind the mirror. They only appear to meet when you trace them back."
+  },
+  {
+   "template": "question",
+   "bg": "living_room",
+   "object": "mirror",
+   "title": [
+    "THEN WHY DOES",
+    "TEXT LOOK WRONG?"
+   ],
+   "narration": "So if the mirror does not flip left and right, why does writing look backward? And what changes when the mirror is curved?"
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "CURVED MIRRORS",
+   "title": [
+    "BEND THE",
+    "SURFACE"
+   ],
+   "mode": "convex",
+   "a": "convex",
+   "b": "concave",
+   "narration": "Curve the surface and the rules change. A convex mirror bulges outward. A concave mirror curves inward, like the inside of a spoon."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "CONVEX VIEW",
+   "title": [
+    "WIDER",
+    "VIEW"
+   ],
+   "mode": "convex",
+   "a": "wider angle",
+   "b": "smaller image",
+   "narration": "A convex mirror reflects a wider angle near its edges. The image is smaller than real life, so you can see more of the road or the store aisle."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "city",
+   "chapter": "PASSENGER SIDE",
+   "title": [
+    "OBJECTS ARE",
+    "CLOSER"
+   ],
+   "mode": "convex",
+   "a": "smaller",
+   "b": "wider view",
+   "narration": "That is why a passenger-side mirror says objects are closer than they appear. The wide view is useful, but the image is compressed."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "CONCAVE FOCUS",
+   "title": [
+    "LIGHT TO",
+    "A POINT"
+   ],
+   "mode": "concave",
+   "a": "parallel rays",
+   "b": "focal point",
+   "narration": "A concave mirror can bounce parallel light to a specific area in front of it. That area is called the focal point."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "FOCAL POINT",
+   "title": [
+    "WHERE RAYS",
+    "CROSS"
+   ],
+   "mode": "concave",
+   "a": "focus",
+   "b": "image flips",
+   "narration": "At the focal point, the reflected rays cross. That is the boundary where a concave mirror stops magnifying and starts turning the image over."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "FAR AND NEAR",
+   "title": [
+    "FLIP AND",
+    "MAGNIFY"
+   ],
+   "mode": "focus",
+   "a": "far: upside down",
+   "b": "near: magnified",
+   "narration": "From far away, a concave mirror makes an upside-down image. Move closer than the focal point, and the image flips and grows larger."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "bathroom",
+   "chapter": "SHAVING MIRROR",
+   "title": [
+    "A CLOSE",
+    "MAGNIFIER"
+   ],
+   "mode": "focus",
+   "a": "close object",
+   "b": "larger image",
+   "narration": "A shaving mirror uses that close-up trick. Your face sits inside the focal point, so the image is upright and magnified."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "CONVEX EDGE",
+   "title": [
+    "EDGES BEND",
+    "MORE"
+   ],
+   "mode": "convex",
+   "a": "wide angle",
+   "b": "small image",
+   "narration": "The curve is doing the work. Near the edges, the bulging surface reflects light out at wider angles, so more of the scene fits in view."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "city",
+   "chapter": "CONVEX STORE",
+   "title": [
+    "CONVEX IN",
+    "THE STORE"
+   ],
+   "mode": "convex",
+   "a": "wide view",
+   "b": "smaller image",
+   "narration": "Convex mirrors show a wide view in stores, parking garages, and on cars. They trade size for coverage."
+  },
+  {
+   "template": "mi_curved",
+   "bg": "lab",
+   "chapter": "CONCAVE TELESCOPE",
+   "title": [
+    "CONCAVE IN",
+    "A TELESCOPE"
+   ],
+   "mode": "concave",
+   "a": "focus",
+   "b": "image",
+   "narration": "Concave mirrors gather light to a focus. Telescopes use that ability to collect faint light from distant objects."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "PARTLY SILVERED",
+   "title": [
+    "BOTH MIRROR",
+    "AND WINDOW"
+   ],
+   "mode": "bright",
+   "a": "thin coating",
+   "b": "glass",
+   "narration": "A two-way mirror is not magic. It is glass with a very thin, lightly reflective coating, so some light reflects and some passes through.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "BRIGHT SIDE",
+   "title": [
+    "REFLECTION",
+    "WINS"
+   ],
+   "mode": "bright",
+   "a": "bright room",
+   "b": "dark room",
+   "narration": "When the room on your side is bright, its light reflected off the glass is strong. You mostly see yourself."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "DARK SIDE",
+   "title": [
+    "THE OTHER",
+    "ROOM"
+   ],
+   "mode": "bright",
+   "a": "dark room",
+   "b": "see through",
+   "narration": "From the dark room, the bright room's light passes through the glass. The dark side sees through, while the bright side sees a mirror."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "LIGHTING",
+   "title": [
+    "NOT A",
+    "SECRET DOOR"
+   ],
+   "mode": "bright",
+   "a": "lighting",
+   "b": "no magic",
+   "narration": "Change the lighting and the effect changes. A two-way mirror is just a balance of reflected light and transmitted light."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "EQUAL LIGHT",
+   "title": [
+    "A WINDOW",
+    "AGAIN"
+   ],
+   "mode": "even",
+   "a": "equal light",
+   "b": "clear glass",
+   "narration": "If both rooms are equally bright, the glass stops looking like a mirror. It looks like a window, and people on both sides can see each other."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "THE FINGER TEST",
+   "title": [
+    "LIGHTS OFF",
+    "TEST"
+   ],
+   "mode": "bright",
+   "a": "bright side",
+   "b": "dark side",
+   "narration": "A quick check for a two-way mirror: darken your side, or cup your hands against the glass. If a lit room appears behind it, it is a two-way mirror."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "THE LIT SIDE",
+   "title": [
+    "THE LIT SIDE",
+    "WINDOW"
+   ],
+   "mode": "bright",
+   "a": "bright",
+   "b": "dark",
+   "narration": "A two-way mirror only looks like a mirror from the bright side. From the dark side, it looks like a window into the lit room."
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "SILVERING",
+   "title": [
+    "A THIN",
+    "METAL SKIN"
+   ],
+   "mode": "back",
+   "a": "glass",
+   "b": "silver or aluminum",
+   "narration": "Modern mirrors are made by coating the back of a sheet of glass with a thin layer of silver or aluminum. The metal does the reflecting."
+  },
+  {
+   "template": "mi_history",
+   "bg": "lab",
+   "chapter": "1835",
+   "title": [
+    "THE SILVER",
+    "PROCESS"
+   ],
+   "year": 1835,
+   "a": "silver solution",
+   "b": "glass",
+   "narration": "Justus von Liebig invented the silvering process in 1835. His method used a chemical reaction to deposit silver onto glass.",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "LIGHT PATH",
+   "title": [
+    "IN, OUT,",
+    "IN AGAIN"
+   ],
+   "mode": "back",
+   "a": "through glass",
+   "b": "off metal",
+   "narration": "In a back-silvered mirror, light passes through the glass, reflects off the metal, and passes through the glass again on its way out."
+  },
+  {
+   "template": "mi_ghost",
+   "bg": "lab",
+   "chapter": "GHOST IMAGE",
+   "title": [
+    "A FAINT",
+    "EXTRA IMAGE"
+   ],
+   "a": "front surface",
+   "b": "main image",
+   "narration": "The front surface of the glass reflects a little light too. That creates a faint extra image beside the main reflection, called a ghost."
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "FRONT-SURFACE",
+   "title": [
+    "NO GHOST",
+    "FOR OPTICS"
+   ],
+   "mode": "front",
+   "a": "coating on front",
+   "b": "no ghost",
+   "narration": "Optical instruments often put the reflective coating on the front surface. Then light never enters the glass, so there is no ghost image."
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "OPTICS",
+   "title": [
+    "COAT THE",
+    "FRONT"
+   ],
+   "mode": "front",
+   "a": "front coating",
+   "b": "sharp image",
+   "narration": "In optics, a front-surface mirror avoids ghosting entirely. The trade-off is that the coating is exposed and must be handled with care."
+  },
+  {
+   "template": "mi_edge",
+   "bg": "lab",
+   "chapter": "THE EDGE",
+   "title": [
+    "GLASS,",
+    "METAL, PAINT"
+   ],
+   "a": "glass",
+   "b": "metal",
+   "narration": "Look at the edge of a mirror and you can see its layers: glass, a thin metal coating, and often a protective paint behind it."
+  },
+  {
+   "template": "mi_scatter",
+   "bg": "lab",
+   "chapter": "DIFFUSE",
+   "title": [
+    "ROUGH",
+    "SURFACE"
+   ],
+   "mode": "diffuse",
+   "a": "rough",
+   "b": "scattered light",
+   "narration": "A painted wall gives diffuse reflection. Its tiny rough bumps send light in many directions, so you see color and texture but no clear image."
+  },
+  {
+   "template": "mi_silver",
+   "bg": "lab",
+   "chapter": "THE ANSWER",
+   "title": [
+    "GLASS PLUS",
+    "METAL"
+   ],
+   "mode": "back",
+   "a": "glass",
+   "b": "metal",
+   "narration": "The answer is simple. A mirror is glass with a reflective metal layer. It sends light back in a predictable direction."
+  },
+  {
+   "template": "mi_ray",
+   "bg": "lab",
+   "chapter": "THE RULE",
+   "title": [
+    "ANGLE IN",
+    "EQUALS OUT"
+   ],
+   "mode": "law",
+   "a": "angle in",
+   "b": "angle out",
+   "narration": "The law of reflection still rules. The angle in equals the angle out, and a flat mirror keeps the image upright and the same size."
+  },
+  {
+   "template": "mi_swap",
+   "bg": "living_room",
+   "chapter": "FRONT TO BACK",
+   "title": [
+    "NOT A LEFT",
+    "RIGHT FLIP"
+   ],
+   "mode": "flip",
+   "a": "front",
+   "b": "back",
+   "narration": "So the mirror is not flipping left and right. It is flipping front and back. That small change explains the backward text."
+  },
+  {
+   "template": "mi_flat",
+   "bg": "lab",
+   "chapter": "PLANE MIRROR",
+   "title": [
+    "SAME SIZE",
+    "SAME DISTANCE"
+   ],
+   "mode": "distance",
+   "a": "upright",
+   "b": "same distance",
+   "narration": "A flat mirror keeps the image upright and the same size. It also places the image as far behind the glass as the object is in front."
+  },
+  {
+   "template": "mi_scatter",
+   "bg": "lab",
+   "chapter": "SPECULAR",
+   "title": [
+    "SMOOTH VS",
+    "ROUGH"
+   ],
+   "mode": "specular",
+   "a": "smooth",
+   "b": "rough",
+   "narration": "Smooth surfaces preserve direction. Rough surfaces scatter it. That is the difference between a mirror and a painted wall."
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "WHAT DO YOU",
+    "SEE?"
+   ],
+   "narration": "Next time you check a mirror, remember: it is showing you the other side of the light. What do you see?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The conventional modern mirror is usually nothing more than a sheet of glass attached to a thin layer of metallic backing.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "Light is diffused when it reflects from a rough surface.",
+   "scene": 3,
+   "url": "https://openstax.org/books/physics/pages/16-1-reflection",
+   "source": "OpenStax Physics"
+  },
+  {
+   "claim": "The incoming angle, called the angle of incidence, is always equal to the angle leaving the surface, or the angle of reflection.",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror2.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "Images in a plane mirror are the same size as the object",
+   "scene": 6,
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+   "source": "OpenStax University Physics"
+  },
+  {
+   "claim": "the distance PB from the object to the mirror is the same as the distance BQ from the mirror to the image",
+   "scene": 7,
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+   "source": "OpenStax University Physics"
+  },
+  {
+   "claim": "The image behind the mirror is called a virtual image because it cannot be projected onto a screen.",
+   "scene": 8,
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+   "source": "OpenStax University Physics"
+  },
+  {
+   "claim": "The truth is that a mirror doesn't really reverse left and right. What mirrors switch is front and back, like a printing press or a rubber stamp.",
+   "scene": 10,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror2.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "With a smooth surface, light reflects without disturbing the incoming image. This is called specular reflection.",
+   "scene": 17,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror2.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "A convex mirror, which bulges outward, reflects at a wider angle near its edges than at its center, creating a slightly distorted image that's smaller than actual size.",
+   "scene": 25,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "The smaller size of the images means that you can see more with these surfaces, hence their use in safety mirrors.",
+   "scene": 26,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "Concave or converging mirrors curve inward like a spoon. This gives these mirrors the ability to create an image when their curvature bounces light to a specific area in front of them. This area is called the focal point.",
+   "scene": 27,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "This area is called the focal point.",
+   "scene": 28,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "From far away, objects will seem upside down, but as you get closer and pass the focal point, the image flips and magnifies.",
+   "scene": 29,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "Two-way mirrors: These mirrors are made by coating one side of a sheet of glass with a very thin, very lightly reflective material.",
+   "scene": 34,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "When the coated side faces a lighted room, some of the light reflects and some goes into a dark room behind the mirror, making it possible to see into the lighted room but not out.",
+   "scene": 35,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "The modern mirror is made by silvering, or spraying a thin layer of silver or aluminum onto the back of a sheet of glass.",
+   "scene": 41,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror1.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "Justus Von Leibig invented the process in 1835, but most mirrors are made today by heating aluminum in a vacuum, which then bonds to the cooler glass.",
+   "scene": 42,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror1.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "Light is diffused when it reflects from a rough surface.",
+   "scene": 48,
+   "url": "https://openstax.org/books/physics/pages/16-1-reflection",
+   "source": "OpenStax Physics"
+  },
+  {
+   "claim": "The incoming angle, called the angle of incidence, is always equal to the angle leaving the surface, or the angle of reflection.",
+   "scene": 50,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror2.htm",
+   "source": "HowStuffWorks, How Mirrors Work"
+  },
+  {
+   "claim": "the distance PB from the object to the mirror is the same as the distance BQ from the mirror to the image",
+   "scene": 52,
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
+   "source": "OpenStax University Physics"
+  }
+ ]
+}

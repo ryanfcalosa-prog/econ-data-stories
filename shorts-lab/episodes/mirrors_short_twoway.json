@@ -1,0 +1,120 @@
+{
+ "title": "How a Two-Way Mirror Really Works",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "How Does a Two-Way Mirror Work? #shorts",
+  "description": "A two-way mirror is partly reflective glass, and the effect comes from lighting, not magic.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#mirrors",
+   "#physics"
+  ],
+  "tags": [
+   "two-way mirror",
+   "one-way glass",
+   "how mirrors work",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "MIRROR OR",
+    "WINDOW?"
+   ],
+   "narration": "A police interview room mirror looks like a window from one side and a mirror from the other. How?"
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "PARTLY SILVERED",
+   "title": [
+    "BOTH MIRROR",
+    "AND WINDOW"
+   ],
+   "mode": "bright",
+   "a": "thin coating",
+   "b": "glass",
+   "narration": "It is glass with a very thin, lightly reflective coating. Some light reflects, and some passes through."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "BRIGHT SIDE",
+   "title": [
+    "REFLECTION",
+    "WINS"
+   ],
+   "mode": "bright",
+   "a": "bright room",
+   "b": "dark room",
+   "narration": "When your room is bright, the reflected light is strong. You mostly see yourself."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "DARK SIDE",
+   "title": [
+    "THE OTHER",
+    "ROOM"
+   ],
+   "mode": "bright",
+   "a": "dark room",
+   "b": "see through",
+   "narration": "From the dark room, light from the bright room passes through. The dark side sees through."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "EQUAL LIGHT",
+   "title": [
+    "A WINDOW",
+    "AGAIN"
+   ],
+   "mode": "even",
+   "a": "equal light",
+   "b": "clear glass",
+   "narration": "Make both rooms equally bright, and the glass stops looking like a mirror. It looks like a window."
+  },
+  {
+   "template": "mi_two_way",
+   "bg": "living_room",
+   "chapter": "THE TEST",
+   "title": [
+    "LIGHTS OFF TEST"
+   ],
+   "mode": "bright",
+   "a": "bright side",
+   "b": "dark side",
+   "narration": "A quick check: darken your side, or cup your hands against the glass. If a lit room appears behind it, it is a two-way mirror."
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "mirror",
+   "title": [
+    "WHAT WOULD",
+    "YOU CHECK?"
+   ],
+   "narration": "It is not a secret door. It is a balance of reflected and transmitted light. What would you check?"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Two-way mirrors: These mirrors are made by coating one side of a sheet of glass with a very thin, very lightly reflective material.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  },
+  {
+   "claim": "When the coated side faces a lighted room, some of the light reflects and some goes into a dark room behind the mirror, making it possible to see into the lighted room but not out.",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
+   "source": "HowStuffWorks, Types of Mirrors"
+  }
+ ]
+}

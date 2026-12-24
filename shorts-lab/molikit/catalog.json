@@ -1405,6 +1405,124 @@
    },
    "custom": true
   },
+  "mi_silver": {
+   "desc": "Mirrors: a mirror cross-section, glass plus a reflective metal layer. mode back: light passes through glass, reflects off the back metal and exits; mode front: the coating is on the front and light never enters the glass.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_scatter": {
+   "desc": "Mirrors: smooth versus rough reflection. mode specular: parallel rays bounce in one direction and keep a clear image; mode diffuse: a rough surface scatters rays in all directions.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_ray": {
+   "desc": "Mirrors: a vertical plane mirror with an object arrow. mode law: angle in equals angle out; normal: the dashed normal line is highlighted; virtual: rays diverge toward the eye and are traced back behind the glass; trace: the same rays with a long dashed trace; upside: up and down stay upright.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_flat": {
+   "desc": "Mirrors: a flat mirror with an object arrow and a dashed image arrow behind the glass. mode size: same-size arrows; distance: equal ticks on a ruler; left: left/right arrows; compare: a tick ruler and labels; virtual: dashed image behind the glass.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_swap": {
+   "desc": "Mirrors: a translucent card in front of a mirror. mode flip: the card turns around its vertical axis; rotate: the same card keeps turning; translucent: the back of the card shows through the paper; hand: a block hand and its mirror image stay on the same side.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_curved": {
+   "desc": "Mirrors: a curved mirror arc. mode convex: parallel rays reflect and spread out, image smaller; mode concave: parallel rays meet at a focal point; mode focus: a close object gives a larger upright image while a far object turns upside down.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_two_way": {
+   "desc": "Mirrors: two rooms separated by a partly silvered pane. mode bright: the lit room reflects strongly while the dark room sees through; mode even: both rooms are equally lit and the pane looks like a window.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_history": {
+   "desc": "Mirrors: a 19th-century silvering bench with a glass pane in a tank of silver solution; bubbles and silver flecks move as the year counts in from the spec.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "year": "num",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_edge": {
+   "desc": "Mirrors: the edge of a mirror in cross-section, showing glass, a thin metal layer and protective paint, with a moving glint along the metal.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mi_ghost": {
+   "desc": "Mirrors: a back-silvered mirror with two reflected rays, one faint from the front glass surface and one bright from the silvered back, creating a ghost image.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "ns_slide": {
    "desc": "Non-stick: pans rock on burners; on steel the egg stays put, on the non-stick pan it slides (mode both or one).",
    "fields": {

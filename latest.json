@@ -1,14 +1,47 @@
 {
- "at": "2026-12-24T01:35:23Z",
+ "at": "2026-12-24T10:42:22Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 14,
   "subscribers_hidden": false,
-  "views": 673,
-  "videos": 40
+  "views": 727,
+  "videos": 41
  },
  "videos": [
+  {
+   "id": "-kn8JYii_40",
+   "title": "Kazakhstan vs China: Same Start, Opposite Directions",
+   "published": "2026-12-24T09:16:40Z",
+   "type": "long",
+   "duration_s": 497,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "mxNhDrUwJ3U",
+   "title": "How the rankings split #Shorts",
+   "published": "2026-12-24T09:16:13Z",
+   "type": "short",
+   "duration_s": 22,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "lCMXsyN5B7g",
+   "title": "Kazakhstan vs China: births per woman #Shorts",
+   "published": "2026-12-24T09:16:11Z",
+   "type": "short",
+   "duration_s": 23,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "X74ZImylvE8",
    "title": "US GDP per person vs the median country #Shorts",
@@ -16,7 +49,7 @@
    "type": "short",
    "duration_s": 28,
    "privacy": "public",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -27,7 +60,7 @@
    "type": "long",
    "duration_s": 533,
    "privacy": "public",
-   "views": 10,
+   "views": 18,
    "likes": 0,
    "comments": 1
   },
@@ -93,7 +126,7 @@
    "type": "long",
    "duration_s": 523,
    "privacy": "public",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 1
   },
@@ -115,7 +148,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -148,7 +181,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 61,
+   "views": 63,
    "likes": 0,
    "comments": 0
   },
@@ -181,7 +214,7 @@
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -203,7 +236,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 1
   },
@@ -463,6 +496,34 @@
  ],
  "runs": [
   {
+   "workflow": "candidates",
+   "started": "2026-12-24T09:20:14Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51554296368"
+  },
+  {
+   "workflow": "candidates",
+   "started": "2026-12-24T09:18:21Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51553978685"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-24T08:59:58Z",
+   "event": "workflow_dispatch",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51550819571"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-24T07:30:07Z",
+   "event": "schedule",
+   "status": "failure",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51536407294"
+  },
+  {
    "workflow": "localize",
    "started": "2026-12-23T15:58:42Z",
    "event": "schedule",
@@ -643,34 +704,6 @@
    "event": "workflow_dispatch",
    "status": "failure",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50464306837"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-19T08:16:29Z",
-   "event": "workflow_dispatch",
-   "status": "cancelled",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50464275927"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-19T07:05:09Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50457811508"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-19T03:40:47Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50438963816"
-  },
-  {
-   "workflow": "candidates",
-   "started": "2026-12-19T02:25:37Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50431518101"
   }
  ],
  "daily": [],

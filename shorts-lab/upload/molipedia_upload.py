@@ -438,7 +438,7 @@ def push_extras(yt, p: dict, st: dict, dry: bool) -> None:
     """Thumbnail for long videos and a 'full video' comment on Shorts. Failures are recorded, never fatal;
     `resume` retries them (except quota)."""
     save = (lambda: None) if dry else (lambda: write_state(p["name"], st))
-    if p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", ""):
+    if p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", ""):
         try:
             yt.set_thumbnail(st["video_id"], p["thumb"]); st["thumb"] = "ok"; print("  thumbnail ok")
         except QuotaExceeded:
@@ -574,7 +574,7 @@ def cmd_resume(a) -> int:
         p["long_url"] = st.get("comment_text", "").split("👉 ")[-1] if due else ""
         if due:
             st["comment"] = ""
-        need_thumb = p["kind"] == "long" and p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", "")
+        need_thumb = p["thumb"] and st.get("thumb") != "ok" and "HTTP 403" not in st.get("thumb", "")
         if not need_thumb and not due and all(l in st.get("captions", {}) for l in st.get("subtitles_wanted", p["captions"])):
             continue
         if yt is None:

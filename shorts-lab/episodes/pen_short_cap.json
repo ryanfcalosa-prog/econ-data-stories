@@ -1,0 +1,120 @@
+{
+ "title": "Still Writes",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Ballpoint Ink Doesn't Dry Out #shorts",
+  "description": "The ball is a cap.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#pens"
+  ],
+  "tags": [
+   "how ballpoint pens work",
+   "ballpoint pen",
+   "pen science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "STILL",
+    "WRITES"
+   ],
+   "narration": "Leave a ballpoint lying on your desk with the tip out, and it's still ready to write the next time you grab it. Its fast-drying ink doesn't dry out. The secret is the ball."
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "A BALL IN",
+    "A SOCKET"
+   ],
+   "narration": "HowStuffWorks says the tiny ball sits in a socket, with its back exposed so it can pick up ink from the reservoir behind it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "SEALED",
+   "title": [
+    "ROLL AND",
+    "SEAL"
+   ],
+   "mode": "seal",
+   "narration": "As it rolls, it carries ink onto the paper.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "SEALED",
+   "title": [
+    "ROLL AND",
+    "SEAL"
+   ],
+   "mode": "seal",
+   "narration": "HowStuffWorks says the same rolling seals the ink from the air, so it doesn't dry in the reservoir.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_rollon",
+   "bg": "kitchen",
+   "chapter": "A ROLLING CAP",
+   "title": [
+    "A ROLLING",
+    "CAP"
+   ],
+   "narration": "It calls the ball a continuous cap that keeps the ink from drying. A roll-on bottle works the same way, just much, much bigger.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli wants to know why you can't write upside down with a normal ballpoint pen. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The tiny ball is held in a socket, and the back of the ball is exposed so it can pick up ink from the reservoir.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It's this rolling mechanism that allows the ink to flow onto the top of the ball",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "while at the same time sealing the ink from the air so it does not dry in the reservoir.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A continuous cap that keeps the ink from drying",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A ballpoint pen works exactly the same way.",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  }
+ ]
+}

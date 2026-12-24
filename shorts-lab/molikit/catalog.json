@@ -2047,6 +2047,90 @@
    },
    "custom": true
   },
+  "bp_tip": {
+   "desc": "Ballpoint pens: the tip of a pen cut open and drawn very large. A metal ball sits in a socket at the end of a tube of blue ink; the back of the ball touches the ink and its front touches the paper. As the paper slides past, the ball spins, picks up a coat of ink at the back and lays a blue line on the paper. mode gravity: a big arrow shows gravity pulling the ink down the tube onto the ball. mode seal: the pen is still; small specks of air drift toward the tip and bounce off the ball, which plugs the opening so the ink inside stays wet.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_rollon": {
+   "desc": "Ballpoint pens: a roll-on bottle drawn large as a giant model of a pen tip: a big ball held in the neck of the bottle, its back dipping into the liquid inside and its front rolling along a surface, spreading a wet stripe. A tiny pen tip floats beside it, the same shape at a much smaller size.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_pen": {
+   "desc": "Ballpoint pens: a whole pen drawn large on its side, its clear barrel showing the ink tube. The pen writes, the ink level in the tube slowly drops, and air flows in through a small opening at the top of the tube to take its place. mode upside: the pen points up at a wall; the ink slides back away from the ball, and the line on the wall fades out (red). mode space: a sealed tube with pressure arrows pushing the ink toward the ball, so the pen keeps writing upside down (green).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_width": {
+   "desc": "Ballpoint pens: three pen tips side by side with balls of different sizes, each drawing its own line underneath: a tiny ball makes a hairline, a middle-sized ball a medium line and a large ball a thick line. Each is labeled with its ball width; the one in field a glows.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_ink": {
+   "desc": "Ballpoint pens: two ink tubes side by side, each with a ball at the bottom. On the left, thick ballpoint paste stays put and only moves onto the ball as it turns (green). On the right, thin watery ink seeps around a loose ball and drips into a growing blot (red). mode dye: a single drop of ink seen up close, with colored dye specks drifting through a clear oily liquid.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_old": {
+   "desc": "Ballpoint pens: an old dip-style nib pen writing with thin, watery ink; the line is uneven, a drop of ink blots the page, and the wet line takes a while to dry (it stays glossy). mode first: a rough early ballpoint with a large ball scrawling a thick line across a piece of leather, beside a big year from field a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bp_count": {
+   "desc": "Ballpoint pens: plain, unbranded pens drop one after another from a chute into a growing pile, while a big counter beside them ticks upward; field a holds the number shown.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "kernel_cutaway": {
    "desc": "Popcorn: a kernel splits open; labels point at the hard hull, the starch and the water drops.",
    "fields": {

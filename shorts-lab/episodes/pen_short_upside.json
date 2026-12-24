@@ -1,0 +1,116 @@
+{
+ "title": "The Ceiling Test",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Pens Can't Write Upside Down #shorts",
+  "description": "Blame gravity.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#pens"
+  ],
+  "tags": [
+   "how ballpoint pens work",
+   "ballpoint pen",
+   "pen science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "THE CEILING",
+    "TEST"
+   ],
+   "narration": "Lie in bed, hold a pen over your head and try to write on the ceiling. Soon the line fades and stops. Your pen isn't broken, it's just upside down."
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "GRAVITY FEEDS IT",
+   "title": [
+    "PULLED",
+    "DOWN"
+   ],
+   "mode": "gravity",
+   "narration": "HowStuffWorks says that as you write, gravity forces the ink down the reservoir and onto the ball, which rolls it onto the paper.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "NO",
+    "GRAVITY HELP"
+   ],
+   "mode": "upside",
+   "narration": "So a normal ballpoint pen simply can't write upside down on the ceiling. HowStuffWorks says it needs gravity to pull the ink onto the ball.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "THE FIX",
+   "title": [
+    "PRESSURE",
+    "INSTEAD"
+   ],
+   "mode": "space",
+   "narration": "Some pens get around it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "THE FIX",
+   "title": [
+    "PRESSURE",
+    "INSTEAD"
+   ],
+   "mode": "space",
+   "narration": "HowStuffWorks says a space pen's ink reservoir is pressurized, which pushes a special thick ink toward the ball from behind.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "Moli also wants to know how one tiny ball keeps your ink from drying out. Full video below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "As the pen moves across the paper, the ball turns and gravity forces the ink down the reservoir",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "and onto the ball, where it is transferred onto the paper.",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "That is why a normal ballpoint pen cannot write upside-down -- it needs gravity to pull the ink onto the ball.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A space pen's ink reservoir is pressurized (~40 lb/sq. in.), and the ink is a special viscoelastic ink",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  }
+ ]
+}

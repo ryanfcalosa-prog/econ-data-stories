@@ -3124,6 +3124,51 @@
    },
    "custom": true
   },
+  "sa_mint": {
+   "desc": "Christmas facts, peppermint: a peppermint candy beside a thermometer that stays at room temperature; in the middle a cold-sensing nerve ending with receptor gates (TRPM8); on the right a brain that shows a snowflake when a cold signal arrives. mode menthol: green menthol molecules drift in and dock in the gates, the gates open and blue signal pulses race to the brain. mode cold: an ice cube chills the nerve and the very same gates open. mode water: after the mint, a sip of water arrives and the pulses fire again even harder. a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_tree": {
+   "desc": "Christmas facts, evergreens: a big snowy pine tree. Default: snow keeps falling and slides straight off the thin needles. mode wax: a zoomed needle beside the tree, with a shiny wax coat (light glints sweep across it) and closed pores. mode compare: a bare leafy tree on the left drops its last leaves while the pine stays green. mode sun: on a mild winter day the sun warms the pine and little sugar bubbles rise from the needles. mode sugar: inside a needle cell, sugar dots pile up and a thermometer shows the freezing point dropping. a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
+  "sa_flake": {
+   "desc": "Christmas facts, snowflakes: mode grow: a tiny six-sided prism forms on a speck and grows six arms that branch, again and again, while drifting. mode lattice: a honeycomb of water molecules (red oxygen, white hydrogen) jiggling in six-sided rings, with the outline of a hexagon traced over it. mode unique: two finished snowflakes side by side with different branch patterns, slowly turning, a not-equal sign between them. a/b: label pills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text",
+    "value": "num",
+    "value2": "num",
+    "unit": "text"
+   },
+   "custom": true
+  },
   "sm_needle": {
    "desc": "Sewing machine: two needles side by side. On the left a hand-sewing needle with its eye at the blunt end, pulled all the way through the cloth and back; on the right a machine needle with its eye just behind the sharp point, dipping only partway in and out. mode groove: a close-up of the machine needle with a long groove down one side holding the red thread.",
    "fields": {

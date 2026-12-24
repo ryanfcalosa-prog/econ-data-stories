@@ -1,0 +1,1022 @@
+{
+ "title": "Christmas Facts That Sound Fake",
+ "format": "long",
+ "faces": false,
+ "moli_hat": "santa",
+ "youtube": {
+  "title": "Christmas Facts That Sound Fake (But Are Totally True)",
+  "description": "Reindeer eyes that turn blue, candy that feels cold at room temperature, trees with built-in antifreeze, six-sided snowflakes, a Santa tracker born from a typo, and the real math of Santa's one-night trip.",
+  "hashtags": [
+   "#christmas",
+   "#science",
+   "#molipedia"
+  ],
+  "tags": [
+   "christmas facts",
+   "christmas science",
+   "reindeer eyes blue",
+   "why mint feels cold",
+   "santa physics",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "outdoors",
+   "hero": "christmas_tree",
+   "title": [
+    "FAKE OR",
+    "TRUE?"
+   ],
+   "narration": "Christmas is full of strange little facts that sound completely made up. Reindeer with eyes that change color. Candy that feels cold at room temperature. A military radar that tracks Santa."
+  },
+  {
+   "template": "hook",
+   "bg": "space",
+   "hero": "wrapped_gift",
+   "title": [
+    "ALL",
+    "TRUE"
+   ],
+   "narration": "Every one of them is real, and each has a neat piece of science behind it. Let's open them one at a time, starting with the animals that pull the sleigh."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "A MIRROR",
+    "INSIDE"
+   ],
+   "mode": "summer",
+   "b": "MIRROR BEHIND RETINA",
+   "source": "National Geographic",
+   "narration": "Reindeer have a mirrored layer that sits behind the retina. It bounces light back through the eye, giving every bit of light a second chance to be seen."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "SHINING",
+    "CARPET"
+   ],
+   "mode": "summer",
+   "a": "TAPETUM LUCIDUM",
+   "source": "UCL",
+   "narration": "Scientists call it the tapetum lucidum, which means shining carpet. Many different animals evolved one, each on its own."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "SUMMER:",
+    "GOLD"
+   ],
+   "mode": "summer",
+   "source": "National Geographic",
+   "narration": "Here is the strange part. In the summer, reindeer eyes are golden, and most of the light bounces straight back out through the retina."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "WINTER:",
+    "BLUE"
+   ],
+   "mode": "winter",
+   "source": "National Geographic",
+   "narration": "In the winter, the very same eyes become a deep, rich blue. Same animal, same eyes, a completely different color a few months later."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "MONTHS",
+    "OF DARK"
+   ],
+   "mode": "winter",
+   "a": "PUPILS STAY WIDE",
+   "source": "National Geographic",
+   "narration": "The trigger is darkness. The Arctic gets about three months of winter darkness, which forces their pupils to stay wide open for months rather than hours."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "PRESSURE",
+    "BUILDS"
+   ],
+   "mode": "pressure",
+   "a": "EYE SWELLS",
+   "source": "National Geographic",
+   "narration": "With the pupils stuck open, pressure builds up inside the eyeballs. The fibers in the mirror get squeezed and pack more tightly together."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "TIGHTER",
+    "= BLUER"
+   ],
+   "mode": "pressure",
+   "b": "SHORTER WAVELENGTH",
+   "source": "Proc. Royal Society B",
+   "narration": "Tighter spacing changes which color the mirror reflects. Pack the fibers closer, and the reflection shifts toward shorter wavelengths, which is to say toward blue."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "NIGHT",
+    "VISION"
+   ],
+   "mode": "winter",
+   "a": "MORE SENSITIVE",
+   "b": "LESS SHARP",
+   "source": "Proc. Royal Society B",
+   "narration": "The payoff is sensitivity. The blue winter eye picks up far more light than the summer one, though the trade is a less sharp picture."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "FIND",
+    "THE FOOD"
+   ],
+   "mode": "winter",
+   "a": "SEARCHING FOR LICHEN",
+   "source": "UCL",
+   "narration": "That matters in the long Arctic night, because reindeer still need to find and uncover their winter food, lichen, buried under snow in the gloom."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "REINDEER EYES",
+   "title": [
+    "SUN",
+    "GONE"
+   ],
+   "mode": "winter",
+   "a": "NO SUNRISE",
+   "source": "UCL",
+   "narration": "How dark does it get? Around the Arctic Circle in mid-winter, the sun is below the horizon all day, and what is left is a long, dim twilight."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "COLD",
+    "CANDY?"
+   ],
+   "mode": "menthol",
+   "source": "The Conversation",
+   "narration": "Next, the candy cane. Peppermint feels icy, yet the mint itself is at room temperature. So why does your mouth instantly feel cold?"
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "THE COLD",
+    "SENSOR"
+   ],
+   "mode": "cold",
+   "b": "TRPM8",
+   "source": "The Conversation",
+   "narration": "Your mouth has nerve cells that sense cold. They rely on a receptor protein called TRPM8, found in all cold-sensing nerve cells."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "A DROP IN",
+    "TEMPERATURE"
+   ],
+   "mode": "cold",
+   "source": "The Conversation",
+   "narration": "When the temperature drops, something changes on TRPM8, the nerve fires, and your brain gets the message: this is cold."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "MENTHOL",
+    "HACKS IT"
+   ],
+   "mode": "menthol",
+   "b": "SAME SENSOR",
+   "source": "The Conversation",
+   "narration": "Menthol, the key ingredient in peppermint, can bind to TRPM8 directly and switch it on. No real cold is needed at all."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "BRAIN",
+    "FOOLED"
+   ],
+   "mode": "menthol",
+   "source": "The Conversation",
+   "narration": "So the signal looks exactly like cold. Menthol simply tricks your brain into sensing that something is cold, while the thermometer never moves."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "PEPPERMINT",
+   "title": [
+    "ICY",
+    "WATER"
+   ],
+   "mode": "water",
+   "source": "The Conversation",
+   "narration": "That is also why a glass of water feels freezing after a mint. Just a sip can fire those primed nerves up all over again."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "GREEN",
+    "ALL WINTER"
+   ],
+   "source": "Penn State Extension",
+   "narration": "The Christmas tree itself is a winter survivor. While other trees go bare, pines and firs keep their needles. The secret is in the shape and the coating."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "DROP",
+    "THE LEAVES"
+   ],
+   "mode": "compare",
+   "source": "Penn State Extension",
+   "narration": "Leafy trees take the safe route. Dropping their leaves ends the upward movement of water before winter, which protects them from cell-damaging ice crystals."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "THIN",
+    "NEEDLES"
+   ],
+   "source": "Penn State Extension",
+   "narration": "Evergreens keep going instead. Their fine needles have minimal surface area, so they shed most types of snow quickly instead of breaking under the weight."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "WAX",
+    "COAT"
+   ],
+   "mode": "wax",
+   "a": "WAXY NEEDLE",
+   "source": "Penn State Extension",
+   "narration": "Each needle is also coated with wax, which keeps it from drying out in the cold, dry winter air."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "PORES",
+    "CLOSED"
+   ],
+   "mode": "wax",
+   "a": "PORES SHUT",
+   "source": "Penn State Extension",
+   "narration": "In cold regions, they also stop water flow for the winter by closing their leaf pores, so no water escapes."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "SUGAR",
+    "ANTIFREEZE"
+   ],
+   "mode": "sugar",
+   "a": "MORE SUGAR",
+   "b": "LOWER FREEZING POINT",
+   "source": "Penn State Extension",
+   "narration": "Inside, trees pack more sugar into their cells, which lowers each cell's freezing point. They even make proteins that work like antifreeze."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "SUNNY",
+    "DAYS"
+   ],
+   "mode": "sun",
+   "source": "Penn State Extension",
+   "narration": "And keeping needles pays off. With the leafy trees bare, evergreens get more direct sunlight, which lets photosynthesis happen in their needles on mild winter days."
+  },
+  {
+   "template": "sa_tree",
+   "chapter": "EVERGREENS",
+   "title": [
+    "MILD",
+    "DAYS ONLY"
+   ],
+   "mode": "sun",
+   "a": "ABOVE 45\u00b0F",
+   "source": "Penn State Extension",
+   "narration": "There is a catch. That winter photosynthesis only really works on milder days, above about 45 degrees Fahrenheit. On the coldest days, the tree simply waits."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "ALWAYS",
+    "SIX SIDES"
+   ],
+   "mode": "grow",
+   "source": "NOAA",
+   "narration": "Now the snowflakes outside the window. Every one of them is built around the same six-sided plan. Where does that six come from?"
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "IT STARTS",
+    "SMALL"
+   ],
+   "mode": "grow",
+   "a": "A TINY SPECK",
+   "source": "NOAA",
+   "narration": "NOAA explains that snowflakes form when water vapor travels through the air and condenses on a particle, a tiny speck floating in the cloud."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "MOLECULE",
+    "SHAPE"
+   ],
+   "mode": "lattice",
+   "b": "SIX-SIDED RINGS",
+   "source": "NOAA",
+   "narration": "The six sides start at the smallest scale. In ice crystals, the shape the flake takes mirrors the shape of the water molecules locking together inside it."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "SIX-FOLD",
+    "SYMMETRY"
+   ],
+   "mode": "lattice",
+   "source": "NOAA",
+   "narration": "Scientists call this six-fold radial symmetry. Turn a perfect flake by one sixth of a circle, and it lines up with itself again."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "A LITTLE",
+    "PRISM"
+   ],
+   "mode": "grow",
+   "source": "NOAA",
+   "narration": "So the snowflake generally starts as a prism with six facets. Then arms sprout from the corners and branch as the flake grows."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "TINY",
+    "CHANGES"
+   ],
+   "mode": "grow",
+   "a": "COLD + DAMP",
+   "source": "NOAA",
+   "narration": "Nearly imperceptible changes in temperature and in the amount of water in the air change how the molecules act, and so how each arm grows."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "SNOWFLAKES",
+   "title": [
+    "NO",
+    "TWINS"
+   ],
+   "mode": "unique",
+   "source": "NOAA",
+   "narration": "Different parts of a cloud have different temperatures and moisture. Each flake takes its own path, which is why you will never find two truly identical flakes."
+  },
+  {
+   "template": "question",
+   "bg": "city",
+   "object": "telephone",
+   "title": [
+    "A HOTLINE",
+    "TO SANTA?"
+   ],
+   "narration": "Moli has a question. How did a military command, built to watch the skies for real threats, end up tracking Santa every Christmas Eve?"
+  },
+  {
+   "template": "sa_radar",
+   "chapter": "THE TYPO",
+   "title": [
+    "A WRONG",
+    "NUMBER"
+   ],
+   "a": "1955",
+   "source": "NPR",
+   "narration": "It began with a store ad for calling Santa, and a misprint in a Colorado Springs newspaper. The phone number printed was not Santa's at all."
+  },
+  {
+   "template": "sa_radar",
+   "chapter": "THE TYPO",
+   "title": [
+    "THE RED",
+    "PHONE"
+   ],
+   "a": "DECEMBER 1955",
+   "source": "NPR",
+   "narration": "The red phone rang one day in December 1955, and the officer on duty, Harry Shoup, picked it up, expecting something serious."
+  },
+  {
+   "template": "sa_radar",
+   "chapter": "THE TYPO",
+   "title": [
+    "HE PLAYED",
+    "ALONG"
+   ],
+   "b": "A TRADITION",
+   "source": "NPR",
+   "narration": "On the line was a child asking for Santa. Shoup played along with the tiny voice, and a Christmas tradition was born."
+  },
+  {
+   "template": "sa_radar",
+   "chapter": "THE TYPO",
+   "title": [
+    "WHERE'S",
+    "SANTA?"
+   ],
+   "source": "NPR",
+   "narration": "Soon radio stations were calling him like every hour, asking the same question: where is Santa now? Which brings us to the big one."
+  },
+  {
+   "template": "sa_globe",
+   "chapter": "SANTA MATH",
+   "title": [
+    "ONE",
+    "NIGHT"
+   ],
+   "value": 200,
+   "unit": "MILLION KIDS",
+   "source": "Popular Science",
+   "narration": "Could Santa actually deliver every present in one night? Popular Science ran the numbers starting from around 200 million children."
+  },
+  {
+   "template": "sa_globe",
+   "chapter": "SANTA MATH",
+   "title": [
+    "A BIG",
+    "PLANET"
+   ],
+   "value": 200,
+   "unit": "MILLION SQ MILES",
+   "source": "Popular Science",
+   "narration": "Those children are spread over about 200 million square miles of land, from tiny islands to huge cities, so the stops are anything but close together."
+  },
+  {
+   "template": "sa_globe",
+   "chapter": "SANTA MATH",
+   "title": [
+    "75 MILLION",
+    "HOMES"
+   ],
+   "value": 75,
+   "unit": "MILLION HOMES",
+   "a": "2.67 KIDS PER HOME",
+   "source": "Popular Science",
+   "narration": "At about 2.67 children per household, that is roughly 75 million homes, scattered across the whole planet."
+  },
+  {
+   "template": "sa_globe",
+   "chapter": "SANTA MATH",
+   "title": [
+    "122 MILLION",
+    "MILES"
+   ],
+   "value": 122,
+   "unit": "MILLION MILES",
+   "a": "1.63 MILES APART",
+   "source": "Popular Science",
+   "narration": "With homes about 1.63 miles apart on average, the route adds up to some 122 million miles."
+  },
+  {
+   "template": "sa_speed",
+   "chapter": "SANTA MATH",
+   "title": [
+    "5 MILLION",
+    "MPH"
+   ],
+   "value2": 130,
+   "source": "Popular Science",
+   "narration": "Squeeze that into 24 hours and the sleigh needs an average speed of about 5,083,000 miles per hour."
+  },
+  {
+   "template": "sa_speed",
+   "chapter": "SANTA MATH",
+   "title": [
+    "LIGHT",
+    "SPEED"
+   ],
+   "value2": 130,
+   "a": "LIGHT",
+   "source": "Popular Science",
+   "narration": "For comparison, light travels at about 669,600,000 miles per hour. So the sleigh would still be slower than light, just mind-bogglingly fast."
+  },
+  {
+   "template": "sa_speed",
+   "chapter": "SANTA MATH",
+   "title": [
+    "130X",
+    "SLOWER"
+   ],
+   "value2": 130,
+   "a": "LIGHT",
+   "b": "SLEIGH",
+   "source": "Popular Science",
+   "narration": "Ridiculous, but here is the twist: that is still about 130 times slower than the speed of light."
+  },
+  {
+   "template": "sa_zones",
+   "chapter": "SANTA MATH",
+   "title": [
+    "CHASE",
+    "THE NIGHT"
+   ],
+   "value": 10,
+   "unit": "HOURS",
+   "a": "8PM TO 6AM",
+   "source": "BBC Science Focus",
+   "narration": "BBC Science Focus tried another way. In any one place, Santa has about 10 hours, from 8 PM to 6 AM, while the children are asleep."
+  },
+  {
+   "template": "sa_zones",
+   "chapter": "SANTA MATH",
+   "title": [
+    "TIME",
+    "ZONES"
+   ],
+   "value": 24,
+   "unit": "EXTRA HOURS",
+   "b": "FLY WEST",
+   "source": "BBC Science Focus",
+   "narration": "But flying west with the night, through every time zone, gives him an additional 24 hours of darkness to work with."
+  },
+  {
+   "template": "sa_globe",
+   "chapter": "SANTA MATH",
+   "title": [
+    "A SIMILAR",
+    "ROUTE"
+   ],
+   "unit": "",
+   "source": "BBC Science Focus",
+   "narration": "Their route is a little different too: a total of 160,000,000 kilometers, roughly the same ground as the first estimate, just measured another way."
+  },
+  {
+   "template": "sa_speed",
+   "chapter": "SANTA MATH",
+   "title": [
+    "STILL",
+    "TOO FAST"
+   ],
+   "value2": 130,
+   "source": "BBC Science Focus",
+   "narration": "Even with the extra time, crunching the figures gives a speed of 4,705,882 kilometers per hour. Time zones help, but not nearly enough."
+  },
+  {
+   "template": "sa_fleet",
+   "chapter": "SANTA MATH",
+   "title": [
+    "MORE",
+    "SLEIGHS"
+   ],
+   "value": 750,
+   "value2": 80,
+   "unit": "SLEIGHS",
+   "a": "EACH ONE",
+   "source": "Popular Science",
+   "narration": "Popular Science's fix was teamwork. If Santa and his elves use 750 sleighs, each sleigh only needs to travel about 80 miles per hour."
+  },
+  {
+   "template": "sa_fleet",
+   "chapter": "SANTA MATH",
+   "title": [
+    "HIGHWAY",
+    "SPEED"
+   ],
+   "value": 750,
+   "value2": 80,
+   "unit": "SLEIGHS",
+   "source": "Popular Science",
+   "narration": "That is roughly highway speed, something reindeer could almost picture. Split the job, and the impossible night suddenly looks like a very busy one."
+  },
+  {
+   "template": "sa_eye",
+   "chapter": "RECAP",
+   "title": [
+    "GOLD",
+    "TO BLUE"
+   ],
+   "mode": "winter",
+   "source": "National Geographic",
+   "narration": "So, quick recap. Reindeer eyes really do turn from gold to blue, because winter darkness squeezes the mirror at the back of the eye."
+  },
+  {
+   "template": "sa_mint",
+   "chapter": "RECAP",
+   "title": [
+    "FAKE",
+    "COLD"
+   ],
+   "mode": "menthol",
+   "source": "The Conversation",
+   "narration": "Peppermint switches on the same sensor that real cold does. Christmas trees survive on thin, waxy needles and built-in sugar antifreeze."
+  },
+  {
+   "template": "sa_flake",
+   "chapter": "RECAP",
+   "title": [
+    "SIX",
+    "SIDES"
+   ],
+   "mode": "unique",
+   "source": "NOAA",
+   "narration": "Snowflakes copy the six-sided shape of ice itself, and no two share the same path. And Santa's tracker began with a single wrong number."
+  },
+  {
+   "template": "outro",
+   "bg": "outdoors",
+   "hero": "christmas_tree",
+   "title": [
+    "WHICH ONE",
+    "GOT YOU?"
+   ],
+   "narration": "Which of these sounded the most fake to you? Tell us in the comments, merry Christmas from Moli, and subscribe for more everyday science."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "a mirrored layer that sits behind the retina",
+   "scene": 3,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "The mirror, called the tapetum lucidum (shining carpet), evolved independently in many animals.",
+   "scene": 4,
+   "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+   "source": "UCL"
+  },
+  {
+   "claim": "In the summer, reindeer eyes are golden.",
+   "scene": 5,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "In summer, it is golden with most light reflected back directly through the retina",
+   "scene": 5,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "claim": "In the winter, they become a deep, rich blue",
+   "scene": 6,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "three months of perpetual winter darkness",
+   "scene": 7,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "forces their pupils dilate for months rather than hours",
+   "scene": 7,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "Pressure builds up inside the eyeballs",
+   "scene": 8,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "the fluid between the collagen fibres gets squeezed out, and they become more tightly packed",
+   "scene": 8,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "with reduced spacing resulting in shorter wavelengths",
+   "scene": 9,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "claim": "The blue reflection in winter is associated with significantly increased retinal sensitivity compared with summer animals.",
+   "scene": 10,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "claim": "Increased sensitivity occurs at the cost of reduced acuity",
+   "scene": 10,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "source": "Proc. Royal Society B"
+  },
+  {
+   "claim": "Reindeer need to find and uncover their winter food, lichen,",
+   "scene": 11,
+   "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+   "source": "UCL"
+  },
+  {
+   "claim": "The mint itself is at room temperature, but your mouth instantly feels cold and numb.",
+   "scene": 13,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "The receptor protein that senses the change in temperature is called TRPM8 and it is found in all cold-sensing nerve cells.",
+   "scene": 14,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "Whenever there is a drop in temperature, the voltage on TRPM8 somehow changes.",
+   "scene": 15,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "can somehow bind to TRPM8 directly and activate it",
+   "scene": 16,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "tricks your brain into sensing that the food is cold",
+   "scene": 17,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "Just a sip of water can get the nerves fired up again.",
+   "scene": 18,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "the upward movement of water in preparation for the winter",
+   "scene": 20,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "cell-damaging ice crystals",
+   "scene": 20,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "fine needles of softwoods have minimal surface area and shed most types of snow quickly",
+   "scene": 21,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "are also coated with wax, which prevents them from drying out in the cold",
+   "scene": 22,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "those growing in cold regions stop water flow for the winter by closing their leaf pores",
+   "scene": 23,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "This increases the sugar content in their cells, which lowers each cell's internal freezing point.",
+   "scene": 24,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "Tree cells also produce proteins that function like antifreeze.",
+   "scene": 24,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "softwoods gain more direct sunlight, warming them and allowing photosynthesis to occur in their needles",
+   "scene": 25,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "The crystal structure of frozen ice is a six-sided shape.",
+   "scene": 27,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "Snowflakes form when water vapor travels through the air and condenses on a particle.",
+   "scene": 28,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "In ice crystals the shape they take mirrors the shape of the molecules forming the crystal.",
+   "scene": 29,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "the snowflake generally starts as a prism with six facets",
+   "scene": 31,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "Nearly imperceptible changes in temperature and the amount of water in the air change how the molecules act",
+   "scene": 32,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "There are different temperatures and moisture levels in different parts of the cloud.",
+   "scene": 33,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "you will never find two truly identical flakes",
+   "scene": 33,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "with a misprint in a Colorado Springs newspaper",
+   "scene": 35,
+   "url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+   "source": "NPR"
+  },
+  {
+   "claim": "The red phone rang one day in December 1955, and Shoup answered it, Pam says.",
+   "scene": 36,
+   "url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+   "source": "NPR"
+  },
+  {
+   "claim": "Shoup played along with the tiny voice who called, and a tradition was born.",
+   "scene": 37,
+   "url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+   "source": "NPR"
+  },
+  {
+   "claim": "the radio stations would call him like every hour and say, 'Where's Santa now?'",
+   "scene": 38,
+   "url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+   "source": "NPR"
+  },
+  {
+   "claim": "Santa has to deliver gifts to around 200 million children spread over 200 million square miles.",
+   "scene": 39,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "Because each household has 2.67 children, there are about 75 million homes to visit",
+   "scene": 41,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "the average distance between homes is about 1.63 miles",
+   "scene": 42,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "Santa needs to cover 122 million miles",
+   "scene": 42,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "To cover that distance in 24 hours on Christmas",
+   "scene": 43,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "would need to travel at a whopping average speed of 5,083,000 mph",
+   "scene": 43,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "130 times more slowly than the speed of light",
+   "scene": 45,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "He would have about 10 hours, from 8pm to 6am, to deliver the presents.",
+   "scene": 46,
+   "url": "https://www.sciencefocus.com/science/how-fast-would-santa-claus-have-to-fly-to-visit-every-child-in-the-world/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "an additional 24 hours",
+   "scene": 47,
+   "url": "https://www.sciencefocus.com/science/how-fast-would-santa-claus-have-to-fly-to-visit-every-child-in-the-world/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "Father Christmas would have to travel a total of 160,000,000km",
+   "scene": 48,
+   "url": "https://www.sciencefocus.com/science/how-fast-would-santa-claus-have-to-fly-to-visit-every-child-in-the-world/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "Crunching the figures, we get a speed of 4,705,882km/h",
+   "scene": 49,
+   "url": "https://www.sciencefocus.com/science/how-fast-would-santa-claus-have-to-fly-to-visit-every-child-in-the-world/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "if Santa and his elves use 750 sleighs to deliver the gifts",
+   "scene": 50,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "each sleigh only needs to travel about 80 mph",
+   "scene": 50,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "each sleigh only needs to travel about 80 mph",
+   "scene": 51,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "In the winter, they become a deep, rich blue",
+   "scene": 52,
+   "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "can somehow bind to TRPM8 directly and activate it",
+   "scene": 53,
+   "url": "https://theconversation.com/why-menthol-chills-your-mouth-when-its-not-actually-cold-33115",
+   "source": "The Conversation"
+  },
+  {
+   "claim": "The crystal structure of frozen ice is a six-sided shape.",
+   "scene": 54,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "300 million meters per second, or 669,600,000 mph",
+   "scene": 44,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "Santa has to deliver gifts to around 200 million children spread over 200 million square miles.",
+   "scene": 40,
+   "url": "https://www.popsci.com/science/article/2012-12/fyi-how-long-would-it-take-santa-deliver-presents-every-kid-earth",
+   "source": "Popular Science"
+  },
+  {
+   "claim": "six-fold radial symmetry",
+   "scene": 30,
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+   "source": "NOAA"
+  },
+  {
+   "claim": "above 45 degrees Fahrenheit",
+   "scene": 26,
+   "url": "https://extension.psu.edu/silent-survivors-the-winter-life-of-trees",
+   "source": "Penn State Extension"
+  },
+  {
+   "claim": "the sun is below the horizon, all day",
+   "scene": 12,
+   "url": "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+   "source": "UCL"
+  }
+ ]
+}

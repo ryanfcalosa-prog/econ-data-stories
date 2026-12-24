@@ -69,7 +69,7 @@
       }
       const a = t * 0.9, sx = 560 + 300 * Math.cos(a), sy = 300 + 150 * Math.sin(a);
       s += sleigh(sx, sy, Math.sin(a) > 0 ? 0.9 : 0.7, t);
-      s += big(1280, 300, fmt(v), 96) + big(1280, 390, p.unit || '', 52, '#FFFFFF');
+      if (p.value) s += big(1280, 300, fmt(v), 96) + big(1280, 390, p.unit || '', 52, '#FFFFFF');
       s += lab(1280, 130, p.a, seg(tl, 0.6, 1.0), RED) + lab(1280, 500, p.b, seg(tl, 1.1, 1.6), '#1971C2');
       return out(p, s, tl, L, 'space');
     },
@@ -129,7 +129,7 @@
       let s = snow(t, 12);
       const n = Math.round(24 * eo(k));
       for (let i = 0; i < n; i++) { const row = Math.floor(i / 6), col = i % 6; s += sleigh(140 + col * 150 + ((t * 30 + row * 40) % 150), 120 + row * 120 + 6 * Math.sin(t * 2 + i), 0.55, t + i, false); }
-      s += big(560, 590, fmt((p.value || 0) * eo(k)) + ' ' + (p.unit || 'SLEIGHS'), 56, '#FFD43B');
+      s += big(560, 555, fmt((p.value || 0) * eo(k)) + ' ' + (p.unit || 'SLEIGHS'), 56, '#FFD43B');
       const sp = (p.value2 || 0) * eo(seg(tl, 0.5, 1.4)), max = Math.max(1, (p.value2 || 1) * 1.5), ang = -120 + 240 * (sp / max) + 2 * Math.sin(t * 7);
       s += `<g transform="translate(1340 330)"><path d="M-170,90 A190,190 0 1 1 170,90" fill="#FFF" stroke="${INK}" stroke-width="8"/>`;
       for (let i = 0; i <= 8; i++) { const a = (-120 + i * 30) * Math.PI / 180; s += `<line x1="${150 * Math.sin(a)}" y1="${-150 * Math.cos(a)}" x2="${172 * Math.sin(a)}" y2="${-172 * Math.cos(a)}" stroke="${INK}" stroke-width="6"/>`; }
@@ -201,4 +201,89 @@
       return out(p, s, tl, L, 'city');
     },
   };
+  // ================================================================ sa_mint
+  T.sa_mint = {
+    custom: true,
+    desc: 'Christmas facts, peppermint: a peppermint candy beside a thermometer that stays at room temperature; in the middle a cold-sensing nerve ending with receptor gates (TRPM8); on the right a brain that shows a snowflake when a cold signal arrives. mode menthol: green menthol molecules drift in and dock in the gates, the gates open and blue signal pulses race to the brain. mode cold: an ice cube chills the nerve and the very same gates open. mode water: after the mint, a sip of water arrives and the pulses fire again even harder. a/b: label pills.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const m = p.mode || 'menthol';
+      let s = '';
+      // candy or ice cube
+      if (m === 'cold') s += `<g transform="translate(220 300) rotate(${8 * Math.sin(t * 1.4)})"><rect x="-90" y="-90" width="180" height="180" rx="30" fill="#D0EBFF" stroke="${INK}" stroke-width="7"/><path d="M-60,-60 h60" stroke="#FFF" stroke-width="12" stroke-linecap="round"/></g>`;
+      else if (m === 'water') s += `<g transform="translate(220 300)"><path d="M-80,-120 L80,-120 L60,140 L-60,140 Z" fill="#E7F5FF" stroke="${INK}" stroke-width="7"/><rect x="-70" y="${-40 + 6 * Math.sin(t * 2)}" width="140" height="${170 - 6 * Math.sin(t * 2)}" fill="#74C0FC" opacity="0.8"/></g>`;
+      else s += `<g transform="translate(220 300) rotate(${t * 40})"><circle r="110" fill="#FFF" stroke="${INK}" stroke-width="7"/>${[0, 1, 2, 3, 4, 5].map(i => `<path d="M0,0 L${110 * Math.cos(i * 1.047)},${110 * Math.sin(i * 1.047)} A110,110 0 0 1 ${110 * Math.cos(i * 1.047 + 0.5)},${110 * Math.sin(i * 1.047 + 0.5)} Z" fill="${RED}"/>`).join('')}<circle r="110" fill="none" stroke="${INK}" stroke-width="7"/></g>`;
+      // thermometer (room temp, steady)
+      s += `<g transform="translate(420 300)"><rect x="-18" y="-160" width="36" height="280" rx="18" fill="#FFF" stroke="${INK}" stroke-width="6"/><circle cy="140" r="34" fill="${RED}" stroke="${INK}" stroke-width="6"/><rect x="-8" y="${-30 + 2 * Math.sin(t * 3)}" width="16" height="${170 - 2 * Math.sin(t * 3)}" fill="${RED}"/></g>`;
+      // nerve with gates
+      s += `<path d="M560,300 C760,230 980,370 1260,300" fill="none" stroke="#FFC9C9" stroke-width="70" stroke-linecap="round"/><path d="M560,300 C760,230 980,370 1260,300" fill="none" stroke="${INK}" stroke-width="5" stroke-dasharray="1 0" opacity="0.25"/>`;
+      const fire = m === 'water' ? 1.6 : 1;
+      for (let i = 0; i < 4; i++) {
+        const gx = 640 + i * 70, gy = 262 - 6 * i, open = Math.sin(t * 3 + i) > -0.3;
+        s += `<rect x="${gx - 22}" y="${gy - 30}" width="16" height="44" rx="6" fill="#748FFC" stroke="${INK}" stroke-width="4"/><rect x="${gx + (open ? 12 : 4)}" y="${gy - 30}" width="16" height="44" rx="6" fill="#748FFC" stroke="${INK}" stroke-width="4"/>`;
+        if (m === 'menthol') { const k = (t * 0.7 + i * 0.25) % 1; s += `<circle cx="${gx + 3}" cy="${gy - 140 + 110 * eo(Math.min(1, k * 1.5))}" r="16" fill="#51CF66" stroke="${INK}" stroke-width="4"/>`; }
+        if (m === 'cold') s += `<path d="M${gx},${gy - 70 - 10 * Math.sin(t * 2 + i)} l0,-24 m-10,6 l10,6 l10,-6" stroke="#4DABF7" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+      }
+      for (let i = 0; i < 4; i++) { const k = (t * 0.9 * fire + i / 4) % 1, x = lerp(700, 1240, k), y = 300 + 40 * Math.sin(k * 5); s += `<circle cx="${x}" cy="${y}" r="${14 * (m === 'water' ? 1.3 : 1)}" fill="#4DABF7" stroke="${INK}" stroke-width="4"/>`; }
+      // brain with snowflake
+      s += `<g transform="translate(1440 290)"><path d="M-120,20 C-140,-80 -40,-130 20,-110 C100,-130 160,-40 130,30 C150,90 70,130 0,110 C-80,130 -140,80 -120,20 Z" fill="#FFC9E3" stroke="${INK}" stroke-width="7"/><path d="M-60,-40 q30,20 0,50 M20,-70 q-20,40 20,70 M70,-20 q30,30 0,60" fill="none" stroke="#E64980" stroke-width="5"/>
+        <g transform="translate(0 -190) scale(${1 + 0.1 * Math.sin(t * 4)})" stroke="#4DABF7" stroke-width="9" stroke-linecap="round">${[0, 1, 2].map(i => `<path d="M${-40 * Math.cos(i * 1.047)},${-40 * Math.sin(i * 1.047)} L${40 * Math.cos(i * 1.047)},${40 * Math.sin(i * 1.047)}"/>`).join('')}</g></g>`;
+      s += lab(320, 80, p.a || (m === 'cold' ? 'REAL COLD' : m === 'water' ? 'SIP OF WATER' : 'ROOM TEMPERATURE'), seg(tl, 0.5, 0.9), m === 'menthol' ? RED : '#1971C2') + lab(900, 560, p.b, seg(tl, 1.0, 1.5), '#5F3DC4');
+      return out(p, s, tl, L, 'kitchen');
+    },
+  };
+
+  // ================================================================ sa_tree
+  T.sa_tree = {
+    custom: true,
+    desc: 'Christmas facts, evergreens: a big snowy pine tree. Default: snow keeps falling and slides straight off the thin needles. mode wax: a zoomed needle beside the tree, with a shiny wax coat (light glints sweep across it) and closed pores. mode compare: a bare leafy tree on the left drops its last leaves while the pine stays green. mode sun: on a mild winter day the sun warms the pine and little sugar bubbles rise from the needles. mode sugar: inside a needle cell, sugar dots pile up and a thermometer shows the freezing point dropping. a/b: label pills.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const m = p.mode || 'snow';
+      const pine = (x, y, sc) => { let g = `<g transform="translate(${x} ${y}) scale(${sc}) rotate(${1.5 * Math.sin(t * 1.2)} 0 0)"><rect x="-26" y="-20" width="52" height="80" fill="#8D5524" stroke="${INK}" stroke-width="6"/>`; for (let i = 0; i < 4; i++) { const w = 240 - i * 50, yy = -20 - i * 110; g += `<path d="M${-w},${yy} L0,${yy - 170} L${w},${yy} Z" fill="${i % 2 ? '#2B8A3E' : '#2F9E44'}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/><path d="M${-w * 0.7},${yy - 20} Q0,${yy - 60} ${w * 0.7},${yy - 20}" fill="none" stroke="#FFF" stroke-width="10" stroke-linecap="round" opacity="0.85"/>`; } return g + '</g>'; };
+      let s = snow(t, 20);
+      if (m === 'compare') {
+        s += `<g transform="translate(420 520)"><path d="M-14,0 L-10,-200 M-10,-150 L-90,-260 M-10,-170 L80,-280 M-12,-110 L-120,-170 M-10,-120 L110,-190" stroke="#6B3A1E" stroke-width="18" stroke-linecap="round" fill="none"/></g>`;
+        for (let i = 0; i < 5; i++) { const k = (t * 0.35 + i / 5) % 1; s += `<path transform="translate(${360 + i * 30 + 40 * Math.sin(t * 2 + i)} ${260 + 300 * k}) rotate(${t * 90 + i * 40})" d="M0,-16 q14,8 0,32 q-14,-24 0,-32z" fill="#F08C00" stroke="${INK}" stroke-width="3"/>`; }
+        s += pine(1200, 520, 0.9);
+      } else s += pine(m === 'wax' || m === 'sugar' ? 520 : 760, 530, 1);
+      if (m === 'snow') for (let i = 0; i < 6; i++) { const k = (t * 0.6 + i / 6) % 1; s += `<circle cx="${760 + (i % 2 ? 1 : -1) * (80 + 180 * k)}" cy="${120 + 340 * k}" r="14" fill="#FFF" stroke="#ADB5BD" stroke-width="3"/>`; }
+      if (m === 'wax') {
+        s += `<g transform="translate(1250 300)"><rect x="-300" y="-70" width="600" height="140" rx="70" fill="#2F9E44" stroke="${INK}" stroke-width="7"/><rect x="-300" y="-70" width="600" height="140" rx="70" fill="none" stroke="#E3FAFC" stroke-width="16" opacity="0.8"/>`;
+        const gx = -260 + ((t * 200) % 520); s += `<rect x="${gx}" y="-60" width="40" height="120" rx="20" fill="#FFF" opacity="0.5" transform="skewX(-20)"/>`;
+        for (let i = 0; i < 5; i++) s += `<path d="M${-200 + i * 100},10 q14,-12 28,0" stroke="${INK}" stroke-width="5" fill="none"/>`;
+        s += `</g>`;
+      }
+      if (m === 'sun') { s += `<g transform="translate(1350 150) rotate(${t * 20})"><circle r="80" fill="#FFD43B" stroke="${INK}" stroke-width="6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${100 * Math.cos(i * 0.785)},${100 * Math.sin(i * 0.785)} L${140 * Math.cos(i * 0.785)},${140 * Math.sin(i * 0.785)}" stroke="#FAB005" stroke-width="12" stroke-linecap="round"/>`).join('')}</g>`; for (let i = 0; i < 8; i++) { const k = (t * 0.5 + i / 8) % 1; s += `<circle cx="${640 + (i * 37) % 260}" cy="${430 - 300 * k}" r="${10 + 4 * k}" fill="#FFF3BF" stroke="#E67700" stroke-width="3" opacity="${1 - k}"/>`; } }
+      if (m === 'sugar') {
+        s += `<g transform="translate(1180 300)"><rect x="-200" y="-200" width="400" height="400" rx="60" fill="#D3F9D8" stroke="${INK}" stroke-width="7"/>`;
+        const n = 6 + Math.round(18 * eo(seg(tl, 0.2, 1.3))); for (let i = 0; i < n; i++) s += `<rect x="${-170 + (i * 67) % 320 + 6 * Math.sin(t * 2 + i)}" y="${-170 + Math.floor(i / 5) * 70 + 6 * Math.cos(t * 2 + i)}" width="30" height="30" rx="6" fill="#FFF" stroke="#E67700" stroke-width="4"/>`;
+        s += `</g><g transform="translate(1500 300)"><rect x="-18" y="-160" width="36" height="280" rx="18" fill="#FFF" stroke="${INK}" stroke-width="6"/><circle cy="140" r="34" fill="#4DABF7" stroke="${INK}" stroke-width="6"/><rect x="-8" y="${-20 + 120 * eo(seg(tl, 0.3, 1.4))}" width="16" height="${160 - 120 * eo(seg(tl, 0.3, 1.4))}" fill="#4DABF7"/></g>`;
+      }
+      s += lab(300, 80, p.a, seg(tl, 0.5, 0.9), '#2B8A3E') + lab(1250, 560, p.b, seg(tl, 1.0, 1.5), '#1971C2');
+      return out(p, s, tl, L, 'outdoors');
+    },
+  };
+
+  // ================================================================ sa_flake
+  T.sa_flake = {
+    custom: true,
+    desc: 'Christmas facts, snowflakes: mode grow: a tiny six-sided prism forms on a speck and grows six arms that branch, again and again, while drifting. mode lattice: a honeycomb of water molecules (red oxygen, white hydrogen) jiggling in six-sided rings, with the outline of a hexagon traced over it. mode unique: two finished snowflakes side by side with different branch patterns, slowly turning, a not-equal sign between them. a/b: label pills.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const m = p.mode || 'grow';
+      const flake = (x, y, sc, grow, seed, rot) => { let g = `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})"><path d="${[0, 1, 2, 3, 4, 5].map(i => `${i ? 'L' : 'M'}${30 * Math.cos(i * 1.047)},${30 * Math.sin(i * 1.047)}`).join(' ')} Z" fill="#E7F5FF" stroke="#1C7ED6" stroke-width="5"/>`; for (let i = 0; i < 6; i++) { const a = i * 1.047, len = 30 + 170 * grow; g += `<g transform="rotate(${a * 57.3})"><line x1="30" y1="0" x2="${len}" y2="0" stroke="#A5D8FF" stroke-width="16" stroke-linecap="round"/><line x1="30" y1="0" x2="${len}" y2="0" stroke="#FFF" stroke-width="6" stroke-linecap="round"/>`; for (let j = 1; j <= 3; j++) { const bx = 30 + j * 45, bl = Math.max(0, (grow * 170 - j * 45)) * (0.35 + 0.25 * rnd(seed + j)); if (bx < len) g += `<path d="M${bx},0 l${bl * 0.5},${-bl * 0.87} M${bx},0 l${bl * 0.5},${bl * 0.87}" stroke="#A5D8FF" stroke-width="10" stroke-linecap="round"/>`; } g += '</g>'; } return g + '</g>'; };
+      let s = snow(t, 14);
+      if (m === 'grow') { const g = 0.15 + 0.85 * ((t * 0.18) % 1); s += `<circle cx="640" cy="300" r="10" fill="#8D5524"/>` + flake(640, 300, 1.25, g, 3, t * 8); s += `<g fill="#FFF" opacity="0.8">${[0, 1, 2, 3, 4, 5].map(i => { const k = (t * 0.8 + i / 6) % 1, a = i * 1.047 + 0.5; return `<circle cx="${640 + (420 - 240 * k) * Math.cos(a)}" cy="${300 + (420 - 240 * k) * Math.sin(a) * 0.6}" r="8"/>`; }).join('')}</g>`; }
+      if (m === 'lattice') {
+        for (let r = 0; r < 4; r++) for (let c = 0; c < 9; c++) { const x = 300 + c * 120 + (r % 2) * 60 + 5 * Math.sin(t * 6 + r + c), y = 140 + r * 104 + 5 * Math.cos(t * 5 + c); s += `<line x1="${x}" y1="${y}" x2="${x + 60}" y2="${y + 34}" stroke="#ADB5BD" stroke-width="4" stroke-dasharray="8 6"/><circle cx="${x}" cy="${y}" r="24" fill="#FA5252" stroke="${INK}" stroke-width="4"/><circle cx="${x - 22}" cy="${y + 16}" r="11" fill="#FFF" stroke="${INK}" stroke-width="3"/><circle cx="${x + 22}" cy="${y + 16}" r="11" fill="#FFF" stroke="${INK}" stroke-width="3"/>`; }
+        const k = eo(seg(tl, 0.4, 1.3)); s += `<path d="${[0, 1, 2, 3, 4, 5, 6].map(i => `${i ? 'L' : 'M'}${840 + 150 * Math.cos(i * 1.047)},${300 + 150 * Math.sin(i * 1.047)}`).join(' ')}" fill="none" stroke="#1C7ED6" stroke-width="12" stroke-dasharray="${1000 * k} 1000" stroke-linejoin="round"/>`;
+        s += flake(1500, 300, 0.8, 1, 5, t * 10);
+      }
+      if (m === 'unique') { s += flake(480, 300, 1.1, 1, 2, t * 12) + flake(1240, 300, 1.1, 1, 9, -t * 12) + `<g stroke="${INK}" stroke-width="14" stroke-linecap="round"><path d="M820,270 h120 M820,330 h120 M920,220 L840,380" stroke="#E03131"/></g>`; }
+      s += lab(300, 70, p.a, seg(tl, 0.5, 0.9), '#1971C2') + lab(1300, 570, p.b, seg(tl, 1.0, 1.5), INK);
+      return out(p, s, tl, L, 'sky');
+    },
+  };
+
 })(MK);

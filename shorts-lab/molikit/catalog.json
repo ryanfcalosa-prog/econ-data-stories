@@ -2976,6 +2976,78 @@
    },
    "custom": true
   },
+  "mo_sky": {
+   "desc": "Moon: the night sky over dark hills. mode moon (default): a big bright full Moon glows over the hills, lighting them silver. mode gone: the Moon fades out of the sky, the hills go almost black and the stars get brighter. mode venus: a tall bright bar beside the full Moon towers over a tiny bar beside a small bright dot for Venus. mode eclipse: the Sun shines in a daytime sky while the Moon slides across it and covers it; then the Moon fades and the Sun just shines on, never covered.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mo_tide": {
+   "desc": "Moon: tides. mode bulge (default): Earth seen from above with its ocean stretched into an oval bulge pointing toward the Moon at the side; the bulge swings as Earth turns. mode sun: the Moon is gone and only the far-off Sun pulls, so the ocean bulge is a much flatter oval. mode shore: a beach where the water line climbs high and drops low; a dashed line then shows a much smaller rise and fall. mode churn: an underwater view of a tide sweeping across the sea floor, stirring up sand and bits of food that drift up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mo_life": {
+   "desc": "Moon: life that follows the Moon. mode coral (default): a reef at night under a glow from above, corals releasing clouds of tiny pink and white bundles that float upward all at once. mode moth: moths fluttering through the night sky, steering by a bright Moon. mode hunt: two glowing owl eyes in the dark over a field; a small mouse scurries by, half lit, then the light fades and the mouse is lost in darkness.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mo_tilt": {
+   "desc": "Moon: Earth tilt. mode steady (default): Earth spins on an axis leaning to one side by a steady angle, with the Moon circling nearby; the angle stays put; field a shows the angle. mode wobble: with no Moon, the tilted axis swings far over one way and then the other while warm and cold colors wash across the globe. mode mars: a reddish Mars with its axis tipping back and forth as layers of time stack beside it. mode seasons: the Sun in the middle and a tilted Earth moving around it, with sunlight hitting the top half harder on one side and the bottom half on the other.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mo_spin": {
+   "desc": "Moon: Earth spin and the Moon drift. mode brake: Earth spinning with the Moon tugging at a bulge of ocean, a small brake pad glowing at the bulge and a clock face beside Earth whose hand creeps slowly. mode away: the Moon drifting slowly outward from Earth along a ruler, with field a showing the distance per year. mode impact: a small planet smashes into the young Earth and a ring of glowing rubble gathers into a new Moon.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mo_time": {
+   "desc": "Moon: a timeline across the screen from tonight to millions of years ahead, with a glowing marker sliding to the point named in field b and a label for that stop. mode clock (default): the marker sits near the start, beside a clock with spinning hands. mode ages: the marker slides far to the right while rock layers stack up underneath.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "ns_slide": {
    "desc": "Non-stick: pans rock on burners; on steel the egg stays put, on the non-stick pan it slides (mode both or one).",
    "fields": {

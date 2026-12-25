@@ -1,0 +1,150 @@
+{
+ "title": "Tides Stay",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "No Moon, No Tides? Not Quite #shorts",
+  "description": "The Sun still pulls.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#space",
+   "#whatif"
+  ],
+  "tags": [
+   "what if the moon disappeared",
+   "moon",
+   "tides",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "water_wave",
+   "title": [
+    "TIDES",
+    "STAY?"
+   ],
+   "narration": "Make the Moon vanish, and the ocean would still rise and fall. Here's why.",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE MOON",
+   "title": [
+    "THE MAIN",
+    "PULL"
+   ],
+   "narration": "NOAA says the Moon is the dominant force behind Earth's tides, so you'd expect them to stop.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE SUN",
+   "title": [
+    "THE SUN",
+    "PULLS TOO"
+   ],
+   "mode": "sun",
+   "narration": "But Live Science notes the Sun also stretches and squeezes the Earth, just less strongly.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "HALF",
+   "title": [
+    "ABOUT",
+    "HALF"
+   ],
+   "narration": "NOAA says the Sun's tide-generating force is about half that of the Moon.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "SMALLER",
+   "title": [
+    "LESS THAN",
+    "HALF"
+   ],
+   "mode": "shore",
+   "narration": "So tides would shrink, not vanish. Astronomy says they'd be less than half as big as now.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE COAST",
+   "title": [
+    "STIRRING",
+    "THE SEA"
+   ],
+   "mode": "churn",
+   "narration": "Live Science says coastal ecosystems rely on tides to churn up material from the sea floor.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "CORALS",
+   "title": [
+    "CORAL",
+    "TIMING"
+   ],
+   "narration": "And NOAA says corals time their spawning partly by cues from the lunar cycle.",
+   "source": "NOAA National Ocean Service (coral)",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "full_moon",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So would the nights get darker too? And what about our seasons? Full video below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "the moon is the dominant force affecting the Earth\u2019s tides.",
+   "scene": 2,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "the sun also stretches and squeezes the Earth.",
+   "scene": 3,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "the sun's tide-generating force is about half that of the moon",
+   "scene": 4,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "Coast-dwellers would notice tides less than half as big as they are now.",
+   "scene": 5,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "Coastal ecosystems rely on tides to churn up material from the sea floor, according to the Royal Museums Greenwich.",
+   "scene": 6,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Once a year, on cues from the lunar cycle and the water temperature,",
+   "scene": 7,
+   "url": "https://oceanservice.noaa.gov/facts/coral-spawn.html",
+   "source": "NOAA National Ocean Service (coral)"
+  }
+ ],
+ "music": "pulse"
+}

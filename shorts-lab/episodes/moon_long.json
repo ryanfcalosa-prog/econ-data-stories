@@ -1,0 +1,1256 @@
+{
+ "title": "Moon Vanished",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "What If the Moon Vanished Tonight? The First Change Would Surprise You",
+  "description": "A thought experiment: the first moments, the first night, the next high tide, moonlit wildlife, eclipses, what stays the same, and the slow wobble.",
+  "hashtags": [
+   "#space",
+   "#science",
+   "#whatif"
+  ],
+  "tags": [
+   "what if the moon disappeared",
+   "moon",
+   "tides",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "full_moon",
+   "title": [
+    "WHERE DID",
+    "IT GO?"
+   ],
+   "narration": "Imagine looking up tonight and finding the Moon simply gone. No crash, no warning, just empty sky.",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE RULES",
+   "title": [
+    "JUST A",
+    "WHAT-IF"
+   ],
+   "mode": "gone",
+   "narration": "This is a thought experiment. Moons don't just vanish, so treat it as a what-if.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE RULES",
+   "title": [
+    "THE",
+    "RULES"
+   ],
+   "b": "the moment it vanishes",
+   "narration": "Here are the rules. The Moon disappears in an instant, leaving no rubble and no light behind.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE RULES",
+   "title": [
+    "WHAT",
+    "CHANGES?"
+   ],
+   "narration": "Then we ask what changes, and when, using what NASA, NOAA and science writers say.",
+   "source": "NASA Science / NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE RULES",
+   "title": [
+    "KNOWN VS",
+    "ESTIMATED"
+   ],
+   "narration": "Some answers are well known, like tides. Others are long-term estimates that scientists still debate.",
+   "source": "NOAA National Ocean Service (tides) / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE RULES",
+   "title": [
+    "KNOWN",
+    "OR GUESSED"
+   ],
+   "mode": "steady",
+   "narration": "We'll flag which is which as we go, starting with the very first moments.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "MOMENT",
+    "ONE"
+   ],
+   "b": "the first moments",
+   "narration": "So the Moon is gone. What actually happens in the very first moments after it vanishes?",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "MOST WOULDN'T",
+    "NOTICE"
+   ],
+   "mode": "gone",
+   "narration": "Surprisingly little. Astronomy magazine says most of us probably wouldn't notice right away.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "STILL",
+    "SPINNING"
+   ],
+   "narration": "Earth would keep spinning and keep circling the Sun. Nothing would shake, crack or fall down.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "TILT",
+    "HOLDS"
+   ],
+   "mode": "steady",
+   "narration": "Even Earth's tilt would hold for now. Any change there would take far longer than a lifetime.",
+   "source": "Astronomy magazine / NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "THE PULL",
+    "IS GONE"
+   ],
+   "mode": "sun",
+   "narration": "But one thing changes instantly, and you can't see it: the Moon's gravity stops pulling on Earth.",
+   "source": "NASA Science / NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "A STRETCHED",
+    "OCEAN"
+   ],
+   "narration": "NASA says the side of Earth facing the Moon gets pulled by the Moon's gravity.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE FIRST MOMENTS",
+   "title": [
+    "THE STRETCH",
+    "RELAXES"
+   ],
+   "mode": "sun",
+   "narration": "Take that pull away, and the ocean's stretch toward the Moon begins to relax.",
+   "source": "NASA Science / NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "THE FIRST",
+    "NIGHT"
+   ],
+   "b": "the first night",
+   "narration": "Now jump ahead a few hours, to the first night after the Moon is gone.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "A BRIGHT",
+    "NIGHT"
+   ],
+   "narration": "On a normal night, a bright full Moon floods the land with soft silver light.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "MUCH",
+    "DARKER"
+   ],
+   "mode": "gone",
+   "narration": "Without it, the American Institute of Physics says, nights would be much, much darker.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "FAR BRIGHTER",
+    "THAN VENUS"
+   ],
+   "mode": "venus",
+   "narration": "It says a full Moon is far brighter than Venus, even when Venus is at its brightest.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "MORE",
+    "STARS"
+   ],
+   "mode": "gone",
+   "narration": "With the Moon's glare gone, the stars would stand out more clearly on every clear night.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "LOST",
+    "MOTHS"
+   ],
+   "mode": "moth",
+   "narration": "Some animals would be thrown off. Astronomy says moths evolved to navigate by moonlight and starlight.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "HARDER",
+    "HUNTING"
+   ],
+   "mode": "hunt",
+   "narration": "Live Science says night hunters would leave a lot of prey uncaught without moonlight to help.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE FIRST NIGHT",
+   "title": [
+    "DEEPER",
+    "CHANGE"
+   ],
+   "mode": "gone",
+   "narration": "For people, darker nights would mostly mean more stars, but for wildlife, the change runs deeper.",
+   "source": "American Institute of Physics, Inside Science / Astronomy magazine / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "question",
+   "object": "full_moon",
+   "title": [
+    "WHAT ABOUT",
+    "THE TIDES?"
+   ],
+   "narration": "But the biggest change isn't up in the sky at all. It's waiting down at the beach.",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "THE NEXT",
+    "HIGH TIDE"
+   ],
+   "b": "the next high tide",
+   "narration": "Fast forward to the next high tide, a matter of hours after the Moon disappears.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "THE TIDE",
+    "MAKER"
+   ],
+   "narration": "NASA says the Moon sets the rhythm of Earth, the highs and lows of our tides.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "THE SUN",
+    "HELPS TOO"
+   ],
+   "mode": "sun",
+   "narration": "But it's not the only tide maker. Live Science notes the Sun also stretches and squeezes Earth.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "ABOUT",
+    "HALF"
+   ],
+   "narration": "NOAA says the Sun's tide-generating force is about half that of the Moon.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "390 TIMES",
+    "FARTHER"
+   ],
+   "mode": "sun",
+   "narration": "The Sun is far bigger, but NOAA says it's 390 times farther away than the Moon.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "DISTANCE",
+    "WINS"
+   ],
+   "narration": "And NOAA says tidal forces drop with the cube of distance, so being far away matters enormously.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "HARDEST",
+    "HIT"
+   ],
+   "mode": "sun",
+   "narration": "NOAA calls the Moon the dominant force affecting Earth's tides, so losing it hits tides hardest.",
+   "source": "NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "LESS THAN",
+    "HALF"
+   ],
+   "mode": "shore",
+   "narration": "So tides wouldn't vanish. Astronomy says coast dwellers would see tides less than half as big.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "ABOUT",
+    "ONE-THIRD"
+   ],
+   "mode": "sun",
+   "narration": "The American Institute of Physics puts it at about one-third as high as they are now.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "SMALLER",
+    "TIDES"
+   ],
+   "mode": "shore",
+   "narration": "Both are estimates, but they agree on the direction: much smaller rises and falls on every shore.",
+   "source": "Astronomy magazine / American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "STIRRING",
+    "THE SEA"
+   ],
+   "mode": "churn",
+   "narration": "Live Science says coastal ecosystems rely on tides to churn up material from the sea floor.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "HARD TO",
+    "PREDICT"
+   ],
+   "mode": "shore",
+   "narration": "Weaker tides would stir less, so coastlines could change in ways nobody can fully predict.",
+   "source": "Live Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE NEXT HIGH TIDE",
+   "title": [
+    "THE FIRST",
+    "DAY"
+   ],
+   "b": "the first day",
+   "narration": "These tide changes would show up within the first day, the fastest big change on our list.",
+   "source": "NASA Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "CORAL",
+    "CALENDAR"
+   ],
+   "narration": "Some sea life keeps time by the Moon. NOAA says corals spawn on lunar cycle cues.",
+   "source": "NOAA National Ocean Service (coral)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "ALL AT",
+    "ONCE"
+   ],
+   "mode": "churn",
+   "narration": "Once a year, NOAA says, mature corals release their eggs and sperm all at the same time.",
+   "source": "NOAA National Ocean Service (coral)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "A FEW",
+    "HOURS"
+   ],
+   "narration": "Timing is everything, because NOAA says those cells survive for only a few hours.",
+   "source": "NOAA National Ocean Service (coral)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "AN OPEN",
+    "QUESTION"
+   ],
+   "mode": "shore",
+   "narration": "NOAA lists water temperature as a cue too. Without the Moon, how corals would cope is unknown.",
+   "source": "NOAA National Ocean Service (coral)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "MILLIONS",
+    "OF YEARS"
+   ],
+   "mode": "moth",
+   "narration": "On land, Astronomy says, moths have navigated by moonlight and starlight for millions of years.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_life",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "ADAPT",
+    "OR STRUGGLE"
+   ],
+   "mode": "hunt",
+   "narration": "And hunters that rely on moonlight would have a harder time, at least until they adapted.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "LIFE BY MOONLIGHT",
+   "title": [
+    "ANYONE'S",
+    "GUESS"
+   ],
+   "mode": "ages",
+   "b": "many generations",
+   "narration": "Animals can adapt over many generations, but how quickly they'd manage here is anyone's guess.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "NO MORE ECLIPSES",
+   "title": [
+    "NO",
+    "ECLIPSES"
+   ],
+   "mode": "eclipse",
+   "narration": "Here's another loss. Live Science points out that no Moon means no total solar eclipses.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "NO MORE ECLIPSES",
+   "title": [
+    "THE LAST",
+    "ONE"
+   ],
+   "b": "every eclipse after",
+   "narration": "The last total solar eclipse anyone ever saw would stay the very last one, forever.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "NO MORE ECLIPSES",
+   "title": [
+    "NOTHING",
+    "IN THE WAY"
+   ],
+   "narration": "A total solar eclipse needs the Moon crossing the Sun. Without the Moon, that never happens.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "NO MORE ECLIPSES",
+   "title": [
+    "NO MORE",
+    "PHASES"
+   ],
+   "mode": "gone",
+   "narration": "No Moon would also mean no lunar eclipses, and no phases to mark the month.",
+   "source": "Live Science / American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "WHAT",
+    "STAYS"
+   ],
+   "b": "the next few years",
+   "narration": "So what would stay the same, at least for a very long while?",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "A SLOW",
+    "BRAKE"
+   ],
+   "narration": "Our day length, for one. NASA says the Moon is slowly slowing down Earth's rotation.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "TWO MILLI-",
+    "SECONDS"
+   ],
+   "mode": "seasons",
+   "narration": "Astronomy says the Moon adds about two milliseconds to the length of a day every century.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "STOP",
+    "LENGTHENING"
+   ],
+   "narration": "So if it vanished, days would stretch far more slowly, with only the Sun's weaker tides left. Nobody would notice.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "SEASONS",
+    "STAY"
+   ],
+   "mode": "seasons",
+   "narration": "Seasons stay too, at first. They come from Earth's tilt, and tilt doesn't change overnight.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "KEPT IN",
+    "CHECK"
+   ],
+   "a": "23.5\u00b0",
+   "narration": "NASA says Earth's signature 23.5-degree tilt is due to the Moon keeping it in check.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "ON",
+    "SCHEDULE"
+   ],
+   "mode": "seasons",
+   "narration": "For now, the tilt stays at 23.5 degrees, and summer and winter come on schedule.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "WHAT STAYS THE SAME",
+   "title": [
+    "SPEED",
+    "IT UP"
+   ],
+   "mode": "ages",
+   "b": "much later",
+   "narration": "That's a long-term story, so let's speed the clock way, way up from here.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "WAY",
+    "AHEAD"
+   ],
+   "b": "thousands of years on",
+   "narration": "Now jump ahead not by days or years, but by many thousands of years and more.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "MORE",
+    "WOBBLE"
+   ],
+   "mode": "wobble",
+   "narration": "Without the Moon's gravity, NASA says, Earth would wobble more violently on its axis.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "CLIMATE",
+    "SHIFTS"
+   ],
+   "mode": "seasons",
+   "narration": "That would drastically alter the climate, NASA adds, since tilt decides how sunlight falls through the year.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "OUT OF",
+    "WHACK"
+   ],
+   "mode": "wobble",
+   "narration": "Astrophysicist Paul Sutter told Astronomy the seasons would be completely out of whack.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "TUGS",
+    "ADD UP"
+   ],
+   "mode": "steady",
+   "narration": "Live Science says wild swings in tilt come from resonances, small repeated tugs that build up.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "NO STEADY",
+    "HAND"
+   ],
+   "mode": "wobble",
+   "narration": "What might stabilize this, it says, is the Moon. Without it, that steadying hand is gone.",
+   "source": "Live Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "VERY",
+    "SLOW"
+   ],
+   "mode": "ages",
+   "b": "millions of years on",
+   "narration": "This is the slowest change of all, and nobody alive tonight would ever feel it.",
+   "source": "Astronomy magazine / NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "AN",
+    "ESTIMATE"
+   ],
+   "mode": "seasons",
+   "narration": "How far and how fast the tilt would wander is an estimate, not something anyone has measured.",
+   "source": "Live Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE SLOW WOBBLE",
+   "title": [
+    "A QUIET",
+    "JOB"
+   ],
+   "mode": "steady",
+   "narration": "So the Moon's long-term job is a quiet one: keeping the seasons we know steady across ages.",
+   "source": "NASA Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "LOOK AT",
+    "MARS"
+   ],
+   "mode": "mars",
+   "narration": "For a glimpse of a restless tilt, we can look at our neighbor, Mars.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "A RESTLESS",
+    "TILT"
+   ],
+   "mode": "mars",
+   "narration": "NASA's JPL says that, unlike Earth's, the tilt of Mars changes substantially over time.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "HUNDREDS OF",
+    "THOUSANDS"
+   ],
+   "mode": "ages",
+   "narration": "Those shifts play out over hundreds of thousands to millions of years, JPL says.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "ABOUT",
+    "25 DEGREES"
+   ],
+   "mode": "mars",
+   "narration": "JPL says Mars tilts about 25 degrees today, close to Earth, but it doesn't stay there.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "A ROUGH",
+    "HINT"
+   ],
+   "mode": "steady",
+   "narration": "Mars isn't a perfect stand-in for Earth, but it hints at what a restless tilt looks like.",
+   "source": "NASA JPL / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "A LOOK AT MARS",
+   "title": [
+    "A REAL",
+    "POSSIBILITY"
+   ],
+   "mode": "wobble",
+   "narration": "That's why scientists treat a wandering Earth tilt as a real possibility, not science fiction.",
+   "source": "Astronomy magazine / NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "A GIANT",
+    "CRASH"
+   ],
+   "mode": "impact",
+   "narration": "Losing the Moon would undo something very old. NASA says a Mars-sized object once crashed into Earth.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "BORN FROM",
+    "DEBRIS"
+   ],
+   "mode": "away",
+   "narration": "Some of that debris stuck together to make the Moon, about 4.5 billion years ago, NASA says.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "KEEPING",
+    "CHECK"
+   ],
+   "mode": "steady",
+   "narration": "Ever since then, NASA says, the Moon's pull has helped keep Earth's tilt in check.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "SHORT",
+    "DAYS"
+   ],
+   "mode": "impact",
+   "narration": "Live Science says after the giant crash, Earth's day was as short as 6 hours.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "ALREADY",
+    "LEAVING"
+   ],
+   "mode": "away",
+   "a": "1.5 in/yr",
+   "narration": "The Moon is already leaving, slowly. NASA says Earth pushes it away about 1.5 inches each year.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "TUG OF",
+    "WAR"
+   ],
+   "narration": "NASA says friction from this tidal tug-of-war forces the Moon into a wider orbit.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "FARTHER",
+    "AWAY"
+   ],
+   "mode": "away",
+   "narration": "So the Moon we'd lose tonight sits farther away than it did billions of years ago.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "A DIFFERENT",
+    "EARTH"
+   ],
+   "mode": "wobble",
+   "narration": "What about an Earth that never had a Moon? Inside Science says its days would be shorter.",
+   "source": "American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "WHERE IT CAME FROM",
+   "title": [
+    "NOT OUR",
+    "STORY"
+   ],
+   "narration": "That's a different what-if. A Moon vanishing today would leave our day length almost unchanged.",
+   "source": "Astronomy magazine / American Institute of Physics, Inside Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "THE ANSWER",
+   "title": [
+    "AT",
+    "FIRST"
+   ],
+   "b": "tonight",
+   "narration": "So what if the Moon vanished tonight? At first, very little that you could actually feel.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE ANSWER",
+   "title": [
+    "DARKER",
+    "NIGHTS"
+   ],
+   "mode": "gone",
+   "narration": "Nights would get much darker, and moonlit animals like moths would lose a guide.",
+   "source": "American Institute of Physics, Inside Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tide",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SMALLER",
+    "TIDES"
+   ],
+   "mode": "shore",
+   "narration": "Tides would shrink to somewhere between a third and a half of today's, pulled by the Sun.",
+   "source": "Astronomy magazine / American Institute of Physics, Inside Science / NOAA National Ocean Service (tides)",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NO MORE",
+    "ECLIPSES"
+   ],
+   "mode": "eclipse",
+   "narration": "Total solar eclipses would end for good, along with the Moon's phases each month.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_spin",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SAME",
+    "DAYS"
+   ],
+   "narration": "Days would keep their length, and Earth would keep spinning and orbiting just as before.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A WANDERING",
+    "TILT"
+   ],
+   "mode": "wobble",
+   "narration": "And over vast stretches of time, Earth's tilt could wander, shaking up seasons and climate.",
+   "source": "NASA Science / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "mo_sky",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THANK",
+    "THE MOON"
+   ],
+   "narration": "So next time you see the Moon, remember it's steadying our seasons and shaping our tides.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "full_moon",
+   "title": [
+    "LIGHT OR",
+    "TIDES?"
+   ],
+   "narration": "One for you: would you miss the Moon's light or its tides more? Tell us below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "If we all woke up one morning to find the Moon missing, most of us probably wouldn\u2019t notice.",
+   "scene": 2,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "the Moon also sets the rhythm of Earth \u2014 the highs and lows of our tides",
+   "scene": 4,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "the moon is the dominant force affecting the Earth\u2019s tides.",
+   "scene": 4,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "Those kinds of crazy wild swings in the axial tilt are due to resonances",
+   "scene": 5,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Earth\u2019s signature 23.5-degree tilt on its axis is due to the Moon keeping it in check.",
+   "scene": 6,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "The pull of the Moon currently increases the length of a day by about two milliseconds every century.",
+   "scene": 9,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "Without that steadying hand, Earth would wobble much more, dramatically affecting the planet\u2019s seasons and climate.",
+   "scene": 10,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "the obliquity (or tilt) of Mars changes substantially on timescales of hundreds of thousands to millions of years",
+   "scene": 10,
+   "url": "https://www.jpl.nasa.gov/images/pia15095-changes-in-tilt-of-mars-axis/",
+   "source": "NASA JPL"
+  },
+  {
+   "claim": "The side of Earth that faces the Moon gets pulled by the Moon\u2019s gravity,",
+   "scene": 11,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Nights would be much, much darker.",
+   "scene": 14,
+   "url": "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon",
+   "source": "American Institute of Physics, Inside Science"
+  },
+  {
+   "claim": "A full moon is nearly two thousand times brighter than Venus is at its brightest.",
+   "scene": 15,
+   "url": "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon",
+   "source": "American Institute of Physics, Inside Science"
+  },
+  {
+   "claim": "Animals like moths have evolved over millions of years to navigate by the light of the Moon and stars.",
+   "scene": 19,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "Predators that hunt by night would likewise leave a lot of prey on the table without the moon's light aiding them",
+   "scene": 20,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "the sun also stretches and squeezes the Earth.",
+   "scene": 25,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "the sun's tide-generating force is about half that of the moon",
+   "scene": 26,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "the sun is 390 times further from the Earth than is the moon.",
+   "scene": 27,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "Tidal generating forces vary inversely as the cube of the distance from the tide generating object.",
+   "scene": 28,
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "source": "NOAA National Ocean Service (tides)"
+  },
+  {
+   "claim": "Coast-dwellers would notice tides less than half as big as they are now.",
+   "scene": 30,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "making them about one-third as high as they are now.",
+   "scene": 31,
+   "url": "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon",
+   "source": "American Institute of Physics, Inside Science"
+  },
+  {
+   "claim": "Coastal ecosystems rely on tides to churn up material from the sea floor, according to the Royal Museums Greenwich.",
+   "scene": 33,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Once a year, on cues from the lunar cycle and the water temperature,",
+   "scene": 36,
+   "url": "https://oceanservice.noaa.gov/facts/coral-spawn.html",
+   "source": "NOAA National Ocean Service (coral)"
+  },
+  {
+   "claim": "mature corals release their gametes all at the same time.",
+   "scene": 37,
+   "url": "https://oceanservice.noaa.gov/facts/coral-spawn.html",
+   "source": "NOAA National Ocean Service (coral)"
+  },
+  {
+   "claim": "the gametes of most coral species are viable for only a few hours.",
+   "scene": 38,
+   "url": "https://oceanservice.noaa.gov/facts/coral-spawn.html",
+   "source": "NOAA National Ocean Service (coral)"
+  },
+  {
+   "claim": "Also, no moon means no total solar eclipses!",
+   "scene": 43,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Meanwhile, the Moon is pulling on Earth and slowing the planet\u2019s rotation.",
+   "scene": 48,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Without the Moon\u2019s gravity, Earth would wobble more violently on its axis, drastically altering the climate.",
+   "scene": 56,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Everything we know about the seasons would be completely out of whack,",
+   "scene": 58,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "What might stabilize this is the moon.",
+   "scene": 60,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Unlike Earth, the obliquity (or tilt) of Mars changes substantially",
+   "scene": 64,
+   "url": "https://www.jpl.nasa.gov/images/pia15095-changes-in-tilt-of-mars-axis/",
+   "source": "NASA JPL"
+  },
+  {
+   "claim": "At present day obliquity of about 25-degree tilt on Mars",
+   "scene": 67,
+   "url": "https://www.jpl.nasa.gov/images/pia15095-changes-in-tilt-of-mars-axis/",
+   "source": "NASA JPL"
+  },
+  {
+   "claim": "Scientists believe that a Mars-sized object crashed into Earth 4.5 billion years ago.",
+   "scene": 70,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Some of this debris stuck together to make the Moon.",
+   "scene": 71,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "the Earth's day was as short as 6 hours.",
+   "scene": 73,
+   "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "our planet is actually pushing away its satellite about 1.5 inches (3.78 centimeters) each year",
+   "scene": 74,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "The friction that ensues from this tug-of-war forces the Moon into a wider orbit.",
+   "scene": 75,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Without the moon, a day on earth would only last six to twelve hours.",
+   "scene": 77,
+   "url": "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon",
+   "source": "American Institute of Physics, Inside Science"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
+}

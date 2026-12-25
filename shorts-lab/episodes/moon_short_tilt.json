@@ -1,0 +1,147 @@
+{
+ "title": "Tilt",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "The Moon Is Holding Earth Steady #shorts",
+  "description": "Without it, the tilt could wander.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#space",
+   "#whatif"
+  ],
+  "tags": [
+   "what if the moon disappeared",
+   "moon",
+   "tides",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "globe_showing_americas",
+   "title": [
+    "A LEANING",
+    "PLANET"
+   ],
+   "narration": "Earth leans over at 23.5 degrees, and NASA says the Moon helps keep it there.",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "THE TILT",
+   "title": [
+    "KEPT IN",
+    "CHECK"
+   ],
+   "a": "23.5\u00b0",
+   "narration": "NASA calls it Earth's signature 23.5-degree tilt, kept in check by the Moon.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "SEASONS",
+   "title": [
+    "WHY WE HAVE",
+    "SEASONS"
+   ],
+   "mode": "seasons",
+   "narration": "That tilt gives us seasons, as each half of Earth takes its turn leaning toward the Sun.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "WOBBLE",
+   "title": [
+    "MORE",
+    "WOBBLE"
+   ],
+   "mode": "wobble",
+   "narration": "Without the Moon's gravity, NASA says, Earth would wobble more violently on its axis.",
+   "source": "NASA Science",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "MARS",
+   "title": [
+    "RESTLESS",
+    "MARS"
+   ],
+   "mode": "mars",
+   "narration": "Now look at our neighbor Mars. NASA's JPL says its tilt changes substantially, unlike Earth's.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_time",
+   "chapter": "SLOW",
+   "title": [
+    "VERY",
+    "SLOW"
+   ],
+   "mode": "ages",
+   "narration": "Those changes take hundreds of thousands to millions of years, so nobody would ever feel them quickly.",
+   "source": "NASA JPL",
+   "bg": "space"
+  },
+  {
+   "template": "mo_tilt",
+   "chapter": "OUT OF WHACK",
+   "title": [
+    "OUT OF",
+    "WHACK"
+   ],
+   "mode": "wobble",
+   "narration": "But over that long a stretch, Astronomy says, the seasons would be completely out of whack.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "full_moon",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So if the Moon vanished tonight, would anyone even notice? Full video below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Earth\u2019s signature 23.5-degree tilt on its axis is due to the Moon keeping it in check.",
+   "scene": 2,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Without the Moon\u2019s gravity, Earth would wobble more violently on its axis, drastically altering the climate.",
+   "scene": 3,
+   "url": "https://science.nasa.gov/moon/10-things-what-we-learn-about-earth-by-studying-the-moon",
+   "source": "NASA Science"
+  },
+  {
+   "claim": "Unlike Earth, the obliquity (or tilt) of Mars changes substantially",
+   "scene": 5,
+   "url": "https://www.jpl.nasa.gov/images/pia15095-changes-in-tilt-of-mars-axis/",
+   "source": "NASA JPL"
+  },
+  {
+   "claim": "the obliquity (or tilt) of Mars changes substantially on timescales of hundreds of thousands to millions of years",
+   "scene": 6,
+   "url": "https://www.jpl.nasa.gov/images/pia15095-changes-in-tilt-of-mars-axis/",
+   "source": "NASA JPL"
+  },
+  {
+   "claim": "Everything we know about the seasons would be completely out of whack,",
+   "scene": 7,
+   "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/",
+   "source": "Astronomy magazine"
+  }
+ ],
+ "music": "pulse"
+}

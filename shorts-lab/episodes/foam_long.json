@@ -2,105 +2,905 @@
  "title": "How Memory Foam Works",
  "format": "long",
  "faces": false,
- "youtube": {"title": "Why Does Memory Foam Keep Your Handprint?", "description": "Open bubbles, sticky walls and a material close to its glass transition slow the foam down. Plus why it was made for airplane seats and why a cold room makes it hard.", "hashtags": ["#science", "#home", "#howitworks"], "tags": ["how memory foam works", "memory foam", "viscoelastic foam", "molipedia"]},
+ "youtube": {
+  "title": "Why Does Memory Foam Keep Your Handprint?",
+  "description": "Open bubbles, sticky walls and a material close to its glass transition slow the foam down. Plus why it was made for airplane seats and why a cold room makes it hard.",
+  "hashtags": [
+   "#science",
+   "#home",
+   "#howitworks"
+  ],
+  "tags": [
+   "how memory foam works",
+   "memory foam",
+   "viscoelastic foam",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "kitchen", "hero": "thermometer", "title": ["THE SLOW", "HANDPRINT"], "narration": "Press your hand into a memory foam pillow and lift it away. Your handprint just sits there, then slowly fades. Ordinary foam doesn't do that. So what's different?"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["A SPECIAL", "FOAM"], "narration": "Start with the name. Wikipedia says memory foam is often called viscoelastic polyurethane foam, or low-resilience polyurethane foam.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["POLY-", "URETHANE"], "narration": "Wikipedia says it's mostly polyurethane, the same family of plastic as many ordinary foams, with extra chemicals added to raise its viscosity and density.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["LOW", "BOUNCE"], "narration": "Low resilience just means it doesn't bounce back quickly. Press it and lift your hand, and the dent hangs around for a while.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["ITS OWN", "SCHEDULE"], "narration": "Squeeze a kitchen sponge and it springs right back. Memory foam is built to do the opposite: give way gently, then recover on its own schedule.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["SIDE BY", "SIDE"], "mode": "spring", "narration": "Put it next to ordinary foam and the difference is obvious. The ordinary foam pops back at once; the memory foam takes its time.", "source": "Wikipedia / Gizmodo"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "WHAT IT IS", "title": ["SLOW", "SPRING BACK"], "mode": "spring", "narration": "Its inventor had a fitting nickname for it. Gizmodo says the inventor called it slow spring back foam.", "source": "Gizmodo"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["AN AIRPLANE", "SEAT"], "a": "1966", "narration": "It started in the air, not in a bedroom. Wikipedia says memory foam was developed in 1966 under a NASA contract to make aircraft cushions safer.", "source": "Wikipedia"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["MADE TO", "ABSORB SHOCK"], "a": "1966", "narration": "NASA Spinoff tells the same story: it says the foam's origins go back to 1966, when it was developed to absorb shock.", "source": "NASA Spinoff"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["SOAK UP", "THE JOLT"], "narration": "NASA Spinoff says the job was to improve airline seating for protection from crashes and vibration. A good seat had to soak up a hard jolt.", "source": "NASA Spinoff"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["THE", "ENGINEER"], "narration": "Space.com names the engineer behind it: Charles Yost, who worked for an aviation company on the project.", "source": "Space.com"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["SOFT BUT", "TOUGH"], "narration": "NASA Spinoff says the new material combined high energy absorption with a soft feel. It could cushion a body and still take a hit.", "source": "NASA Spinoff"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["OPEN TO", "EVERYONE"], "mode": "uses", "narration": "Wikipedia says NASA released memory foam to the public domain in the early 1980s, so other companies were free to make and sell it.", "source": "Wikipedia"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "BORN FOR FLYING", "title": ["EVERY-", "WHERE"], "mode": "uses", "narration": "NASA says that today memory foam goes into beds, couches and chairs, as well as shoes, movie theater seats and even football helmets.", "source": "NASA"},
-  {"template": "mm_make", "bg": "kitchen", "chapter": "MAKING THE BUBBLES", "title": ["ADD", "GAS"], "narration": "So how do you make a foam? Gizmodo says the inventor made it by feeding gas into a polymer matrix, a thick plastic mixture.", "source": "Gizmodo"},
-  {"template": "mm_make", "bg": "kitchen", "chapter": "MAKING THE BUBBLES", "title": ["THICK AND", "SLOW"], "narration": "Wikipedia says extra chemicals raise the foam's viscosity and density. Viscosity is how thick and slow-flowing something is, like the difference between water and syrup.", "source": "Wikipedia"},
-  {"template": "mm_make", "bg": "kitchen", "chapter": "MAKING THE BUBBLES", "title": ["IT", "RISES"], "narration": "The gas forms bubbles that grow inside the goo, and the whole mixture rises like bread dough into a soft block.", "source": "Gizmodo"},
-  {"template": "mm_make", "bg": "kitchen", "chapter": "MAKING THE BUBBLES", "title": ["OPEN", "CELLS"], "narration": "NASA Spinoff says Yost created an open-cell, polymeric foam. Those bubbles are the cells, and they're open.", "source": "NASA Spinoff"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "MAKING THE BUBBLES", "title": ["BILLIONS OF", "BUBBLES"], "narration": "Wikipedia says the bubbles, or cells, are open, which creates a web that air can move through. Gizmodo says the foam holds billions of them.", "source": "Wikipedia / Gizmodo"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "MAKING THE BUBBLES", "title": ["CONNECTED", "CELLS"], "narration": "Because the cells are open, they connect to their neighbors. Squeeze one and its air can slip into the next, and from there out of the foam.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "VISCO WHAT?", "title": ["VISCO-", "ELASTIC"], "narration": "Now the big word. Wikipedia says viscoelasticity is a property that combines both viscous and elastic behavior.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "VISCO WHAT?", "title": ["HONEY AND", "SPRING"], "narration": "Viscous is the honey part: it flows slowly when you push it. Elastic is the spring part: it comes back when you let go.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "VISCO WHAT?", "title": ["IN", "BETWEEN"], "narration": "A purely elastic thing, like a rubber ball, snaps right back. A purely viscous thing, like syrup, never comes back at all. Memory foam lives somewhere in between.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "VISCO WHAT?", "title": ["A BIT OF", "BOTH"], "narration": "Memory foam does a bit of both. Under your hand it slowly gives way, and after you lift it, it slowly comes back.", "source": "Wikipedia / NASA Spinoff"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "VISCO WHAT?", "title": ["BIG", "MOLECULES"], "narration": "That's not so unusual. Wikipedia says many materials are viscoelastic, especially ones made of large molecules, like plastics.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "IT FLOWS", "title": ["IT FLOWS", "TO FIT"], "narration": "NASA Spinoff says the material flowed to match the shape of the body pressing against it, then went back to its original shape once the pressure was removed.", "source": "NASA Spinoff"},
-  {"template": "mm_spread", "bg": "kitchen", "chapter": "IT FLOWS", "title": ["SPREAD", "IT OUT"], "narration": "Space.com points to the foam's ability to spread body weight and pressure evenly. Instead of a few hard spots, the load is shared across the surface.", "source": "Space.com"},
-  {"template": "mm_spread", "bg": "kitchen", "chapter": "IT FLOWS", "title": ["A FEW", "POINTS"], "mode": "board", "narration": "On a firm board, a resting body only touches at a few points, so those points carry the weight.", "source": "Space.com"},
-  {"template": "mm_spread", "bg": "kitchen", "chapter": "IT FLOWS", "title": ["MORE", "CONTACT"], "narration": "On memory foam, the surface flows into the body's shape, so much more of it touches and helps hold the weight up.", "source": "Space.com"},
-  {"template": "mm_spread", "bg": "kitchen", "chapter": "IT FLOWS", "title": ["LIKE", "SAND"], "narration": "Think of lying on a pile of sand instead of a wooden bench. The sand shifts to fit you, so no single spot has to carry the whole load.", "source": "Space.com"},
-  {"template": "question", "bg": "kitchen", "object": "thermometer", "title": ["WHY SO", "SLOW?"], "narration": "So it flows to fit you and slowly comes back. Moli has two questions: why is the comeback so slow, and why does a cold room change it?"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["PUSHING", "BACK"], "narration": "First, the comeback. Wikipedia says something called the network effect is the force that works to restore the foam's structure when it's squashed.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["THREE", "BRAKES"], "narration": "But it says three effects work against that push, slowing the foam's return to its original shape. That's why the handprint lingers.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["WATCH", "IT FILL"], "narration": "Watch it happen sometime. Press, lift, and see the dent fill in bit by bit. You're watching all three of those slowing effects at work.", "source": "Wikipedia"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "THE SLOW RETURN", "title": ["AIR", "FIRST"], "narration": "The first is about air. Wikipedia calls it the pneumatic effect: the time it takes air to flow back into the foam's tiny pores.", "source": "Wikipedia"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "THE SLOW RETURN", "title": ["SQUEEZED", "OUT"], "narration": "When you press down, air is squeezed out of the cells. Before they can puff back up, the air has to find its way back in.", "source": "Wikipedia"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "THE SLOW RETURN", "title": ["A LITTLE", "STICKY"], "mode": "sticky", "narration": "The second is stickiness. Wikipedia calls it the adhesive effect, caused by the surfaces inside the foam clinging to each other.", "source": "Wikipedia"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "THE SLOW RETURN", "title": ["PEELING", "APART"], "mode": "sticky", "narration": "Squashed cell walls touch, and they don't let go at once. They peel apart slowly, holding the dent a little longer.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["THE", "STRONGEST"], "narration": "The third is the strongest. Wikipedia says the relaxation effect is the biggest of the three forces working against the foam springing back.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["NEAR THE", "EDGE"], "narration": "It says this comes from the foam's material sitting near its glass transition temperature, the point where a plastic shifts between stiff and rubbery.", "source": "Wikipedia"},
-  {"template": "mm_visco", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["NO", "RUSHING"], "narration": "Near that point the molecules can't move freely, so any change in the foam has to happen gradually. Gradually is the whole trick.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "THE SLOW RETURN", "title": ["ALL THE", "WAY BACK"], "narration": "Even so, it does come all the way back. Gizmodo says it can spring back to its original shape after being squished down 90 percent.", "source": "Gizmodo"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "HEAT MATTERS", "title": ["BODY", "HEAT"], "narration": "Now the warmth. Gizmodo says the material softened with the heat of the body, while the cooler parts stayed firmer.", "source": "Gizmodo"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "HEAT MATTERS", "title": ["A FEW", "MINUTES"], "narration": "Wikipedia says higher-density memory foam softens in reaction to body heat, letting it mold to a warm body in a few minutes.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "HEAT MATTERS", "title": ["WARM", "SPOTS"], "narration": "That's why your shape sinks in where you're warm, and the foam a little farther away stays firm. The foam is reacting to where the heat is.", "source": "Gizmodo / Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "HEAT MATTERS", "title": ["SOFTER", "LATER"], "narration": "It also explains why the foam can feel firm when you first lie down and softer a few minutes later, once your warmth has soaked in.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "HEAT MATTERS", "title": ["A NARROW", "RANGE"], "narration": "Wikipedia says these effects depend on temperature, so memory foam only keeps its special behavior within a limited temperature range.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO COLD", "title": ["STIFF AS", "A BOARD"], "mode": "cold", "narration": "Go too cold and it changes. Wikipedia puts it simply: if it is too cold, it hardens.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO COLD", "title": ["A CHILLY", "ROOM"], "mode": "cold", "narration": "So a memory foam pillow in a chilly room can feel surprisingly stiff, until your body heat starts working on it.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO HOT", "title": ["JUST", "FOAM"], "mode": "hot", "narration": "Go too hot and the slow trick fades. Wikipedia says that if it is too hot, it acts like conventional foam.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO HOT", "title": ["LESS", "FUSSY"], "mode": "hot", "narration": "Makers have worked on this. Space.com mentions later versions of the original material that were made less sensitive to temperature.", "source": "Space.com"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO HOT", "title": ["HOLDING", "HEAT"], "narration": "Heat goes the other way too. Wikipedia says memory foam mattresses hold onto body heat, so they can feel very warm in hot weather.", "source": "Wikipedia"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "TOO HOT", "title": ["IT", "BREATHES"], "narration": "Open cells can help. Space.com says that in one use, a foam liner for artificial limbs, the open-celled structure lets it breathe and helps prevent heat buildup.", "source": "Space.com"},
-  {"template": "mm_cells", "bg": "micro", "chapter": "THE ANSWER", "title": ["OPEN", "BUBBLES"], "narration": "So here's the answer. Memory foam is a polyurethane foam full of open cells, made to flow slowly and come back slowly.", "source": "Wikipedia"},
-  {"template": "mm_press", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["THE SLOW", "COMEBACK"], "narration": "Air seeping back in, sticky cell walls and a material near its glass transition all slow the comeback, so your handprint lingers.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["HEAT", "DECIDES"], "narration": "And because those effects depend on temperature, body heat softens it, cold stiffens it, and too much heat turns it into ordinary foam.", "source": "Wikipedia"},
-  {"template": "mm_seat", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["SAME", "SLOW TRICK"], "mode": "uses", "narration": "From airplane seats to pillows and football helmets, it's the same slow foam, doing the same slow trick every time something presses into it.", "source": "Space.com / NASA"},
-  {"template": "outro", "bg": "kitchen", "hero": "thermometer", "title": ["COLD", "PILLOW?"], "narration": "Here's one for you. Have you ever noticed your memory foam pillow feeling a lot harder on a cold winter morning? Tell us in the comments."}
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "thermometer",
+   "title": [
+    "THE SLOW",
+    "HANDPRINT"
+   ],
+   "narration": "Press your hand into a memory foam pillow and lift it away. Your handprint just sits there, then slowly fades. Ordinary foam doesn't do that. So what's different?"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "A SPECIAL",
+    "FOAM"
+   ],
+   "narration": "Start with the name. Wikipedia says memory foam is often called viscoelastic polyurethane foam, or low-resilience polyurethane foam.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "POLY-",
+    "URETHANE"
+   ],
+   "narration": "Wikipedia says it's mostly polyurethane, the same family of plastic as many ordinary foams, with extra chemicals added to raise its viscosity and density.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "LOW",
+    "BOUNCE"
+   ],
+   "narration": "Low resilience just means it doesn't bounce back quickly. Press it and lift your hand, and the dent hangs around for a while.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "ITS OWN",
+    "SCHEDULE"
+   ],
+   "narration": "Squeeze a kitchen sponge and it springs right back. Memory foam is built to do the opposite: give way gently, then recover on its own schedule.",
+   "source": "Wikipedia",
+   "mode": "spring"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "SIDE BY",
+    "SIDE"
+   ],
+   "mode": "spring",
+   "narration": "Put it next to ordinary foam and the difference is obvious. The ordinary foam pops back at once; the memory foam takes its time.",
+   "source": "Wikipedia / Gizmodo"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "WHAT IT IS",
+   "title": [
+    "SLOW",
+    "SPRING BACK"
+   ],
+   "mode": "spring",
+   "narration": "Its inventor had a fitting nickname for it. Gizmodo says the inventor called it slow spring back foam.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "AN AIRPLANE",
+    "SEAT"
+   ],
+   "a": "1966",
+   "narration": "It started in the air, not in a bedroom. Wikipedia says memory foam was developed in 1966 under a NASA contract to make aircraft cushions safer.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "MADE TO",
+    "ABSORB SHOCK"
+   ],
+   "a": "1966",
+   "narration": "NASA Spinoff tells the same story: it says the foam's origins go back to 1966, when it was developed to absorb shock.",
+   "source": "NASA Spinoff"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "SOAK UP",
+    "THE JOLT"
+   ],
+   "narration": "NASA Spinoff says the job was to improve airline seating for protection from crashes and vibration. A good seat had to soak up a hard jolt.",
+   "source": "NASA Spinoff"
+  },
+  {
+   "template": "mm_make",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "THE",
+    "ENGINEER"
+   ],
+   "narration": "Space.com names the engineer behind it: Charles Yost, who worked for an aviation company on the project.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "SOFT BUT",
+    "TOUGH"
+   ],
+   "narration": "NASA Spinoff says the new material combined high energy absorption with a soft feel. It could cushion a body and still take a hit.",
+   "source": "NASA Spinoff"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "OPEN TO",
+    "EVERYONE"
+   ],
+   "mode": "uses",
+   "narration": "Wikipedia says NASA released memory foam to the public domain in the early 1980s, so other companies were free to make and sell it.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "BORN FOR FLYING",
+   "title": [
+    "EVERY-",
+    "WHERE"
+   ],
+   "mode": "uses",
+   "narration": "NASA says that today memory foam goes into beds, couches and chairs, as well as shoes, movie theater seats and even football helmets.",
+   "source": "NASA"
+  },
+  {
+   "template": "mm_make",
+   "bg": "kitchen",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "ADD",
+    "GAS"
+   ],
+   "narration": "So how do you make a foam? Gizmodo says the inventor made it by feeding gas into a polymer matrix, a thick plastic mixture.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_make",
+   "bg": "kitchen",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "THICK AND",
+    "SLOW"
+   ],
+   "narration": "Wikipedia says extra chemicals raise the foam's viscosity and density. Viscosity is how thick and slow-flowing something is, like the difference between water and syrup.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_make",
+   "bg": "kitchen",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "IT",
+    "RISES"
+   ],
+   "narration": "The gas forms bubbles that grow inside the goo, and the whole mixture rises like bread dough into a soft block.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "kitchen",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "OPEN",
+    "CELLS"
+   ],
+   "narration": "NASA Spinoff says Yost created an open-cell, polymeric foam. Those bubbles are the cells, and they're open.",
+   "source": "NASA Spinoff"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "BILLIONS OF",
+    "BUBBLES"
+   ],
+   "narration": "Wikipedia says the bubbles, or cells, are open, which creates a web that air can move through. Gizmodo says the foam holds billions of them.",
+   "source": "Wikipedia / Gizmodo"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "MAKING THE BUBBLES",
+   "title": [
+    "CONNECTED",
+    "CELLS"
+   ],
+   "narration": "Because the cells are open, they connect to their neighbors. Squeeze one and its air can slip into the next, and from there out of the foam.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "VISCO WHAT?",
+   "title": [
+    "VISCO-",
+    "ELASTIC"
+   ],
+   "narration": "Now the big word. Wikipedia says viscoelasticity is a property that combines both viscous and elastic behavior.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "VISCO WHAT?",
+   "title": [
+    "HONEY AND",
+    "SPRING"
+   ],
+   "narration": "Viscous is the honey part: it flows slowly when you push it. Elastic is the spring part: it comes back when you let go.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "VISCO WHAT?",
+   "title": [
+    "IN",
+    "BETWEEN"
+   ],
+   "narration": "A purely elastic thing, like a rubber ball, snaps right back. A purely viscous thing, like syrup, never comes back at all. Memory foam lives somewhere in between.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "VISCO WHAT?",
+   "title": [
+    "A BIT OF",
+    "BOTH"
+   ],
+   "narration": "Memory foam does a bit of both. Under your hand it slowly gives way, and after you lift it, it slowly comes back.",
+   "source": "Wikipedia / NASA Spinoff"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "VISCO WHAT?",
+   "title": [
+    "BIG",
+    "MOLECULES"
+   ],
+   "narration": "That's not so unusual. Wikipedia says many materials are viscoelastic, especially ones made of large molecules, like plastics.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "IT FLOWS",
+   "title": [
+    "IT FLOWS",
+    "TO FIT"
+   ],
+   "narration": "NASA Spinoff says the material flowed to match the shape of the body pressing against it, then went back to its original shape once the pressure was removed.",
+   "source": "NASA Spinoff"
+  },
+  {
+   "template": "mm_spread",
+   "bg": "kitchen",
+   "chapter": "IT FLOWS",
+   "title": [
+    "SPREAD",
+    "IT OUT"
+   ],
+   "narration": "Space.com points to the foam's ability to spread body weight and pressure evenly. Instead of a few hard spots, the load is shared across the surface.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_spread",
+   "bg": "kitchen",
+   "chapter": "IT FLOWS",
+   "title": [
+    "A FEW",
+    "POINTS"
+   ],
+   "mode": "board",
+   "narration": "On a firm board, a resting body only touches at a few points, so those points carry the weight.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_spread",
+   "bg": "kitchen",
+   "chapter": "IT FLOWS",
+   "title": [
+    "MORE",
+    "CONTACT"
+   ],
+   "narration": "On memory foam, the surface flows into the body's shape, so much more of it touches and helps hold the weight up.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_spread",
+   "bg": "kitchen",
+   "chapter": "IT FLOWS",
+   "title": [
+    "LIKE",
+    "SAND"
+   ],
+   "narration": "Think of lying on a pile of sand instead of a wooden bench. The sand shifts to fit you, so no single spot has to carry the whole load.",
+   "source": "Space.com"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "thermometer",
+   "title": [
+    "WHY SO",
+    "SLOW?"
+   ],
+   "narration": "So it flows to fit you and slowly comes back. Moli has two questions: why is the comeback so slow, and why does a cold room change it?"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "PUSHING",
+    "BACK"
+   ],
+   "narration": "First, the comeback. Wikipedia says something called the network effect is the force that works to restore the foam's structure when it's squashed.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "THREE",
+    "BRAKES"
+   ],
+   "narration": "But it says three effects work against that push, slowing the foam's return to its original shape. That's why the handprint lingers.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "WATCH",
+    "IT FILL"
+   ],
+   "narration": "Watch it happen sometime. Press, lift, and see the dent fill in bit by bit. You're watching all three of those slowing effects at work.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "AIR",
+    "FIRST"
+   ],
+   "narration": "The first is about air. Wikipedia calls it the pneumatic effect: the time it takes air to flow back into the foam's tiny pores.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "SQUEEZED",
+    "OUT"
+   ],
+   "narration": "When you press down, air is squeezed out of the cells. Before they can puff back up, the air has to find its way back in.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "A LITTLE",
+    "STICKY"
+   ],
+   "mode": "sticky",
+   "narration": "The second is stickiness. Wikipedia calls it the adhesive effect, caused by the surfaces inside the foam clinging to each other.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "PEELING",
+    "APART"
+   ],
+   "mode": "sticky",
+   "narration": "Squashed cell walls touch, and they don't let go at once. They peel apart slowly, holding the dent a little longer.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "THE",
+    "STRONGEST"
+   ],
+   "narration": "The third is the strongest. Wikipedia says the relaxation effect is the biggest of the three forces working against the foam springing back.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "NEAR THE",
+    "EDGE"
+   ],
+   "narration": "It says this comes from the foam's material sitting near its glass transition temperature, the point where a plastic shifts between stiff and rubbery.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_visco",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "NO",
+    "RUSHING"
+   ],
+   "narration": "Near that point the molecules can't move freely, so any change in the foam has to happen gradually. Gradually is the whole trick.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "THE SLOW RETURN",
+   "title": [
+    "ALL THE",
+    "WAY BACK"
+   ],
+   "narration": "Even so, it does come all the way back. Gizmodo says it can spring back to its original shape after being squished down 90 percent.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT MATTERS",
+   "title": [
+    "BODY",
+    "HEAT"
+   ],
+   "narration": "Now the warmth. Gizmodo says the material softened with the heat of the body, while the cooler parts stayed firmer.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT MATTERS",
+   "title": [
+    "A FEW",
+    "MINUTES"
+   ],
+   "narration": "Wikipedia says higher-density memory foam softens in reaction to body heat, letting it mold to a warm body in a few minutes.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_spread",
+   "bg": "kitchen",
+   "chapter": "HEAT MATTERS",
+   "title": [
+    "WARM",
+    "SPOTS"
+   ],
+   "narration": "That's why your shape sinks in where you're warm, and the foam a little farther away stays firm. The foam is reacting to where the heat is.",
+   "source": "Gizmodo / Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT MATTERS",
+   "title": [
+    "SOFTER",
+    "LATER"
+   ],
+   "narration": "It also explains why the foam can feel firm when you first lie down and softer a few minutes later, once your warmth has soaked in.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT MATTERS",
+   "title": [
+    "A NARROW",
+    "RANGE"
+   ],
+   "narration": "Wikipedia says these effects depend on temperature, so memory foam only keeps its special behavior within a limited temperature range.",
+   "source": "Wikipedia",
+   "mode": "cold"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO COLD",
+   "title": [
+    "STIFF AS",
+    "A BOARD"
+   ],
+   "mode": "cold",
+   "narration": "Go too cold and it changes. Wikipedia puts it simply: if it is too cold, it hardens.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO COLD",
+   "title": [
+    "A CHILLY",
+    "ROOM"
+   ],
+   "mode": "cold",
+   "narration": "So a memory foam pillow in a chilly room can feel surprisingly stiff, until your body heat starts working on it.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO HOT",
+   "title": [
+    "JUST",
+    "FOAM"
+   ],
+   "mode": "hot",
+   "narration": "Go too hot and the slow trick fades. Wikipedia says that if it is too hot, it acts like conventional foam.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO HOT",
+   "title": [
+    "LESS",
+    "FUSSY"
+   ],
+   "mode": "hot",
+   "narration": "Makers have worked on this. Space.com mentions later versions of the original material that were made less sensitive to temperature.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO HOT",
+   "title": [
+    "HOLDING",
+    "HEAT"
+   ],
+   "narration": "Heat goes the other way too. Wikipedia says memory foam mattresses hold onto body heat, so they can feel very warm in hot weather.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "TOO HOT",
+   "title": [
+    "IT",
+    "BREATHES"
+   ],
+   "narration": "Open cells can help. Space.com says that in one use, a foam liner for artificial limbs, the open-celled structure lets it breathe and helps prevent heat buildup.",
+   "source": "Space.com"
+  },
+  {
+   "template": "mm_cells",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "OPEN",
+    "BUBBLES"
+   ],
+   "narration": "So here's the answer. Memory foam is a polyurethane foam full of open cells, made to flow slowly and come back slowly.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_press",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE SLOW",
+    "COMEBACK"
+   ],
+   "narration": "Air seeping back in, sticky cell walls and a material near its glass transition all slow the comeback, so your handprint lingers.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "HEAT",
+    "DECIDES"
+   ],
+   "narration": "And because those effects depend on temperature, body heat softens it, cold stiffens it, and too much heat turns it into ordinary foam.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_seat",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SAME",
+    "SLOW TRICK"
+   ],
+   "mode": "uses",
+   "narration": "From airplane seats to pillows and football helmets, it's the same slow foam, doing the same slow trick every time something presses into it.",
+   "source": "Space.com / NASA"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "thermometer",
+   "title": [
+    "COLD",
+    "PILLOW?"
+   ],
+   "narration": "Here's one for you. Have you ever noticed your memory foam pillow feeling a lot harder on a cold winter morning? Tell us in the comments."
+  }
  ],
  "claims": [
-  {"claim": "low-resilience polyurethane foam (LRPu)", "scene": 2, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "Memory foam consists mainly of polyurethane with additional chemicals that increase its viscosity and density.", "scene": 3, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "slow spring back foam", "scene": 6, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "Memory foam was developed in 1966 under a contract by NASA's Ames Research Center to improve the safety of aircraft cushions.", "scene": 8, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "whose origins date back to 1966 when it was developed to absorb shock", "scene": 9, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "to assist in the improvement of airline seating for crash and vibration protection", "scene": 10, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "Charles Yost was an aeronautical engineer with Systems Dynamics Group at North American Aviation Inc.", "scene": 11, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"},
-  {"claim": "it possessed both high-energy absorption and soft characteristics", "scene": 12, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "When NASA released memory foam to the public domain in the early 1980s,", "scene": 13, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "Today, memory foam makes for more comfortable beds, couches and chairs", "scene": 14, "url": "https://www.nasa.gov/image-article/memory-foam/", "source": "NASA"},
-  {"claim": "not to mention better shoes, movie theater seats and even football helmets.", "scene": 14, "url": "https://www.nasa.gov/image-article/memory-foam/", "source": "NASA"},
-  {"claim": "invented a whole new material by feeding gas into a polymer matrix", "scene": 15, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "Yost created an open-cell, polymeric", "scene": 18, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "The foam bubbles or 'cells' are open, effectively creating a matrix through which air can move.", "scene": 19, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "contained billions of open cells", "scene": 19, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "Viscoelasticity is a material property that combines both viscous and elastic characteristics.", "scene": 21, "url": "https://en.wikipedia.org/wiki/Viscoelasticity", "source": "Wikipedia"},
-  {"claim": "returned to its original shape once the pressure was removed", "scene": 24, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "Many materials have such viscoelastic properties, especially materials that consist of large molecules.", "scene": 25, "url": "https://en.wikipedia.org/wiki/Viscoelasticity", "source": "Wikipedia"},
-  {"claim": "the material flowed to match the contour of the body pressing against it", "scene": 26, "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", "source": "NASA Spinoff"},
-  {"claim": "The foam's ability to evenly distribute body weight and pressure", "scene": 27, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"},
-  {"claim": "the material flowed to match the contour of whatever was pressing against it", "scene": 29, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"},
-  {"claim": "The network effect is the force working to restore the foam's structure when it is deformed.", "scene": 32, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "Three effects work against the network effect, slowing the regeneration of the foam's original structure:", "scene": 33, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "The pneumatic effect, caused by the time it takes air to flow into the foam's porous structure.", "scene": 35, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "The adhesive effect, or adhesion, caused by the stickiness of the surfaces within the foam,", "scene": 37, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "The relaxation effect (the strongest of the three forces working against expansion),", "scene": 39, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "the foam's material being near its glass transition temperature", "scene": 40, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "spring back to its original shape after a 90-percent squish down", "scene": 42, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "softened with the heat of the body", "scene": 43, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "where the material was cooler, it stayed firmer", "scene": 43, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "Higher-density memory foam softens in reaction to body heat, allowing it to mold to a warm body in a few minutes.", "scene": 44, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "The effects are temperature-dependent, so the temperature range at which memory foam retains its properties is limited.", "scene": 47, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "If it is too cold, it hardens.", "scene": 48, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "If it is too hot, it acts like conventional foams,", "scene": 50, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "less-temperature-sensitive derivatives of the original material", "scene": 51, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"},
-  {"claim": "Memory foam mattresses retain body heat, so they can be excessively warm in hot weather.", "scene": 52, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "The characteristic open-celled structure of the foam also allows the prosthetic to breathe, preventing heat buildup.", "scene": 53, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"},
-  {"claim": "Yet it was invented in 1966 for use in NASA's airplane seats.", "scene": 57, "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html", "source": "Space.com"}
- ]
+  {
+   "claim": "low-resilience polyurethane foam (LRPu)",
+   "scene": 2,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Memory foam consists mainly of polyurethane with additional chemicals that increase its viscosity and density.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "slow spring back foam",
+   "scene": 6,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "Memory foam was developed in 1966 under a contract by NASA's Ames Research Center to improve the safety of aircraft cushions.",
+   "scene": 8,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "whose origins date back to 1966 when it was developed to absorb shock",
+   "scene": 9,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "to assist in the improvement of airline seating for crash and vibration protection",
+   "scene": 10,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "Charles Yost was an aeronautical engineer with Systems Dynamics Group at North American Aviation Inc.",
+   "scene": 11,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "it possessed both high-energy absorption and soft characteristics",
+   "scene": 12,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "When NASA released memory foam to the public domain in the early 1980s,",
+   "scene": 13,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Today, memory foam makes for more comfortable beds, couches and chairs",
+   "scene": 14,
+   "url": "https://www.nasa.gov/image-article/memory-foam/",
+   "source": "NASA"
+  },
+  {
+   "claim": "not to mention better shoes, movie theater seats and even football helmets.",
+   "scene": 14,
+   "url": "https://www.nasa.gov/image-article/memory-foam/",
+   "source": "NASA"
+  },
+  {
+   "claim": "invented a whole new material by feeding gas into a polymer matrix",
+   "scene": 15,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "Yost created an open-cell, polymeric",
+   "scene": 18,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "The foam bubbles or 'cells' are open, effectively creating a matrix through which air can move.",
+   "scene": 19,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "contained billions of open cells",
+   "scene": 19,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "Viscoelasticity is a material property that combines both viscous and elastic characteristics.",
+   "scene": 21,
+   "url": "https://en.wikipedia.org/wiki/Viscoelasticity",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "returned to its original shape once the pressure was removed",
+   "scene": 24,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "Many materials have such viscoelastic properties, especially materials that consist of large molecules.",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Viscoelasticity",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the material flowed to match the contour of the body pressing against it",
+   "scene": 26,
+   "url": "https://spinoff.nasa.gov/Spinoff2005/ch_6.html",
+   "source": "NASA Spinoff"
+  },
+  {
+   "claim": "The foam's ability to evenly distribute body weight and pressure",
+   "scene": 27,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "the material flowed to match the contour of whatever was pressing against it",
+   "scene": 29,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "The network effect is the force working to restore the foam's structure when it is deformed.",
+   "scene": 32,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Three effects work against the network effect, slowing the regeneration of the foam's original structure:",
+   "scene": 33,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The pneumatic effect, caused by the time it takes air to flow into the foam's porous structure.",
+   "scene": 35,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The adhesive effect, or adhesion, caused by the stickiness of the surfaces within the foam,",
+   "scene": 37,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The relaxation effect (the strongest of the three forces working against expansion),",
+   "scene": 39,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the foam's material being near its glass transition temperature",
+   "scene": 40,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "spring back to its original shape after a 90-percent squish down",
+   "scene": 42,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "softened with the heat of the body",
+   "scene": 43,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "where the material was cooler, it stayed firmer",
+   "scene": 43,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "Higher-density memory foam softens in reaction to body heat, allowing it to mold to a warm body in a few minutes.",
+   "scene": 44,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The effects are temperature-dependent, so the temperature range at which memory foam retains its properties is limited.",
+   "scene": 47,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "If it is too cold, it hardens.",
+   "scene": 48,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "If it is too hot, it acts like conventional foams,",
+   "scene": 50,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "less-temperature-sensitive derivatives of the original material",
+   "scene": 51,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "Memory foam mattresses retain body heat, so they can be excessively warm in hot weather.",
+   "scene": 52,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The characteristic open-celled structure of the foam also allows the prosthetic to breathe, preventing heat buildup.",
+   "scene": 53,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "Yet it was invented in 1966 for use in NASA's airplane seats.",
+   "scene": 57,
+   "url": "https://www.space.com/10783-space-spinoff-technology-memory-foam.html",
+   "source": "Space.com"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "lofi"
 }

@@ -2,20 +2,120 @@
  "title": "Stiff Pillow",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Memory Foam Gets Hard When Cold #shorts", "description": "Heat decides how soft it is.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how memory foam works", "memory foam", "viscoelastic foam", "molipedia"]},
+ "youtube": {
+  "title": "Why Memory Foam Gets Hard When Cold #shorts",
+  "description": "Heat decides how soft it is.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
+  ],
+  "tags": [
+   "how memory foam works",
+   "memory foam",
+   "viscoelastic foam",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "kitchen", "hero": "thermometer", "title": ["STIFF", "PILLOW?"], "narration": "Your memory foam pillow feels soft at night, but on a cold morning it can feel oddly stiff. It isn't worn out. It's reacting to the temperature."},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "BODY HEAT", "title": ["WARM =", "SOFT"], "narration": "Gizmodo says the material softened with the heat of the body, while the cooler parts stayed firmer.", "source": "Gizmodo"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "A FEW MINUTES", "title": ["IT", "MOLDS"], "narration": "Wikipedia says higher-density memory foam softens in reaction to body heat and molds to a warm body in a few minutes.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO COLD", "title": ["COLD =", "HARD"], "mode": "cold", "narration": "Cold does the opposite. Wikipedia says that if memory foam is too cold, it hardens, so a chilly room makes it stiff.", "source": "Wikipedia"},
-  {"template": "mm_heat", "bg": "kitchen", "chapter": "TOO HOT", "title": ["HOT =", "BOUNCY"], "mode": "hot", "narration": "And if it gets too hot, Wikipedia says, it acts like ordinary foam and loses its slow, molding feel.", "source": "Wikipedia"},
-  {"template": "outro", "bg": "kitchen", "hero": "thermometer", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why your handprint stays in the foam for a few seconds. Full video below."}
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "thermometer",
+   "title": [
+    "STIFF",
+    "PILLOW?"
+   ],
+   "narration": "Your memory foam pillow feels soft at night, but on a cold morning it can feel oddly stiff. It isn't worn out. It's reacting to the temperature."
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "BODY HEAT",
+   "title": [
+    "WARM =",
+    "SOFT"
+   ],
+   "narration": "Gizmodo says the material softened with the heat of the body, while the cooler parts stayed firmer.",
+   "source": "Gizmodo"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "A FEW MINUTES",
+   "title": [
+    "IT",
+    "MOLDS"
+   ],
+   "narration": "Wikipedia says higher-density memory foam softens in reaction to body heat and molds to a warm body in a few minutes.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO COLD",
+   "title": [
+    "COLD =",
+    "HARD"
+   ],
+   "mode": "cold",
+   "narration": "Cold does the opposite. Wikipedia says that if memory foam is too cold, it hardens, so a chilly room makes it stiff.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "mm_heat",
+   "bg": "kitchen",
+   "chapter": "TOO HOT",
+   "title": [
+    "HOT =",
+    "BOUNCY"
+   ],
+   "mode": "hot",
+   "narration": "And if it gets too hot, Wikipedia says, it acts like ordinary foam and loses its slow, molding feel.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "thermometer",
+   "title": [
+    "WHY DOES IT",
+    "STAY?"
+   ],
+   "narration": "But why does your handprint stay in the foam for a few seconds? The full video explains."
+  }
  ],
  "claims": [
-  {"claim": "softened with the heat of the body", "scene": 2, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "where the material was cooler, it stayed firmer", "scene": 2, "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390", "source": "Gizmodo"},
-  {"claim": "Higher-density memory foam softens in reaction to body heat, allowing it to mold to a warm body in a few minutes.", "scene": 3, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "If it is too cold, it hardens.", "scene": 4, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"},
-  {"claim": "If it is too hot, it acts like conventional foams,", "scene": 5, "url": "https://en.wikipedia.org/wiki/Memory_foam", "source": "Wikipedia"}
- ]
+  {
+   "claim": "softened with the heat of the body",
+   "scene": 2,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "where the material was cooler, it stayed firmer",
+   "scene": 2,
+   "url": "https://gizmodo.com/memory-foam-everything-there-is-to-know-about-nasas-bu-5891390",
+   "source": "Gizmodo"
+  },
+  {
+   "claim": "Higher-density memory foam softens in reaction to body heat, allowing it to mold to a warm body in a few minutes.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "If it is too cold, it hardens.",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "If it is too hot, it acts like conventional foams,",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Memory_foam",
+   "source": "Wikipedia"
+  }
+ ],
+ "music": "lofi"
 }

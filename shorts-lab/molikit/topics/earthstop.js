@@ -53,6 +53,8 @@
   };
 
   // ================================================================ es_surface
+  // clipped rounded panel for full-bleed day/ground scenes: keeps wind streaks inside and clears the title and source line
+  const panel = (inner) => `<defs><clipPath id="es_panel"><rect x="40" y="110" width="1680" height="400" rx="26"/></clipPath></defs><g clip-path="url(#es_panel)">${inner}</g><rect x="40" y="110" width="1680" height="400" rx="26" fill="none" stroke="${INK}" stroke-width="6"/>`;
   T.es_surface = {
     custom: true,
     desc: 'Earth stops: down on the ground in a sudden stop. mode wind (default): a wall of wind streaks rushes across a town, bending trees flat and pushing houses sideways. mode scour: the wind strips the ground bare, rocks and soil flying off to the right, leaving bare bedrock. mode tilt: a person stands on a flat field while a big arrow showing which way is down swings over at an angle, and the person leans to match.',
@@ -63,7 +65,7 @@
       else if (m === 'tilt') { const a = 30 * (0.5 + 0.5 * Math.sin(t * 1.2)); for (let j = 0; j < 5; j++) { const x = ((t * 500 + j * 360) % 1900) - 70; s += `<line x1="${x}" y1="${120 + j * 70}" x2="${x + 160}" y2="${120 + j * 70}" stroke="#FFF" stroke-width="14" stroke-linecap="round" opacity="0.8"/>`; } s += `<rect x="0" y="470" width="1760" height="130" fill="#69DB7C"/><g transform="rotate(${a} 880 470)"><circle cx="880" cy="250" r="40" fill="#FFD8A8" stroke="${INK}" stroke-width="5"/><rect x="850" y="290" width="60" height="120" rx="20" fill="${ES_B}"/><rect x="852" y="410" width="22" height="60" fill="${INK}"/><rect x="886" y="410" width="22" height="60" fill="${INK}"/></g><g transform="translate(1350 150) rotate(${a})"><line x1="0" y1="0" x2="0" y2="260" stroke="${ES_R}" stroke-width="16"/><polygon points="-30,250 30,250 0,300" fill="${ES_R}"/></g><line x1="1350" y1="150" x2="1350" y2="450" stroke="${ES_S}" stroke-width="6" stroke-dasharray="14 10"/>`; }
       else { const k = 0.5 + 0.5 * Math.sin(t * 2); s += `<rect x="0" y="470" width="1760" height="130" fill="#69DB7C"/>`; for (let i = 0; i < 5; i++) s += house(300 + i * 300, 470, 1, 6 * k) + tree(450 + i * 300, 470, 1, 40 + 25 * k); for (let i = 0; i < 12; i++) { const kk = (t * 1.5 + i / 12) % 1; s += `<path d="M${-200 + 2100 * kk},${120 + (i * 37) % 300} l180,0" stroke="#FFF" stroke-width="10" stroke-linecap="round" opacity="0.9"/>`; } }
       const def = { wind: 'winds sweep east', scour: 'scoured to bedrock', tilt: 'down tips over' }[m];
-      s += '</g>' + L1(330, 112, p.a || def, seg(tl, 0.6, 1.1), ES_R);
+      s = panel(s + '</g>') + L1(330, 160, p.a || def, seg(tl, 0.6, 1.1), ES_R);
       return out(p, s, tl, L, 'city');
     },
   };
@@ -93,8 +95,9 @@
       if (m === 'sunset') { s += `<rect x="0" y="0" width="1760" height="600" fill="#FFA94D"/><rect x="0" y="0" width="1760" height="300" fill="#FF8787" opacity="0.6"/>` + g0(t) + `<circle cx="${880 + 30 * Math.sin(t * 0.2)}" cy="${430 + 10 * Math.sin(t * 0.5)}" r="130" fill="${ES_Y}"/><rect x="0" y="440" width="1760" height="160" fill="#5C3D2E"/>`; for (let i = 0; i < 5; i++) s += `<ellipse cx="${((t * 60 + i * 400) % 2100) - 200}" cy="${120 + i * 40}" rx="140" ry="24" fill="#FFF" opacity="0.5"/>`; s += '</g>'; }
       else if (m === 'heat') { const k = (t * 0.25) % 1; s += `<rect x="0" y="0" width="1760" height="600" fill="#FFE8CC"/><circle cx="${880 + 200 * Math.sin(t * 0.8)}" cy="110" r="80" fill="${ES_Y}"/>` + g0(t) + `<rect x="0" y="460" width="1760" height="140" fill="#E9C46A"/><ellipse cx="1000" cy="480" rx="${360 * (1 - k * 0.8)}" ry="${50 * (1 - k * 0.8)}" fill="${ES_W}"/><rect x="380" y="100" width="60" height="360" rx="30" fill="#FFF" stroke="${INK}" stroke-width="6"/><rect x="392" y="${440 - 300 * k}" width="36" height="${300 * k + 20}" rx="18" fill="${ES_R}"/><circle cx="410" cy="470" r="50" fill="${ES_R}" stroke="${INK}" stroke-width="6"/>`; for (let i = 0; i < 6; i++) { const kk = (t * 0.9 + i / 6) % 1; s += `<path d="M${820 + i * 70},${450 - 220 * kk} q-15,-20 0,-40 q15,-20 0,-40" fill="none" stroke="#FFF" stroke-width="7" opacity="${1 - kk}"/>`; } s += '</g>'; }
       else { const a = t * 0.6; s += night + g0(t) + stars(t, 20) + `<circle cx="880" cy="300" r="90" fill="${ES_Y}"/><ellipse cx="880" cy="300" rx="600" ry="210" fill="none" stroke="#868E96" stroke-width="4" stroke-dasharray="12 10"/>`; const x = 880 + 600 * Math.cos(a), y = 300 + 210 * Math.sin(a), lit = Math.cos(a) < 0; s += `<g transform="translate(${x} ${y})"><circle r="70" fill="${ES_B}" stroke="${INK}" stroke-width="5"/><path d="M0,-70 A70,70 0 0 ${x > 880 ? 1 : 0} 0,70 Z" fill="${INK}" opacity="0.55" transform="scale(${x > 880 ? 1 : -1} 1)"/><circle cx="-50" cy="0" r="16" fill="${lit ? ES_R : '#862E2E'}" stroke="#FFF" stroke-width="4"/></g>` + '</g>'; }
+      if (m !== 'orbit') s = panel(s);
       const def = { orbit: 'half a year of day', sunset: 'very long sunsets', heat: 'a long, hot day' }[m];
-      s += L1(330, 112, p.a || def, seg(tl, 0.6, 1.1), m === 'orbit' ? ES_Y : INK);
+      s += L1(330, m === 'orbit' ? 112 : 160, p.a || def, seg(tl, 0.6, 1.1), m === 'orbit' ? ES_Y : INK);
       return out(p, s, tl, L, 'space');
     },
   };

@@ -83,7 +83,7 @@
     "SPIN"
    ],
    "narration": "In both versions, we'll keep Earth on its usual path around the Sun. Only the spin changes.",
-   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Esri ArcUser / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -139,7 +139,7 @@
     "TOGETHER"
    ],
    "narration": "We don't feel it because everything around us, air included, moves along at the same speed.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -151,7 +151,7 @@
    ],
    "b": "left",
    "narration": "It's like riding in a smooth car: you only feel the speed when it suddenly brakes.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "source": "Smithsonian, How Things Fly / Astronomy magazine",
    "bg": "space"
   },
   {
@@ -163,7 +163,7 @@
    ],
    "mode": "tilt",
    "narration": "Keep that in mind, because the trouble starts when the ground stops and everything else doesn't.",
-   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Astronomy magazine / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -269,7 +269,7 @@
    ],
    "a": "~1,000 mph winds",
    "narration": "The Smithsonian says the atmosphere would keep moving. At the equator, that means winds of roughly 1,000 miles per hour.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -281,7 +281,7 @@
    ],
    "mode": "stop",
    "narration": "That's not a gust. It's the whole sky moving east at the ground's old speed.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "source": "Smithsonian, How Things Fly / Astronomy magazine",
    "bg": "space"
   },
   {
@@ -304,7 +304,7 @@
    ],
    "mode": "scour",
    "narration": "The Smithsonian adds that land would be wiped clean of anything not attached to bedrock.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -316,7 +316,7 @@
    ],
    "mode": "stop",
    "narration": "Anything loose, from soil and stones to cars, would be carried far east with the wind.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "source": "Smithsonian, How Things Fly / Astronomy magazine",
    "bg": "space"
   },
   {
@@ -327,7 +327,7 @@
     "SURGES"
    ],
    "narration": "Oceans would surge too, since water keeps moving, though the sources focus on wind and land.",
-   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Astronomy magazine / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -350,7 +350,7 @@
     "WHAT?"
    ],
    "narration": "After a sudden stop, the planet would stand still, and Version B's problems would begin too.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "source": "Smithsonian, How Things Fly / Astronomy magazine",
    "bg": "space"
   },
   {
@@ -361,7 +361,7 @@
     "LONG NIGHTS"
    ],
    "narration": "One side would face the Sun for months, while the other sat in darkness.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -373,7 +373,7 @@
    ],
    "mode": "heat",
    "narration": "Version A's survivors, if any, would face Version B's heat and darkness on top of everything else.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "source": "Smithsonian, How Things Fly / BBC Science Focus",
    "bg": "space"
   },
   {
@@ -433,7 +433,7 @@
    ],
    "b": "right",
    "narration": "The Smithsonian notes that a stop spread over billions of years would avoid the violent winds altogether.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -457,7 +457,7 @@
    ],
    "mode": "straight",
    "narration": "In Version B, the danger isn't speed. It's what stillness does to water, air and daylight.",
-   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Esri ArcUser / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -599,7 +599,7 @@
     "ORBITING"
    ],
    "narration": "Next, sunlight. With no spin, Earth would still circle the Sun once a year.",
-   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Esri ArcUser / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -622,7 +622,7 @@
     "HALF"
    ],
    "narration": "The Smithsonian spells it out: half a year of daylight, then half a year of night.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -692,7 +692,7 @@
     "ONLY"
    ],
    "narration": "Meanwhile the night side would sit in darkness for months. Those extremes are estimates, not measurements.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "source": "Smithsonian, How Things Fly / BBC Science Focus",
    "bg": "space"
   },
   {
@@ -760,7 +760,7 @@
    ],
    "mode": "straight",
    "narration": "With no spin, the Smithsonian says, air would flow from the equator to the poles instead.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -771,7 +771,7 @@
     "SPIRALS?"
    ],
    "narration": "So the familiar spinning storms we know would likely stop forming the way they do now.",
-   "source": "NOAA SciJinks / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "NOAA SciJinks / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -794,7 +794,7 @@
    ],
    "mode": "straight",
    "narration": "Air heated on the day side would flow toward cooler regions in a very different pattern.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "source": "Smithsonian, How Things Fly / BBC Science Focus",
    "bg": "space"
   },
   {
@@ -886,7 +886,7 @@
     "SLOW"
    ],
    "narration": "At that rate, any big change takes far longer than all of human history.",
-   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Astronomy magazine / Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -908,7 +908,7 @@
     "DISASTER"
    ],
    "narration": "And the Smithsonian notes that a slowdown over billions of years avoids the deadly winds entirely.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -942,7 +942,7 @@
     "LAND"
    ],
    "narration": "Winds near 1,000 miles per hour would scour the land down to bedrock.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -1049,7 +1049,7 @@
    "claim": "If spinning stopped completely you would get 1/2 year daylight and 1/2 year night.",
    "scene": 6,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "It takes the Earth 24 hours to rotate one time.",
@@ -1079,7 +1079,7 @@
    "claim": "If suddenly Earth stopped spinning, the atmosphere would continue moving at 1100 mph at the equator.",
    "scene": 11,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "Stop the planet suddenly, and everything sitting on top of it would go flying eastward.",
@@ -1109,7 +1109,7 @@
    "claim": "Land masses would be wiped clean of anything not attached to bedrock.",
    "scene": 25,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "But a motionless planet would also likely mean the end of our magnetic field.",
@@ -1133,7 +1133,7 @@
    "claim": "However, if it happened over billions of years this would not be the case.",
    "scene": 36,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "the oceans would gradually migrate toward the poles and cause land in the equatorial region to emerge.",
@@ -1145,7 +1145,7 @@
    "claim": "air would move from the equator to the poles rather than parallel to the equator",
    "scene": 38,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "more than 21.4 km (or 1/3 of 1 percent) longer than the polar axis",

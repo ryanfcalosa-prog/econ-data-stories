@@ -59,7 +59,7 @@
     "OF WIND"
    ],
    "narration": "The Smithsonian says the atmosphere itself would keep moving, at roughly the ground's old speed.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -71,7 +71,7 @@
    ],
    "mode": "scour",
    "narration": "It says land would be wiped clean of anything not attached to bedrock.",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "source": "Smithsonian, How Things Fly",
    "bg": "space"
   },
   {
@@ -126,13 +126,13 @@
    "claim": "If suddenly Earth stopped spinning, the atmosphere would continue moving at 1100 mph at the equator.",
    "scene": 4,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "Land masses would be wiped clean of anything not attached to bedrock.",
    "scene": 5,
    "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
-   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+   "source": "Smithsonian, How Things Fly"
   },
   {
    "claim": "our planet should never stop spinning completely.",

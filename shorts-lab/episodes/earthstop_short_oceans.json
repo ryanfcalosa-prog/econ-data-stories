@@ -51,7 +51,9 @@
    "a": "8 km",
    "narration": "It says the ocean's own bulge stands about 8 kilometers high at the equator today.",
    "source": "Esri ArcUser",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "es_map",

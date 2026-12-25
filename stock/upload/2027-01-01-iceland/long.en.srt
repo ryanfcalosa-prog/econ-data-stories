@@ -1,0 +1,231 @@
+1
+00:00:00,150 --> 00:00:09,943
+By 2008, three banks in a country of about 320,000 people had assets of more than eleven times the size of its whole economy.
+
+2
+00:00:10,593 --> 00:00:14,127
+Then, in one week of October 2008, all three collapsed.
+
+3
+00:00:14,177 --> 00:00:20,707
+How did a small fishing nation end up with some of the biggest banks in Europe, relative to its size?
+
+4
+00:00:21,357 --> 00:00:26,842
+Iceland had about 317,000 people in 2008, according to the World Bank.
+
+5
+00:00:26,892 --> 00:00:30,005
+That is smaller than many single cities.
+
+6
+00:00:30,055 --> 00:00:34,117
+Its economy was built on fish, aluminium and energy.
+
+7
+00:00:34,767 --> 00:00:39,470
+In the early 2000s, Iceland sold its state banks to private owners.
+
+8
+00:00:39,520 --> 00:00:42,946
+Landsbanki's privatisation was completed in 2003.
+
+9
+00:00:42,996 --> 00:00:48,550
+The new owners wanted to grow, fast, and they borrowed heavily abroad to do it.
+
+10
+00:00:49,200 --> 00:00:56,937
+The banks bought companies across Europe, lent to their own owners' businesses, and funded themselves on international markets.
+
+11
+00:00:56,987 --> 00:01:01,597
+Icelandic interest rates were high, so foreign money poured in to earn them.
+
+12
+00:01:02,247 --> 00:01:11,685
+One bank, Landsbanki, even took deposits from ordinary savers in Britain through an online account called Icesave, launched in 2006.
+
+13
+00:01:11,735 --> 00:01:17,652
+Within months, it had more than 80,000 accounts and 2.8 billion pounds in deposits.
+
+14
+00:01:18,302 --> 00:01:21,547
+On paper, Icelanders got very rich.
+
+15
+00:01:21,597 --> 00:01:30,869
+Measured in dollars, GDP per person rose from about 33,000 dollars in 2002 to about 70,000 in 2007.
+
+16
+00:01:31,519 --> 00:01:32,918
+The problem was simple.
+
+17
+00:01:32,968 --> 00:01:36,259
+The banks were far too big for the country to rescue.
+
+18
+00:01:36,309 --> 00:01:46,028
+When global credit froze in the autumn of 2008, nobody would lend them more money, and Iceland's central bank could not print euros or pounds to save them.
+
+19
+00:01:46,677 --> 00:01:52,241
+On the seventh of October 2008, Landsbanki and Glitnir were placed in receivership.
+
+20
+00:01:52,291 --> 00:01:58,464
+On the eighth, Britain used a law against terrorism to freeze Landsbanki's assets in the UK.
+
+21
+00:01:58,514 --> 00:02:00,695
+On the ninth, Kaupthing fell too.
+
+22
+00:02:01,346 --> 00:02:02,884
+The currency crashed.
+
+23
+00:02:02,934 --> 00:02:10,525
+On the eighth of October, the central bank gave up trying to hold the króna at about 131 to the euro.
+
+24
+00:02:10,575 --> 00:02:15,065
+By the next day, in offshore trading, a euro cost about 340.
+
+25
+00:02:15,715 --> 00:02:18,151
+Prices of imported goods jumped.
+
+26
+00:02:18,201 --> 00:02:21,492
+Inflation hit 18.6 percent in January 2009.
+
+27
+00:02:21,542 --> 00:02:27,941
+Many families had borrowed in foreign currencies, and those debts jumped in krónur.
+
+28
+00:02:28,591 --> 00:02:33,990
+In November 2008, Iceland turned to the International Monetary Fund.
+
+29
+00:02:34,040 --> 00:02:39,921
+The IMF lent 2.1 billion dollars, as part of a 4.6 billion dollar package.
+
+30
+00:02:40,571 --> 00:02:43,468
+There was even a sign at the burger counter.
+
+31
+00:02:43,518 --> 00:02:51,773
+In November 2009, all three McDonald's restaurants in Iceland closed, because imported ingredients had become too expensive.
+
+32
+00:02:52,423 --> 00:02:55,186
+Here is where Iceland broke the usual rules.
+
+33
+00:02:55,236 --> 00:02:58,959
+Most countries rescued their big banks with taxpayer money.
+
+34
+00:02:59,009 --> 00:03:05,097
+Iceland could not afford to, so it let the banks fail and protected domestic depositors instead.
+
+35
+00:03:05,747 --> 00:03:07,753
+The foreign losses were huge.
+
+36
+00:03:07,803 --> 00:03:13,212
+About 340,000 British and Dutch Icesave savers lost access to their deposits.
+
+37
+00:03:13,262 --> 00:03:19,521
+Their governments repaid them, about 5 billion dollars, and asked Iceland to pay it back.
+
+38
+00:03:19,571 --> 00:03:23,562
+Icelandic voters rejected repayment deals in referendums.
+
+39
+00:03:24,212 --> 00:03:36,289
+In January 2013, the EFTA court, which rules on Europe's single-market law for Iceland, found that Iceland had not broken the law by refusing to cover those foreign deposits.
+
+40
+00:03:36,939 --> 00:03:39,158
+Iceland also locked its doors.
+
+41
+00:03:39,208 --> 00:03:46,342
+In November 2008, it introduced capital controls, which stopped money from leaving the country.
+
+42
+00:03:46,392 --> 00:03:50,274
+They lasted more than eight years, until March 2017.
+
+43
+00:03:50,924 --> 00:03:52,453
+And it prosecuted people.
+
+44
+00:03:52,503 --> 00:03:58,391
+The former prime minister was put on trial and found guilty on one charge, without punishment.
+
+45
+00:03:58,441 --> 00:04:03,129
+Several top bankers, including former Kaupthing executives, went to prison.
+
+46
+00:04:03,779 --> 00:04:07,746
+The recovery came faster than many expected.
+
+47
+00:04:07,796 --> 00:04:09,937
+Growth returned in 2011.
+
+48
+00:04:09,987 --> 00:04:19,887
+Measured in dollars, GDP per person fell to about 41,000 in 2009, and by 2024 it had climbed to about 86,000.
+
+49
+00:04:20,537 --> 00:04:23,739
+A cheap currency and a famous volcano helped.
+
+50
+00:04:23,789 --> 00:04:31,686
+In 2010, the Eyjafjallajökull eruption closed much of Europe's airspace and put Iceland on every news channel.
+
+51
+00:04:31,736 --> 00:04:39,633
+By 2016, foreign visitors had reached 1.8 million a year, and tourism earned about a quarter of export income.
+
+52
+00:04:40,283 --> 00:04:45,515
+So how did Iceland's banks grow to eleven times its economy, and then fall in a week?
+
+53
+00:04:45,565 --> 00:04:47,628
+They borrowed abroad to grow fast.
+
+54
+00:04:47,678 --> 00:04:50,922
+They became too big for their tiny country to rescue.
+
+55
+00:04:50,972 --> 00:04:54,216
+And when credit froze, there was nobody to save them.
+
+56
+00:04:54,865 --> 00:04:56,224
+Now a question for you.
+
+57
+00:04:56,274 --> 00:05:02,346
+When a big bank fails, should taxpayers rescue it, or should it be allowed to fail, like in Iceland?
+
+58
+00:05:02,396 --> 00:05:05,897
+Tell us in the comments, and follow Median World for more.

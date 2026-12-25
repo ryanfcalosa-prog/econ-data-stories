@@ -79,10 +79,10 @@
    "bg": "kitchen",
    "hero": "wastebasket",
    "title": [
-    "NOT A",
-    "BLENDER"
+    "TOASTER'S",
+    "TRICK?"
    ],
-   "narration": "So it's not a blender. It's a very angry pepper grinder. Full video linked below."
+   "narration": "It's not a blender. So what's the clever trick hiding inside your toaster? The full video goes through the whole kitchen."
   }
  ],
  "claims": [
@@ -122,5 +122,6 @@
    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17328",
    "source": "GE Appliances, Clearing disposer jams"
   }
- ]
+ ],
+ "music": "pluck"
 }

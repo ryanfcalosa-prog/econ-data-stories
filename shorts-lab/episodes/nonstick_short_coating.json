@@ -1,123 +1,124 @@
 {
-  "title": "How the Non-Stick Coating Stays on the Pan",
-  "format": "short",
-  "faces": false,
-  "youtube": {
-    "title": "Nothing Sticks to Teflon. So How Does It Stay On? #shorts",
-    "description": "Makers roughen the metal, add a primer and bake the coating so it locks on. More than just glue.\n\nFull video: {LONG_URL}",
-    "hashtags": [
-      "#shorts",
-      "#cooking",
-      "#science"
-    ],
-    "tags": [
-      "non-stick coating",
-      "how teflon is applied",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "kitchen",
-      "hero": "cooking",
-      "title": [
-        "HOW DOES IT",
-        "STAY ON?"
-      ],
-      "narration": "Nothing sticks to a non-stick coating. So how does the coating stick to the pan? It's more than glue, and the real answer starts by wrecking the pan."
-    },
-    {
-      "template": "ns_blast",
-      "bg": "kitchen",
-      "chapter": "STEP 1",
-      "title": [
-        "MAKE IT ROUGH"
-      ],
-      "a": "iron grit",
-      "b": "peaks and valleys",
-      "narration": "First the aluminum gets blasted with sharp iron grit, on purpose, until its surface is a field of tiny peaks and valleys.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "STEP 2",
-      "title": [
-        "A PRIMER"
-      ],
-      "mode": "primer",
-      "a": "primer",
-      "b": "rough metal",
-      "narration": "Next comes a primer, a base coat made to hold onto both the rough metal and the non-stick layers above it.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "STEP 3",
-      "title": [
-        "THE COATS"
-      ],
-      "mode": "coats",
-      "a": "PTFE coats",
-      "b": "primer below",
-      "narration": "Then the PTFE coats go on top, sprayed or rolled. How many depends on the pan.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "ns_bake",
-      "bg": "lab",
-      "chapter": "STEP 4",
-      "title": [
-        "BAKE IT"
-      ],
-      "temp": "700–800°F",
-      "a": "locked on",
-      "narration": "Finally it's baked above 700 degrees Fahrenheit for a few minutes, and the coating locks itself to the metal underneath.",
-      "source": "Explain that Stuff / HowStuffWorks"
-    },
-    {
-      "template": "outro",
-      "bg": "kitchen",
-      "hero": "cooking",
-      "title": [
-        "FULL VIDEO",
-        "BELOW"
-      ],
-      "narration": "So, Moli, still think it's just glue? Rough on the bottom, slick on top. Full video below."
-    }
+ "title": "How the Non-Stick Coating Stays on the Pan",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Nothing Sticks to Teflon. So How Does It Stay On? #shorts",
+  "description": "Makers roughen the metal, add a primer and bake the coating so it locks on. More than just glue.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#cooking",
+   "#science"
   ],
-  "claims": [
-    {
-      "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
-      "scene": 2,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The primer or base coat has a special formulation that allows it to adhere to both the metal substrate and the nonstick layers. The number of PTFE-based coatings, which are either sprayed or rolled onto the surface, depends on the type of pan.",
-      "scene": 3,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "sintering ... at a temperature of around 370–385°C (700–725°F) for about five minutes.",
-      "scene": 5,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
-      "scene": 5,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
-      "scene": 5,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    }
+  "tags": [
+   "non-stick coating",
+   "how teflon is applied",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "cooking",
+   "title": [
+    "HOW DOES IT",
+    "STAY ON?"
+   ],
+   "narration": "Nothing sticks to a non-stick coating. So how does the coating stick to the pan? It's more than glue, and the real answer starts by wrecking the pan."
+  },
+  {
+   "template": "ns_blast",
+   "bg": "kitchen",
+   "chapter": "STEP 1",
+   "title": [
+    "MAKE IT ROUGH"
+   ],
+   "a": "iron grit",
+   "b": "peaks and valleys",
+   "narration": "First the aluminum gets blasted with sharp iron grit, on purpose, until its surface is a field of tiny peaks and valleys.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "STEP 2",
+   "title": [
+    "A PRIMER"
+   ],
+   "mode": "primer",
+   "a": "primer",
+   "b": "rough metal",
+   "narration": "Next comes a primer, a base coat made to hold onto both the rough metal and the non-stick layers above it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "STEP 3",
+   "title": [
+    "THE COATS"
+   ],
+   "mode": "coats",
+   "a": "PTFE coats",
+   "b": "primer below",
+   "narration": "Then the PTFE coats go on top, sprayed or rolled. How many depends on the pan.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ns_bake",
+   "bg": "lab",
+   "chapter": "STEP 4",
+   "title": [
+    "BAKE IT"
+   ],
+   "temp": "700\u2013800\u00b0F",
+   "a": "locked on",
+   "narration": "Finally it's baked above 700 degrees Fahrenheit for a few minutes, and the coating locks itself to the metal underneath.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "cooking",
+   "title": [
+    "HOW HOT",
+    "IS TOO HOT?"
+   ],
+   "narration": "Rough on the bottom, slick on top. But how hot can that coating safely get? The full video has the numbers."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The primer or base coat has a special formulation that allows it to adhere to both the metal substrate and the nonstick layers. The number of PTFE-based coatings, which are either sprayed or rolled onto the surface, depends on the type of pan.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "sintering ... at a temperature of around 370\u2013385\u00b0C (700\u2013725\u00b0F) for about five minutes.",
+   "scene": 5,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
+   "scene": 5,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
+   "scene": 5,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  }
+ ],
+ "music": "mystery"
 }

@@ -1,1008 +1,1000 @@
 {
-  "title": "Why Non-Stick Pans Are Slippery",
-  "format": "long",
-  "faces": false,
-  "youtube": {
-    "title": "Nothing Sticks to Teflon. So Why Does Teflon Stick to the Pan?",
-    "description": "Food grabs a steel pan because heated proteins bond to the metal. Teflon is wrapped in fluorine, so nothing can grab it, which raises a better question: how does the coating stay on? The answer is rough metal, a primer and a very hot bake.",
-    "hashtags": [
-      "#science",
-      "#cooking",
-      "#chemistry"
-    ],
-    "tags": [
-      "non-stick pan",
-      "ptfe",
-      "teflon",
-      "kitchen science",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "kitchen",
-      "hero": "cooking",
-      "title": [
-        "NOTHING STICKS",
-        "EXCEPT IT"
-      ],
-      "narration": "A gecko can walk up a window. Put it on dry Teflon and it can barely hold on. Yet that same Teflon has been clinging to your frying pan for years."
-    },
-    {
-      "template": "ns_slide",
-      "bg": "kitchen",
-      "chapter": "THE CASE",
-      "title": [
-        "TWO PANS,",
-        "ONE EGG"
-      ],
-      "mode": "both",
-      "a": "steel",
-      "b": "non-stick",
-      "narration": "Two pans, same egg, same heat. In one, the egg welds itself to the metal. In the other, it skates around like it paid for the rink."
-    },
-    {
-      "template": "ns_case",
-      "bg": "living_room",
-      "chapter": "THE CASE",
-      "title": [
-        "TWO MYSTERIES"
-      ],
-      "items": [
-        {
-          "label": "Why food sticks"
-        },
-        {
-          "label": "Why coating stays"
-        }
-      ],
-      "narration": "So this is a case with two mysteries. Why does food grab an ordinary pan? And if nothing can grab Teflon, what on earth is holding Teflon onto the pan?"
-    },
-    {
-      "template": "ns_stick",
-      "bg": "kitchen",
-      "chapter": "THE CASE",
-      "title": [
-        "FIRST, THE",
-        "VICTIM"
-      ],
-      "mode": "fold",
-      "a": "an ordinary egg",
-      "b": "an ordinary pan",
-      "narration": "Like any good detective story, we'll start with the obvious explanation, prove it wrong, and only then show how the trick actually works. First, the victim."
-    },
-    {
-      "template": "ns_stick",
-      "bg": "kitchen",
-      "chapter": "WHY FOOD STICKS",
-      "title": [
-        "THE CRIME",
-        "SCENE"
-      ],
-      "mode": "fold",
-      "a": "folded proteins",
-      "b": "steel surface",
-      "narration": "Start at the crime scene: a steel pan and an egg. Eggs, meat and fish are full of proteins, long molecules that sit folded up into tidy little balls.",
-      "source": "America's Test Kitchen / Washington Post"
-    },
-    {
-      "template": "ns_stick",
-      "bg": "kitchen",
-      "chapter": "WHY FOOD STICKS",
-      "title": [
-        "HEAT UNFOLDS",
-        "PROTEINS"
-      ],
-      "mode": "bond",
-      "a": "proteins unravel",
-      "b": "bonds to the metal",
-      "narration": "Heat makes those proteins unravel, which exposes far more of their surface to the metal. Then they start forming chemical bonds with the pan itself.",
-      "source": "America's Test Kitchen / Washington Post"
-    },
-    {
-      "template": "ns_stick",
-      "bg": "kitchen",
-      "chapter": "WHY FOOD STICKS",
-      "title": [
-        "TINY PITS"
-      ],
-      "mode": "pits",
-      "a": "microscopic pits",
-      "b": "extra grip",
-      "narration": "And even a shiny pan isn't smooth up close. Microscopic pits and cracks give the unraveled proteins extra places to hold on, like climbers finding handholds.",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "template": "ns_stick",
-      "bg": "kitchen",
-      "chapter": "WHY FOOD STICKS",
-      "title": [
-        "FAT IN BETWEEN"
-      ],
-      "mode": "fat",
-      "a": "fat layer",
-      "b": "fewer bonds",
-      "narration": "Cooks fight back with fat. A layer of oil sits between the protein and the metal and gets in the way of those bonds. It helps. It's a bodyguard, not a force field.",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "template": "myth",
-      "bg": "kitchen",
-      "chapter": "THE WRONG GUESS",
-      "title": [
-        "JUST A SMOOTH",
-        "PAN?"
-      ],
-      "hero": "egg",
-      "myth": "IT'S JUST SMOOTHER",
-      "fact": "IT'S THE CHEMISTRY",
-      "narration": "So here's the obvious guess. A non-stick pan is just a really smooth pan. Polish away every pit, and the egg has nothing to hold. Reasonable. Also wrong."
-    },
-    {
-      "template": "ns_bounce",
-      "bg": "micro",
-      "chapter": "THE WRONG GUESS",
-      "title": [
-        "SMOOTH ISN'T",
-        "ENOUGH"
-      ],
-      "a": "steel: bonds form",
-      "b": "needs a new surface",
-      "narration": "Polishing only removes the handholds. The proteins can still bond to the metal itself. A real non-stick surface has to stop the bonding, and that takes a different material.",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "A GAS THAT",
-        "VANISHED"
-      ],
-      "mode": "weigh",
-      "year": "1938",
-      "a": "refrigerant gas",
-      "narration": "That material turned up by accident in 1938. A DuPont chemist named Roy Plunkett was researching refrigerant gases, and one cylinder of gas simply refused to come out.",
-      "source": "Science History Institute"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "EMPTY, BUT",
-        "NOT LIGHTER"
-      ],
-      "mode": "weigh",
-      "a": "valve open",
-      "b": "same weight",
-      "narration": "The valve was open. Nothing came out. But the cylinder weighed the same as before, which is a very rude thing for an empty cylinder to do.",
-      "source": "Science History Institute"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "A WHITE",
-        "POWDER"
-      ],
-      "mode": "open",
-      "a": "white powder",
-      "b": "very low friction",
-      "narration": "So they opened it up and found a white powder. The gas had linked itself into a solid, and that solid had such low friction that most things wouldn't stick to it.",
-      "source": "Science History Institute"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "GAS INTO",
-        "CHAINS"
-      ],
-      "a": "gas molecules",
-      "b": "linked into chains",
-      "narration": "Inside the cylinder, the gas molecules had linked up into long chains, a polymer, without anyone asking them to. Chemistry's version of a surprise party.",
-      "source": "Science History Institute"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "A WAR JOB"
-      ],
-      "mode": "seal",
-      "a": "seals and valves",
-      "b": "reactive gas",
-      "narration": "It also shrugged off corrosion, which got it a serious job long before breakfast: coating valves and seals for reactive gas in the Manhattan Project.",
-      "source": "APS News, 2021"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "THE ACCIDENT",
-      "title": [
-        "KITCHENS",
-        "WAITED"
-      ],
-      "mode": "pan",
-      "a": "years later",
-      "narration": "Kitchens had to wait. Teflon pots and pans only showed up years later, which is a long time to keep a famously slippery material away from eggs.",
-      "source": "Science History Institute"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "MEET PTFE",
-      "title": [
-        "MEET PTFE"
-      ],
-      "a": "carbon",
-      "b": "fluorine",
-      "narration": "Its chemical name is polytetrafluoroethylene, PTFE for short. Teflon is a brand name. And the whole thing is built from just two kinds of atoms, carbon and fluorine.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "FLUORINE ARMOR",
-      "title": [
-        "A FLUORINE",
-        "WRAPPER"
-      ],
-      "a": "carbon backbone",
-      "b": "fluorine wrapper",
-      "narration": "Picture a long zigzag chain of carbon atoms. Every carbon carries fluorine atoms, and they crowd around the chain until the carbon is completely wrapped.",
-      "source": "Chemguide"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "FLUORINE ARMOR",
-      "title": [
-        "NOTHING TO",
-        "GRAB"
-      ],
-      "mode": "armor",
-      "probe": "protein",
-      "a": "fluorine outside",
-      "b": "no bonding spot",
-      "narration": "So anything that lands on PTFE only ever touches fluorine. And those fluorines, already bonded to carbon, have no spare way to bond with your breakfast.",
-      "source": "Chemguide / Scientific American"
-    },
-    {
-      "template": "ns_bounce",
-      "bg": "micro",
-      "chapter": "FLUORINE ARMOR",
-      "title": [
-        "ONLY WEAK",
-        "PULLS"
-      ],
-      "a": "steel: grabs",
-      "b": "PTFE: slides off",
-      "narration": "What's left are some of the weakest pulls in chemistry, called van der Waals forces. On PTFE even those stay small and ineffective, so food has almost nothing to hold.",
-      "source": "Chemguide"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "FLUORINE ARMOR",
-      "title": [
-        "TOO STIFF TO",
-        "HUG"
-      ],
-      "mode": "armor",
-      "probe": "protein",
-      "a": "protein",
-      "b": "rod-like chain",
-      "narration": "Big molecules like proteins have it even worse. They aren't rod-like, so they can't line up along those stiff chains, and they barely make contact at all.",
-      "source": "Chemguide"
-    },
-    {
-      "template": "ns_slide",
-      "bg": "kitchen",
-      "chapter": "FLUORINE ARMOR",
-      "title": [
-        "THE EGG",
-        "SKATES"
-      ],
-      "mode": "one",
-      "a": "no handle to grab",
-      "narration": "So the egg doesn't stick because, chemically speaking, there's barely anything for it to stick to. It keeps reaching for a handle that isn't there.",
-      "source": "Chemguide"
-    },
-    {
-      "template": "ns_gecko",
-      "bg": "lab",
-      "chapter": "THE GECKO TEST",
-      "title": [
-        "EXPERT",
-        "WITNESS"
-      ],
-      "items": [
-        {
-          "label": "dry glass",
-          "val": 17.1,
-          "kind": "glass"
-        }
-      ],
-      "a": "van der Waals grip",
-      "narration": "Now for the expert witness. Geckos stick to walls using those same weak van der Waals forces, spread across countless tiny hairs on their toes.",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "template": "ns_gecko",
-      "bg": "lab",
-      "chapter": "THE GECKO TEST",
-      "title": [
-        "GECKO VS",
-        "PTFE"
-      ],
-      "items": [
-        {
-          "label": "dry glass",
-          "val": 17.1,
-          "kind": "glass"
-        },
-        {
-          "label": "dry PTFE",
-          "val": 1.6,
-          "kind": "ptfe"
-        }
-      ],
-      "a": "lab pull test (N)",
-      "narration": "In a 2013 study, geckos on dry glass held on with about 17 newtons of force. On dry PTFE, about 1.6. Roughly a tenth of the grip.",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "template": "ns_gecko",
-      "bg": "lab",
-      "chapter": "THE GECKO TEST",
-      "title": [
-        "ABOUT A",
-        "TENTH"
-      ],
-      "items": [
-        {
-          "label": "dry glass",
-          "val": 17.1,
-          "kind": "glass"
-        },
-        {
-          "label": "dry PTFE",
-          "val": 1.6,
-          "kind": "ptfe"
-        }
-      ],
-      "a": "about a tenth",
-      "narration": "That's an animal whose whole personality is grip, reduced to hanging on by its fingertips. If a gecko struggles, a fried egg never stood a chance.",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "template": "ns_gecko",
-      "bg": "lab",
-      "chapter": "THE GECKO TEST",
-      "title": [
-        "WATER HELPS?"
-      ],
-      "items": [
-        {
-          "label": "dry glass",
-          "val": 17.1,
-          "kind": "glass"
-        },
-        {
-          "label": "dry PTFE",
-          "val": 1.6,
-          "kind": "ptfe"
-        },
-        {
-          "label": "wet PTFE",
-          "val": 8.0,
-          "kind": "wet"
-        }
-      ],
-      "a": "wet beats dry",
-      "narration": "And a twist. When the researchers wet the PTFE, the geckos clung better, about 8 newtons. Water made the slippery surface less slippery, at least for geckos.",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "template": "question",
-      "bg": "kitchen",
-      "object": "cooking",
-      "title": [
-        "SO HOW IS IT",
-        "STUCK ON?"
-      ],
-      "narration": "Which brings Moli to the obvious question, the one that should have bugged everybody from the start. If nothing sticks to Teflon, how is Teflon stuck to the pan?"
-    },
-    {
-      "template": "myth",
-      "bg": "kitchen",
-      "chapter": "SECOND MYSTERY",
-      "title": [
-        "SUPER STRONG",
-        "GLUE?"
-      ],
-      "hero": "cooking",
-      "myth": "IT'S JUST GLUE",
-      "fact": "IT'S LOCKED ON",
-      "narration": "The natural guess is a powerful glue hiding under the coating. But glue has to grab both sides, and PTFE is the surface nothing wants to grab.",
-      "source": "Chemguide"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "SECOND MYSTERY",
-      "title": [
-        "MORE THAN",
-        "GLUE"
-      ],
-      "mode": "lock",
-      "a": "locked in",
-      "b": "rough metal",
-      "narration": "The real answer is closer to how roots hold soil. Makers don't just paste the coating onto the pan. They lock it into the metal, step by step.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_blast",
-      "bg": "kitchen",
-      "chapter": "ROUGH ON PURPOSE",
-      "title": [
-        "STEP 1:",
-        "MAKE IT ROUGH"
-      ],
-      "a": "iron grit",
-      "b": "rough aluminum",
-      "narration": "Step one sounds backwards. The aluminum pan gets blasted with hard, sharp iron grit to make its surface rough. On purpose. By professionals.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_blast",
-      "bg": "kitchen",
-      "chapter": "ROUGH ON PURPOSE",
-      "title": [
-        "PEAKS AND",
-        "VALLEYS"
-      ],
-      "a": "blasted surface",
-      "b": "peaks and valleys",
-      "narration": "Up close, that leaves a jagged landscape of tiny peaks and valleys, which is exactly what we just said a non-stick pan shouldn't be. Stay with me.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "THE PRIMER",
-      "title": [
-        "STEP 2:",
-        "A PRIMER"
-      ],
-      "mode": "primer",
-      "a": "primer",
-      "b": "rough metal",
-      "narration": "Step two is a primer, a base coat with a special recipe that can hold onto the metal and onto the non-stick layers above it. It's the diplomat.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "THE PRIMER",
-      "title": [
-        "INTO THE",
-        "VALLEYS"
-      ],
-      "mode": "primer",
-      "a": "settles in",
-      "b": "peaks and valleys",
-      "narration": "It goes on as a coat over that rough landscape, so instead of resting on a flat surface, it settles around all those tiny peaks and into the valleys.",
-      "source": "HowStuffWorks / Explain that Stuff"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "THE PRIMER",
-      "title": [
-        "THEN THE",
-        "COATS"
-      ],
-      "mode": "coats",
-      "a": "PTFE coats",
-      "b": "primer below",
-      "narration": "Then the PTFE coats go on, sprayed or rolled over the primer. How many coats depends on the type of pan. Then all of it goes in the oven.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "ns_bake",
-      "bg": "lab",
-      "chapter": "THE BAKE",
-      "title": [
-        "STEP 3:",
-        "BAKE IT"
-      ],
-      "temp": "700–800°F",
-      "a": "sintering",
-      "b": "a few minutes",
-      "narration": "Step three is a very hot bake called sintering. Sources differ on the exact number, but they put it above 700 degrees Fahrenheit, for just a few minutes.",
-      "source": "Explain that Stuff / HowStuffWorks"
-    },
-    {
-      "template": "ns_bake",
-      "bg": "lab",
-      "chapter": "THE BAKE",
-      "title": [
-        "HOW HOT?"
-      ],
-      "temp": "700–800°F",
-      "a": "factory bake",
-      "b": "not your stove",
-      "narration": "One account says around 700 to 725 degrees for about five minutes. Another says around 800. Either way, it's far hotter than the maker wants your stove to go.",
-      "source": "Explain that Stuff / HowStuffWorks / Chemours (Teflon maker)"
-    },
-    {
-      "template": "ns_bake",
-      "bg": "lab",
-      "chapter": "THE BAKE",
-      "title": [
-        "IT LOCKS",
-        "IN PLACE"
-      ],
-      "temp": "700–800°F",
-      "a": "cured",
-      "b": "locked to the metal",
-      "narration": "That bake cures the layers and locks the PTFE to the metal underneath, through the primer. It's more than glue. The layers interlock, like a zipper you can cook on.",
-      "source": "Explain that Stuff / HowStuffWorks"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "THE BAKE",
-      "title": [
-        "CASE TWO",
-        "CLOSED"
-      ],
-      "mode": "lock",
-      "a": "slick on top",
-      "b": "anchored below",
-      "narration": "So the bottom of the coating is rough and anchored, and the top is the slick fluorine surface nothing can grip. Two sides, one coating. Case two, closed.",
-      "source": "Explain that Stuff / Chemguide"
-    },
-    {
-      "template": "ns_lab",
-      "bg": "lab",
-      "chapter": "FROM LAB TO PAN",
-      "title": [
-        "ONTO A",
-        "FRYING PAN"
-      ],
-      "mode": "pan",
-      "year": "1954",
-      "a": "PTFE coating",
-      "narration": "Getting all this onto cookware took some figuring out. By 1954, an engineer in France was making PTFE-coated frying pans, and the egg slide had found its home.",
-      "source": "APS News, 2021"
-    },
-    {
-      "template": "ns_slide",
-      "bg": "kitchen",
-      "chapter": "FROM LAB TO PAN",
-      "title": [
-        "NOW IT'S",
-        "EVERYWHERE"
-      ],
-      "mode": "one",
-      "a": "the sales pitch",
-      "narration": "Today manufacturers all over the world sell some version of non-stick cookware, and that egg sliding around the pan is basically the entire sales pitch.",
-      "source": "APS News, 2021"
-    },
-    {
-      "template": "ns_scratch",
-      "bg": "kitchen",
-      "chapter": "HOW IT WEARS",
-      "title": [
-        "SCRATCHES",
-        "FIGHT BACK"
-      ],
-      "a": "scratch",
-      "b": "food catches",
-      "narration": "The same logic explains why an old, scratched pan starts grabbing eggs again. Scratches make the surface rougher, and rougher surfaces give food places to catch.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_scratch",
-      "bg": "kitchen",
-      "chapter": "HOW IT WEARS",
-      "title": [
-        "HANDHOLDS",
-        "RETURN"
-      ],
-      "a": "rough patch",
-      "b": "egg gets stuck",
-      "narration": "In other words, damage brings the handholds back. The coating hasn't stopped working everywhere. It just has holes in its alibi now, and eggs are excellent at finding holes.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "ns_heat",
-      "bg": "kitchen",
-      "chapter": "HEAT LIMITS",
-      "title": [
-        "HOW HOT IS",
-        "TOO HOT?"
-      ],
-      "items": [
-        {
-          "label": "212°F water boils",
-          "f": 212
-        },
-        {
-          "label": "400°F oil smokes",
-          "f": 400
-        }
-      ],
-      "a": "maker's figures",
-      "narration": "Now the careful part, with numbers from the coating's maker, Chemours. Water boils at 212 degrees Fahrenheit. Butter and cooking oils start to smoke at about 400.",
-      "source": "Chemours (Teflon maker)",
-      "oil": "oil in the pan"
-    },
-    {
-      "template": "ns_heat",
-      "bg": "kitchen",
-      "chapter": "HEAT LIMITS",
-      "title": [
-        "FRYING VS",
-        "THE LIMIT"
-      ],
-      "items": [
-        {
-          "label": "400°F frying",
-          "f": 400
-        },
-        {
-          "label": "470°F hot frying",
-          "f": 470
-        },
-        {
-          "label": "500°F limit",
-          "f": 500
-        }
-      ],
-      "a": "maker's figures",
-      "narration": "It says normal frying runs from about 400 to 470 degrees, and that its coatings can be used up to about 500 degrees without damage.",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "template": "ns_heat",
-      "bg": "kitchen",
-      "chapter": "HEAT LIMITS",
-      "title": [
-        "SMOKE COMES",
-        "FIRST"
-      ],
-      "items": [
-        {
-          "label": "400°F oil smokes",
-          "f": 400
-        },
-        {
-          "label": "500°F limit",
-          "f": 500
-        }
-      ],
-      "a": "oil smokes first",
-      "narration": "With oil in the pan, the order goes like this. Chemours says oils start smoking around 400. The coating's limit comes later, around 500. So smoke is an early warning.",
-      "source": "Chemours (Teflon maker)",
-      "oil": "oil in the pan"
-    },
-    {
-      "template": "ns_heat",
-      "bg": "kitchen",
-      "chapter": "HEAT LIMITS",
-      "title": [
-        "THE HARD",
-        "LIMIT"
-      ],
-      "items": [
-        {
-          "label": "550°F broiling",
-          "f": 550
-        },
-        {
-          "label": "660°F breaks down",
-          "f": 660
-        }
-      ],
-      "a": "maker's figures",
-      "narration": "Chemours says the coating won't show significant decomposition unless it passes about 660 degrees. It doesn't recommend non-stick for broiling, which runs 500 to 550.",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "template": "ns_case",
-      "bg": "living_room",
-      "chapter": "CASE CLOSED",
-      "title": [
-        "CASE ONE"
-      ],
-      "items": [
-        {
-          "label": "Why food sticks"
-        },
-        {
-          "label": "Why coating stays"
-        }
-      ],
-      "mode": "solved",
-      "narration": "Time to close the file. Case one: food sticks to steel because heated proteins unravel, form chemical bonds with the metal, and grab hold of its microscopic pits.",
-      "source": "America's Test Kitchen / Washington Post"
-    },
-    {
-      "template": "ns_layers",
-      "bg": "kitchen",
-      "chapter": "CASE CLOSED",
-      "title": [
-        "CASE TWO"
-      ],
-      "mode": "lock",
-      "a": "baked and locked",
-      "b": "roughened metal",
-      "narration": "And PTFE stays on the pan because it isn't just glued on. It's baked onto a primer that's locked into metal that was roughened on purpose.",
-      "source": "Explain that Stuff / HowStuffWorks"
-    },
-    {
-      "template": "ns_chain",
-      "bg": "micro",
-      "chapter": "CASE CLOSED",
-      "title": [
-        "SLICK ON",
-        "TOP"
-      ],
-      "mode": "armor",
-      "probe": "drop",
-      "a": "fluorine wrapper",
-      "b": "nothing holds",
-      "narration": "Meanwhile its top surface is wrapped in fluorine so completely that eggs, bacon, and even a professional climber like the gecko can barely get a grip.",
-      "source": "Chemguide / Stark et al., PNAS 2013"
-    },
-    {
-      "template": "outro",
-      "bg": "kitchen",
-      "hero": "cooking",
-      "title": [
-        "WHAT DO YOU",
-        "COOK IN?"
-      ],
-      "narration": "So which is in your kitchen: steel, cast iron, or non-stick? Moli says it votes for whichever pan the bacon is in. Tell us in the comments."
-    }
+ "title": "Why Non-Stick Pans Are Slippery",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Nothing Sticks to Teflon. So Why Does Teflon Stick to the Pan?",
+  "description": "Food grabs a steel pan because heated proteins bond to the metal. Teflon is wrapped in fluorine, so nothing can grab it, which raises a better question: how does the coating stay on? The answer is rough metal, a primer and a very hot bake.",
+  "hashtags": [
+   "#science",
+   "#cooking",
+   "#chemistry"
   ],
-  "claims": [
-    {
-      "claim": "compared with a dry hydrophilic surface (17.1 ± 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 ± 1.09 N) than dry PTFE (1.6 ± 0.66 N).",
-      "scene": 1,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "the heat unravels (or denatures) the muscle proteins, exposing a lot of their surface to the metal. The proteins then start to form chemical bonds with the metal, causing them to stick.",
-      "scene": 5,
-      "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "scene": 5,
-      "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
-      "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
-      "source": "The Washington Post (Becky Krystal), 2019"
-    },
-    {
-      "scene": 6,
-      "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
-      "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
-      "source": "The Washington Post (Becky Krystal), 2019"
-    },
-    {
-      "claim": "At the same time, the microscopic pits and cracks in the surface of the metal help proteins grip the pan.",
-      "scene": 7,
-      "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "claim": "Fat helps prevent sticking: it will provide a barrier between the protein and the metal and inhibit bonding.",
-      "scene": 8,
-      "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
-      "source": "America's Test Kitchen"
-    },
-    {
-      "claim": "Teflon was discovered by Roy J. Plunkett (1910–1994) at the DuPont Company’s Jackson Laboratory in 1938. Plunkett’s first assignment at DuPont was researching new chlorofluorocarbon refrigerants.",
-      "scene": 11,
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
-      "source": "Science History Institute"
-    },
-    {
-      "claim": "When he and his helper prepared a cylinder for use, none of the gas came out—yet the cylinder weighed the same as before.",
-      "scene": 12,
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
-      "source": "Science History Institute"
-    },
-    {
-      "claim": "They opened it and found a white powder ... TFE had polymerized to produce this substance—later named Teflon ... very low surface friction so that most other substances would not adhere to it.",
-      "scene": 13,
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
-      "source": "Science History Institute"
-    },
-    {
-      "claim": "PTFE’s resistance to corrosion made it useful as a coating on valves and seals in the pipes holding highly reactive uranium hexafluoride at the Oak Ridge, Tennessee plant (Manhattan Project).",
-      "scene": 15,
-      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
-      "source": "APS News, 2021"
-    },
-    {
-      "claim": "Teflon pots and pans were invented years later.",
-      "scene": 16,
-      "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
-      "source": "Science History Institute"
-    },
-    {
-      "claim": "In fact, there are just two kinds of atoms in PTFE: carbon and fluorine.",
-      "scene": 17,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The PTFE molecules on its surface are completely encased in fluorine atoms.",
-      "scene": 18,
-      "url": "https://chemguide.co.uk/qandc/ptfe.html",
-      "source": "Chemguide"
-    },
-    {
-      "claim": "The secret to Teflon’s slick surface lies in the fluorine enveloping its molecules. These fluorine atoms repel almost all other materials, preventing them from adhering to Teflon.",
-      "scene": 19,
-      "url": "https://www.scientificamerican.com/article/if-nothing-sticks-to-tefl/",
-      "source": "Scientific American"
-    },
-    {
-      "claim": "A large molecule (like a protein, for example) isn't going to be rod-like",
-      "scene": 20,
-      "url": "https://chemguide.co.uk/qandc/ptfe.html",
-      "source": "Chemguide"
-    },
-    {
-      "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective.",
-      "scene": 20,
-      "url": "https://chemguide.co.uk/qandc/ptfe.html",
-      "source": "Chemguide"
-    },
-    {
-      "claim": "The dominant mechanism behind the gecko’s ability to stick is van der Waals forces.",
-      "scene": 23,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "compared with a dry hydrophilic surface (17.1 ± 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 ± 1.09 N) than dry PTFE (1.6 ± 0.66 N).",
-      "scene": 24,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "compared with a dry hydrophilic surface (17.1 ± 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 ± 1.09 N) than dry PTFE (1.6 ± 0.66 N).",
-      "scene": 25,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "compared with a dry hydrophilic surface (17.1 ± 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 ± 1.09 N) than dry PTFE (1.6 ± 0.66 N).",
-      "scene": 26,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
-      "source": "Stark et al., PNAS 2013"
-    },
-    {
-      "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
-      "scene": 29,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The primer or base coat has a special formulation that allows it to adhere to both the metal substrate and the nonstick layers. The number of PTFE-based coatings, which are either sprayed or rolled onto the surface, depends on the type of pan.",
-      "scene": 32,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "sintering ... at a temperature of around 370–385°C (700–725°F) for about five minutes.",
-      "scene": 35,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
-      "scene": 35,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "sintering ... at a temperature of around 370–385°C (700–725°F) for about five minutes.",
-      "scene": 36,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
-      "scene": 36,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Normal temperatures for frying meat range from about 400°F (204°C) to 470°F (243°C). Cookware with Teflon™ nonstick coatings can be used at temperatures up to approximately 500°F (260°C) without damage to the coating.",
-      "scene": 36,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
-      "scene": 37,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
-      "scene": 37,
-      "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "In 1954, French engineer Marc Grigoire invented the first PTFE-coated nonstick cooking pans, under the brand name Tefal.",
-      "scene": 39,
-      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
-      "source": "APS News, 2021"
-    },
-    {
-      "claim": "Hundreds of manufacturers all over the world now offer some version of nonstick cookware.",
-      "scene": 40,
-      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
-      "source": "APS News, 2021"
-    },
-    {
-      "claim": "The scratches make the surface rougher and, ironically, make it even easier for eggs to stick to its surface.",
-      "scene": 41,
-      "url": "https://explainthatstuff.com/nonstickpans.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "Boiling temperature of water is 212°F (100°C). It should be noted that butter, fats, and cooking oils will begin to smoke at approximately 400°F (204°C).",
-      "scene": 43,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "claim": "Normal temperatures for frying meat range from about 400°F (204°C) to 470°F (243°C). Cookware with Teflon™ nonstick coatings can be used at temperatures up to approximately 500°F (260°C) without damage to the coating.",
-      "scene": 44,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "claim": "Boiling temperature of water is 212°F (100°C). It should be noted that butter, fats, and cooking oils will begin to smoke at approximately 400°F (204°C).",
-      "scene": 45,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "claim": "Normal temperatures for frying meat range from about 400°F (204°C) to 470°F (243°C). Cookware with Teflon™ nonstick coatings can be used at temperatures up to approximately 500°F (260°C) without damage to the coating.",
-      "scene": 45,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "claim": "The coating will not show significant decomposition unless temperatures exceed about 660°F (349°C). Temperatures of 500°F (260°C) to 550°F (288°C) are typically used for broiling. Chemours does not recommend use of nonstick coated cookware at those temperatures.",
-      "scene": 46,
-      "url": "https://www.teflon.com/polymer-fumes",
-      "source": "Chemours (Teflon maker)"
-    },
-    {
-      "scene": 47,
-      "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
-      "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
-      "source": "The Washington Post (Becky Krystal), 2019"
-    }
+  "tags": [
+   "non-stick pan",
+   "ptfe",
+   "teflon",
+   "kitchen science",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "cooking",
+   "title": [
+    "NOTHING STICKS",
+    "EXCEPT IT"
+   ],
+   "narration": "A gecko can walk up a window. Put it on dry Teflon and it can barely hold on. Yet that same Teflon has been clinging to your frying pan for years."
+  },
+  {
+   "template": "ns_slide",
+   "bg": "kitchen",
+   "chapter": "THE CASE",
+   "title": [
+    "TWO PANS,",
+    "ONE EGG"
+   ],
+   "mode": "both",
+   "a": "steel",
+   "b": "non-stick",
+   "narration": "Two pans, same egg, same heat. In one, the egg welds itself to the metal. In the other, it skates around like it paid for the rink."
+  },
+  {
+   "template": "ns_case",
+   "bg": "living_room",
+   "chapter": "THE CASE",
+   "title": [
+    "TWO MYSTERIES"
+   ],
+   "items": [
+    {
+     "label": "Why food sticks"
+    },
+    {
+     "label": "Why coating stays"
+    }
+   ],
+   "narration": "So this is a case with two mysteries. Why does food grab an ordinary pan? And if nothing can grab Teflon, what on earth is holding Teflon onto the pan?"
+  },
+  {
+   "template": "ns_stick",
+   "bg": "kitchen",
+   "chapter": "THE CASE",
+   "title": [
+    "FIRST, THE",
+    "VICTIM"
+   ],
+   "mode": "fold",
+   "a": "an ordinary egg",
+   "b": "an ordinary pan",
+   "narration": "Like any good detective story, we'll start with the obvious explanation, prove it wrong, and only then show how the trick actually works. First, the victim."
+  },
+  {
+   "template": "ns_stick",
+   "bg": "kitchen",
+   "chapter": "WHY FOOD STICKS",
+   "title": [
+    "THE CRIME",
+    "SCENE"
+   ],
+   "mode": "fold",
+   "a": "folded proteins",
+   "b": "steel surface",
+   "narration": "Start at the crime scene: a steel pan and an egg. Eggs, meat and fish are full of proteins, long molecules that sit folded up into tidy little balls.",
+   "source": "America's Test Kitchen / Washington Post"
+  },
+  {
+   "template": "ns_stick",
+   "bg": "kitchen",
+   "chapter": "WHY FOOD STICKS",
+   "title": [
+    "HEAT UNFOLDS",
+    "PROTEINS"
+   ],
+   "mode": "bond",
+   "a": "proteins unravel",
+   "b": "bonds to the metal",
+   "narration": "Heat makes those proteins unravel, which exposes far more of their surface to the metal. Then they start forming chemical bonds with the pan itself.",
+   "source": "America's Test Kitchen / Washington Post"
+  },
+  {
+   "template": "ns_stick",
+   "bg": "kitchen",
+   "chapter": "WHY FOOD STICKS",
+   "title": [
+    "TINY PITS"
+   ],
+   "mode": "pits",
+   "a": "microscopic pits",
+   "b": "extra grip",
+   "narration": "And even a shiny pan isn't smooth up close. Microscopic pits and cracks give the unraveled proteins extra places to hold on, like climbers finding handholds.",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "template": "ns_stick",
+   "bg": "kitchen",
+   "chapter": "WHY FOOD STICKS",
+   "title": [
+    "FAT IN BETWEEN"
+   ],
+   "mode": "fat",
+   "a": "fat layer",
+   "b": "fewer bonds",
+   "narration": "Cooks fight back with fat. A layer of oil sits between the protein and the metal and gets in the way of those bonds. It helps. It's a bodyguard, not a force field.",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "template": "myth",
+   "bg": "kitchen",
+   "chapter": "THE WRONG GUESS",
+   "title": [
+    "JUST A SMOOTH",
+    "PAN?"
+   ],
+   "hero": "egg",
+   "myth": "IT'S JUST SMOOTHER",
+   "fact": "IT'S THE CHEMISTRY",
+   "narration": "So here's the obvious guess. A non-stick pan is just a really smooth pan. Polish away every pit, and the egg has nothing to hold. Reasonable. Also wrong."
+  },
+  {
+   "template": "ns_bounce",
+   "bg": "micro",
+   "chapter": "THE WRONG GUESS",
+   "title": [
+    "SMOOTH ISN'T",
+    "ENOUGH"
+   ],
+   "a": "steel: bonds form",
+   "b": "needs a new surface",
+   "narration": "Polishing only removes the handholds. The proteins can still bond to the metal itself. A real non-stick surface has to stop the bonding, and that takes a different material.",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "A GAS THAT",
+    "VANISHED"
+   ],
+   "mode": "weigh",
+   "year": "1938",
+   "a": "refrigerant gas",
+   "narration": "That material turned up by accident in 1938. A DuPont chemist named Roy Plunkett was researching refrigerant gases, and one cylinder of gas simply refused to come out.",
+   "source": "Science History Institute"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "EMPTY, BUT",
+    "NOT LIGHTER"
+   ],
+   "mode": "weigh",
+   "a": "valve open",
+   "b": "same weight",
+   "narration": "The valve was open. Nothing came out. But the cylinder weighed the same as before, which is a very rude thing for an empty cylinder to do.",
+   "source": "Science History Institute"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "A WHITE",
+    "POWDER"
+   ],
+   "mode": "open",
+   "a": "white powder",
+   "b": "very low friction",
+   "narration": "So they opened it up and found a white powder. The gas had linked itself into a solid, and that solid had such low friction that most things wouldn't stick to it.",
+   "source": "Science History Institute"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "GAS INTO",
+    "CHAINS"
+   ],
+   "a": "gas molecules",
+   "b": "linked into chains",
+   "narration": "Inside the cylinder, the gas molecules had linked up into long chains, a polymer, without anyone asking them to. Chemistry's version of a surprise party.",
+   "source": "Science History Institute"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "A WAR JOB"
+   ],
+   "mode": "seal",
+   "a": "seals and valves",
+   "b": "reactive gas",
+   "narration": "It also shrugged off corrosion, which got it a serious job long before breakfast: coating valves and seals for reactive gas in the Manhattan Project.",
+   "source": "APS News, 2021"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "THE ACCIDENT",
+   "title": [
+    "KITCHENS",
+    "WAITED"
+   ],
+   "mode": "pan",
+   "a": "years later",
+   "narration": "Kitchens had to wait. Teflon pots and pans only showed up years later, which is a long time to keep a famously slippery material away from eggs.",
+   "source": "Science History Institute"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "MEET PTFE",
+   "title": [
+    "MEET PTFE"
+   ],
+   "a": "carbon",
+   "b": "fluorine",
+   "narration": "Its chemical name is polytetrafluoroethylene, PTFE for short. Teflon is a brand name. And the whole thing is built from just two kinds of atoms, carbon and fluorine.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "FLUORINE ARMOR",
+   "title": [
+    "A FLUORINE",
+    "WRAPPER"
+   ],
+   "a": "carbon backbone",
+   "b": "fluorine wrapper",
+   "narration": "Picture a long zigzag chain of carbon atoms. Every carbon carries fluorine atoms, and they crowd around the chain until the carbon is completely wrapped.",
+   "source": "Chemguide"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "FLUORINE ARMOR",
+   "title": [
+    "NOTHING TO",
+    "GRAB"
+   ],
+   "mode": "armor",
+   "probe": "protein",
+   "a": "fluorine outside",
+   "b": "no bonding spot",
+   "narration": "So anything that lands on PTFE only ever touches fluorine. And those fluorines, already bonded to carbon, have no spare way to bond with your breakfast.",
+   "source": "Chemguide / Scientific American"
+  },
+  {
+   "template": "ns_bounce",
+   "bg": "micro",
+   "chapter": "FLUORINE ARMOR",
+   "title": [
+    "ONLY WEAK",
+    "PULLS"
+   ],
+   "a": "steel: grabs",
+   "b": "PTFE: slides off",
+   "narration": "What's left are some of the weakest pulls in chemistry, called van der Waals forces. On PTFE even those stay small and ineffective, so food has almost nothing to hold.",
+   "source": "Chemguide"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "FLUORINE ARMOR",
+   "title": [
+    "TOO STIFF TO",
+    "HUG"
+   ],
+   "mode": "armor",
+   "probe": "protein",
+   "a": "protein",
+   "b": "rod-like chain",
+   "narration": "Big molecules like proteins have it even worse. They aren't rod-like, so they can't line up along those stiff chains, and they barely make contact at all.",
+   "source": "Chemguide"
+  },
+  {
+   "template": "ns_slide",
+   "bg": "kitchen",
+   "chapter": "FLUORINE ARMOR",
+   "title": [
+    "THE EGG",
+    "SKATES"
+   ],
+   "mode": "one",
+   "a": "no handle to grab",
+   "narration": "So the egg doesn't stick because, chemically speaking, there's barely anything for it to stick to. It keeps reaching for a handle that isn't there.",
+   "source": "Chemguide"
+  },
+  {
+   "template": "ns_gecko",
+   "bg": "lab",
+   "chapter": "THE GECKO TEST",
+   "title": [
+    "EXPERT",
+    "WITNESS"
+   ],
+   "items": [
+    {
+     "label": "dry glass",
+     "val": 17.1,
+     "kind": "glass"
+    }
+   ],
+   "a": "van der Waals grip",
+   "narration": "Now for the expert witness. Geckos stick to walls using those same weak van der Waals forces, spread across countless tiny hairs on their toes.",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "template": "ns_gecko",
+   "bg": "lab",
+   "chapter": "THE GECKO TEST",
+   "title": [
+    "GECKO VS",
+    "PTFE"
+   ],
+   "items": [
+    {
+     "label": "dry glass",
+     "val": 17.1,
+     "kind": "glass"
+    },
+    {
+     "label": "dry PTFE",
+     "val": 1.6,
+     "kind": "ptfe"
+    }
+   ],
+   "a": "lab pull test (N)",
+   "narration": "In a 2013 study, geckos on dry glass held on with about 17 newtons of force. On dry PTFE, about 1.6. Roughly a tenth of the grip.",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "template": "ns_slide",
+   "bg": "lab",
+   "chapter": "THE GECKO TEST",
+   "title": [
+    "ABOUT A",
+    "TENTH"
+   ],
+   "a": "about a tenth",
+   "narration": "That's an animal whose whole personality is grip, reduced to hanging on by its fingertips. If a gecko struggles, a fried egg never stood a chance.",
+   "source": "Stark et al., PNAS 2013",
+   "mode": "one"
+  },
+  {
+   "template": "ns_gecko",
+   "bg": "lab",
+   "chapter": "THE GECKO TEST",
+   "title": [
+    "WATER HELPS?"
+   ],
+   "items": [
+    {
+     "label": "dry glass",
+     "val": 17.1,
+     "kind": "glass"
+    },
+    {
+     "label": "dry PTFE",
+     "val": 1.6,
+     "kind": "ptfe"
+    },
+    {
+     "label": "wet PTFE",
+     "val": 8.0,
+     "kind": "wet"
+    }
+   ],
+   "a": "wet beats dry",
+   "narration": "And a twist. When the researchers wet the PTFE, the geckos clung better, about 8 newtons. Water made the slippery surface less slippery, at least for geckos.",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "cooking",
+   "title": [
+    "SO HOW IS IT",
+    "STUCK ON?"
+   ],
+   "narration": "Which brings Moli to the obvious question, the one that should have bugged everybody from the start. If nothing sticks to Teflon, how is Teflon stuck to the pan?"
+  },
+  {
+   "template": "myth",
+   "bg": "kitchen",
+   "chapter": "SECOND MYSTERY",
+   "title": [
+    "SUPER STRONG",
+    "GLUE?"
+   ],
+   "hero": "cooking",
+   "myth": "IT'S JUST GLUE",
+   "fact": "IT'S LOCKED ON",
+   "narration": "The natural guess is a powerful glue hiding under the coating. But glue has to grab both sides, and PTFE is the surface nothing wants to grab.",
+   "source": "Chemguide"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "SECOND MYSTERY",
+   "title": [
+    "MORE THAN",
+    "GLUE"
+   ],
+   "mode": "lock",
+   "a": "locked in",
+   "b": "rough metal",
+   "narration": "The real answer is closer to how roots hold soil. Makers don't just paste the coating onto the pan. They lock it into the metal, step by step.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_blast",
+   "bg": "kitchen",
+   "chapter": "ROUGH ON PURPOSE",
+   "title": [
+    "STEP 1:",
+    "MAKE IT ROUGH"
+   ],
+   "a": "iron grit",
+   "b": "rough aluminum",
+   "narration": "Step one sounds backwards. The aluminum pan gets blasted with hard, sharp iron grit to make its surface rough. On purpose. By professionals.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_blast",
+   "bg": "kitchen",
+   "chapter": "ROUGH ON PURPOSE",
+   "title": [
+    "PEAKS AND",
+    "VALLEYS"
+   ],
+   "a": "blasted surface",
+   "b": "peaks and valleys",
+   "narration": "Up close, that leaves a jagged landscape of tiny peaks and valleys, which is exactly what we just said a non-stick pan shouldn't be. Stay with me.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "THE PRIMER",
+   "title": [
+    "STEP 2:",
+    "A PRIMER"
+   ],
+   "mode": "primer",
+   "a": "primer",
+   "b": "rough metal",
+   "narration": "Step two is a primer, a base coat with a special recipe that can hold onto the metal and onto the non-stick layers above it. It's the diplomat.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "THE PRIMER",
+   "title": [
+    "INTO THE",
+    "VALLEYS"
+   ],
+   "mode": "primer",
+   "a": "settles in",
+   "b": "peaks and valleys",
+   "narration": "It goes on as a coat over that rough landscape, so instead of resting on a flat surface, it settles around all those tiny peaks and into the valleys.",
+   "source": "HowStuffWorks / Explain that Stuff"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "THE PRIMER",
+   "title": [
+    "THEN THE",
+    "COATS"
+   ],
+   "mode": "coats",
+   "a": "PTFE coats",
+   "b": "primer below",
+   "narration": "Then the PTFE coats go on, sprayed or rolled over the primer. How many coats depends on the type of pan. Then all of it goes in the oven.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "ns_bake",
+   "bg": "lab",
+   "chapter": "THE BAKE",
+   "title": [
+    "STEP 3:",
+    "BAKE IT"
+   ],
+   "temp": "700\u2013800\u00b0F",
+   "a": "sintering",
+   "b": "a few minutes",
+   "narration": "Step three is a very hot bake called sintering. Sources differ on the exact number, but they put it above 700 degrees Fahrenheit, for just a few minutes.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "ns_bake",
+   "bg": "lab",
+   "chapter": "THE BAKE",
+   "title": [
+    "HOW HOT?"
+   ],
+   "temp": "700\u2013800\u00b0F",
+   "a": "factory bake",
+   "b": "not your stove",
+   "narration": "One account says around 700 to 725 degrees for about five minutes. Another says around 800. Either way, it's far hotter than the maker wants your stove to go.",
+   "source": "Explain that Stuff / HowStuffWorks / Chemours (Teflon maker)"
+  },
+  {
+   "template": "ns_bake",
+   "bg": "lab",
+   "chapter": "THE BAKE",
+   "title": [
+    "IT LOCKS",
+    "IN PLACE"
+   ],
+   "temp": "700\u2013800\u00b0F",
+   "a": "cured",
+   "b": "locked to the metal",
+   "narration": "That bake cures the layers and locks the PTFE to the metal underneath, through the primer. It's more than glue. The layers interlock, like a zipper you can cook on.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "THE BAKE",
+   "title": [
+    "CASE TWO",
+    "CLOSED"
+   ],
+   "mode": "lock",
+   "a": "slick on top",
+   "b": "anchored below",
+   "narration": "So the bottom of the coating is rough and anchored, and the top is the slick fluorine surface nothing can grip. Two sides, one coating. Case two, closed.",
+   "source": "Explain that Stuff / Chemguide"
+  },
+  {
+   "template": "ns_lab",
+   "bg": "lab",
+   "chapter": "FROM LAB TO PAN",
+   "title": [
+    "ONTO A",
+    "FRYING PAN"
+   ],
+   "mode": "pan",
+   "year": "1954",
+   "a": "PTFE coating",
+   "narration": "Getting all this onto cookware took some figuring out. By 1954, an engineer in France was making PTFE-coated frying pans, and the egg slide had found its home.",
+   "source": "APS News, 2021"
+  },
+  {
+   "template": "ns_slide",
+   "bg": "kitchen",
+   "chapter": "FROM LAB TO PAN",
+   "title": [
+    "NOW IT'S",
+    "EVERYWHERE"
+   ],
+   "mode": "one",
+   "a": "the sales pitch",
+   "narration": "Today manufacturers all over the world sell some version of non-stick cookware, and that egg sliding around the pan is basically the entire sales pitch.",
+   "source": "APS News, 2021"
+  },
+  {
+   "template": "ns_scratch",
+   "bg": "kitchen",
+   "chapter": "HOW IT WEARS",
+   "title": [
+    "SCRATCHES",
+    "FIGHT BACK"
+   ],
+   "a": "scratch",
+   "b": "food catches",
+   "narration": "The same logic explains why an old, scratched pan starts grabbing eggs again. Scratches make the surface rougher, and rougher surfaces give food places to catch.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_scratch",
+   "bg": "kitchen",
+   "chapter": "HOW IT WEARS",
+   "title": [
+    "HANDHOLDS",
+    "RETURN"
+   ],
+   "a": "rough patch",
+   "b": "egg gets stuck",
+   "narration": "In other words, damage brings the handholds back. The coating hasn't stopped working everywhere. It just has holes in its alibi now, and eggs are excellent at finding holes.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "ns_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT LIMITS",
+   "title": [
+    "HOW HOT IS",
+    "TOO HOT?"
+   ],
+   "items": [
+    {
+     "label": "212\u00b0F water boils",
+     "f": 212
+    },
+    {
+     "label": "400\u00b0F oil smokes",
+     "f": 400
+    }
+   ],
+   "a": "maker's figures",
+   "narration": "Now the careful part, with numbers from the coating's maker, Chemours. Water boils at 212 degrees Fahrenheit. Butter and cooking oils start to smoke at about 400.",
+   "source": "Chemours (Teflon maker)",
+   "oil": "oil in the pan"
+  },
+  {
+   "template": "ns_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT LIMITS",
+   "title": [
+    "FRYING VS",
+    "THE LIMIT"
+   ],
+   "items": [
+    {
+     "label": "400\u00b0F frying",
+     "f": 400
+    },
+    {
+     "label": "470\u00b0F hot frying",
+     "f": 470
+    },
+    {
+     "label": "500\u00b0F limit",
+     "f": 500
+    }
+   ],
+   "a": "maker's figures",
+   "narration": "It says normal frying runs from about 400 to 470 degrees, and that its coatings can be used up to about 500 degrees without damage.",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "template": "ns_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT LIMITS",
+   "title": [
+    "SMOKE COMES",
+    "FIRST"
+   ],
+   "items": [
+    {
+     "label": "400\u00b0F oil smokes",
+     "f": 400
+    },
+    {
+     "label": "500\u00b0F limit",
+     "f": 500
+    }
+   ],
+   "a": "oil smokes first",
+   "narration": "With oil in the pan, the order goes like this. Chemours says oils start smoking around 400. The coating's limit comes later, around 500. So smoke is an early warning.",
+   "source": "Chemours (Teflon maker)",
+   "oil": "oil in the pan"
+  },
+  {
+   "template": "ns_heat",
+   "bg": "kitchen",
+   "chapter": "HEAT LIMITS",
+   "title": [
+    "THE HARD",
+    "LIMIT"
+   ],
+   "items": [
+    {
+     "label": "550\u00b0F broiling",
+     "f": 550
+    },
+    {
+     "label": "660\u00b0F breaks down",
+     "f": 660
+    }
+   ],
+   "a": "maker's figures",
+   "narration": "Chemours says the coating won't show significant decomposition unless it passes about 660 degrees. It doesn't recommend non-stick for broiling, which runs 500 to 550.",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "template": "ns_case",
+   "bg": "living_room",
+   "chapter": "CASE CLOSED",
+   "title": [
+    "CASE ONE"
+   ],
+   "items": [
+    {
+     "label": "Why food sticks"
+    },
+    {
+     "label": "Why coating stays"
+    }
+   ],
+   "mode": "solved",
+   "narration": "Time to close the file. Case one: food sticks to steel because heated proteins unravel, form chemical bonds with the metal, and grab hold of its microscopic pits.",
+   "source": "America's Test Kitchen / Washington Post"
+  },
+  {
+   "template": "ns_layers",
+   "bg": "kitchen",
+   "chapter": "CASE CLOSED",
+   "title": [
+    "CASE TWO"
+   ],
+   "mode": "lock",
+   "a": "baked and locked",
+   "b": "roughened metal",
+   "narration": "And PTFE stays on the pan because it isn't just glued on. It's baked onto a primer that's locked into metal that was roughened on purpose.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "ns_chain",
+   "bg": "micro",
+   "chapter": "CASE CLOSED",
+   "title": [
+    "SLICK ON",
+    "TOP"
+   ],
+   "mode": "armor",
+   "probe": "drop",
+   "a": "fluorine wrapper",
+   "b": "nothing holds",
+   "narration": "Meanwhile its top surface is wrapped in fluorine so completely that eggs, bacon, and even a professional climber like the gecko can barely get a grip.",
+   "source": "Chemguide / Stark et al., PNAS 2013"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "cooking",
+   "title": [
+    "WHAT DO YOU",
+    "COOK IN?"
+   ],
+   "narration": "So which is in your kitchen: steel, cast iron, or non-stick? Moli says it votes for whichever pan the bacon is in. Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "compared with a dry hydrophilic surface (17.1 \u00b1 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 \u00b1 1.09 N) than dry PTFE (1.6 \u00b1 0.66 N).",
+   "scene": 1,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "claim": "the heat unravels (or denatures) the muscle proteins, exposing a lot of their surface to the metal. The proteins then start to form chemical bonds with the metal, causing them to stick.",
+   "scene": 5,
+   "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "scene": 5,
+   "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
+   "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
+   "source": "The Washington Post (Becky Krystal), 2019"
+  },
+  {
+   "scene": 6,
+   "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
+   "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
+   "source": "The Washington Post (Becky Krystal), 2019"
+  },
+  {
+   "claim": "At the same time, the microscopic pits and cracks in the surface of the metal help proteins grip the pan.",
+   "scene": 7,
+   "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "claim": "Fat helps prevent sticking: it will provide a barrier between the protein and the metal and inhibit bonding.",
+   "scene": 8,
+   "url": "https://www.americastestkitchen.com/articles/6841-prevent-meat-and-fish-from-sticking-to-pan",
+   "source": "America's Test Kitchen"
+  },
+  {
+   "claim": "Teflon was discovered by Roy J. Plunkett (1910\u20131994) at the DuPont Company\u2019s Jackson Laboratory in 1938. Plunkett\u2019s first assignment at DuPont was researching new chlorofluorocarbon refrigerants.",
+   "scene": 11,
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
+   "source": "Science History Institute"
+  },
+  {
+   "claim": "When he and his helper prepared a cylinder for use, none of the gas came out\u2014yet the cylinder weighed the same as before.",
+   "scene": 12,
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
+   "source": "Science History Institute"
+  },
+  {
+   "claim": "They opened it and found a white powder ... TFE had polymerized to produce this substance\u2014later named Teflon ... very low surface friction so that most other substances would not adhere to it.",
+   "scene": 13,
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
+   "source": "Science History Institute"
+  },
+  {
+   "claim": "PTFE\u2019s resistance to corrosion made it useful as a coating on valves and seals in the pipes holding highly reactive uranium hexafluoride at the Oak Ridge, Tennessee plant (Manhattan Project).",
+   "scene": 15,
+   "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
+   "source": "APS News, 2021"
+  },
+  {
+   "claim": "Teflon pots and pans were invented years later.",
+   "scene": 16,
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/",
+   "source": "Science History Institute"
+  },
+  {
+   "claim": "In fact, there are just two kinds of atoms in PTFE: carbon and fluorine.",
+   "scene": 17,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The PTFE molecules on its surface are completely encased in fluorine atoms.",
+   "scene": 18,
+   "url": "https://chemguide.co.uk/qandc/ptfe.html",
+   "source": "Chemguide"
+  },
+  {
+   "claim": "The secret to Teflon\u2019s slick surface lies in the fluorine enveloping its molecules. These fluorine atoms repel almost all other materials, preventing them from adhering to Teflon.",
+   "scene": 19,
+   "url": "https://www.scientificamerican.com/article/if-nothing-sticks-to-tefl/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "A large molecule (like a protein, for example) isn't going to be rod-like",
+   "scene": 20,
+   "url": "https://chemguide.co.uk/qandc/ptfe.html",
+   "source": "Chemguide"
+  },
+  {
+   "claim": "Either way, van der Waals forces between the PTFE surface and whatever is around it are going to be small and ineffective.",
+   "scene": 20,
+   "url": "https://chemguide.co.uk/qandc/ptfe.html",
+   "source": "Chemguide"
+  },
+  {
+   "claim": "The dominant mechanism behind the gecko\u2019s ability to stick is van der Waals forces.",
+   "scene": 23,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "claim": "compared with a dry hydrophilic surface (17.1 \u00b1 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 \u00b1 1.09 N) than dry PTFE (1.6 \u00b1 0.66 N).",
+   "scene": 24,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "claim": "compared with a dry hydrophilic surface (17.1 \u00b1 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 \u00b1 1.09 N) than dry PTFE (1.6 \u00b1 0.66 N).",
+   "scene": 25,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "claim": "compared with a dry hydrophilic surface (17.1 \u00b1 3.93 N) ... geckos clung significantly better to wet PTFE (8.0 \u00b1 1.09 N) than dry PTFE (1.6 \u00b1 0.66 N).",
+   "scene": 26,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+   "source": "Stark et al., PNAS 2013"
+  },
+  {
+   "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
+   "scene": 29,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The primer or base coat has a special formulation that allows it to adhere to both the metal substrate and the nonstick layers. The number of PTFE-based coatings, which are either sprayed or rolled onto the surface, depends on the type of pan.",
+   "scene": 32,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "sintering ... at a temperature of around 370\u2013385\u00b0C (700\u2013725\u00b0F) for about five minutes.",
+   "scene": 35,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
+   "scene": 35,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "sintering ... at a temperature of around 370\u2013385\u00b0C (700\u2013725\u00b0F) for about five minutes.",
+   "scene": 36,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
+   "scene": 36,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Normal temperatures for frying meat range from about 400\u00b0F (204\u00b0C) to 470\u00b0F (243\u00b0C). Cookware with Teflon\u2122 nonstick coatings can be used at temperatures up to approximately 500\u00b0F (260\u00b0C) without damage to the coating.",
+   "scene": 36,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "claim": "Hard, sharp iron grit is blasted across the aluminum to roughen its surface ... then you just bake the pan in a really hot oven and the PTFE will permanently lock itself to the metal underneath.",
+   "scene": 37,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This is a high temperature bake usually at around 800 degrees Fahrenheit for about three to five minutes.",
+   "scene": 37,
+   "url": "https://home.howstuffworks.com/nonstick-cookware3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In 1954, French engineer Marc Grigoire invented the first PTFE-coated nonstick cooking pans, under the brand name Tefal.",
+   "scene": 39,
+   "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
+   "source": "APS News, 2021"
+  },
+  {
+   "claim": "Hundreds of manufacturers all over the world now offer some version of nonstick cookware.",
+   "scene": 40,
+   "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon",
+   "source": "APS News, 2021"
+  },
+  {
+   "claim": "The scratches make the surface rougher and, ironically, make it even easier for eggs to stick to its surface.",
+   "scene": 41,
+   "url": "https://explainthatstuff.com/nonstickpans.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Boiling temperature of water is 212\u00b0F (100\u00b0C). It should be noted that butter, fats, and cooking oils will begin to smoke at approximately 400\u00b0F (204\u00b0C).",
+   "scene": 43,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "claim": "Normal temperatures for frying meat range from about 400\u00b0F (204\u00b0C) to 470\u00b0F (243\u00b0C). Cookware with Teflon\u2122 nonstick coatings can be used at temperatures up to approximately 500\u00b0F (260\u00b0C) without damage to the coating.",
+   "scene": 44,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "claim": "Boiling temperature of water is 212\u00b0F (100\u00b0C). It should be noted that butter, fats, and cooking oils will begin to smoke at approximately 400\u00b0F (204\u00b0C).",
+   "scene": 45,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "claim": "Normal temperatures for frying meat range from about 400\u00b0F (204\u00b0C) to 470\u00b0F (243\u00b0C). Cookware with Teflon\u2122 nonstick coatings can be used at temperatures up to approximately 500\u00b0F (260\u00b0C) without damage to the coating.",
+   "scene": 45,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "claim": "The coating will not show significant decomposition unless temperatures exceed about 660\u00b0F (349\u00b0C). Temperatures of 500\u00b0F (260\u00b0C) to 550\u00b0F (288\u00b0C) are typically used for broiling. Chemours does not recommend use of nonstick coated cookware at those temperatures.",
+   "scene": 46,
+   "url": "https://www.teflon.com/polymer-fumes",
+   "source": "Chemours (Teflon maker)"
+  },
+  {
+   "scene": 47,
+   "claim": "the proteins can form complexes with metal atoms, such as iron, in the pan.",
+   "url": "https://iol.co.za/lifestyle/food-and-restaurants/2019-07-25-why-food-sticks-to-your-pans-and-what-you-can-do-about-it/",
+   "source": "The Washington Post (Becky Krystal), 2019"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
 }

@@ -5,7 +5,7 @@
  "end_screen": "silent",
  "youtube": {
   "title": "Every Kitchen Appliance Explained (One Trick Each)",
-  "description": "Thirteen kitchen machines, one surprising idea each: a disposal with no knives, a coffee maker with no pump, a kettle that waits for steam, a rice cooker run by a magnet, a pan that heats itself, and an oven that cleans at up to 885°F (GE ovens).",
+  "description": "Thirteen kitchen machines, one surprising idea each: a disposal with no knives, a coffee maker with no pump, a kettle that waits for steam, a rice cooker run by a magnet, a pan that heats itself, and an oven that cleans at up to 885\u00b0F (GE ovens).",
   "hashtags": [
    "#science",
    "#physics",
@@ -42,7 +42,7 @@
    "title": [
     "ONE IDEA EACH"
    ],
-   "value": "885°F",
+   "value": "885\u00b0F",
    "a": "GE self-clean max",
    "source": "GE Appliances, Self-clean cycle",
    "narration": "Thirteen appliances, one surprising idea each. No sales pitch. Just how the thing actually works."
@@ -227,7 +227,7 @@
    "bg": "kitchen",
    "chapter": "5. KETTLE",
    "title": [
-    "A 212°F SENSOR?"
+    "A 212\u00b0F SENSOR?"
    ],
    "mode": "guess",
    "narration": "The electric kettle clicks off right when the water boils. The natural guess: there's a thermometer in the water, set to 212 degrees.",
@@ -394,7 +394,7 @@
    "bg": "kitchen",
    "chapter": "8. SLOW COOKER",
    "title": [
-    "170 TO 280°F"
+    "170 TO 280\u00b0F"
    ],
    "mode": "range",
    "a": "USDA, typical",
@@ -484,7 +484,7 @@
    "bg": "kitchen",
    "chapter": "10. INDUCTION",
    "title": [
-    "UP TO 3×"
+    "UP TO 3\u00d7"
    ],
    "mode": "lift",
    "narration": "Lift the pan and the heating stops, because the pan was the heater. The Department of Energy says induction can be up to three times more efficient than gas.",
@@ -615,26 +615,26 @@
    "bg": "kitchen",
    "chapter": "13. SELF-CLEAN",
    "title": [
-    "885°F"
+    "885\u00b0F"
    ],
    "mode": "scale",
    "items": [
     {
-     "label": "212°F boiling",
+     "label": "212\u00b0F boiling",
      "frac": 0.235,
      "dy": -22
     },
     {
-     "label": "250°F pressure",
+     "label": "250\u00b0F pressure",
      "frac": 0.28,
      "dy": 22
     },
     {
-     "label": "450–500°F fryer",
+     "label": "450\u2013500\u00b0F fryer",
      "frac": 0.53
     },
     {
-     "label": "885°F GE clean",
+     "label": "885\u00b0F GE clean",
      "frac": 0.98
     }
    ],
@@ -745,13 +745,13 @@
  ],
  "claims": [
   {
-   "claim": "GE ovens heat to a maximum of 885°F during self-clean.",
+   "claim": "GE ovens heat to a maximum of 885\u00b0F during self-clean.",
    "scene": 1,
    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
    "source": "GE Appliances, Self-clean cycle"
   },
   {
-   "claim": "GE ovens heat to a maximum of 885°F during self-clean.",
+   "claim": "GE ovens heat to a maximum of 885\u00b0F during self-clean.",
    "scene": 2,
    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
    "source": "GE Appliances, Self-clean cycle"
@@ -769,7 +769,7 @@
    "source": "Explain that Stuff, Refrigerators"
   },
   {
-   "claim": "Water boils at 100°C (212°F) at sea level.",
+   "claim": "Water boils at 100\u00b0C (212\u00b0F) at sea level.",
    "scene": 19,
    "url": "https://en.wikipedia.org/wiki/Rice_cooker",
    "source": "Wikipedia, Rice cooker"
@@ -877,7 +877,7 @@
    "source": "Wikipedia, Rice cooker"
   },
   {
-   "claim": "The water stays at boiling point, 100°C (212°F), until absorbed.",
+   "claim": "The water stays at boiling point, 100\u00b0C (212\u00b0F), until absorbed.",
    "scene": 25,
    "url": "https://en.wikipedia.org/wiki/Rice_cooker",
    "source": "Wikipedia, Rice cooker"
@@ -907,7 +907,7 @@
    "source": "TDK Tech-Mag, Thermal sensors"
   },
   {
-   "claim": "Some models switch to a warm mode at about 65°C (150°F); simpler ones switch off.",
+   "claim": "Some models switch to a warm mode at about 65\u00b0C (150\u00b0F); simpler ones switch off.",
    "scene": 30,
    "url": "https://en.wikipedia.org/wiki/Rice_cooker",
    "source": "Wikipedia, Rice cooker"
@@ -925,7 +925,7 @@
    "source": "FDA, Microwave ovens"
   },
   {
-   "claim": "Slow cookers cook generally between 170°F and 280°F; direct heat, lengthy cooking and steam destroy bacteria.",
+   "claim": "Slow cookers cook generally between 170\u00b0F and 280\u00b0F; direct heat, lengthy cooking and steam destroy bacteria.",
    "scene": 34,
    "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/slow-cookers-and-food-safety",
    "source": "USDA FSIS, Slow cookers and food safety"
@@ -943,7 +943,7 @@
    "source": "USDA FSIS, Slow cookers and food safety"
   },
   {
-   "claim": "About 15 psi above atmospheric raises the boiling point to about 121°C (250°F).",
+   "claim": "About 15 psi above atmospheric raises the boiling point to about 121\u00b0C (250\u00b0F).",
    "scene": 37,
    "url": "https://hyperphysics.gsu.edu/hbase/thermo/precook.html",
    "source": "HyperPhysics, Pressure cooker"
@@ -1021,43 +1021,43 @@
    "source": "PBS NOVA, How air fryers work"
   },
   {
-   "claim": "Deep frying heat flux (about 30,000 W/m²) exceeds the best hot air (about 5,000 W/m²).",
+   "claim": "Deep frying heat flux (about 30,000 W/m\u00b2) exceeds the best hot air (about 5,000 W/m\u00b2).",
    "scene": 50,
    "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
    "source": "PBS NOVA, How air fryers work"
   },
   {
-   "claim": "An air fryer cannot go above 450 or 500°F for safety reasons.",
+   "claim": "An air fryer cannot go above 450 or 500\u00b0F for safety reasons.",
    "scene": 51,
    "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
    "source": "PBS NOVA, How air fryers work"
   },
   {
-   "claim": "GE self-clean heats to a maximum of 885°F.",
+   "claim": "GE self-clean heats to a maximum of 885\u00b0F.",
    "scene": 52,
    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
    "source": "GE Appliances, Self-clean cycle"
   },
   {
-   "claim": "GE ovens heat to a maximum of 885°F (471°C); cycle about 4 hours.",
+   "claim": "GE ovens heat to a maximum of 885\u00b0F (471\u00b0C); cycle about 4 hours.",
    "scene": 53,
    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16661",
    "source": "GE Appliances, Self-clean cycle"
   },
   {
-   "claim": "Water boils at 100°C (212°F).",
+   "claim": "Water boils at 100\u00b0C (212\u00b0F).",
    "scene": 53,
    "url": "https://en.wikipedia.org/wiki/Rice_cooker",
    "source": "Wikipedia, Rice cooker"
   },
   {
-   "claim": "About 15 psi above atmospheric: about 121°C (250°F).",
+   "claim": "About 15 psi above atmospheric: about 121\u00b0C (250\u00b0F).",
    "scene": 53,
    "url": "https://hyperphysics.gsu.edu/hbase/thermo/precook.html",
    "source": "HyperPhysics, Pressure cooker"
   },
   {
-   "claim": "Air fryer capped at 450-500°F.",
+   "claim": "Air fryer capped at 450-500\u00b0F.",
    "scene": 53,
    "url": "https://www.pbs.org/wgbh/nova/article/how-air-fryers-work-physics-convection",
    "source": "PBS NOVA, How air fryers work"
@@ -1092,5 +1092,8 @@
    "url": "https://www.ingenia.org.uk/articles/how-do-kettles-know-when-to-switch-off",
    "source": "Ingenia, How kettles switch off"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

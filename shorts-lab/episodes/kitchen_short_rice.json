@@ -79,10 +79,10 @@
    "bg": "kitchen",
    "hero": "cooked_rice",
    "title": [
-    "A MAGNET",
-    "TIMER"
+    "NO FLAME",
+    "AT ALL?"
    ],
-   "narration": "So a magnet decides when dinner's ready, Moli asks? A magnet decides when the water's gone. Close enough. Full video linked below."
+   "narration": "So a magnet decides when the rice is done. But which kitchen machine heats a pan with no flame and no hot coil? The full video shows it."
   }
  ],
  "claims": [
@@ -116,5 +116,6 @@
    "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors",
    "source": "TDK Tech-Mag, Thermal sensors"
   }
- ]
+ ],
+ "music": "pluck"
 }

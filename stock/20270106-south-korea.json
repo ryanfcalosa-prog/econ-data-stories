@@ -372,13 +372,7 @@
    "narration": "Put Korea next to Ghana and the gap is astonishing. By 2024, Korea's income was about 36,000 dollars per person. Ghana's was about 2,400, roughly fifteen times less.",
    "title": "GDP per person: South Korea vs Ghana",
    "subtitle": "thousand US dollars (current)",
-   "marks": [
-    {
-     "year": 2024,
-     "label": "2024: $36k vs $2.4k",
-     "cue": "By 2024"
-    }
-   ],
+   "marks": [],
    "draw_secs": 3,
    "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
   },

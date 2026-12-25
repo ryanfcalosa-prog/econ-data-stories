@@ -77,9 +77,10 @@
    "bg": "lab",
    "hero": "droplet",
    "title": [
-    "CAP IT"
+    "WHY",
+    "FINGERS?"
    ],
-   "narration": "So the cap is the only thing between Moli and a plastic stick? The cap, and a little acid. Full video linked below."
+   "narration": "So the cap keeps it liquid. But why does the same glue grab your fingers faster than almost anything else? That's in the full video."
   }
  ],
  "claims": [
@@ -113,5 +114,6 @@
    "url": "https://en.wikipedia.org/wiki/Superglue",
    "source": "Wikipedia, Superglue"
   }
- ]
+ ],
+ "music": "mystery"
 }

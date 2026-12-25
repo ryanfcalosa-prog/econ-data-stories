@@ -78,10 +78,10 @@
    "bg": "lab",
    "hero": "droplet",
    "title": [
-    "USE A",
-    "SCRAPER"
+    "CRIME",
+    "LAB?"
    ],
-   "narration": "So should Moli use the rag, or a tail? Neither. A plastic scraper. Full video linked below."
+   "narration": "Use a plastic scraper, not a rag. But how do crime labs turn this same reaction into a fingerprint finder? The full video shows how."
   }
  ],
  "claims": [
@@ -121,5 +121,6 @@
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043214/",
    "source": "Burn injury case report, PMC"
   }
- ]
+ ],
+ "music": "mystery"
 }

@@ -482,5 +482,152 @@
    "ask_cue": "Is a Big Mac",
    "button_cue": "and follow"
   }
+ ],
+ "shorts": [
+  {
+   "title": "A Big Mac Costs $9 in Switzerland and $2.38 in Indonesia #shorts",
+   "hook": "$9.04",
+   "hook_sub": "one Big Mac in Switzerland",
+   "description": "In July 2026, a Big Mac cost $9.04 in Switzerland, $6.22 in the US, $3.08 in Japan and $2.38 in Indonesia (The Economist's Big Mac index). Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In Switzerland, a Big Mac costs about nine dollars. In America, 6.22. In Japan, about three.",
+     "pill_cue": "In Japan"
+    },
+    {
+     "from": 8,
+     "narration": "Out of 54 places in The Economist's Big Mac index, Switzerland, Uruguay and Norway are the most expensive. India, Taiwan and Indonesia are the cheapest, at about two and a half dollars.",
+     "rows": [
+      {
+       "label": "Switzerland",
+       "value": 9.04,
+       "color": "red",
+       "fmt": "${:.2f}",
+       "cue": "Switzerland, Uruguay"
+      },
+      {
+       "label": "Uruguay",
+       "value": 8.94,
+       "color": "red",
+       "fmt": "${:.2f}",
+       "cue": "Uruguay"
+      },
+      {
+       "label": "Norway",
+       "value": 8.05,
+       "color": "red",
+       "fmt": "${:.2f}",
+       "cue": "and Norway"
+      },
+      {
+       "label": "India",
+       "value": 2.45,
+       "color": "navy",
+       "fmt": "${:.2f}",
+       "cue": "India, Taiwan"
+      },
+      {
+       "label": "Taiwan",
+       "value": 2.42,
+       "color": "navy",
+       "fmt": "${:.2f}",
+       "cue": "Taiwan"
+      },
+      {
+       "label": "Indonesia",
+       "value": 2.38,
+       "color": "navy",
+       "fmt": "${:.2f}",
+       "cue": "and Indonesia"
+      }
+     ]
+    },
+    {
+     "from": 7,
+     "narration": "By the burger's logic, the Swiss franc is about 45 percent too expensive against the dollar.",
+     "value_cue": "about 45"
+    },
+    {
+     "type": "end",
+     "narration": "Is a Big Mac cheaper or pricier where you live? The full story is on Median World.",
+     "line": "Why such different prices?",
+     "ask": "Cheaper or pricier where you live?",
+     "ask_cue": "Is a Big Mac",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Japan's Big Mac Used to Cost More Than America's #shorts",
+   "hook": "2000",
+   "hook_sub": "Japan's Big Mac was dearer",
+   "description": "In 2000, a Big Mac cost $2.77 in Japan and $2.24 in the US. In July 2026: $3.08 vs $6.22. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 10,
+     "narration": "In 2000, a Big Mac in Japan cost 2.77 dollars, more than the 2.24 dollars in America. Today the American price has nearly tripled, while Japan's, in dollars, has barely moved.",
+     "lines": [
+      {
+       "key": "JP_BM",
+       "label": "Japan",
+       "color": "red",
+       "cue": "In 2000"
+      },
+      {
+       "key": "US_BM",
+       "label": "USA",
+       "color": "navy",
+       "cue": "In 2000"
+      }
+     ],
+     "marks": [
+      {
+       "year": 2000,
+       "label": "2000: Japan dearer",
+       "cue": "more than"
+      }
+     ]
+    },
+    {
+     "from": 5,
+     "narration": "In July 2026, Japan's Big Mac cost 500 yen, only 3.08 dollars, roughly half the American price.",
+     "rows": [
+      {
+       "label": "USA",
+       "value": 6.22,
+       "color": "navy",
+       "fmt": "${:.2f}",
+       "cue": "In July"
+      },
+      {
+       "label": "Japan",
+       "value": 3.08,
+       "color": "red",
+       "fmt": "${:.2f}",
+       "cue": "only 3.08"
+      }
+     ]
+    },
+    {
+     "from": 6,
+     "narration": "For the burger to cost the same, a dollar should buy about 80 yen. It actually buys about 162.",
+     "before_cue": "For the",
+     "strike_cue": "It actually",
+     "after_cue": "It actually",
+     "after_note_cue": null
+    },
+    {
+     "type": "end",
+     "narration": "So is the yen too cheap, or is the burger wrong? The full story is on Median World.",
+     "line": "Is the yen too cheap?",
+     "ask": "Full story on Median World",
+     "ask_cue": "So is the yen",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
  ]
 }

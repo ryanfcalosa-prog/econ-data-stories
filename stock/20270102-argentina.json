@@ -1,0 +1,682 @@
+{
+ "meta": {
+  "title": "Argentina Was Richer Than France. What Went Wrong?",
+  "description": "In 1913, the average Argentine was richer than the average French or German person. Since then, Argentina has defaulted nine times, lived through 5,000% inflation and a dollar peg that ended in the 2001 crash. Why it fell behind, and whether Milei's chainsaw can break the cycle.",
+  "tags": [
+   "argentina",
+   "argentina economy",
+   "argentina inflation",
+   "argentina default",
+   "milei",
+   "peso",
+   "economic history",
+   "latin america",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Argentina was richer than France in 1913 and has defaulted nine times since independence. Keep the peso or switch to the dollar? Which country should we explain next?"
+ },
+ "sources": [
+  "Nauro Campos, 'A century of stagnation? Insights from the economic history of Argentina', VoxEU/CEPR (Maddison data) https://cepr.org/voxeu/columns/century-stagnation-insights-economic-history-argentina",
+  "Our World in Data, 'Argentina was one of the richest countries in the world at the beginning of the 20th century' (Maddison Project 2023) https://ourworldindata.org/data-insights/argentina-was-one-of-the-richest-countries-in-the-world-at-the-beginning-of-the-20th-century",
+  "US Congressional Research Service, 'Argentina's Economic Crisis and Default' (IF10991, 2020) https://www.everycrsreport.com/reports/IF10991.html",
+  "Wikipedia, '1998–2002 Argentine great depression' https://en.wikipedia.org/wiki/1998%E2%80%932002_Argentine_great_depression",
+  "Buenos Aires Herald, 'Argentina's inflation in 2025 fell to 31.5%' (Jan 2026), citing INDEC https://buenosairesherald.com/economics/argentinas-inflation-in-2025-fell-to-31-5-the-lowest-in-8-years",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "series": {
+  "AR_PC": {
+   "1962": 0.87,
+   "1963": 0.85,
+   "1964": 1.18,
+   "1965": 1.28,
+   "1966": 1.28,
+   "1967": 1.06,
+   "1968": 1.14,
+   "1969": 1.33,
+   "1970": 1.32,
+   "1971": 1.37,
+   "1972": 1.41,
+   "1973": 2.1,
+   "1974": 2.84,
+   "1975": 2.03,
+   "1976": 1.95,
+   "1977": 2.13,
+   "1978": 3.28,
+   "1979": 2.51,
+   "1980": 2.75,
+   "1981": 2.76,
+   "1982": 2.91,
+   "1983": 3.54,
+   "1984": 3.92,
+   "1985": 2.91,
+   "1986": 3.44,
+   "1987": 3.48,
+   "1988": 3.99,
+   "1989": 2.37,
+   "1990": 4.32,
+   "1991": 5.71,
+   "1992": 6.79,
+   "1993": 6.93,
+   "1994": 7.44,
+   "1995": 7.36,
+   "1996": 7.66,
+   "1997": 8.15,
+   "1998": 8.22,
+   "1999": 7.71,
+   "2000": 7.64,
+   "2001": 7.14,
+   "2002": 2.57,
+   "2003": 3.32,
+   "2004": 4.24,
+   "2005": 5.07,
+   "2006": 5.87,
+   "2007": 7.19,
+   "2008": 8.94,
+   "2009": 8.15,
+   "2010": 10.26,
+   "2011": 12.7,
+   "2012": 12.95,
+   "2013": 12.96,
+   "2014": 12.23,
+   "2015": 13.68,
+   "2016": 12.7,
+   "2017": 14.53,
+   "2018": 11.75,
+   "2019": 9.96,
+   "2020": 8.54,
+   "2021": 10.74,
+   "2022": 13.96,
+   "2023": 14.38,
+   "2024": 13.98
+  },
+  "FR_PC": {
+   "1962": 1.55,
+   "1963": 1.72,
+   "1964": 1.89,
+   "1965": 2.02,
+   "1966": 2.17,
+   "1967": 2.33,
+   "1968": 2.52,
+   "1969": 2.73,
+   "1970": 2.83,
+   "1971": 3.14,
+   "1972": 3.81,
+   "1973": 4.91,
+   "1974": 5.26,
+   "1975": 6.62,
+   "1976": 6.79,
+   "1977": 7.46,
+   "1978": 9.17,
+   "1979": 11.06,
+   "1980": 12.57,
+   "1981": 10.96,
+   "1982": 10.36,
+   "1983": 9.86,
+   "1984": 9.31,
+   "1985": 9.66,
+   "1986": 13.43,
+   "1987": 16.18,
+   "1988": 17.55,
+   "1989": 17.55,
+   "1990": 21.59,
+   "1991": 21.5,
+   "1992": 23.62,
+   "1993": 22.24,
+   "1994": 23.36,
+   "1995": 26.79,
+   "1996": 26.76,
+   "1997": 24.17,
+   "1998": 24.87,
+   "1999": 24.58,
+   "2000": 22.34,
+   "2001": 22.33,
+   "2002": 24.14,
+   "2003": 29.48,
+   "2004": 33.64,
+   "2005": 34.7,
+   "2006": 36.43,
+   "2007": 41.49,
+   "2008": 45.46,
+   "2009": 41.73,
+   "2010": 40.69,
+   "2011": 43.93,
+   "2012": 40.86,
+   "2013": 42.67,
+   "2014": 43.15,
+   "2015": 36.7,
+   "2016": 37.02,
+   "2017": 38.69,
+   "2018": 41.42,
+   "2019": 40.41,
+   "2020": 39.17,
+   "2021": 43.73,
+   "2022": 40.99,
+   "2023": 44.82,
+   "2024": 46.35
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "Richer than France",
+   "bg": "dark",
+   "emblem": "people",
+   "narration": "In 1913, the average Argentine was richer than the average French or German person. Since independence, Argentina has also defaulted on its debts nine times.",
+   "kicker": "ARGENTINA · INCOME PER PERSON, 1913",
+   "value": 3797,
+   "prefix": "$",
+   "decimals": 0,
+   "caption": "France $3,452 · Germany $3,134 (1992 dollars)",
+   "pill": "9 DEBT DEFAULTS",
+   "pill_cue": "Since independence",
+   "color": "red",
+   "source": "Sources: Maddison data via VoxEU/CEPR (Campos); US Congressional Research Service (2020)"
+  },
+  {
+   "type": "statement",
+   "chapter": "Richer than France",
+   "narration": "Today, Argentina's income per person is less than a third of France's. How does one of the richest countries in the world fall so far behind?",
+   "text": "What went wrong?",
+   "text_cue": "How does",
+   "sub": "from the top ten to far behind",
+   "sub_cue": "Today",
+   "icon": "magnifier"
+  },
+  {
+   "type": "bars",
+   "chapter": "Richer than France",
+   "narration": "Around 1910, according to the Maddison Project, Argentina was among the ten richest countries on Earth, at about 6,100 dollars per person in today's money, close to Canada and Belgium.",
+   "title": "Income per person, 1910",
+   "subtitle": "Maddison Project, international dollars (2011 prices)",
+   "max": 10000,
+   "rows": [
+    {
+     "label": "USA",
+     "value": 9600,
+     "color": "grey",
+     "fmt": "${:,.0f}",
+     "cue": "Around 1910"
+    },
+    {
+     "label": "UK",
+     "value": 7700,
+     "color": "grey",
+     "fmt": "${:,.0f}",
+     "cue": "Maddison"
+    },
+    {
+     "label": "Canada",
+     "value": 6500,
+     "color": "grey",
+     "fmt": "${:,.0f}",
+     "cue": "close to Canada"
+    },
+    {
+     "label": "Argentina",
+     "value": 6100,
+     "color": "red",
+     "fmt": "${:,.0f}",
+     "cue": "about 6,100"
+    }
+   ],
+   "source": "Source: Our World in Data, 'Argentina was one of the richest countries in the world at the beginning of the 20th century' (Maddison Project 2023)"
+  },
+  {
+   "type": "cards",
+   "chapter": "The golden age",
+   "narration": "Argentina got rich by selling food to the world. Beef and grain from the vast Pampas went to Europe by ship. Millions of European immigrants came to work, and trade was more than half the size of the economy.",
+   "title": "How Argentina got rich",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Beef and grain",
+     "sub": "from the Pampas",
+     "cue": "Beef and grain"
+    },
+    {
+     "icon": "plane",
+     "title": "Exports to Europe",
+     "sub": "by ship",
+     "cue": "went to Europe"
+    },
+    {
+     "icon": "people",
+     "title": "Immigrants",
+     "sub": "millions from Europe",
+     "cue": "Millions"
+    }
+   ],
+   "source": "Source: Nauro Campos, 'A century of stagnation? Insights from the economic history of Argentina', VoxEU/CEPR (Maddison data)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The golden age",
+   "emblem": "route",
+   "narration": "Before the First World War, exports plus imports were more than 50 percent of Argentina's economy. After 1945, they stayed at 25 percent or less. The country turned inward.",
+   "kicker": "ARGENTINA · TRADE, % OF GDP",
+   "value": 50,
+   "prefix": ">",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "more than 50",
+   "caption": "before WWI, then ≤25% after 1945",
+   "color": "navy",
+   "source": "Source: Nauro Campos, 'A century of stagnation? Insights from the economic history of Argentina', VoxEU/CEPR (Maddison data)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Turning inward",
+   "narration": "Politics became unstable. Democracy, as economists Acemoglu and Robinson put it, was created in 1912, undermined in 1930, recreated in 1946, undermined in 1955, and so on, until it finally stuck in 1983.",
+   "events": [
+    {
+     "year": "1912",
+     "label": "democracy created",
+     "cue": "was created"
+    },
+    {
+     "year": "1930",
+     "label": "undermined",
+     "cue": "undermined in 1930",
+     "hot": true
+    },
+    {
+     "year": "1946",
+     "label": "recreated",
+     "cue": "recreated"
+    },
+    {
+     "year": "1955",
+     "label": "undermined",
+     "cue": "undermined in 1955",
+     "hot": true
+    },
+    {
+     "year": "1983",
+     "label": "democracy sticks",
+     "cue": "finally stuck"
+    }
+   ],
+   "source": "Source: Nauro Campos, 'A century of stagnation? Insights from the economic history of Argentina', VoxEU/CEPR (Maddison data)"
+  },
+  {
+   "type": "bars",
+   "chapter": "Turning inward",
+   "narration": "Measured against the rich OECD countries, Argentina's income per person fell from 84 percent of their average in 1950 to 65 percent in 1973, and just 43 percent by 1987.",
+   "title": "Argentina vs rich countries",
+   "subtitle": "income per person, % of OECD average",
+   "max": 100,
+   "rows": [
+    {
+     "label": "1950",
+     "value": 84,
+     "color": "grey",
+     "fmt": "{:.0f}%",
+     "cue": "from 84"
+    },
+    {
+     "label": "1973",
+     "value": 65,
+     "color": "navy",
+     "fmt": "{:.0f}%",
+     "cue": "65 percent"
+    },
+    {
+     "label": "1987",
+     "value": 43,
+     "color": "red",
+     "fmt": "{:.0f}%",
+     "cue": "just 43"
+    }
+   ],
+   "source": "Source: Nauro Campos, 'A century of stagnation? Insights from the economic history of Argentina', VoxEU/CEPR (Maddison data)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The inflation habit",
+   "bg": "dark",
+   "narration": "Governments kept spending more than they collected, and filled the gap by printing money. Inflation became a way of life. In 1989, prices rose nearly 5,000 percent in a single year.",
+   "text": "≈5,000% inflation",
+   "text_cue": "In 1989",
+   "sub": "Argentina, 1989",
+   "sub_cue": "in a single",
+   "icon": "chart_up",
+   "source": "Source: Wikipedia, '1998–2002 Argentine great depression'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The dollar experiment",
+   "emblem": "dollar",
+   "narration": "So in 1991, Argentina tried something radical. By law, one peso was made equal to one US dollar. Inflation collapsed, and the economy boomed through most of the 1990s.",
+   "kicker": "CONVERTIBILITY PLAN · 1991",
+   "value": 1,
+   "prefix": "1 peso = $",
+   "decimals": 0,
+   "value_cue": "one peso",
+   "caption": "fixed by law",
+   "color": "green",
+   "source": "Source: Wikipedia, '1998–2002 Argentine great depression'"
+  },
+  {
+   "type": "cards",
+   "chapter": "The dollar experiment",
+   "narration": "But the peg had a catch. A strong peso made exports expensive, the government kept borrowing in dollars, and when Brazil devalued in 1999, Argentina could not respond.",
+   "title": "The catch in the peg",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Dear exports",
+     "sub": "the peso was too strong",
+     "cue": "A strong peso"
+    },
+    {
+     "icon": "doc",
+     "title": "Dollar debt",
+     "sub": "kept piling up",
+     "cue": "the government kept"
+    },
+    {
+     "icon": "scale",
+     "title": "No escape",
+     "sub": "could not devalue",
+     "cue": "Argentina could not"
+    }
+   ],
+   "source": "Source: Wikipedia, '1998–2002 Argentine great depression'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "2001",
+   "narration": "In December 2001, it all broke. On the second, the government limited cash withdrawals to 250 dollars a week. On the twenty-first, the president fled the presidential palace by helicopter. By the end of the month, Argentina had defaulted on its debt.",
+   "events": [
+    {
+     "year": "2 Dec",
+     "label": "withdrawals capped",
+     "cue": "On the second",
+     "hot": true
+    },
+    {
+     "year": "21 Dec",
+     "label": "president flees",
+     "cue": "On the twenty-first"
+    },
+    {
+     "year": "late Dec",
+     "label": "debt default",
+     "cue": "By the end",
+     "hot": true
+    }
+   ],
+   "source": "Source: Wikipedia, '1998–2002 Argentine great depression'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "2001",
+   "bg": "dark",
+   "emblem": "people",
+   "narration": "The peg was dropped and the peso sank to nearly four per dollar. Between 1998 and 2002, the economy shrank by 28 percent. In October 2002, more than half of Argentines were below the poverty line.",
+   "kicker": "ARGENTINA · POVERTY, OCTOBER 2002",
+   "value": 57.5,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "more than half",
+   "caption": "below the poverty line",
+   "pill": "ECONOMY −28% (1998–2002)",
+   "pill_cue": "Between 1998",
+   "color": "red",
+   "source": "Source: Wikipedia, '1998–2002 Argentine great depression'"
+  },
+  {
+   "type": "line",
+   "chapter": "Stuck in a loop",
+   "lines": [
+    {
+     "key": "AR_PC",
+     "label": "Argentina",
+     "color": "red",
+     "cue": "Measured in"
+    },
+    {
+     "key": "FR_PC",
+     "label": "France",
+     "color": "navy",
+     "cue": "Measured in"
+    }
+   ],
+   "narration": "Measured in dollars, the gap with France is huge. In 2024, World Bank data put Argentina's GDP per person at about 14,000 dollars, against about 46,000 in France.",
+   "title": "GDP per person: Argentina vs France",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 2024,
+     "label": "2024: $14k vs $46k",
+     "cue": "In 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Stuck in a loop",
+   "emblem": "bank",
+   "narration": "The crises kept coming. In 2018, Argentina took the largest loan in the IMF's history, 57 billion dollars. In May 2020, it missed a bond payment and entered its ninth default.",
+   "kicker": "IMF LOAN · 2018",
+   "value": 57,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "57 billion",
+   "caption": "the largest in IMF history",
+   "pill": "DEFAULT No. 9 · MAY 2020",
+   "pill_cue": "In May 2020",
+   "color": "navy",
+   "source": "Source: US Congressional Research Service, 'Argentina's Economic Crisis and Default' (IF10991, 2020)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The chainsaw",
+   "narration": "By 2023, yearly inflation was 211 percent. Javier Milei won the presidency promising to take a chainsaw to the state. Inflation fell to about 118 percent in 2024, and 31.5 percent in 2025, the lowest in eight years.",
+   "title": "Argentina: inflation per year",
+   "subtitle": "consumer prices, December to December (INDEC)",
+   "max": 230,
+   "rows": [
+    {
+     "label": "2023",
+     "value": 211.4,
+     "color": "red",
+     "fmt": "{:.0f}%",
+     "cue": "By 2023"
+    },
+    {
+     "label": "2024",
+     "value": 117.8,
+     "color": "navy",
+     "fmt": "{:.0f}%",
+     "cue": "about 118"
+    },
+    {
+     "label": "2025",
+     "value": 31.5,
+     "color": "green",
+     "fmt": "{:.1f}%",
+     "cue": "31.5 percent"
+    }
+   ],
+   "source": "Source: Buenos Aires Herald, 'Argentina's inflation in 2025 fell to 31.5%' (Jan 2026), citing INDEC"
+  },
+  {
+   "type": "statement",
+   "chapter": "The chainsaw",
+   "narration": "Whether it lasts is the big question. Argentina has stabilised before, in the 1990s, and then fallen back into crisis.",
+   "text": "Will it last?",
+   "text_cue": "Whether it",
+   "sub": "it has stabilised before",
+   "sub_cue": "Argentina has",
+   "icon": "scale"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So what went wrong for Argentina? It turned inward when trade had made it rich. Its politics swung between democracy and military rule. And its governments kept printing and borrowing, until the crises became a cycle.",
+   "title": "Why Argentina fell behind",
+   "items": [
+    {
+     "icon": "route",
+     "title": "Turned inward",
+     "sub": "trade fell from 50% to 25%",
+     "cue": "It turned"
+    },
+    {
+     "icon": "scale",
+     "title": "Instability",
+     "sub": "coups and reversals",
+     "cue": "Its politics"
+    },
+    {
+     "icon": "dollar",
+     "title": "Print and borrow",
+     "sub": "inflation and 9 defaults",
+     "cue": "And its governments"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Two questions for you. Should Argentina keep the peso, or switch to the US dollar? And which country should we explain next? Tell us in the comments, and follow Median World for more.",
+   "line": "Keep the peso, or use the dollar?",
+   "ask": "Peso or dollar? And which country next?",
+   "ask_cue": "Should Argentina",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Argentina Was Richer Than France in 1913 #shorts",
+   "hook": "1913",
+   "hook_sub": "Argentina richer than France",
+   "description": "In 1913, Argentina's income per person was above France and Germany (Maddison data). In 2024 its GDP per person was about $14,000 vs $46,000 in France. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 1913, the average Argentine was richer than the average French or German person.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 2,
+     "narration": "Around 1910, Argentina was among the ten richest countries on Earth, close to Canada.",
+     "rows": [
+      {
+       "label": "USA",
+       "value": 9600,
+       "color": "grey",
+       "fmt": "${:,.0f}",
+       "cue": "Around 1910"
+      },
+      {
+       "label": "UK",
+       "value": 7700,
+       "color": "grey",
+       "fmt": "${:,.0f}",
+       "cue": "Argentina was"
+      },
+      {
+       "label": "Canada",
+       "value": 6500,
+       "color": "grey",
+       "fmt": "${:,.0f}",
+       "cue": "close to Canada"
+      },
+      {
+       "label": "Argentina",
+       "value": 6100,
+       "color": "red",
+       "fmt": "${:,.0f}",
+       "cue": "among the ten"
+      }
+     ]
+    },
+    {
+     "from": 12,
+     "narration": "Today it is far behind. In 2024, Argentina's GDP per person was about 14,000 dollars. France's was about 46,000.",
+     "lines": [
+      {
+       "key": "AR_PC",
+       "label": "Argentina",
+       "color": "red",
+       "cue": "Today"
+      },
+      {
+       "key": "FR_PC",
+       "label": "France",
+       "color": "navy",
+       "cue": "Today"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "How does one of the richest countries fall so far behind? The full story is on Median World.",
+     "line": "What went wrong?",
+     "ask": "Full story on Median World",
+     "ask_cue": "How does",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Argentina Has Defaulted on Its Debt 9 Times #shorts",
+   "hook": "9 DEFAULTS",
+   "hook_sub": "Argentina since 1816",
+   "description": "Argentina has defaulted on its external debt nine times since independence, most recently in May 2020. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 7,
+     "narration": "Argentina's governments kept spending more than they collected and printing money. In 1989, prices rose nearly 5,000 percent in one year.",
+     "text_cue": "In 1989",
+     "sub_cue": "in one year"
+    },
+    {
+     "from": 10,
+     "narration": "In December 2001, cash withdrawals were capped at 250 dollars a week, the president fled by helicopter, and the country defaulted.",
+     "events": [
+      {
+       "year": "2 Dec",
+       "label": "withdrawals capped",
+       "cue": "In December",
+       "hot": true
+      },
+      {
+       "year": "21 Dec",
+       "label": "president flees",
+       "cue": "the president"
+      },
+      {
+       "year": "late Dec",
+       "label": "debt default",
+       "cue": "and the country",
+       "hot": true
+      }
+     ]
+    },
+    {
+     "from": 13,
+     "narration": "In 2018, it took the biggest loan in IMF history, 57 billion dollars. In 2020, it defaulted for the ninth time.",
+     "value_cue": "57 billion",
+     "pill_cue": "In 2020"
+    },
+    {
+     "type": "end",
+     "narration": "Should Argentina keep the peso, or switch to the US dollar? The full story is on Median World.",
+     "line": "Peso or dollar?",
+     "ask": "Peso or dollar?",
+     "ask_cue": "Should Argentina",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

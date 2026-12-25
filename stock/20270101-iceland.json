@@ -444,5 +444,105 @@
    "ask_cue": "When a big",
    "button_cue": "and follow"
   }
+ ],
+ "shorts": [
+  {
+   "title": "Iceland's Banks Were 11 Times Its Economy #shorts",
+   "hook": "11x GDP",
+   "hook_sub": "Iceland's banks, 2008",
+   "description": "By 2008, Iceland's three big banks had assets of more than 11 times the country's GDP. Between 7 and 9 October 2008, all three failed. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0
+    },
+    {
+     "from": 8,
+     "narration": "On the seventh of October 2008, Landsbanki and Glitnir failed. On the eighth, Britain froze Landsbanki's UK assets. On the ninth, Kaupthing fell too.",
+     "events": [
+      {
+       "year": "7 Oct",
+       "label": "Landsbanki, Glitnir fail",
+       "cue": "On the seventh",
+       "hot": true
+      },
+      {
+       "year": "8 Oct",
+       "label": "UK freezes assets",
+       "cue": "On the eighth"
+      },
+      {
+       "year": "9 Oct",
+       "label": "Kaupthing fails",
+       "cue": "On the ninth",
+       "hot": true
+      }
+     ]
+    },
+    {
+     "from": 9,
+     "narration": "The króna crashed. A euro had cost about 131 krónur. A day later, in offshore trading, it cost about 340.",
+     "before_cue": "The króna",
+     "strike_cue": "A day later",
+     "after_cue": "it cost about 340"
+    },
+    {
+     "type": "end",
+     "narration": "Should taxpayers rescue failing banks, or let them fail like Iceland did? The full story is on Median World.",
+     "line": "Rescue them, or let them fail?",
+     "ask": "Rescue or let fail?",
+     "ask_cue": "Should taxpayers",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Iceland Let Its Banks Fail. Then It Jailed Bankers #shorts",
+   "hook": "LET THEM FAIL",
+   "hook_sub": "Iceland, 2008",
+   "description": "Iceland could not afford to rescue its banks in 2008, so it let them fail and protected local depositors. Top bankers later went to prison. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 13,
+     "narration": "In 2008, most countries rescued their big banks. Iceland could not afford to, so it let them fail and protected local depositors instead.",
+     "text_cue": "so it let",
+     "sub_cue": "and protected"
+    },
+    {
+     "from": 17,
+     "narration": "Later, several top bankers, including former Kaupthing executives, went to prison.",
+     "text_cue": "several top",
+     "sub_cue": "including"
+    },
+    {
+     "from": 18,
+     "narration": "And the economy recovered. Growth returned in 2011, and by 2024 GDP per person was about 86,000 dollars.",
+     "lines": [
+      {
+       "key": "IS_PC",
+       "label": "Iceland",
+       "color": "green",
+       "cue": "And the economy"
+      }
+     ],
+     "marks": [
+      {
+       "year": 2024,
+       "label": "2024: $86k",
+       "cue": "by 2024"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "Was Iceland right to let its banks fail? The full story is on Median World.",
+     "line": "Was Iceland right?",
+     "ask": "Full story on Median World",
+     "ask_cue": "Was Iceland",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
  ]
 }

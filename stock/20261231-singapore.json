@@ -597,5 +597,111 @@
    "ask_cue": "Could a big",
    "button_cue": "and follow"
   }
+ ],
+ "shorts": [
+  {
+   "title": "Singapore Went From $517 to $94,897 per Person #shorts",
+   "hook": "$517 → $94,897",
+   "hook_sub": "Singapore, 1965 to 2024",
+   "description": "In 1965, Singapore's GDP per person was about $517. In 2024 it was about $94,897, above the United States. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 1965, Singapore was thrown out of Malaysia. It had no oil, almost no land and not enough water. Its income per person was about 500 dollars.",
+     "value_cue": "Its income",
+     "pill_cue": "about 500"
+    },
+    {
+     "from": 1,
+     "narration": "Today, Singapore's GDP per person is about 95,000 dollars, more than the United States.",
+     "value_cue": "about 95,000",
+     "pill_cue": "more than"
+    },
+    {
+     "from": 15,
+     "narration": "It caught up with America and passed it in 2011, according to World Bank data. Malaysia grew too, but far more slowly.",
+     "lines": [
+      {
+       "key": "SG_PC",
+       "label": "Singapore",
+       "color": "red",
+       "cue": "It caught"
+      },
+      {
+       "key": "US_PC",
+       "label": "USA",
+       "color": "navy",
+       "cue": "It caught"
+      },
+      {
+       "key": "MY_PC",
+       "label": "Malaysia",
+       "color": "grey",
+       "cue": "It caught"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "Could a big country copy Singapore's recipe? The full story is on Median World.",
+     "line": "How did a city with nothing do it?",
+     "ask": "Could your country copy it?",
+     "ask_cue": "Could a big",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Singapore Still Buys Water From Malaysia for 3 Sen #shorts",
+   "hook": "3 SEN",
+   "hook_sub": "per 1,000 gallons of water",
+   "description": "Under a 1962 agreement, Singapore may draw up to 250 million gallons of raw water a day from Johor at 3 sen per 1,000 gallons, until 2061. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 4,
+     "narration": "Singapore can't supply all its own water. Under a 1962 agreement, it may draw up to 250 million gallons a day from Malaysia's Johor River, paying three sen per thousand gallons.",
+     "value_cue": "up to 250",
+     "pill_cue": "paying three"
+    },
+    {
+     "from": 13,
+     "narration": "So it built four national taps: rain in reservoirs, water from Malaysia, desalinated seawater, and NEWater, used water cleaned so it can be reused.",
+     "text_cue": "four national",
+     "sub_cue": "rain in"
+    },
+    {
+     "from": 14,
+     "narration": "The water deal ends in 2061, and demand is expected to almost double by 2065.",
+     "events": [
+      {
+       "year": "1962",
+       "label": "water agreement",
+       "cue": "The water deal"
+      },
+      {
+       "year": "2061",
+       "label": "agreement ends",
+       "cue": "ends in 2061",
+       "hot": true
+      },
+      {
+       "year": "2065",
+       "label": "demand ~2x",
+       "cue": "almost double"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "No oil, no land, no water, yet richer than America. How? The full story is on Median World.",
+     "line": "Richer than America. How?",
+     "ask": "Full story on Median World",
+     "ask_cue": "No oil",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
  ]
 }

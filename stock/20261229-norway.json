@@ -541,5 +541,121 @@
    "ask_cue": "Should Norway",
    "button_cue": "and follow"
   }
+ ],
+ "shorts": [
+  {
+   "title": "Norway Has a $2 Trillion Savings Account #shorts",
+   "hook": "$2 TRILLION",
+   "hook_sub": "Norway's oil fund",
+   "description": "Norway's oil fund was worth 21,268 billion kroner at the end of 2025, about $2 trillion, or 3.8 million kroner per person. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "Norway has about five and a half million people, and a savings account worth more than twenty-one trillion kroner. That is roughly two trillion US dollars."
+    },
+    {
+     "from": 1,
+     "narration": "That comes to about 3.8 million kroner for every person registered in the country, well over 350,000 dollars each."
+    },
+    {
+     "from": 10,
+     "narration": "The catch? By rule, the government may spend only about 3 percent of the fund a year, over time.",
+     "value_cue": "only about 3"
+    },
+    {
+     "from": 14,
+     "narration": "And most of the money did not come from oil. Oil added a net 5,420 billion kroner. Investment returns added more than 13,000 billion.",
+     "rows": [
+      {
+       "label": "Oil money in",
+       "value": 5420,
+       "color": "grey",
+       "fmt": "{:,.0f}",
+       "cue": "Oil added"
+      },
+      {
+       "label": "Returns",
+       "value": 13457,
+       "color": "green",
+       "fmt": "{:,.0f}",
+       "cue": "Investment returns"
+      }
+     ],
+     "callout_cue": "Investment returns"
+    },
+    {
+     "type": "end",
+     "narration": "Should Norway keep pumping oil to grow the fund, or leave it in the ground? The full story is on Median World.",
+     "line": "Pump more, or stop?",
+     "ask": "Pump or stop?",
+     "ask_cue": "Should Norway",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Norway Was Poorer Than Sweden in 1970. Then It Found Oil #shorts",
+   "hook": "1970",
+   "hook_sub": "Norway behind Sweden",
+   "description": "In 1970, Norway's GDP per person was about $3,300, behind Sweden's $4,700. In 2024 it was about $90,000 vs $58,000. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 3,
+     "narration": "In 1970, Norway was not the rich one in Scandinavia. Its income per person was about 3,300 dollars, behind Sweden at about 4,700."
+    },
+    {
+     "from": 4,
+     "narration": "In 1969, an American company drilling in the North Sea found Ekofisk, Norway's first oil field. Production began in 1971.",
+     "events": [
+      {
+       "year": "1969",
+       "label": "Ekofisk discovered",
+       "cue": "In 1969",
+       "hot": true
+      },
+      {
+       "year": "1971",
+       "label": "oil starts flowing",
+       "cue": "Production"
+      }
+     ]
+    },
+    {
+     "from": 17,
+     "narration": "By 2024, Norway's GDP per person was about 90,000 dollars, against about 58,000 in Sweden.",
+     "lines": [
+      {
+       "key": "NO_PC",
+       "label": "Norway",
+       "color": "red",
+       "cue": "By 2024"
+      },
+      {
+       "key": "SE_PC",
+       "label": "Sweden",
+       "color": "navy",
+       "cue": "By 2024"
+      }
+     ],
+     "marks": [
+      {
+       "year": 2024,
+       "label": "2024: $90k vs $58k",
+       "cue": "against"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "Many countries found oil and ended up poorer. So what did Norway do differently? The full story is on Median World.",
+     "line": "What did Norway do differently?",
+     "ask": "Full story on Median World",
+     "ask_cue": "So what",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
  ]
 }

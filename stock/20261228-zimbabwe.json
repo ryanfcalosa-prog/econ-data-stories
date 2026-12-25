@@ -531,5 +531,90 @@
    "ask_cue": "If you lived",
    "button_cue": "and follow"
   }
+ ],
+ "shorts": [
+  {
+   "title": "Zimbabwe Printed a 100 Trillion Dollar Banknote #shorts",
+   "hook": "Z$100 TRILLION",
+   "hook_sub": "on one banknote, 2009",
+   "description": "In January 2009, Zimbabwe issued a 100 trillion dollar note, worth about US$30 on its first day. At the peak, prices doubled about every 24 hours. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0
+    },
+    {
+     "from": 15,
+     "narration": "At the peak, in late 2008, prices were doubling about every twenty-four hours, according to economist Steve Hanke. Only Hungary, in 1946, is known to have done worse.",
+     "value_cue": "about every",
+     "pill_cue": "Only Hungary"
+    },
+    {
+     "from": 16,
+     "narration": "The central bank kept chopping zeros off the currency. Three in 2006, ten in 2008, and twelve more in 2009.",
+     "events": [
+      {
+       "year": "2006",
+       "label": "−3 zeros",
+       "cue": "Three in"
+      },
+      {
+       "year": "2008",
+       "label": "−10 zeros",
+       "cue": "ten in"
+      },
+      {
+       "year": "2009",
+       "label": "−12 zeros",
+       "cue": "twelve more",
+       "hot": true
+      }
+     ]
+    },
+    {
+     "from": 22,
+     "narration": "By June 2015, that one hundred trillion dollar note was officially worth about forty US cents.",
+     "value_cue": "about forty"
+    },
+    {
+     "type": "end",
+     "narration": "If your money lost value every day, would you keep it in local cash, or in US dollars? The full story is on Median World.",
+     "line": "How did it get this bad?",
+     "ask": "Local cash or dollars?",
+     "ask_cue": "If your money",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Zimbabwe's Tobacco Crop Fell 82% in 10 Years #shorts",
+   "hook": "−82%",
+   "hook_sub": "Zimbabwe's tobacco crop",
+   "description": "Zimbabwe's tobacco crop fell from about 260 million kg in 1998 to 48 million kg in 2008, after nearly all large commercial farms were seized. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 7,
+     "narration": "Between 2000 and 2003, Zimbabwe's government authorised the seizure of nearly all of the country's roughly 4,500 large commercial farms.",
+     "value_cue": "roughly 4,500"
+    },
+    {
+     "from": 8,
+     "narration": "Tobacco, the biggest cash crop, fell from about 260 million kilograms in 1998 to just 48 million in 2008."
+    },
+    {
+     "from": 9,
+     "narration": "By 2003, according to one Cato Institute study, Zimbabwe's economy was shrinking faster than any other in the world, at about 18 percent a year."
+    },
+    {
+     "type": "end",
+     "narration": "And then the government started printing money, until it needed a one hundred trillion dollar note. The full story is on Median World.",
+     "line": "Then came the printing press.",
+     "ask": "Full story on Median World",
+     "ask_cue": "And then",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
  ]
 }

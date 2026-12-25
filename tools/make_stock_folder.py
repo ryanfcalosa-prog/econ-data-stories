@@ -1,11 +1,13 @@
 """Build stock/upload/<date>-<slug>/ from a rendered motion story.
 
 python tools/make_stock_folder.py STORY.json RENDER.mp4 THUMB.png WORKDIR YYYY-MM-DD slug ISO3[,ISO3...] [HH:MM UTC] [SHORTS_DIR]
-Shorts (short_1.mp4, short_2.mp4 from econpipe.motion_short) are scheduled 12 h and 36 h after the long video.
+Shorts (short_1.mp4, short_2.mp4 from econpipe.motion_short) are scheduled 12 h and 30 h after the long video
+(so a day never has two Shorts at the same time); SHORT_HOURS=6,30 overrides.
 Copies the mp4, its .en.srt and the thumbnail, and writes meta.json with the description
 (story text + chapters + sources + channel disclaimer) and publish_at.
 """
 import json
+import os
 from datetime import datetime, timedelta
 import shutil
 import sys
@@ -46,11 +48,12 @@ def main():
     if sdir:
         t0 = datetime.fromisoformat(f"{date}T{hhmm}:00")
         meta["shorts"] = []
+        offs = [int(x) for x in os.environ.get("SHORT_HOURS", "12,30").split(",")]
         for k, sh in enumerate(story.get("shorts", [])):
             f = sdir / f"short_{k + 1}.mp4"
             if not f.exists(): continue
             shutil.copy(f, out / f.name)
-            when = (t0 + timedelta(hours=12 + 24 * k)).strftime("%Y-%m-%dT%H:%M:00Z")
+            when = (t0 + timedelta(hours=offs[k])).strftime("%Y-%m-%dT%H:%M:00Z")
             meta["shorts"].append({"file": f.name, "title": sh["title"], "description": sh.get("description", ""),
                                    "tags": m.get("tags", [])[:8] + ["shorts"], "publish_at": when})
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))

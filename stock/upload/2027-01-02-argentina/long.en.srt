@@ -1,0 +1,187 @@
+1
+00:00:00,150 --> 00:00:06,290
+In 1913, the average Argentine was richer than the average French or German person.
+
+2
+00:00:06,340 --> 00:00:11,735
+Since independence, Argentina has also defaulted on its debts nine times.
+
+3
+00:00:12,385 --> 00:00:16,873
+Today, Argentina's income per person is less than a third of France's.
+
+4
+00:00:16,923 --> 00:00:21,411
+How does one of the richest countries in the world fall so far behind?
+
+5
+00:00:22,061 --> 00:00:35,823
+Around 1910, according to the Maddison Project, Argentina was among the ten richest countries on Earth, at about 6,100 dollars per person in today's money, close to Canada and Belgium.
+
+6
+00:00:36,473 --> 00:00:39,562
+Argentina got rich by selling food to the world.
+
+7
+00:00:39,612 --> 00:00:43,420
+Beef and grain from the vast Pampas went to Europe by ship.
+
+8
+00:00:43,470 --> 00:00:49,894
+Millions of European immigrants came to work, and trade was more than half the size of the economy.
+
+9
+00:00:50,544 --> 00:00:57,805
+Before the First World War, exports plus imports were more than 50 percent of Argentina's economy.
+
+10
+00:00:57,855 --> 00:01:01,236
+After 1945, they stayed at 25 percent or less.
+
+11
+00:01:01,286 --> 00:01:03,176
+The country turned inward.
+
+12
+00:01:03,826 --> 00:01:06,319
+Politics became unstable.
+
+13
+00:01:06,369 --> 00:01:24,329
+Democracy, as economists Acemoglu and Robinson put it, was created in 1912, undermined in 1930, recreated in 1946, undermined in 1955, and so on, until it finally stuck in 1983.
+
+14
+00:01:24,979 --> 00:01:40,725
+Measured against the rich OECD countries, Argentina's income per person fell from 84 percent of their average in 1950 to 65 percent in 1973, and just 43 percent by 1987.
+
+15
+00:01:41,375 --> 00:01:47,662
+Governments kept spending more than they collected, and filled the gap by printing money.
+
+16
+00:01:47,712 --> 00:01:49,869
+Inflation became a way of life.
+
+17
+00:01:49,919 --> 00:01:54,070
+In 1989, prices rose nearly 5,000 percent in a single year.
+
+18
+00:01:54,720 --> 00:01:58,509
+So in 1991, Argentina tried something radical.
+
+19
+00:01:58,559 --> 00:02:02,598
+By law, one peso was made equal to one US dollar.
+
+20
+00:02:02,648 --> 00:02:08,439
+Inflation collapsed, and the economy boomed through most of the 1990s.
+
+21
+00:02:09,090 --> 00:02:10,861
+But the peg had a catch.
+
+22
+00:02:10,911 --> 00:02:21,635
+A strong peso made exports expensive, the government kept borrowing in dollars, and when Brazil devalued in 1999, Argentina could not respond.
+
+23
+00:02:22,286 --> 00:02:24,336
+In December 2001, it all broke.
+
+24
+00:02:24,386 --> 00:02:29,553
+On the second, the government limited cash withdrawals to 250 dollars a week.
+
+25
+00:02:29,603 --> 00:02:34,837
+On the twenty-first, the president fled the presidential palace by helicopter.
+
+26
+00:02:34,887 --> 00:02:38,970
+By the end of the month, Argentina had defaulted on its debt.
+
+27
+00:02:39,620 --> 00:02:44,619
+The peg was dropped and the peso sank to nearly four per dollar.
+
+28
+00:02:44,669 --> 00:02:49,037
+Between 1998 and 2002, the economy shrank by 28 percent.
+
+29
+00:02:49,087 --> 00:02:54,875
+In October 2002, more than half of Argentines were below the poverty line.
+
+30
+00:02:55,526 --> 00:02:59,705
+Measured in dollars, the gap with France is huge.
+
+31
+00:02:59,755 --> 00:03:09,373
+In 2024, World Bank data put Argentina's GDP per person at about 14,000 dollars, against about 46,000 in France.
+
+32
+00:03:10,023 --> 00:03:11,843
+The crises kept coming.
+
+33
+00:03:11,893 --> 00:03:18,511
+In 2018, Argentina took the largest loan in the IMF's history, 57 billion dollars.
+
+34
+00:03:18,561 --> 00:03:24,041
+In May 2020, it missed a bond payment and entered its ninth default.
+
+35
+00:03:24,691 --> 00:03:28,504
+By 2023, yearly inflation was 211 percent.
+
+36
+00:03:28,554 --> 00:03:35,311
+Javier Milei won the presidency promising to take a chainsaw to the state.
+
+37
+00:03:35,361 --> 00:03:44,234
+Inflation fell to about 118 percent in 2024, and 31.5 percent in 2025, the lowest in eight years.
+
+38
+00:03:44,884 --> 00:03:47,718
+Whether it lasts is the big question.
+
+39
+00:03:47,768 --> 00:03:53,953
+Argentina has stabilised before, in the 1990s, and then fallen back into crisis.
+
+40
+00:03:54,603 --> 00:03:56,656
+So what went wrong for Argentina?
+
+41
+00:03:56,706 --> 00:03:59,525
+It turned inward when trade had made it rich.
+
+42
+00:03:59,575 --> 00:04:03,031
+Its politics swung between democracy and military rule.
+
+43
+00:04:03,081 --> 00:04:08,194
+And its governments kept printing and borrowing, until the crises became a cycle.
+
+44
+00:04:08,844 --> 00:04:10,177
+Two questions for you.
+
+45
+00:04:10,227 --> 00:04:13,886
+Should Argentina keep the peso, or switch to the US dollar?
+
+46
+00:04:13,936 --> 00:04:16,464
+And which country should we explain next?
+
+47
+00:04:16,514 --> 00:04:20,110
+Tell us in the comments, and follow Median World for more.

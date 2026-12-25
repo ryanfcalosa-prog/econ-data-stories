@@ -1,0 +1,535 @@
+{
+ "meta": {
+  "title": "How Zimbabwe Ended Up Printing a 100 Trillion Dollar Note",
+  "description": "In January 2009, Zimbabwe issued a 100 trillion dollar banknote, worth about US$30 on its first day. How Black Friday, a war, farm seizures and a printing press produced one of the worst hyperinflations ever recorded, and what happened after the country switched to US dollars.",
+  "tags": [
+   "zimbabwe",
+   "hyperinflation",
+   "100 trillion dollars",
+   "zimbabwe dollar",
+   "inflation explained",
+   "printing money",
+   "economic history",
+   "africa economy",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "At the peak, prices in Zimbabwe doubled about every 24 hours. Local money or US dollars: where would you keep your savings? And which country should we explain next?"
+ },
+ "sources": [
+  "Steve Hanke & Alex Kwok, 'On the Measurement of Zimbabwe's Hyperinflation', Cato Journal (2009) https://www.cato.org/cato-journal/spring/summer-2009/measurement-zimbabwes-hyperinflation",
+  "Wikipedia, 'Zimbabwean one hundred trillion dollar note' (citing BBC News) https://en.wikipedia.org/wiki/Zimbabwean_one_hundred_trillion_dollar_note",
+  "Wikipedia, 'Hyperinflation in Zimbabwe' https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+  "Craig J. Richardson, 'How the Loss of Property Rights Caused Zimbabwe's Collapse', Cato Institute (2005) https://www.cato.org/economic-development-bulletin/how-loss-property-rights-caused-zimbabwes-collapse",
+  "Wikipedia, '1997 Zimbabwean Black Friday' https://en.wikipedia.org/wiki/1997_Zimbabwean_Black_Friday",
+  "Wikipedia, 'Tobacco in Zimbabwe' https://en.wikipedia.org/wiki/Tobacco_in_Zimbabwe",
+  "The Conversation, 'Zimbabwe ditches its dollar, ending an economic era' (June 2015) https://theconversation.com/zimbabwe-ditches-its-dollar-ending-an-economic-era-43263",
+  "The New Humanitarian, 'Relaxing price controls too little, too late' (Aug 2007) https://www.thenewhumanitarian.org/news/2007/08/24/relaxing-price-controls-too-little-too-late",
+  "Associated Press, 'Official inflation triples to 66,212 percent in Zimbabwe' (Feb 2008)",
+  "Dawn, 'Zimbabwe inflation hits 1,281pc' (Jan 2007)",
+  "World Bank, World Development Indicators: GDP (current US$) · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+ ],
+ "series": {
+  "ZW_GDP": {
+   "1990": 8.79,
+   "1991": 8.65,
+   "1992": 6.75,
+   "1993": 6.57,
+   "1994": 6.89,
+   "1995": 7.12,
+   "1996": 8.56,
+   "1997": 8.53,
+   "1998": 6.41,
+   "1999": 6.86,
+   "2000": 6.69,
+   "2001": 6.78,
+   "2002": 6.35,
+   "2003": 5.73,
+   "2004": 5.81,
+   "2005": 5.76,
+   "2006": 5.45,
+   "2007": 5.29,
+   "2008": 4.42,
+   "2009": 9.67,
+   "2010": 12.05,
+   "2011": 14.11,
+   "2012": 17.12,
+   "2013": 19.1,
+   "2014": 19.51,
+   "2015": 19.97
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "A 100 trillion dollar note",
+   "bg": "dark",
+   "emblem": "dollar",
+   "narration": "In January 2009, Zimbabwe issued a banknote worth one hundred trillion dollars. On its first day, it was worth about thirty US dollars.",
+   "kicker": "ZIMBABWE · 16 JANUARY 2009",
+   "value": 100,
+   "prefix": "Z$",
+   "suffix": " trillion",
+   "decimals": 0,
+   "caption": "on a single banknote",
+   "pill": "≈ US$30 ON DAY ONE",
+   "pill_cue": "On its first day",
+   "color": "red",
+   "source": "Source: Wikipedia, 'Zimbabwean one hundred trillion dollar note' (citing BBC News)"
+  },
+  {
+   "type": "statement",
+   "chapter": "A 100 trillion dollar note",
+   "narration": "Within months, that note was close to worthless, and Zimbabwe stopped using its own money altogether. So how does a country end up printing a fourteen-digit banknote? The story starts with farms, a war, and a printing press.",
+   "text": "14 digits",
+   "text_cue": "So how",
+   "sub": "100,000,000,000,000",
+   "sub_cue": "fourteen-digit",
+   "icon": "magnifier",
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Before the fall",
+   "map": "ZWE",
+   "narration": "In the mid-1990s, Zimbabwe was not a basket case. Its economy was worth about eight and a half billion dollars in 1996, and its big commercial farms grew tobacco, one of its most valuable exports.",
+   "kicker": "ZIMBABWE · GDP, 1996",
+   "value": 8.6,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "eight and a half",
+   "caption": "economy measured in US dollars",
+   "color": "navy",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Before the fall",
+   "emblem": "people",
+   "narration": "The first crack came on the fourteenth of November 1997. President Robert Mugabe ordered an unbudgeted payment of 4.2 billion Zimbabwe dollars to more than fifty thousand veterans of the independence war. That was about three percent of the whole economy.",
+   "kicker": "14 NOVEMBER 1997 · UNBUDGETED PAYOUT",
+   "value": 4.2,
+   "prefix": "Z$",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "4.2 billion",
+   "caption": "to 50,000+ war veterans (≈3% of GDP)",
+   "color": "navy",
+   "source": "Source: Wikipedia, '1997 Zimbabwean Black Friday'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Before the fall",
+   "bg": "dark",
+   "emblem": "dollar",
+   "narration": "Markets panicked. That afternoon, the Zimbabwe dollar lost about seventy-two percent of its value against the US dollar in four hours. Zimbabweans still call it Black Friday.",
+   "kicker": "BLACK FRIDAY · 14 NOV 1997",
+   "value": 72,
+   "prefix": "−",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "seventy-two",
+   "caption": "Zimbabwe dollar vs US dollar, in four hours",
+   "color": "red",
+   "source": "Source: Wikipedia, '1997 Zimbabwean Black Friday'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Before the fall",
+   "narration": "Then came a war. From 1998, Zimbabwe sent thousands of troops into the conflict in the Democratic Republic of the Congo. The government spent far more than it collected, and it filled the gap the easy way: by creating money.",
+   "text": "A war abroad",
+   "text_cue": "Then came",
+   "sub": "paid for with newly created money",
+   "sub_cue": "and it filled",
+   "icon": "route",
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The farms",
+   "narration": "In 2000, the government launched a fast-track land reform. Between 2000 and 2003, it authorised the seizure of nearly all of the country's roughly 4,500 large commercial farms, most of them owned by white farmers.",
+   "events": [
+    {
+     "year": "1997",
+     "label": "Black Friday",
+     "cue": "In 2000"
+    },
+    {
+     "year": "1998",
+     "label": "troops to Congo",
+     "cue": "fast-track"
+    },
+    {
+     "year": "2000",
+     "label": "farm seizures begin",
+     "cue": "Between 2000",
+     "hot": true
+    },
+    {
+     "year": "2003",
+     "label": "nearly all taken",
+     "cue": "nearly all"
+    }
+   ],
+   "source": "Source: Craig J. Richardson, 'How the Loss of Property Rights Caused Zimbabwe's Collapse', Cato Institute (2005)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The farms",
+   "emblem": "house",
+   "narration": "Land in Zimbabwe had been very unequally shared since colonial times, so the anger was real. But the farms were often handed to people without the money, tools or experience to run them, and the banks that had lent against the land were left with nothing.",
+   "kicker": "COMMERCIAL FARMS SEIZED · 2000–2003",
+   "value": 4500,
+   "prefix": "~",
+   "decimals": 0,
+   "value_cue": "Land in",
+   "caption": "nearly all of the large commercial farms",
+   "color": "navy",
+   "source": "Source: Craig J. Richardson, 'How the Loss of Property Rights Caused Zimbabwe's Collapse', Cato Institute (2005)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The farms",
+   "narration": "Production collapsed. Tobacco, the biggest cash crop, fell from a peak of about 260 million kilograms in 1998 to just 48 million in 2008.",
+   "title": "Zimbabwe tobacco crop",
+   "subtitle": "million kilograms",
+   "max": 280,
+   "rows": [
+    {
+     "label": "1998",
+     "value": 260,
+     "color": "navy",
+     "fmt": "{:.0f}m kg",
+     "cue": "260 million"
+    },
+    {
+     "label": "2008",
+     "value": 48,
+     "color": "red",
+     "fmt": "{:.0f}m kg",
+     "cue": "just 48"
+    }
+   ],
+   "callout": "−82%",
+   "callout_cue": "just 48",
+   "source": "Source: Wikipedia, 'Tobacco in Zimbabwe'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The farms",
+   "bg": "dark",
+   "emblem": "people",
+   "narration": "Food output fell by around 45 percent. A country that used to sell food abroad now needed food aid. By 2003, according to one Cato Institute study, its economy was shrinking faster than any other in the world, at about 18 percent a year.",
+   "kicker": "ECONOMY SHRINKING · 2003",
+   "value": 18,
+   "prefix": "−",
+   "suffix": "% a year",
+   "decimals": 0,
+   "value_cue": "about 18",
+   "caption": "fastest decline in the world (Richardson, Cato)",
+   "color": "red",
+   "source": "Sources: Craig J. Richardson, 'How the Loss of Property Rights Caused Zimbabwe's Collapse', Cato Institute (2005); Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "statement",
+   "chapter": "The printing press",
+   "narration": "Here is the trap. Fewer exports meant fewer US dollars coming in, and a shrinking economy meant less tax. But the bills, salaries and the army still had to be paid. So the Reserve Bank printed more and more Zimbabwe dollars.",
+   "text": "Print to pay the bills",
+   "text_cue": "So the Reserve",
+   "sub": "fewer goods, more money",
+   "sub_cue": "Here is",
+   "icon": "doc",
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "cards",
+   "chapter": "The printing press",
+   "narration": "It is the oldest rule in economics. When the amount of money grows much faster than the amount of things to buy, prices rise. And once people expect prices to rise, they spend their cash as fast as they can, which pushes prices up even faster.",
+   "title": "How hyperinflation feeds itself",
+   "items": [
+    {
+     "icon": "coin",
+     "title": "More money",
+     "sub": "printed to pay bills",
+     "cue": "When the amount"
+    },
+    {
+     "icon": "box",
+     "title": "Fewer goods",
+     "sub": "farms and factories shrink",
+     "cue": "the amount of things"
+    },
+    {
+     "icon": "chart_up",
+     "title": "Spend it fast",
+     "sub": "before prices rise again",
+     "cue": "And once"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "bars",
+   "chapter": "The printing press",
+   "narration": "Official yearly inflation was already above 1,000 percent in 2006. By December 2007, the official rate was over 66,000 percent. And it was still accelerating.",
+   "title": "Zimbabwe inflation, per year",
+   "subtitle": "percent",
+   "max": 70000,
+   "rows": [
+    {
+     "label": "2006",
+     "value": 1281,
+     "color": "grey",
+     "fmt": "{:,.0f}%",
+     "cue": "above 1,000"
+    },
+    {
+     "label": "2007",
+     "value": 66212,
+     "color": "red",
+     "fmt": "{:,.0f}%",
+     "cue": "over 66,000"
+    }
+   ],
+   "source": "Sources: Zimbabwe Central Statistical Office via AP (Feb 2008) and Dawn (Jan 2007)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The printing press",
+   "bg": "dark",
+   "narration": "In mid-2007, the government tried to fight prices by decree. It ordered shops to cut prices by about half. Shops were forced to sell below cost, could not restock, and the shelves went empty.",
+   "text": "Prices cut by order",
+   "text_cue": "It ordered",
+   "sub": "and then the shelves went empty",
+   "sub_cue": "Shops were",
+   "icon": "box",
+   "source": "Source: The New Humanitarian, 'Relaxing price controls too little, too late' (Aug 2007)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Peak madness",
+   "bg": "dark",
+   "emblem": "dollar",
+   "narration": "By November 2008, economist Steve Hanke estimated that monthly inflation had reached about 79.6 billion percent.",
+   "kicker": "MONTHLY INFLATION · NOV 2008",
+   "value": 79.6,
+   "suffix": " billion %",
+   "decimals": 1,
+   "value_cue": "about 79.6",
+   "caption": "in a single month (Hanke & Kwok estimate)",
+   "color": "red",
+   "source": "Source: Steve Hanke & Alex Kwok, 'On the Measurement of Zimbabwe's Hyperinflation', Cato Journal (2009)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Peak madness",
+   "emblem": "house",
+   "narration": "Put another way, prices were doubling about every twenty-four hours. A loaf of bread in the evening could cost twice what it did that morning. Only one country is known to have done worse: Hungary, in 1946.",
+   "kicker": "PRICES DOUBLED EVERY",
+   "value": 24.7,
+   "suffix": " hours",
+   "decimals": 1,
+   "value_cue": "Put another",
+   "caption": "Hanke's estimate at the peak",
+   "pill": "ONLY HUNGARY 1946 WAS WORSE",
+   "pill_cue": "Only one",
+   "color": "navy",
+   "source": "Source: Steve Hanke & Alex Kwok, 'On the Measurement of Zimbabwe's Hyperinflation', Cato Journal (2009)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Peak madness",
+   "narration": "The central bank kept chopping zeros off the currency. Three zeros in 2006. Ten zeros in 2008. And another twelve in February 2009. That is twenty-five zeros in under three years.",
+   "events": [
+    {
+     "year": "2006",
+     "label": "−3 zeros",
+     "cue": "Three zeros"
+    },
+    {
+     "year": "2008",
+     "label": "−10 zeros",
+     "cue": "Ten zeros"
+    },
+    {
+     "year": "2009",
+     "label": "−12 zeros",
+     "cue": "another twelve",
+     "hot": true
+    }
+   ],
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Peak madness",
+   "narration": "People stopped trusting the money at all. Shops priced goods in US dollars or South African rand, and many people bartered. Some estimates put unemployment at around 80 percent.",
+   "text": "Nobody wanted it",
+   "text_cue": "People stopped",
+   "sub": "US dollars, rand and barter instead",
+   "sub_cue": "Shops priced",
+   "icon": "coin",
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "line",
+   "chapter": "Peak madness",
+   "lines": [
+    {
+     "key": "ZW_GDP",
+     "label": "GDP",
+     "color": "red",
+     "cue": "Measured in"
+    }
+   ],
+   "narration": "Measured in US dollars, World Bank data show Zimbabwe's economy fell from about 8.6 billion dollars in 1996 to about 4.4 billion in 2008. It roughly halved.",
+   "title": "Zimbabwe's economy",
+   "subtitle": "GDP, billion US dollars (current)",
+   "axis_fmt": "${:.0f}bn",
+   "marks": [
+    {
+     "year": 1996,
+     "label": "$8.6bn",
+     "cue": "about 8.6"
+    },
+    {
+     "year": 2008,
+     "label": "2008: $4.4bn",
+     "cue": "to about 4.4"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) · CC BY 4.0"
+  },
+  {
+   "type": "statement",
+   "chapter": "The dollar fix",
+   "bg": "dark",
+   "narration": "In April 2009, Zimbabwe gave up. It stopped using its own currency and let people use foreign money, mostly the US dollar. Almost overnight, hyperinflation stopped.",
+   "text": "Hyperinflation stopped",
+   "text_cue": "Almost overnight",
+   "sub": "April 2009: foreign currency instead",
+   "sub_cue": "It stopped",
+   "icon": "chart_up",
+   "source": "Source: Wikipedia, 'Hyperinflation in Zimbabwe'"
+  },
+  {
+   "type": "line",
+   "chapter": "The dollar fix",
+   "lines": [
+    {
+     "key": "ZW_GDP",
+     "label": "GDP",
+     "color": "green",
+     "cue": "With stable"
+    }
+   ],
+   "narration": "With stable money, shops filled up again and the economy grew. By 2015, it was about twenty billion dollars, more than four times its 2008 low.",
+   "title": "Zimbabwe's economy",
+   "subtitle": "GDP, billion US dollars (current)",
+   "axis_fmt": "${:.0f}bn",
+   "marks": [
+    {
+     "year": 2009,
+     "label": "dollars adopted",
+     "cue": "With stable"
+    },
+    {
+     "year": 2015,
+     "label": "$20bn",
+     "cue": "By 2015"
+    }
+   ],
+   "draw_secs": 2.5,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The dollar fix",
+   "emblem": "dollar",
+   "narration": "In 2015, the central bank formally retired the old money. Anyone still holding Zimbabwe dollars could swap them at a rate of 35 quadrillion to one US dollar.",
+   "kicker": "2015 · OFFICIAL SWAP RATE",
+   "value": 35,
+   "prefix": "Z$",
+   "suffix": " quadrillion",
+   "decimals": 0,
+   "value_cue": "35 quadrillion",
+   "caption": "for one US dollar",
+   "color": "navy",
+   "source": "Source: The Conversation, 'Zimbabwe ditches its dollar, ending an economic era' (June 2015)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The dollar fix",
+   "emblem": "dollar",
+   "narration": "And that one hundred trillion dollar note? By June 2015 its official value was about forty US cents. Today, collectors pay far more than that for one, as a souvenir of the madness.",
+   "kicker": "THE Z$100 TRILLION NOTE · JUNE 2015",
+   "value": 0.4,
+   "prefix": "US$",
+   "decimals": 2,
+   "value_cue": "about forty",
+   "caption": "its official value",
+   "color": "green",
+   "source": "Source: Wikipedia, 'Zimbabwean one hundred trillion dollar note' (citing BBC News)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The story isn't over",
+   "narration": "But dollars have a cost: a country that uses them cannot print them. In 2019, Zimbabwe brought back its own dollar, and inflation soon returned. In 2024, it launched yet another currency, the ZiG, backed partly by gold.",
+   "events": [
+    {
+     "year": "2009",
+     "label": "US dollar era",
+     "cue": "But dollars"
+    },
+    {
+     "year": "2019",
+     "label": "Zimbabwe dollar returns",
+     "cue": "In 2019"
+    },
+    {
+     "year": "2024",
+     "label": "the ZiG, partly gold-backed",
+     "cue": "In 2024",
+     "hot": true
+    }
+   ],
+   "source": "Sources: Wikipedia, 'Hyperinflation in Zimbabwe'; Wikipedia, 'Zimbabwean dollar (2019–2024)'"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Zimbabwe get a one hundred trillion dollar note? An unbudgeted payout and a foreign war blew a hole in the budget. Farm seizures wrecked the country's biggest earner. And the gap was filled by printing money, until the money meant nothing.",
+   "title": "How Zimbabwe broke its money",
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Spending",
+     "sub": "payouts and a war, unfunded",
+     "cue": "An unbudgeted"
+    },
+    {
+     "icon": "house",
+     "title": "Farms",
+     "sub": "seized, output collapsed",
+     "cue": "Farm seizures"
+    },
+    {
+     "icon": "coin",
+     "title": "Printing",
+     "sub": "until money meant nothing",
+     "cue": "And the gap"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. If you lived in a country with a shaky currency, would you keep your savings in local money, or in US dollars? Tell us in the comments, and follow Median World for more.",
+   "line": "Money only works if people trust it.",
+   "ask": "Local money or dollars? Tell us in the comments.",
+   "ask_cue": "If you lived",
+   "button_cue": "and follow"
+  }
+ ]
+}

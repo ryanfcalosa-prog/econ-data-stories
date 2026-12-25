@@ -65,8 +65,8 @@ def spaced(d, xy, s, font, fill, track=4, anchor="l"):
         d.text((x, y), c, font=font, fill=fill, anchor="lm"); x += d.textlength(c, font=font) + track
 
 
-def fade_text(d, xy, s, font, fill, anchor="la", a=1.0, base=BG):
-    if a > 0: d.text(xy, s, font=font, fill=mixc(base, fill, a), anchor=anchor)
+def fade_text(d, xy, s, font, fill, anchor="la", a=1.0, base=None):
+    if a > 0: d.text(xy, s, font=font, fill=mixc(BG if base is None else base, fill, a), anchor=anchor)
 
 
 def wrap(d, s, font, width):
@@ -97,14 +97,18 @@ def arc_point(p0, p1, u, lift=180):
 
 
 # ---------- icons (centre c, half-size s) ----------
-def icon(d, kind, c, s, col=NAVY, bg=BG):
+def icon(d, kind, c, s, col=None, bg=None):
+    col = NAVY if col is None else col; bg = BG if bg is None else bg
+    if s < 6: return
     x, y = c
+    if kind in ("house", "bank", "people", "yen", "dollar", "island", "burger") or kind.startswith("flag_"):
+        return emblem(d, kind, c, s)
     if kind == "box":
         d.rounded_rectangle((x - s, y - s, x + s, y + s), max(2, s // 5), fill=col)
         d.line((x - s, y - s * 0.3, x + s, y - s * 0.3), fill=bg, width=max(2, s // 8))
     elif kind == "coin":
         d.ellipse((x - s, y - s, x + s, y + s), fill=ORANGE if col == NAVY else col, outline=(200, 100, 40), width=max(2, s // 7))
-        d.text((x, y + 1), "€", font=F("Inter-Bold", int(s * 1.2)), fill=WHITE, anchor="mm")
+        d.text((x, y + 1), "$", font=F("Inter-Bold", int(s * 1.2)), fill=WHITE, anchor="mm")
     elif kind == "doc":
         d.polygon([(x - s * .75, y - s), (x + s * .4, y - s), (x + s * .75, y - s * .65), (x + s * .75, y + s), (x - s * .75, y + s)], fill=col)
         for k in range(3):
@@ -137,6 +141,73 @@ def icon(d, kind, c, s, col=NAVY, bg=BG):
         for sx in (-1, 1):
             d.pieslice((x + sx * s - s * .45, y - s * .3, x + sx * s + s * .45, y + s * .5), 0, 180, fill=col)
         d.rectangle((x - s * .5, y + s * .9, x + s * .5, y + s), fill=col)
+
+
+def emblem(d, kind, c, s):
+    """Large picture for the empty half of a big-number scene. Flags are simple geometric ones."""
+    if s < 6: return
+    x, y = c
+    if kind == "flag_nr":
+        w, h = s * 1.5, s
+        d.rounded_rectangle((x - w, y - h, x + w, y + h), 18, fill=(0, 43, 127))
+        d.rectangle((x - w, y - h * .08, x + w, y + h * .08), fill=(255, 196, 37))
+        sx, sy, R = x - w * .55, y + h * .5, h * .28
+        d.polygon([(sx + (R if k % 2 == 0 else R * .45) * math.cos(math.pi * k / 12 - math.pi / 2),
+                    sy + (R if k % 2 == 0 else R * .45) * math.sin(math.pi * k / 12 - math.pi / 2)) for k in range(24)], fill=WHITE)
+        return
+    if kind == "flag_ch":
+        d.rounded_rectangle((x - s, y - s, x + s, y + s), 18, fill=(213, 43, 30))
+        a, b = s * .62, s * .2
+        d.rectangle((x - b, y - a, x + b, y + a), fill=WHITE); d.rectangle((x - a, y - b, x + a, y + b), fill=WHITE)
+        return
+    if kind == "burger":
+        bun, dark_bun = (226, 160, 74), (196, 128, 52)
+        d.chord((x - s, y - s * .95, x + s, y + s * .45), 180, 360, fill=bun)            # top bun
+        for k in range(5): sx = x - s * .55 + k * s * .27; d.ellipse((sx, y - s * .7, sx + s * .09, y - s * .62), fill=(250, 232, 190))
+        d.rounded_rectangle((x - s * 1.05, y - s * .3, x + s * 1.05, y - s * .12), int(s * .09), fill=GREEN)   # lettuce
+        d.rounded_rectangle((x - s * .95, y - s * .14, x + s * .95, y + s * .12), int(s * .12), fill=(242, 190, 50))  # cheese
+        d.rounded_rectangle((x - s, y + s * .08, x + s, y + s * .36), int(s * .14), fill=(110, 62, 40))   # patty
+        d.rounded_rectangle((x - s, y + s * .38, x + s, y + s * .7), int(s * .16), fill=dark_bun)          # bottom bun
+        return
+    if kind.startswith("flag_"):
+        w, h = s * 1.5, s
+        code = kind[5:]
+        d.rounded_rectangle((x - w, y - h, x + w, y + h), 18, fill=WHITE, outline=EDGE, width=4)
+        if code == "jp": d.ellipse((x - h * .6, y - h * .6, x + h * .6, y + h * .6), fill=(188, 0, 45))
+        elif code == "us":
+            for k in range(7): d.rectangle((x - w, y - h + k * 2 * h / 6.5, x + w, y - h + k * 2 * h / 6.5 + h / 6.5), fill=(178, 34, 52))
+            d.rectangle((x - w, y - h, x, y), fill=(60, 59, 110))
+        return
+    if kind == "island":
+        d.ellipse((x - s * 1.4, y + s * .35, x + s * 1.4, y + s * .75), fill=(120, 170, 220))
+        d.polygon([(x - s * 1.1, y + s * .5), (x - s * .7, y - s * .1), (x - s * .2, y - s * .35), (x + s * .5, y - s * .3),
+                   (x + s, y), (x + s * 1.15, y + s * .5)], fill=(214, 190, 140))
+        d.polygon([(x - s * .6, y - s * .05), (x - s * .15, y - s * .3), (x + s * .45, y - s * .25), (x + s * .75, y + s * .05)], fill=(160, 150, 130))
+        for px in (-0.95, 0.95):
+            d.line((x + px * s, y + s * .45, x + px * s * .9, y - s * .25), fill=(110, 80, 50), width=max(3, s // 18))
+            d.ellipse((x + px * s * .9 - s * .22, y - s * .4, x + px * s * .9 + s * .22, y - s * .15), fill=GREEN)
+        return
+    if kind == "yen":
+        d.ellipse((x - s, y - s, x + s, y + s), fill=ORANGE, outline=(200, 100, 40), width=8)
+        d.text((x, y + 4), "¥", font=F("InterDisplay-Black", int(s * 1.3)), fill=WHITE, anchor="mm"); return
+    if kind == "dollar":
+        d.ellipse((x - s, y - s, x + s, y + s), fill=GREEN)
+        d.text((x, y + 4), "$", font=F("InterDisplay-Black", int(s * 1.3)), fill=WHITE, anchor="mm"); return
+    if kind == "house":
+        d.polygon([(x - s, y - s * .1), (x, y - s), (x + s, y - s * .1)], fill=NAVY)
+        d.rectangle((x - s * .75, y - s * .1, x + s * .75, y + s * .9), fill=NAVY)
+        d.rectangle((x - s * .2, y + s * .35, x + s * .2, y + s * .9), fill=BG); return
+    if kind == "bank":
+        d.polygon([(x - s, y - s * .45), (x, y - s), (x + s, y - s * .45)], fill=NAVY)
+        for k in range(4): xx = x - s * .8 + k * s * .53; d.rectangle((xx, y - s * .35, xx + s * .22, y + s * .7), fill=NAVY)
+        d.rectangle((x - s, y + s * .75, x + s, y + s * .95), fill=NAVY); return
+    if kind == "people":
+        for k, dx in enumerate((-0.8, 0, 0.8)):
+            sz = s * (0.42 if k != 1 else 0.5); xx = x + dx * s
+            d.ellipse((xx - sz * .55, y - sz * 1.6, xx + sz * .55, y - sz * .5), fill=NAVY)
+            d.rounded_rectangle((xx - sz, y - sz * .35, xx + sz, y + sz * 1.6), int(sz * .6), fill=NAVY)
+        return
+    icon(d, kind, c, s, NAVY, BG)
 
 
 def tower_block(d, x, base, w, h, color):
@@ -224,15 +295,21 @@ def t_big_number(img, d, c, t):
             if t > 0.6:
                 p = ((t - 0.6 - k * 0.7) % 1.6) / 1.6; r = 20 + 90 * p
                 d.ellipse((p0[0] - r, p0[1] - r, p0[0] + r, p0[1] + r), outline=mixc(BG, GREEN, 1 - p), width=4)
+    if not s.get("map") and s.get("emblem"):
+        k = back((t - 0.1) / 0.7)
+        if k > 0:
+            cx, cy, r = 1430, 520, 300 * clamp(k, 0, 1.15)
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=mixc(BG, NAVY, 0.07))
+            emblem(d, s["emblem"], (cx, cy + math.sin(t * 1.8) * 8), int(170 * clamp(k, 0, 1.15)))
     col = COLORS.get(s.get("color", "red"), RED)
     spaced(d, (100, 300), s.get("kicker", ""), F("Inter-Bold", 34), mixc(BG, NAVY, eo((t - 0.2) / 0.5)), track=6)
     t0 = c.cue(s.get("value_cue"), 0.3)
     v = s["value"] * eo((t - t0) / 1.8)
     txt = f"{s.get('prefix', '')}{v:,.{s.get('decimals', 0)}f}{s.get('suffix', '')}"
     size = 270
-    while d.textlength(txt, font=F("InterDisplay-Black", size)) > (760 if s.get("map") else 1700) and size > 120: size -= 10
+    while d.textlength(txt, font=F("InterDisplay-Black", size)) > (760 if s.get("map") or s.get("emblem") else 1700) and size > 120: size -= 10
     d.text((90, 520), txt, font=F("InterDisplay-Black", size), fill=mixc(BG, col, eo((t - t0) / 0.3)), anchor="lm")
-    fade_text(d, (100, 700), s.get("caption", ""), F("Inter-Medium", 44), NAVY, a=eo((t - max(1.4, c.cue(s.get("caption_cue"), 0))) / 0.5))
+    fade_text(d, (100, 700), s.get("caption", ""), F("Inter-Medium", 52), NAVY, a=eo((t - max(1.4, c.cue(s.get("caption_cue"), 0))) / 0.5))
     if s.get("pill"):
         a3 = eo((t - c.cue(s.get("pill_cue"), 2.0)) / 0.35)
         if a3 > 0:
@@ -248,7 +325,7 @@ def t_before_after(img, d, c, t):
     if a > 0:
         rrect(d, (160, y, 820, y + 420), 28, fill=mixc(BG, WHITE, a), outline=mixc(BG, EDGE, a), width=3)
         spaced(d, (490, y + 70), s["before_label"], F("Inter-Bold", 30), mixc(BG, GREY, a), track=5, anchor="m")
-        d.text((490, y + 230), f"{s['before_value']:.{dec}f}{suf}", font=F("InterDisplay-Black", 190), fill=mixc(BG, NAVY, a), anchor="mm")
+        d.text((490, y + 230), f"{s['before_value']:,.{dec}f}{suf}", font=F("InterDisplay-Black", 190), fill=mixc(BG, NAVY, a), anchor="mm")
         fade_text(d, (490, y + 360), s.get("caption", ""), F("Inter-Medium", 32), GREY, "mm", a, WHITE)
         k = eo((t - t2) / 0.45)
         if k > 0 and s.get("strike", True): d.line((250, y + 240, 250 + 480 * k, y + 215), fill=RED, width=14)
@@ -263,7 +340,7 @@ def t_before_after(img, d, c, t):
         if k > 0.6:
             spaced(d, (cx, cy - 150), s["after_label"], F("Inter-Bold", 30), SOFT, track=5, anchor="m")
             v = lerp(s["before_value"], s["after_value"], eo((t - t3) / 1.4))
-            d.text((cx, cy + 10), f"{s.get('after_prefix', '')}{v:.{dec}f}{suf}", font=F("InterDisplay-Black", 190), fill=RED, anchor="mm")
+            d.text((cx, cy + 10), f"{s.get('after_prefix', '')}{v:,.{dec}f}{suf}", font=F("InterDisplay-Black", 190), fill=RED, anchor="mm")
             fade_text(d, (cx, cy + 150), s.get("after_note", ""), F("Inter-Medium", 34), (210, 216, 230), "mm",
                       eo((t - max(t3 + 0.8, c.cue(s.get("after_note_cue"), 0))) / 0.5), NAVY)
     if s.get("intro") and t < t1:
@@ -274,8 +351,8 @@ def t_before_after(img, d, c, t):
 def t_bars(img, d, c, t):
     s = c.s; rows = s["rows"]; n = len(rows)
     d.text((100, 200), s["title"], font=F("serif", 84), fill=NAVY, anchor="ls")
-    fade_text(d, (102, 250), s.get("subtitle", ""), F("Inter-Medium", 32), GREY)
-    lf = F("Inter-Bold", 50)
+    fade_text(d, (102, 255), s.get("subtitle", ""), F("Inter-Medium", 38), GREY)
+    lf = F("Inter-Bold", 56)
     lw = max(d.textlength(r["label"], font=lf) for r in rows)
     x0 = 100 + lw + 40; span = 1560 - x0
     gap = min(190, 620 / max(n, 1)); top = 330 + gap / 2 + (620 - gap * n) / 2
@@ -338,8 +415,8 @@ def t_cards(img, d, c, t):
         d.ellipse((x + cw / 2 - 80, y + 50, x + cw / 2 + 80, y + 210), fill=mixc(BG, BG, a))
         icon(d, it["icon"], (x + cw / 2, y + 130), int(52 * back(a) if a < 1 else 52), NAVY, BG)
         d.text((x + cw / 2, y + 290), it["title"], font=F("serif", 56), fill=mixc(WHITE, NAVY, a), anchor="mm")
-        for j, ln in enumerate(wrap(d, it.get("sub", ""), F("Inter-Medium", 30), cw - 60)):
-            d.text((x + cw / 2, y + 360 + j * 40), ln, font=F("Inter-Medium", 30), fill=mixc(WHITE, GREY, a), anchor="mm")
+        for j, ln in enumerate(wrap(d, it.get("sub", ""), F("Inter-Medium", 34), cw - 50)):
+            d.text((x + cw / 2, y + 360 + j * 44), ln, font=F("Inter-Medium", 34), fill=mixc(WHITE, GREY, a), anchor="mm")
         if i < n - 1 and a > 0.9:
             d.text((x + cw + gap / 2, 600), "›", font=F("Inter-Bold", 60), fill=EDGE, anchor="mm")
 
@@ -403,7 +480,7 @@ def t_map_flow(img, d, c, t):
         f = F("serif", 96)
         while d.textlength(cd["title"], font=f) > 620: f = F("serif", f.size - 6)
         d.text((130, y + 140), cd["title"], font=f, fill=mixc(BG, NAVY, a), anchor="lm")
-        fade_text(d, (130, y + 210), cd.get("sub", ""), F("Inter-Medium", 28), GREY, a=a, base=WHITE)
+        fade_text(d, (130, y + 208), cd.get("sub", ""), F("Inter-Medium", 30), GREY, a=a, base=WHITE)
 
 
 def t_flow(img, d, c, t):
@@ -447,17 +524,20 @@ def t_timeline(img, d, c, t):
         yy = y - 110 if up else y + 110
         d.line((x, y + (-r if up else r), x, yy + (40 if up else -40)), fill=mixc(BG, EDGE, aa), width=3)
         d.text((x, yy - (60 if up else -10)), e["year"], font=F("InterDisplay-Black", 72), fill=mixc(BG, col, aa), anchor="mm")
-        lines = wrap(d, e["label"], F("Inter-Medium", 32), 340)
+        lines = wrap(d, e["label"], F("Inter-Medium", 38), 360)
         by = yy + (10 if up else 70)
         if up: by = yy - 130 - 40 * (len(lines) - 1)
         for j, ln in enumerate(lines):
-            d.text((x, by + j * 40), ln, font=F("Inter-Medium", 32), fill=mixc(BG, GREY if not e.get("hot") else RED, aa), anchor="mm")
+            d.text((x, by + j * 46), ln, font=F("Inter-Medium", 38), fill=mixc(BG, GREY if not e.get("hot") else RED, aa), anchor="mm")
 
 
 def t_line(img, d, c, t):
-    s = c.s; ser = {int(k): v for k, v in c.story["series"][s["series_key"]].items()}; yrs = sorted(ser)
+    s = c.s
+    if s.get("lines"):
+        return t_multiline(img, d, c, t)
+    ser = {int(k): v for k, v in c.story["series"][s["series_key"]].items()}; yrs = sorted(ser)
     d.text((100, 190), s["title"], font=F("serif", 80), fill=NAVY, anchor="ls")
-    fade_text(d, (102, 240), s.get("subtitle", ""), F("Inter-Medium", 30), GREY)
+    fade_text(d, (102, 245), s.get("subtitle", ""), F("Inter-Medium", 36), GREY)
     x0, x1, y0, y1 = 170, 1500, 930, 320
     vmax = max(ser.values()) * 1.08; step = 10 ** int(math.log10(vmax)) * (2 if vmax / 10 ** int(math.log10(vmax)) < 5 else 5) / 2
     X = lambda yr: x0 + (yr - yrs[0]) / (yrs[-1] - yrs[0]) * (x1 - x0)
@@ -465,9 +545,9 @@ def t_line(img, d, c, t):
     v = 0
     while v <= vmax:
         d.line((x0, Y(v), x1, Y(v)), fill=EDGE, width=1)
-        d.text((x0 - 14, Y(v)), f"{v:,.0f}", font=F("Inter-Regular", 24), fill=GREY, anchor="rm"); v += step
+        d.text((x0 - 14, Y(v)), f"{v:,.0f}", font=F("Inter-Regular", 30), fill=GREY, anchor="rm"); v += step
     for yr in yrs[:: max(1, len(yrs) // 5)]:
-        d.text((X(yr), y0 + 30), str(yr), font=F("Inter-Regular", 24), fill=GREY, anchor="mm")
+        d.text((X(yr), y0 + 34), str(yr), font=F("Inter-Regular", 30), fill=GREY, anchor="mm")
     u = eio(t / 3.2); last = yrs[0] + u * (yrs[-1] - yrs[0])
     pts = [(X(yr), Y(ser[yr])) for yr in yrs if yr <= last]
     i = int(last)
@@ -489,6 +569,49 @@ def t_line(img, d, c, t):
                 d.text((x + 150, 480 + j * 50), ln, font=F("Inter-Bold", 38), fill=BG, anchor="mm")
 
 
+def t_multiline(img, d, c, t):
+    """Several series on one chart, each labelled at its end; `lines`: [{key, label, color, cue}]."""
+    s = c.s; L = s["lines"]
+    sers = [{int(k): v for k, v in c.story["series"][ln["key"]].items()} for ln in L]
+    yrs = sorted(set().union(*[set(x) for x in sers]))
+    d.text((100, 190), s["title"], font=F("serif", 80), fill=NAVY, anchor="ls")
+    fade_text(d, (102, 245), s.get("subtitle", ""), F("Inter-Medium", 36), GREY)
+    x0, x1, y0, y1 = 190, 1560, 930, 400
+    vmax = max(max(x.values()) for x in sers) * 1.08
+    mag = 10 ** int(math.log10(vmax)); step = mag * (2 if vmax / mag < 5 else 5) / 2 if vmax / mag >= 2 else mag / 2
+    X = lambda yr: x0 + (yr - yrs[0]) / (yrs[-1] - yrs[0]) * (x1 - x0)
+    Y = lambda v: y0 - v / vmax * (y0 - y1)
+    fmt = s.get("axis_fmt", "{:,.0f}")
+    v = 0
+    while v <= vmax:
+        d.line((x0, Y(v), x1, Y(v)), fill=mixc(BG, EDGE, 0.8), width=1)
+        d.text((x0 - 14, Y(v)), fmt.format(v), font=F("Inter-Regular", 28), fill=GREY, anchor="rm"); v += step
+    for yr in yrs[:: max(1, len(yrs) // 6)]:
+        d.text((X(yr), y0 + 34), str(yr), font=F("Inter-Regular", 30), fill=GREY, anchor="mm")
+    for ln, ser in zip(L, sers):
+        st = c.cue(ln.get("cue"), 0.2)
+        u = eio((t - st) / s.get("draw_secs", 3.5))
+        if u <= 0: continue
+        ys = sorted(ser); last = ys[0] + u * (ys[-1] - ys[0])
+        pts = [(X(yr), Y(ser[yr])) for yr in ys if yr <= last]
+        i = int(last)
+        if i < ys[-1] and i in ser and i + 1 in ser: pts.append((X(last), Y(lerp(ser[i], ser[i + 1], last - i))))
+        col = COLORS.get(ln.get("color", "navy"), NAVY)
+        if len(pts) > 1: d.line(pts, fill=col, width=8, joint="curve")
+        ex, ey = pts[-1]; d.ellipse((ex - 10, ey - 10, ex + 10, ey + 10), fill=col)
+        lab = ln["label"] + (" " + ln["end_fmt"].format(ser[ys[-1]]) if u >= 1 and ln.get("end_fmt") else "")
+        d.text((ex + 18, ey), lab, font=F("Inter-Bold", 36), fill=col, anchor="lm")
+    for j, an in enumerate(s.get("marks", [])):  # vertical marker at a year, e.g. the peak
+        k = eo((t - c.cue(an.get("cue"), 1)) / 0.5)
+        if k > 0:
+            x = X(an["year"]); top = y1 - 20 + j * 62
+            d.line((x, top, x, y0), fill=mixc(BG, RED, k), width=4)
+            w = 24 + d.textlength(an["label"], font=F("Inter-Bold", 32))
+            bx = x - 4 if x + w < W - 40 else x - w + 4
+            rrect(d, (bx, top - 56, bx + w, top - 4), 12, fill=mixc(BG, RED, k))
+            d.text((bx + 12, top - 30), an["label"], font=F("Inter-Bold", 32), fill=mixc(RED, WHITE, k), anchor="lm")
+
+
 def t_end(img, d, c, t):
     s = c.s; cx, base, w, h = 960, 470, 520, 260
     u = eio(t / 1.2)
@@ -498,10 +621,14 @@ def t_end(img, d, c, t):
     if m > 0: d.line((cx, base - h - 20, cx, base - h - 20 + (h + 40) * m), fill=RED, width=10)
     fade_text(d, (960, 600), "Median World", F("serif", 110), NAVY, "mm", eo((t - 1.2) / 0.5))
     fade_text(d, (960, 760), s.get("line", ""), F("Inter-SemiBold", 46), RED, "mm", eo((t - 0.2) / 0.5))
+    if s.get("ask"):  # invite comments: which country next?
+        a = eo((t - c.cue(s.get("ask_cue"), 2)) / 0.5)
+        fade_text(d, (960, 830), s["ask"], F("Inter-Medium", 38), NAVY, "mm", a)
     k = eo((t - c.cue(s.get("button_cue"), 3)) / 0.5)
     if k > 0:
-        rrect(d, (960 - 260 * k, 840, 960 + 260 * k, 920), 40, fill=NAVY)
-        if k > 0.8: spaced(d, (960, 880), s.get("button", "FOLLOW"), F("Inter-Bold", 30), BG, track=5, anchor="m")
+        by = 900 if s.get("ask") else 840
+        rrect(d, (960 - 260 * k, by, 960 + 260 * k, by + 80), 40, fill=NAVY)
+        if k > 0.8: spaced(d, (960, by + 40), s.get("button", "FOLLOW FOR MORE"), F("Inter-Bold", 30), BG, track=5, anchor="m")
 
 
 TEMPLATES = dict(big_number=t_big_number, before_after=t_before_after, bars=t_bars, statement=t_statement,
@@ -521,8 +648,8 @@ def build(story: dict, speech_secs: list[float]) -> list[Ctx]:
     return out
 
 
-def chrome(d, c, gt, total, prev_chapter):
-    dark = c.s.get("dark", False); fg = BG if dark else NAVY
+def chrome(d, c, gt, total, prev_chapter, dark_theme=False):
+    dark = c.s.get("dark", False) or dark_theme; fg = CREAM0 if dark else NAVY0
     spaced(d, (80, 64), "MEDIAN WORLD", F("Inter-SemiBold", 22), fg, track=5)
     ch = c.s.get("chapter")
     if ch:
@@ -532,17 +659,35 @@ def chrome(d, c, gt, total, prev_chapter):
         wdt = sum(d.textlength(x, font=f) + 4 for x in label)
         x = 1840 - wdt * a
         d.ellipse((x - 26, 58, x - 14, 70), fill=RED)
-        spaced(d, (x, 64), label, f, mixc(NAVY if dark else BG, fg, a), track=4)
+        spaced(d, (x, 64), label, f, mixc(NAVY0 if dark else CREAM0, fg, a), track=4)
     if c.s.get("source"):
-        d.text((80, 1022), c.s["source"], font=F("Inter-Regular", 21), fill=(170, 170, 170) if dark else GREY, anchor="lm")
+        d.text((80, 1020), c.s["source"], font=F("Inter-Regular", 24), fill=(170, 170, 170) if dark else GREY, anchor="lm")
     d.rectangle((0, H - 6, int(W * gt / total), H), fill=RED)
+
+
+CREAM0, NAVY0 = BG, NAVY
+DARK_OK = {"big_number", "statement", "timeline", "bars", "line", "end"}
+
+
+def set_theme(dark: bool):
+    """Dark scenes swap the two brand colours; 'navy' bars turn light blue so they stay visible."""
+    global BG, NAVY
+    BG, NAVY = (NAVY0, CREAM0) if dark else (CREAM0, NAVY0)
+    COLORS["navy"] = (120, 160, 225) if dark else NAVY0
+    for fn in TEMPLATES.values():
+        fn.__globals__["BG"], fn.__globals__["NAVY"] = BG, NAVY
 
 
 def frame(scenes, i, gt, total):
     c = scenes[i]
-    img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
-    TEMPLATES[c.s["type"]](img, d, c, gt - c.start)
-    chrome(d, c, gt, total, scenes[i - 1].s.get("chapter") if i else None)
+    dark = c.s.get("bg") == "dark" and c.s["type"] in DARK_OK
+    set_theme(dark)
+    try:
+        img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
+        TEMPLATES[c.s["type"]](img, d, c, gt - c.start)
+        chrome(d, c, gt, total, scenes[i - 1].s.get("chapter") if i else None, dark)
+    finally:
+        set_theme(False)
     return img
 
 
@@ -614,7 +759,13 @@ def validate(story: dict) -> list[str]:
             cues += [x.get("cue") for x in s.get(lst, []) if x.get("cue")]
         for cu in cues:
             if cu not in s.get("narration", ""): probs.append(f"scene {i}: cue {cu!r} not in narration")
-        if s["type"] == "line" and s.get("series_key") not in story.get("series", {}):
+        if s["type"] == "line" and s.get("lines"):
+            miss = [ln["key"] for ln in s["lines"] if ln["key"] not in story.get("series", {})]
+            if miss: probs.append(f"scene {i}: series {miss} missing")
+            cues += [ln.get("cue") for ln in s["lines"] if ln.get("cue")] + [m.get("cue") for m in s.get("marks", []) if m.get("cue")]
+            for cu in cues:
+                if cu not in s.get("narration", ""): probs.append(f"scene {i}: cue {cu!r} not in narration")
+        elif s["type"] == "line" and s.get("series_key") not in story.get("series", {}):
             probs.append(f"scene {i}: series {s.get('series_key')!r} missing")
     if not story.get("scenes") or story["scenes"][-1].get("type") != "end":
         probs.append("last scene must be type 'end'")
@@ -660,7 +811,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("story"); ap.add_argument("out")
     ap.add_argument("--stills", default=None); ap.add_argument("--work", default="/tmp/motion-work")
+    ap.add_argument("--seed", type=int, default=7)
     a = ap.parse_args()
     cfg = settings()
     st = json.loads(Path(a.story).read_text())
-    print(render(st, Path(a.out), cfg["voice"], Path(a.work), Path(a.stills) if a.stills else None))
+    st = st.get("motion", st)  # a queue item or a bare story
+    print(render(st, Path(a.out), cfg["voice"], Path(a.work), Path(a.stills) if a.stills else None, seed=a.seed))

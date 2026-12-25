@@ -1,0 +1,545 @@
+{
+ "meta": {
+  "title": "How Norway Turned Oil Into a $2 Trillion Fund",
+  "description": "Norway has about 5.5 million people and a savings account worth more than 21 trillion kroner, roughly $2 trillion. How Ekofisk, a 78% tax, a fund that invests only abroad and a 3% spending rule turned oil into the world's biggest sovereign wealth fund.",
+  "tags": [
+   "norway",
+   "oil fund",
+   "sovereign wealth fund",
+   "norway oil",
+   "government pension fund global",
+   "nbim",
+   "resource curse",
+   "dutch disease",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Norway saves its oil money abroad and spends about 3% a year. Keep pumping to grow the fund, or leave the oil in the ground? Which country should we explain next?"
+ },
+ "sources": [
+  "NBIM, 'Strong return in 2025' (press release, 2026) https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/strong-return-in-2025/",
+  "NBIM, 'The history' (nbim.no) https://www.nbim.no/en/the-fund/about-the-fund/the-history/",
+  "NBIM, 'The fund in brief' (nbim.no) https://www.nbim.no/en/the-fund/about-the-fund/",
+  "Norsk Petroleum, 'Management of revenues' (Norwegian government) https://www.norskpetroleum.no/en/economy/management-of-revenues/",
+  "Norsk Petroleum, 'The petroleum tax system' https://norskpetroleum.no/en/economy/petroleum-tax",
+  "Government of Norway, 'The Norwegian Fiscal Policy Framework' https://www.regjeringen.no/en/topics/the-economy/national-budget/id418083/",
+  "Government of Norway, National Budget 2026 (Meld. St. 1, 2025–2026), section 3.1 https://www.regjeringen.no/en/documents/meld.-st.-1-2025-2026/id3126584/?ch=3",
+  "NBIM, 'Negative returns in a challenging year' (2023) https://www.nbim.no/en/news-and-insights/the-press/press-releases/2023/negative-returns-in-a-challenging-year/",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "series": {
+  "NO_PC": {
+   "1970": 3.3,
+   "1971": 3.7,
+   "1972": 4.4,
+   "1973": 5.7,
+   "1974": 6.8,
+   "1975": 8.2,
+   "1976": 8.9,
+   "1977": 10.2,
+   "1978": 11.4,
+   "1979": 13.0,
+   "1980": 15.7,
+   "1981": 15.5,
+   "1982": 15.2,
+   "1983": 14.9,
+   "1984": 14.9,
+   "1985": 15.7,
+   "1986": 18.8,
+   "1987": 22.4,
+   "1988": 24.1,
+   "1989": 24.2,
+   "1990": 28.1,
+   "1991": 28.4,
+   "1992": 30.3,
+   "1993": 27.8,
+   "1994": 29.1,
+   "1995": 34.7,
+   "1996": 37.1,
+   "1997": 36.3,
+   "1998": 34.5,
+   "1999": 36.2,
+   "2000": 38.0,
+   "2001": 38.5,
+   "2002": 43.0,
+   "2003": 50.2,
+   "2004": 57.9,
+   "2005": 67.4,
+   "2006": 75.0,
+   "2007": 86.6,
+   "2008": 99.0,
+   "2009": 81.9,
+   "2010": 90.0,
+   "2011": 103.5,
+   "2012": 104.6,
+   "2013": 106.3,
+   "2014": 100.4,
+   "2015": 77.2,
+   "2016": 73.2,
+   "2017": 78.8,
+   "2018": 85.6,
+   "2019": 79.3,
+   "2020": 71.1,
+   "2021": 96.4,
+   "2022": 113.1,
+   "2023": 91.0,
+   "2024": 89.9
+  },
+  "SE_PC": {
+   "1970": 4.7,
+   "1971": 5.1,
+   "1972": 6.0,
+   "1973": 7.3,
+   "1974": 8.1,
+   "1975": 10.1,
+   "1976": 10.9,
+   "1977": 11.4,
+   "1978": 12.6,
+   "1979": 14.9,
+   "1980": 17.1,
+   "1981": 15.6,
+   "1982": 13.7,
+   "1983": 12.6,
+   "1984": 13.1,
+   "1985": 13.6,
+   "1986": 18.0,
+   "1987": 21.8,
+   "1988": 24.5,
+   "1989": 25.6,
+   "1990": 30.5,
+   "1991": 31.8,
+   "1992": 32.8,
+   "1993": 24.4,
+   "1994": 26.0,
+   "1995": 30.3,
+   "1996": 33.0,
+   "1997": 30.3,
+   "1998": 30.6,
+   "1999": 31.0,
+   "2000": 29.6,
+   "2001": 27.3,
+   "2002": 30.0,
+   "2003": 37.3,
+   "2004": 42.8,
+   "2005": 43.4,
+   "2006": 46.5,
+   "2007": 53.6,
+   "2008": 55.8,
+   "2009": 46.7,
+   "2010": 52.5,
+   "2011": 60.4,
+   "2012": 57.7,
+   "2013": 60.8,
+   "2014": 59.6,
+   "2015": 51.2,
+   "2016": 51.7,
+   "2017": 53.2,
+   "2018": 54.0,
+   "2019": 51.6,
+   "2020": 52.6,
+   "2021": 60.6,
+   "2022": 54.8,
+   "2023": 55.0,
+   "2024": 57.7
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "A country with a fortune",
+   "bg": "dark",
+   "emblem": "bank",
+   "narration": "Norway has about five and a half million people, and a savings account worth more than twenty-one trillion kroner. That is roughly two trillion US dollars.",
+   "kicker": "NORWAY · OIL FUND, END OF 2025",
+   "value": 21268,
+   "prefix": "NOK ",
+   "suffix": " bn",
+   "decimals": 0,
+   "caption": "market value, 31 December 2025",
+   "pill": "≈ US$2 TRILLION",
+   "pill_cue": "That is roughly",
+   "color": "green",
+   "source": "Source: NBIM, 'Strong return in 2025' (press release, 2026)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "A country with a fortune",
+   "emblem": "people",
+   "narration": "Split across everyone registered in the country, that comes to about 3.8 million kroner per person, well over 350,000 dollars each. It is the world's biggest sovereign wealth fund, and it was built from oil.",
+   "kicker": "PER REGISTERED PERSON · 2025",
+   "value": 3.8,
+   "prefix": "NOK ",
+   "suffix": " million",
+   "decimals": 1,
+   "value_cue": "about 3.8",
+   "caption": "fund value divided by population",
+   "color": "navy",
+   "source": "Source: Norsk Petroleum, 'Management of revenues' (Norwegian government)"
+  },
+  {
+   "type": "statement",
+   "chapter": "A country with a fortune",
+   "narration": "Plenty of countries have found oil. Many of them ended up with debt, corruption, or a crash when prices fell. So what did Norway do differently?",
+   "text": "Why Norway?",
+   "text_cue": "So what",
+   "sub": "oil made many countries poorer",
+   "sub_cue": "Many of them",
+   "icon": "magnifier"
+  },
+  {
+   "type": "bars",
+   "chapter": "Before the oil",
+   "narration": "Start with this. In 1970, Norway was not the rich one in Scandinavia. Its income per person was about 3,300 dollars, behind Sweden at about 4,700.",
+   "title": "Income per person, 1970",
+   "subtitle": "GDP per person, current US dollars",
+   "max": 5000,
+   "rows": [
+    {
+     "label": "Sweden",
+     "value": 4729,
+     "color": "grey",
+     "fmt": "${:,.0f}",
+     "cue": "behind Sweden"
+    },
+    {
+     "label": "Norway",
+     "value": 3291,
+     "color": "red",
+     "fmt": "${:,.0f}",
+     "cue": "about 3,300"
+    }
+   ],
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Before the oil",
+   "narration": "Then, in 1969, an American company drilling in the North Sea found Ekofisk, Norway's first oil field. Production began in 1971. A year later, Norway created its own state oil company, Statoil.",
+   "events": [
+    {
+     "year": "1969",
+     "label": "Ekofisk discovered",
+     "cue": "in 1969",
+     "hot": true
+    },
+    {
+     "year": "1971",
+     "label": "oil starts flowing",
+     "cue": "Production"
+    },
+    {
+     "year": "1972",
+     "label": "Statoil founded",
+     "cue": "A year later"
+    }
+   ],
+   "source": "Source: NBIM, 'The history' (nbim.no)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The danger",
+   "narration": "But oil money is dangerous. Economists even have a name for one of the risks: Dutch disease, after the Netherlands' gas boom. A flood of export money pushes up the currency and wages, and the country's other industries struggle to compete.",
+   "text": "Dutch disease",
+   "text_cue": "Dutch disease",
+   "sub": "oil money crowds out everything else",
+   "sub_cue": "A flood",
+   "icon": "chart_up"
+  },
+  {
+   "type": "cards",
+   "chapter": "The danger",
+   "narration": "And oil prices swing wildly. A government that spends its oil money as it comes in gets a boom in good years, and painful cuts in bad ones. When the oil runs out, the money stops.",
+   "title": "The oil money trap",
+   "items": [
+    {
+     "icon": "chart_up",
+     "title": "Strong currency",
+     "sub": "other exports suffer",
+     "cue": "And oil"
+    },
+    {
+     "icon": "scale",
+     "title": "Price swings",
+     "sub": "boom, then cuts",
+     "cue": "gets a boom"
+    },
+    {
+     "icon": "box",
+     "title": "It runs out",
+     "sub": "then the money stops",
+     "cue": "When the oil"
+    }
+   ]
+  },
+  {
+   "type": "big_number",
+   "chapter": "Norway's rules",
+   "emblem": "bank",
+   "narration": "Norway's first choice was to take a big share of the profits. Oil companies pay the normal company tax of 22 percent plus a special petroleum tax, so the combined rate on profits is 78 percent.",
+   "kicker": "NORWAY · TAX ON OIL PROFITS",
+   "value": 78,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "78 percent",
+   "caption": "combined marginal rate (22% + special tax)",
+   "color": "navy",
+   "source": "Source: Norsk Petroleum, 'The petroleum tax system'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Norway's rules",
+   "narration": "The second choice was to save it. In 1990, parliament passed a law creating a petroleum fund. The first money arrived in 1996: about two billion kroner. In 1998, a new arm of the central bank started investing it in shares.",
+   "events": [
+    {
+     "year": "1990",
+     "label": "fund law passed",
+     "cue": "In 1990"
+    },
+    {
+     "year": "1996",
+     "label": "first deposit: ~NOK 2 bn",
+     "cue": "The first money",
+     "hot": true
+    },
+    {
+     "year": "1998",
+     "label": "starts buying shares",
+     "cue": "In 1998"
+    }
+   ],
+   "source": "Source: NBIM, 'The history' (nbim.no)"
+  },
+  {
+   "type": "statement",
+   "chapter": "Norway's rules",
+   "bg": "dark",
+   "narration": "The third choice was the clever one. The fund invests only outside Norway. That keeps the flood of oil money from overheating the economy at home, and it protects the country from swings in the price of oil.",
+   "text": "Invest abroad only",
+   "text_cue": "The fund invests",
+   "sub": "keep the oil money out of the home economy",
+   "sub_cue": "That keeps",
+   "icon": "plane",
+   "source": "Source: NBIM, 'The fund in brief' (nbim.no)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Norway's rules",
+   "emblem": "doc",
+   "narration": "The fourth choice was a spending rule. Since 2001, the government may take out, over time, only the fund's expected real return. That was set at 4 percent a year, and lowered to 3 percent in 2017.",
+   "kicker": "THE SPENDING RULE · SINCE 2017",
+   "value": 3,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "lowered to 3",
+   "caption": "of the fund per year, over time (4% from 2001)",
+   "color": "red",
+   "source": "Source: Government of Norway, 'The Norwegian Fiscal Policy Framework'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "What it owns",
+   "emblem": "tower",
+   "narration": "So what does Norway actually own? Shares in around 7,200 companies, from tech giants to banks, plus buildings in major cities. Together, that is almost one and a half percent of all the shares in the world's listed companies.",
+   "kicker": "SHARE OF ALL LISTED SHARES ON EARTH",
+   "value": 1.5,
+   "prefix": "~",
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "almost one and a half",
+   "caption": "in around 7,200 companies",
+   "color": "navy",
+   "source": "Source: NBIM, 'The fund in brief' (nbim.no)"
+  },
+  {
+   "type": "statement",
+   "chapter": "What it owns",
+   "narration": "Since 2004, the fund has also followed ethical guidelines, and it has dropped companies that make certain weapons or cause severe environmental damage.",
+   "text": "Ethical rules",
+   "text_cue": "Since 2004",
+   "sub": "some companies are excluded",
+   "sub_cue": "and it has",
+   "icon": "scale",
+   "source": "Source: NBIM, 'The history' (nbim.no)"
+  },
+  {
+   "type": "bars",
+   "chapter": "How it grew",
+   "narration": "Look at how it grew. About 113 billion kroner in 1998. About 845 billion in 2004. It passed 10,000 billion in 2019, and ended 2025 at more than 21,000 billion.",
+   "title": "Norway's fund, market value",
+   "subtitle": "billion kroner",
+   "max": 22000,
+   "rows": [
+    {
+     "label": "1998",
+     "value": 113,
+     "color": "grey",
+     "fmt": "{:,.0f}",
+     "cue": "About 113"
+    },
+    {
+     "label": "2004",
+     "value": 845,
+     "color": "grey",
+     "fmt": "{:,.0f}",
+     "cue": "About 845"
+    },
+    {
+     "label": "2019",
+     "value": 10000,
+     "color": "navy",
+     "fmt": "{:,.0f}",
+     "cue": "It passed"
+    },
+    {
+     "label": "2025",
+     "value": 21268,
+     "color": "green",
+     "fmt": "{:,.0f}",
+     "cue": "ended 2025"
+    }
+   ],
+   "source": "Sources: NBIM, 'The history' (nbim.no); NBIM, 'Strong return in 2025' (press release, 2026)"
+  },
+  {
+   "type": "bars",
+   "chapter": "How it grew",
+   "narration": "And here is the surprising part. Most of that money did not come from oil. The state put in a net 5,420 billion kroner. Investment returns added more than 13,000 billion.",
+   "title": "Where the fund's value came from",
+   "subtitle": "billion kroner, 1996 to 2025",
+   "max": 14000,
+   "rows": [
+    {
+     "label": "Oil money in",
+     "value": 5420,
+     "color": "grey",
+     "fmt": "{:,.0f}",
+     "cue": "The state put in"
+    },
+    {
+     "label": "Returns",
+     "value": 13457,
+     "color": "green",
+     "fmt": "{:,.0f}",
+     "cue": "Investment returns"
+    }
+   ],
+   "callout": "returns > oil",
+   "callout_cue": "Investment returns",
+   "source": "Source: Norsk Petroleum, 'Management of revenues' (Norwegian government)"
+  },
+  {
+   "type": "before_after",
+   "chapter": "How it grew",
+   "bg": "dark",
+   "narration": "It is not a smooth ride. In 2022, as inflation and war hit markets, the fund lost 1,637 billion kroner, minus 14 percent. In 2025, it gained 2,362 billion, a return of 15 percent.",
+   "before_cue": "In 2022",
+   "strike_cue": "In 2025",
+   "after_cue": "In 2025",
+   "strike": false,
+   "before_label": "2022",
+   "before_value": -14.1,
+   "after_label": "2025",
+   "after_value": 15.1,
+   "suffix": "%",
+   "decimals": 1,
+   "caption": "return in the year",
+   "after_note": "+NOK 2,362 bn",
+   "source": "Sources: NBIM, 'Negative returns in a challenging year' (2023); NBIM, 'Strong return in 2025' (press release, 2026)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "How it is used",
+   "emblem": "doc",
+   "narration": "How much does Norway actually spend? For 2026, the government plans to use about 579 billion kroner from the fund, 2.8 percent of its value. That covers about a quarter of the national budget.",
+   "kicker": "NORWAY · BUDGET 2026",
+   "value": 26.8,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "about a quarter",
+   "caption": "of central government spending, paid by the fund",
+   "pill": "2.8% OF THE FUND",
+   "pill_cue": "2.8 percent",
+   "color": "green",
+   "source": "Source: Government of Norway, National Budget 2026 (Meld. St. 1, 2025–2026), section 3.1"
+  },
+  {
+   "type": "line",
+   "chapter": "How it is used",
+   "lines": [
+    {
+     "key": "NO_PC",
+     "label": "Norway",
+     "color": "red",
+     "cue": "Back in 1970"
+    },
+    {
+     "key": "SE_PC",
+     "label": "Sweden",
+     "color": "navy",
+     "cue": "Back in 1970"
+    }
+   ],
+   "narration": "Back in 1970, Norway was behind Sweden. In 2024, Norway's GDP per person was about 90,000 dollars, against about 58,000 in Sweden. Oil explains much of that, and so does the decision not to waste it.",
+   "title": "Income per person: Norway vs Sweden",
+   "subtitle": "GDP per person, thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 1970,
+     "label": "1970",
+     "cue": "Back in"
+    },
+    {
+     "year": 2024,
+     "label": "2024: $90k vs $58k",
+     "cue": "In 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "statement",
+   "chapter": "The catch",
+   "narration": "There are catches. Norway is still a major oil and gas producer in a world trying to cut emissions. And a fund this big depends on global stock markets, which can fall hard.",
+   "text": "The catch",
+   "text_cue": "There are",
+   "sub": "oil, climate, and market risk",
+   "sub_cue": "Norway is still",
+   "icon": "scale"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Norway turn oil into a two trillion dollar fund? It taxed the profits heavily. It saved the money abroad instead of spending it at home. And it set a strict rule on how much it may take out each year.",
+   "title": "How Norway did it",
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Tax it",
+     "sub": "78% on oil profits",
+     "cue": "It taxed"
+    },
+    {
+     "icon": "plane",
+     "title": "Save it abroad",
+     "sub": "not in the home economy",
+     "cue": "It saved"
+    },
+    {
+     "icon": "scale",
+     "title": "Spend a little",
+     "sub": "about 3% a year",
+     "cue": "And it set"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Now a question for you. Should Norway keep pumping oil to grow the fund, or start leaving it in the ground? And which country should we explain next? Tell us in the comments, and follow Median World for more.",
+   "line": "Keep pumping, or stop?",
+   "ask": "Pump or stop? And which country next?",
+   "ask_cue": "Should Norway",
+   "button_cue": "and follow"
+  }
+ ]
+}

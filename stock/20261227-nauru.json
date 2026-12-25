@@ -1,0 +1,455 @@
+{
+ "meta": {
+  "title": "The Tiny Island That Was Once the 2nd Richest Country on Earth",
+  "description": "In 1975, Nauru, a Pacific island a third the size of Manhattan, had an income of about $50,000 per person, second only to Saudi Arabia by one estimate. Thirty years later it was nearly broke. Phosphate, a trust fund, bad bets, and an unexpected comeback.",
+  "tags": [
+   "nauru",
+   "phosphate",
+   "resource curse",
+   "pacific islands",
+   "sovereign wealth fund",
+   "economic history",
+   "richest countries",
+   "economics explained",
+   "data story",
+   "australia"
+  ],
+  "comment": "Nauru turned phosphate into one of the highest incomes on Earth, then lost most of it. Spend it now or save it for later: what would you do? And which country should we cover next?"
+ },
+ "sources": [
+  "Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes https://devpolicy.org/nauru-riches-to-rags-to-riches-20210412/",
+  "'A Dark History of the World's Smallest Island Nation', The MIT Press Reader https://thereader.mitpress.mit.edu/dark-history-nauru",
+  "Wikipedia, 'Nauru Phosphate Royalties Trust' https://en.wikipedia.org/wiki/Nauru_Phosphate_Royalties_Trust",
+  "Devpolicy Blog, 'Nauru's remarkable recent economic success' (July 2026) https://devpolicy.org/naurus-remarkable-recent-economic-success-20260717/"
+ ],
+ "series": {},
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "The richest island",
+   "bg": "dark",
+   "emblem": "island",
+   "narration": "In 1975, a Pacific island about a third the size of Manhattan had an income of around fifty thousand dollars per person. By one estimate, only Saudi Arabia was richer.",
+   "kicker": "NAURU · INCOME PER PERSON, 1975",
+   "value": 50000,
+   "prefix": "$",
+   "decimals": 0,
+   "caption": "per person (Helen Hughes estimate)",
+   "pill": "2ND ONLY TO SAUDI ARABIA",
+   "pill_cue": "only Saudi",
+   "color": "red",
+   "source": "Source: Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes"
+  },
+  {
+   "type": "statement",
+   "chapter": "The richest island",
+   "narration": "The island is Nauru. Thirty years later, it was nearly broke. Its airline's only plane had been seized, and its proudest building, a tower in Melbourne, had been sold to pay debts. How do you lose a fortune like that?",
+   "text": "Nauru",
+   "text_cue": "The island",
+   "sub": "from second richest to nearly broke",
+   "sub_cue": "Thirty years",
+   "icon": "magnifier",
+   "source": "Source: Wikipedia, 'Nauru Phosphate Royalties Trust'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "An island made of fertilizer",
+   "emblem": "flag_nr",
+   "narration": "Nauru had one great resource: phosphate, a rock used to make fertilizer. About 80 percent of the island is a raised plateau that islanders call Topside, and that is where the phosphate lay.",
+   "kicker": "NAURU · TOPSIDE",
+   "value": 80,
+   "prefix": "~",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "About 80",
+   "caption": "of the island: the phosphate plateau",
+   "color": "navy",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "timeline",
+   "chapter": "An island made of fertilizer",
+   "narration": "In 1899, a geologist named Albert Ellis identified a sample of Nauru rock as rich phosphate. By 1905, a company had a deal with Germany, then the colonial power, to mine it. After the First World War, Australia took over, and mining ran through the British Phosphate Commissioners.",
+   "events": [
+    {
+     "year": "1899",
+     "label": "phosphate identified",
+     "cue": "In 1899"
+    },
+    {
+     "year": "1905",
+     "label": "mining deal with Germany",
+     "cue": "By 1905"
+    },
+    {
+     "year": "WWI",
+     "label": "Australia takes over",
+     "cue": "After the First"
+    },
+    {
+     "year": "1968",
+     "label": "independence",
+     "cue": "British Phosphate",
+     "hot": true
+    }
+   ],
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "big_number",
+   "chapter": "An island made of fertilizer",
+   "bg": "dark",
+   "emblem": "island",
+   "narration": "For decades, the profits mostly went abroad. When Nauru became independent in 1968, about a third of the island had already been strip-mined.",
+   "kicker": "NAURU · BY 1968",
+   "value": 33,
+   "prefix": "~",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "about a third",
+   "caption": "of the island already strip-mined",
+   "color": "red",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The money years",
+   "emblem": "dollar",
+   "narration": "In 1970, Nauru bought the mining operation from Australia for 21 million Australian dollars. From then on, the phosphate money was its own.",
+   "kicker": "1970 · NAURU BUYS THE MINES",
+   "value": 21,
+   "prefix": "A$",
+   "suffix": " million",
+   "decimals": 0,
+   "value_cue": "for 21",
+   "caption": "paid for the mining rights",
+   "color": "navy",
+   "source": "Source: Wikipedia, 'Nauru Phosphate Royalties Trust'"
+  },
+  {
+   "type": "bars",
+   "chapter": "The money years",
+   "narration": "And it was a lot of money. Between 1968 and 2002, phosphate earned about 3.6 billion Australian dollars, with roughly 1.8 billion in profit, for a population of only a few thousand people.",
+   "title": "Phosphate money, 1968 to 2002",
+   "subtitle": "billion Australian dollars",
+   "max": 3.8,
+   "rows": [
+    {
+     "label": "Revenue",
+     "value": 3.6,
+     "color": "navy",
+     "fmt": "A${:.1f}bn",
+     "cue": "3.6 billion"
+    },
+    {
+     "label": "Profit",
+     "value": 1.8,
+     "color": "green",
+     "fmt": "A${:.1f}bn",
+     "cue": "1.8 billion"
+    }
+   ],
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The money years",
+   "bg": "dark",
+   "emblem": "people",
+   "narration": "According to economist Helen Hughes, Nauru's assets at independence came to about half a million dollars per person.",
+   "kicker": "NAURU · ASSETS AT INDEPENDENCE",
+   "value": 500000,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "half a million",
+   "caption": "per person (Helen Hughes estimate)",
+   "color": "green",
+   "source": "Source: Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes"
+  },
+  {
+   "type": "statement",
+   "chapter": "The money years",
+   "narration": "The plan was sensible. Put the phosphate money into a trust fund, and live off the returns once the rock ran out. Norway would later do something similar with oil.",
+   "text": "Save it for later",
+   "text_cue": "Put the",
+   "sub": "a trust fund for when the phosphate ran out",
+   "sub_cue": "and live",
+   "icon": "bank"
+  },
+  {
+   "type": "cards",
+   "chapter": "Where the money went",
+   "narration": "But the money went into risky bets. The trust and the government bought property around the Pacific and beyond, including Nauru House, a skyscraper in Melbourne. Nauru also ran its own airline. And it backed a London musical about Leonardo da Vinci that became a notorious flop.",
+   "title": "Where the money went",
+   "items": [
+    {
+     "icon": "tower",
+     "title": "Nauru House",
+     "sub": "a Melbourne skyscraper",
+     "cue": "Nauru House"
+    },
+    {
+     "icon": "plane",
+     "title": "Air Nauru",
+     "sub": "a national airline",
+     "cue": "its own airline"
+    },
+    {
+     "icon": "box",
+     "title": "Leonardo",
+     "sub": "a London musical flop",
+     "cue": "London musical"
+    }
+   ],
+   "source": "Sources: Wikipedia, 'Nauru Phosphate Royalties Trust'; 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "bars",
+   "chapter": "Where the money went",
+   "narration": "The trust's value was estimated at about 1.3 billion Australian dollars in 1991. By 2004, it was down to around 300 million.",
+   "title": "Nauru Phosphate Royalties Trust",
+   "subtitle": "estimated value, Australian dollars",
+   "max": 1.4,
+   "rows": [
+    {
+     "label": "1991",
+     "value": 1.3,
+     "color": "grey",
+     "fmt": "A${:.1f}bn",
+     "cue": "1.3 billion"
+    },
+    {
+     "label": "2004",
+     "value": 0.3,
+     "color": "red",
+     "fmt": "A${:.1f}bn",
+     "cue": "By 2004"
+    }
+   ],
+   "callout": "−77%",
+   "callout_cue": "down to",
+   "source": "Source: Wikipedia, 'Nauru Phosphate Royalties Trust'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Where the money went",
+   "emblem": "bank",
+   "narration": "What could it have been? Helen Hughes estimated that, invested well, the fund could have grown to about 8 billion Australian dollars by 2004.",
+   "kicker": "WHAT IT COULD HAVE BEEN · 2004",
+   "value": 8,
+   "prefix": "A$",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "about 8",
+   "caption": "if invested well (Hughes estimate)",
+   "color": "green",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "statement",
+   "chapter": "Where the money went",
+   "bg": "dark",
+   "narration": "In the 1990s, Nauru looked for new income. It became an offshore banking centre, licensing around 400 foreign banks by the early 1990s, and it was accused of letting criminal money wash through its system.",
+   "text": "400 offshore banks",
+   "text_cue": "licensing",
+   "sub": "and accusations of money laundering",
+   "sub_cue": "and it was",
+   "icon": "bank",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The crash",
+   "narration": "Then the phosphate ran out. The mines closed in 2003. The government had borrowed against its property, and creditors began selling it. Nauru House was sold in 2004, and in 2005 Air Nauru's only Boeing was seized.",
+   "events": [
+    {
+     "year": "2003",
+     "label": "mines close",
+     "cue": "The mines"
+    },
+    {
+     "year": "2004",
+     "label": "Nauru House sold",
+     "cue": "Nauru House was",
+     "hot": true
+    },
+    {
+     "year": "2005",
+     "label": "airline's only plane seized",
+     "cue": "in 2005"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Nauru Phosphate Royalties Trust'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The crash",
+   "emblem": "people",
+   "narration": "The wealth years also left a health crisis. Diets changed, and today more than two-thirds of Nauruan men and three-quarters of women are obese. About a quarter of adults have diabetes.",
+   "kicker": "NAURU · ADULTS WITH DIABETES",
+   "value": 25,
+   "prefix": "~",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "About a quarter",
+   "caption": "of adults",
+   "pill": "OBESITY: 3 IN 4 WOMEN",
+   "pill_cue": "three-quarters",
+   "color": "red",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The crash",
+   "bg": "dark",
+   "emblem": "island",
+   "narration": "And the land itself was scarred. Since the early 1900s, Nauru has lost at least 80 percent of its original vegetation, much of it on the mined plateau.",
+   "kicker": "NAURU · ORIGINAL VEGETATION LOST",
+   "value": 80,
+   "prefix": "≥",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "at least 80",
+   "caption": "since the early 1900s",
+   "color": "red",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "bars",
+   "chapter": "The crash",
+   "narration": "In 1994, after Nauru took Australia to the International Court of Justice, Australia settled for 57 million Australian dollars, plus 50 million more over twenty years. Britain and New Zealand each added 12 million.",
+   "title": "Compensation for the mining, 1994",
+   "subtitle": "million Australian dollars",
+   "max": 110,
+   "rows": [
+    {
+     "label": "Australia",
+     "value": 107,
+     "color": "navy",
+     "fmt": "A${:.0f}m",
+     "cue": "Australia settled"
+    },
+    {
+     "label": "Britain",
+     "value": 12,
+     "color": "grey",
+     "fmt": "A${:.0f}m",
+     "cue": "Britain"
+    },
+    {
+     "label": "New Zealand",
+     "value": 12,
+     "color": "grey",
+     "fmt": "A${:.0f}m",
+     "cue": "New Zealand"
+    }
+   ],
+   "callout": "57 now + 50 over 20 years",
+   "callout_cue": "plus 50",
+   "source": "Source: 'A Dark History of the World's Smallest Island Nation', The MIT Press Reader"
+  },
+  {
+   "type": "timeline",
+   "chapter": "A new income",
+   "narration": "Nauru's next income came from Australia again, in a very different form. In 2001, it agreed to host an Australian processing centre for asylum seekers. It closed in 2008 and reopened in 2012.",
+   "events": [
+    {
+     "year": "2001",
+     "label": "processing centre opens",
+     "cue": "In 2001",
+     "hot": true
+    },
+    {
+     "year": "2008",
+     "label": "closed",
+     "cue": "It closed"
+    },
+    {
+     "year": "2012",
+     "label": "reopened",
+     "cue": "reopened"
+    }
+   ],
+   "source": "Source: Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes"
+  },
+  {
+   "type": "big_number",
+   "chapter": "A new income",
+   "emblem": "dollar",
+   "narration": "By the Nauru government's own estimate, revenue linked to the centre made up about 58 percent of government income in 2019 and 2020. The Guardian reported the contract was worth about 29 million dollars a month.",
+   "kicker": "NAURU · GOVERNMENT REVENUE, 2019/20",
+   "value": 58,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "about 58",
+   "caption": "linked to the processing centre",
+   "pill": "~$29 MILLION A MONTH",
+   "pill_cue": "The Guardian",
+   "color": "navy",
+   "source": "Source: Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes (Nauru government; The Guardian, 2019)"
+  },
+  {
+   "type": "statement",
+   "chapter": "A new income",
+   "narration": "It is a controversial business, and human rights groups have criticised the centre for years. But financially, it worked. In 2020, the World Bank classed Nauru as a high-income country again.",
+   "text": "High income again",
+   "text_cue": "In 2020",
+   "sub": "World Bank classification, 2020",
+   "sub_cue": "But financially",
+   "icon": "chart_up",
+   "source": "Source: Howes & Surandiran, 'Nauru: riches to rags to riches', Devpolicy Blog (2021), citing Helen Hughes"
+  },
+  {
+   "type": "before_after",
+   "chapter": "A new income",
+   "narration": "This time, Nauru is saving. Its new trust fund grew from about 20 percent of the size of its economy in 2016 to about 100 percent now, according to researchers at the Australian National University.",
+   "before_cue": "from about 20",
+   "strike_cue": "to about 100",
+   "after_cue": "to about 100",
+   "strike": false,
+   "before_label": "2016",
+   "before_value": 20,
+   "after_label": "2026",
+   "after_value": 100,
+   "suffix": "%",
+   "decimals": 0,
+   "caption": "new trust fund, % of GDP",
+   "after_note": "saving, this time",
+   "source": "Source: Devpolicy Blog, 'Nauru's remarkable recent economic success' (July 2026)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Nauru lose its fortune? It depended on one resource that was always going to run out. The savings went into bad investments. And when the rock was gone, there was nothing left to fall back on.",
+   "title": "How Nauru lost a fortune",
+   "items": [
+    {
+     "icon": "box",
+     "title": "One resource",
+     "sub": "phosphate, and it ran out",
+     "cue": "It depended"
+    },
+    {
+     "icon": "tower",
+     "title": "Bad bets",
+     "sub": "property, an airline, a musical",
+     "cue": "The savings"
+    },
+    {
+     "icon": "dollar",
+     "title": "No cushion",
+     "sub": "the trust fund was spent",
+     "cue": "And when"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. If your country found a fortune under its soil, should it spend the money now, or save it for your grandchildren? Tell us in the comments, and follow Median World for more.",
+   "line": "Spend it now, or save it?",
+   "ask": "Spend or save? Tell us in the comments.",
+   "ask_cue": "If your",
+   "button_cue": "and follow"
+  }
+ ]
+}

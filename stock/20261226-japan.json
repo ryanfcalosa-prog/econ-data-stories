@@ -1,0 +1,860 @@
+{
+ "meta": {
+  "title": "Japan Was Supposed to Overtake America. What Happened?",
+  "description": "On the last trading day of 1989, Japan's stock market closed at 38,915. It took 34 years to see that number again. How the Plaza Accord, cheap money and a land bubble lifted Japan, why the crash turned into lost decades, and what the 2024 record means.",
+  "tags": [
+   "japan economy",
+   "japanese bubble",
+   "lost decade",
+   "nikkei",
+   "plaza accord",
+   "bank of japan",
+   "japan vs usa",
+   "economic history",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Japan's stock market needed 34 years to get back to its 1989 peak. Would you have held on, or sold? And which country's rise or fall should we explain next?"
+ },
+ "sources": [
+  "Bloomberg, Japan Times, nippon.com on the Nikkei record (22 Feb 2024)",
+  "nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024) https://www.nippon.com/en/japan-data/h01927/",
+  "Wikipedia, 'Japanese asset price bubble' (Plaza Accord, BoJ discount rate, land prices, bank injections) https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+  "Caballero, Hoshi & Kashyap, Zombie Lending and Depressed Restructuring in Japan, AER 2008",
+  "Ezra F. Vogel, Japan as Number One (1979)",
+  "Bank of Japan, 19 March 2024 policy decision"
+ ],
+ "series": {
+  "JP_PC": {
+   "1970": 2.1,
+   "1971": 2.4,
+   "1972": 3.1,
+   "1973": 4.1,
+   "1974": 4.5,
+   "1975": 4.9,
+   "1976": 5.4,
+   "1977": 6.6,
+   "1978": 9.2,
+   "1979": 9.5,
+   "1980": 9.9,
+   "1981": 10.8,
+   "1982": 10.0,
+   "1983": 10.9,
+   "1984": 11.4,
+   "1985": 12.1,
+   "1986": 17.8,
+   "1987": 21.6,
+   "1988": 26.0,
+   "1989": 25.8,
+   "1990": 26.3,
+   "1991": 30.0,
+   "1992": 32.7,
+   "1993": 37.1,
+   "1994": 40.8,
+   "1995": 44.9,
+   "1996": 39.9,
+   "1997": 36.3,
+   "1998": 32.8,
+   "1999": 37.0,
+   "2000": 39.8,
+   "2001": 34.9,
+   "2002": 33.3,
+   "2003": 35.8,
+   "2004": 38.7,
+   "2005": 38.2,
+   "2006": 36.4,
+   "2007": 36.1,
+   "2008": 40.3,
+   "2009": 41.7,
+   "2010": 45.4,
+   "2011": 49.1,
+   "2012": 49.6,
+   "2013": 41.4,
+   "2014": 39.2,
+   "2015": 35.7,
+   "2016": 40.2,
+   "2017": 39.7,
+   "2018": 40.6,
+   "2019": 41.4,
+   "2020": 41.1,
+   "2021": 41.6,
+   "2022": 35.5,
+   "2023": 35.2,
+   "2024": 33.8
+  },
+  "US_PC": {
+   "1970": 5.2,
+   "1971": 5.6,
+   "1972": 6.1,
+   "1973": 6.7,
+   "1974": 7.2,
+   "1975": 7.8,
+   "1976": 8.6,
+   "1977": 9.5,
+   "1978": 10.6,
+   "1979": 11.7,
+   "1980": 12.6,
+   "1981": 14.0,
+   "1982": 14.4,
+   "1983": 15.5,
+   "1984": 17.1,
+   "1985": 18.2,
+   "1986": 19.1,
+   "1987": 20.0,
+   "1988": 21.4,
+   "1989": 22.9,
+   "1990": 23.9,
+   "1991": 24.3,
+   "1992": 25.4,
+   "1993": 26.4,
+   "1994": 27.7,
+   "1995": 28.7,
+   "1996": 30.0,
+   "1997": 31.5,
+   "1998": 32.9,
+   "1999": 34.5,
+   "2000": 36.3,
+   "2001": 37.1,
+   "2002": 38.0,
+   "2003": 39.5,
+   "2004": 41.7,
+   "2005": 44.1,
+   "2006": 46.3,
+   "2007": 48.1,
+   "2008": 48.6,
+   "2009": 47.2,
+   "2010": 48.6,
+   "2011": 50.0,
+   "2012": 51.7,
+   "2013": 53.3,
+   "2014": 55.2,
+   "2015": 56.8,
+   "2016": 58.0,
+   "2017": 60.0,
+   "2018": 62.9,
+   "2019": 65.2,
+   "2020": 64.5,
+   "2021": 71.4,
+   "2022": 78.0,
+   "2023": 82.6,
+   "2024": 86.2
+  },
+  "JP_SHARE": {
+   "1970": 7.4,
+   "1971": 7.5,
+   "1972": 8.6,
+   "1973": 9.6,
+   "1974": 9.2,
+   "1975": 9.0,
+   "1976": 9.3,
+   "1977": 10.1,
+   "1978": 12.0,
+   "1979": 10.8,
+   "1980": 10.1,
+   "1981": 10.7,
+   "1982": 10.1,
+   "1983": 10.8,
+   "1984": 11.0,
+   "1985": 11.2,
+   "1986": 14.1,
+   "1987": 15.0,
+   "1988": 16.3,
+   "1989": 15.5,
+   "1990": 14.1,
+   "1991": 15.5,
+   "1992": 15.9,
+   "1993": 17.8,
+   "1994": 18.2,
+   "1995": 18.0,
+   "1996": 15.7,
+   "1997": 14.3,
+   "1998": 13.1,
+   "1999": 14.3,
+   "2000": 14.9,
+   "2001": 13.2,
+   "2002": 12.1,
+   "2003": 11.6,
+   "2004": 11.2,
+   "2005": 10.2,
+   "2006": 8.9,
+   "2007": 7.9,
+   "2008": 8.0,
+   "2009": 8.7,
+   "2010": 8.7,
+   "2011": 8.4,
+   "2012": 8.3,
+   "2013": 6.7,
+   "2014": 6.2,
+   "2015": 6.0,
+   "2016": 6.6,
+   "2017": 6.1,
+   "2018": 5.9,
+   "2019": 5.9,
+   "2020": 6.0,
+   "2021": 5.3,
+   "2022": 4.3,
+   "2023": 4.1,
+   "2024": 3.7
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "The peak",
+   "bg": "dark",
+   "emblem": "flag_jp",
+   "narration": "On the last trading day of 1989, Japan's stock market closed at 38,915. It would take thirty-four years to see that number again.",
+   "kicker": "NIKKEI 225 · 29 DEC 1989",
+   "value": 38915,
+   "decimals": 0,
+   "caption": "points at the close",
+   "pill": "34 YEARS TO RETURN",
+   "pill_cue": "It would take",
+   "color": "red",
+   "source": "Source: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The peak",
+   "narration": "At the time, many people thought Japan was about to become the world's leading economy. In 1979, Harvard scholar Ezra Vogel had even written a bestseller called Japan as Number One.",
+   "text": "“Japan as Number One”",
+   "text_cue": "In 1979",
+   "sub": "Ezra Vogel, 1979",
+   "sub_cue": "Harvard",
+   "icon": "chart_up"
+  },
+  {
+   "type": "line",
+   "chapter": "The peak",
+   "lines": [
+    {
+     "key": "JP_PC",
+     "label": "Japan",
+     "color": "red",
+     "cue": "In dollars"
+    },
+    {
+     "key": "US_PC",
+     "label": "USA",
+     "color": "navy",
+     "cue": "In dollars"
+    }
+   ],
+   "narration": "And the numbers seemed to agree. In dollars, Japan's income per person passed America's in the late 1980s. By 1995, it was about 45,000 dollars, against 29,000 in the United States.",
+   "title": "Income per person: Japan vs USA",
+   "subtitle": "GDP per person, thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 1995,
+     "label": "1995: Japan $45k",
+     "cue": "By 1995"
+    }
+   ],
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "bars",
+   "chapter": "The peak",
+   "narration": "Japan's economy, measured in dollars, was about three-quarters the size of America's in 1995, and it made up 18 percent of the whole world economy. Today, that share is under 4 percent.",
+   "title": "Japan's share of the world economy",
+   "subtitle": "percent of world GDP, current US dollars",
+   "max": 20,
+   "rows": [
+    {
+     "label": "1995",
+     "value": 18.0,
+     "color": "red",
+     "fmt": "{:.0f}%",
+     "cue": "18 percent"
+    },
+    {
+     "label": "2024",
+     "value": 3.7,
+     "color": "navy",
+     "fmt": "{:.1f}%",
+     "cue": "Today"
+    }
+   ],
+   "callout": "In dollars: exchange rates matter",
+   "callout_cue": "Today",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "statement",
+   "chapter": "The peak",
+   "narration": "So what happened to the country that was supposed to overtake America? The story starts with a deal in a New York hotel.",
+   "text": "What happened?",
+   "text_cue": "So what",
+   "sub": "it starts in a New York hotel",
+   "sub_cue": "The story",
+   "icon": "magnifier"
+  },
+  {
+   "type": "before_after",
+   "chapter": "How the bubble grew",
+   "narration": "In September 1985, at New York's Plaza Hotel, the big economies agreed to push the US dollar down. America was running large trade deficits, especially with Japan. The yen soared. A dollar bought about 238 yen in 1985, and only about 128 by December 1987.",
+   "before_cue": "A dollar bought",
+   "strike_cue": "and only",
+   "after_cue": "and only",
+   "strike": false,
+   "before_label": "1985",
+   "before_value": 238,
+   "after_label": "DECEMBER 1987",
+   "after_value": 128,
+   "suffix": " ¥",
+   "decimals": 0,
+   "caption": "yen per US dollar",
+   "after_note": "the yen almost doubled in value",
+   "source": "Source: Plaza Accord, September 1985; exchange rates via Wikipedia (Japanese asset price bubble)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "How the bubble grew",
+   "emblem": "yen",
+   "narration": "A strong yen hurt Japan's exporters, so the Bank of Japan cut interest rates to cushion the blow. By February 1987, its discount rate was just 2.5 percent, and it stayed there for more than two years.",
+   "kicker": "BANK OF JAPAN · DISCOUNT RATE",
+   "value": 2.5,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "By February",
+   "caption": "from February 1987 to May 1989",
+   "color": "navy",
+   "pill": "CHEAP MONEY",
+   "pill_cue": "and it stayed",
+   "source": "Source: Bank of Japan discount-rate history (via Wikipedia, 'Japanese asset price bubble')"
+  },
+  {
+   "type": "big_number",
+   "chapter": "How the bubble grew",
+   "emblem": "house",
+   "narration": "Cheap money flowed into land and shares. Between 1985 and 1991, commercial land prices in Japan's six biggest cities rose by about 300 percent.",
+   "kicker": "COMMERCIAL LAND · SIX BIG CITIES",
+   "value": 303,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "rose by",
+   "caption": "price rise, 1985 to 1991",
+   "color": "red",
+   "source": "Source: Japan Real Estate Institute data, via Wikipedia (Japanese asset price bubble)"
+  },
+  {
+   "type": "statement",
+   "chapter": "How the bubble grew",
+   "bg": "dark",
+   "narration": "A famous estimate from the time claimed that the grounds of the Imperial Palace in Tokyo were worth more than all the real estate in California.",
+   "text": "Worth more than California?",
+   "text_cue": "A famous",
+   "sub": "a famous estimate about the Imperial Palace grounds",
+   "sub_cue": "the grounds",
+   "icon": "house",
+   "source": "Source: claim reported in Kozo Yamamura, 'Too Much Stuff' (2018)"
+  },
+  {
+   "type": "cards",
+   "chapter": "How the bubble grew",
+   "narration": "Japanese companies went shopping abroad. In 1989, Sony bought Columbia Pictures, and Mitsubishi Estate bought a controlling stake in New York's Rockefeller Center. Japanese banks were among the most valuable companies on Earth.",
+   "title": "Buying the world, 1989",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Columbia Pictures",
+     "sub": "bought by Sony",
+     "cue": "Sony"
+    },
+    {
+     "icon": "tower",
+     "title": "Rockefeller Center",
+     "sub": "controlling stake: Mitsubishi Estate",
+     "cue": "Mitsubishi"
+    },
+    {
+     "icon": "yen",
+     "title": "Japanese banks",
+     "sub": "among the world's most valuable firms",
+     "cue": "Japanese banks"
+    }
+   ],
+   "source": "Sources: contemporary reporting (1989); Motley Fool list of the largest companies in 1989"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The crash",
+   "bg": "dark",
+   "narration": "Then the Bank of Japan changed course. From May 1989, it raised rates in five steps, reaching 6 percent in August 1990. Stocks peaked that December, and in 1990 alone the Nikkei lost more than 40 percent.",
+   "events": [
+    {
+     "year": "May 1989",
+     "label": "rate hikes begin",
+     "cue": "From May"
+    },
+    {
+     "year": "Dec 1989",
+     "label": "Nikkei peaks at 38,915",
+     "cue": "Stocks peaked",
+     "hot": true
+    },
+    {
+     "year": "1990",
+     "label": "Nikkei falls over 40%",
+     "cue": "in 1990 alone"
+    },
+    {
+     "year": "Aug 1990",
+     "label": "discount rate 6%",
+     "cue": "reaching 6"
+    }
+   ],
+   "source": "Sources: Bank of Japan discount-rate history (via Wikipedia, 'Japanese asset price bubble'); nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The crash",
+   "narration": "By August 1992, the index was down to about 14,300. Land prices began to fall too, and kept falling for years. Banks were left holding loans backed by land that was now worth far less.",
+   "title": "Nikkei 225 at key moments",
+   "subtitle": "index points",
+   "max": 40000,
+   "rows": [
+    {
+     "label": "Dec 1989",
+     "value": 38916,
+     "color": "grey",
+     "fmt": "{:,.0f}",
+     "cue": "By August"
+    },
+    {
+     "label": "Aug 1992",
+     "value": 14309,
+     "color": "red",
+     "fmt": "{:,.0f}",
+     "cue": "about 14,300"
+    }
+   ],
+   "callout": "−63%",
+   "callout_cue": "Land prices",
+   "source": "Source: Nikkei 225 history via Wikipedia (Japanese asset price bubble)"
+  },
+  {
+   "type": "cards",
+   "chapter": "The crash",
+   "narration": "Here is why that was so dangerous. A company borrows against land. The land loses value, so the loan is now bigger than what backs it. If the borrower cannot pay, the bank takes the loss.",
+   "title": "How falling land breaks a bank",
+   "items": [
+    {
+     "icon": "house",
+     "title": "Borrow on land",
+     "sub": "land is the collateral",
+     "cue": "A company"
+    },
+    {
+     "icon": "chart_up",
+     "title": "Land falls",
+     "sub": "loan now bigger than its backing",
+     "cue": "The land"
+    },
+    {
+     "icon": "yen",
+     "title": "Bank loses",
+     "sub": "when the borrower can't pay",
+     "cue": "If the"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "chapter": "The lost decades",
+   "narration": "Many banks did not admit their losses. They kept lending to struggling firms rather than writing the loans off. Economists later called these companies zombie firms.",
+   "text": "Zombie firms",
+   "text_cue": "Economists",
+   "sub": "kept alive by loans that were never repaid",
+   "sub_cue": "They kept",
+   "icon": "box",
+   "source": "Source: Caballero, Hoshi and Kashyap, 'Zombie Lending and Depressed Restructuring in Japan' (American Economic Review, 2008)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The lost decades",
+   "narration": "The reckoning came late. In 1997, Yamaichi Securities, one of Japan's big four brokerages, collapsed. In 1998 and 1999, the government injected 9.3 trillion yen into the major banks.",
+   "events": [
+    {
+     "year": "1997",
+     "label": "Yamaichi Securities collapses",
+     "cue": "In 1997",
+     "hot": true
+    },
+    {
+     "year": "1998",
+     "label": "first bank rescue",
+     "cue": "In 1998"
+    },
+    {
+     "year": "1999",
+     "label": "¥9.3 trillion in total",
+     "cue": "9.3 trillion"
+    }
+   ],
+   "source": "Sources: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024); Wikipedia (Japanese asset price bubble)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The lost decades",
+   "narration": "After 2000, Japan slid into deflation. When prices fall year after year, people delay spending and companies delay investing, because waiting makes things cheaper.",
+   "text": "Deflation",
+   "text_cue": "After 2000",
+   "sub": "why buy today if it's cheaper tomorrow?",
+   "sub_cue": "When prices",
+   "icon": "chart_up",
+   "source": "Source: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The lost decades",
+   "narration": "The Bank of Japan tried almost everything. Zero interest rates in 1999. Buying bonds to pump money into the economy from 2001. A big push under Prime Minister Shinzo Abe from 2013. And in 2016, negative interest rates.",
+   "events": [
+    {
+     "year": "1999",
+     "label": "zero interest rates",
+     "cue": "Zero interest"
+    },
+    {
+     "year": "2001",
+     "label": "buying bonds (QE)",
+     "cue": "Buying bonds"
+    },
+    {
+     "year": "2013",
+     "label": "Abenomics",
+     "cue": "A big push"
+    },
+    {
+     "year": "2016",
+     "label": "negative rates",
+     "cue": "negative interest",
+     "hot": true
+    }
+   ],
+   "source": "Source: Bank of Japan policy history"
+  },
+  {
+   "type": "before_after",
+   "chapter": "The lost decades",
+   "bg": "dark",
+   "narration": "Growth stayed weak anyway. Measured in yen at current prices, Japan's economy in 2017 was only about 2.6 percent bigger than it had been twenty years earlier, in 1997.",
+   "before_cue": "twenty years",
+   "strike_cue": "in 1997",
+   "after_cue": "only about",
+   "strike": false,
+   "before_label": "1997",
+   "before_value": 100,
+   "after_label": "2017",
+   "after_value": 102.6,
+   "decimals": 1,
+   "caption": "nominal GDP in yen, 1997 = 100",
+   "after_note": "two decades, almost no growth",
+   "source": "Source: Cabinet Office Japan GDP data, via Wikipedia (Japanese asset price bubble)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The lost decades",
+   "bg": "dark",
+   "narration": "In March 2009, after the global financial crisis, the Nikkei hit its post-bubble low: about 7,055. That was more than 80 percent below the 1989 peak.",
+   "kicker": "NIKKEI 225 · MARCH 2009",
+   "value": 7055,
+   "decimals": 0,
+   "value_cue": "about 7,055",
+   "caption": "its lowest point after the bubble",
+   "pill": "−82% FROM THE PEAK",
+   "pill_cue": "That was",
+   "color": "red",
+   "emblem": "flag_jp",
+   "source": "Source: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "line",
+   "chapter": "Overtaken",
+   "lines": [
+    {
+     "key": "JP_SHARE",
+     "label": "Japan",
+     "color": "red",
+     "cue": "Japan's share"
+    }
+   ],
+   "narration": "Japan's share of the world economy kept shrinking. In 2010, China's economy became larger than Japan's. In 2023, Germany's did too, helped by a much weaker yen.",
+   "title": "Japan's share of world GDP",
+   "subtitle": "percent, current US dollars",
+   "axis_fmt": "{:.0f}%",
+   "marks": [
+    {
+     "year": 2010,
+     "label": "China passes Japan",
+     "cue": "In 2010"
+    },
+    {
+     "year": 2023,
+     "label": "Germany",
+     "cue": "In 2023"
+    }
+   ],
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Overtaken",
+   "emblem": "people",
+   "narration": "There is also a quieter force: people. According to World Bank data, Japan's population peaked around 2010 at about 128 million and has been falling since, to about 124 million in 2024.",
+   "kicker": "JAPAN · POPULATION 2024",
+   "value": 124,
+   "suffix": " million",
+   "decimals": 0,
+   "value_cue": "to about 124",
+   "caption": "down from about 128 million around 2010",
+   "color": "navy",
+   "pill": "FEWER WORKERS EACH YEAR",
+   "pill_cue": "has been falling",
+   "source": "Data: World Bank, population"
+  },
+  {
+   "type": "line",
+   "chapter": "Overtaken",
+   "lines": [
+    {
+     "key": "JP_PC",
+     "label": "Japan",
+     "color": "red",
+     "cue": "Back in"
+    },
+    {
+     "key": "US_PC",
+     "label": "USA",
+     "color": "navy",
+     "cue": "Back in"
+    }
+   ],
+   "narration": "Back in dollars per person, the gap flipped completely. In 2024, Japan's GDP per person was about 34,000 dollars. America's was about 86,000. Part of that gap is the weak yen, but part is three decades of slow growth.",
+   "title": "Income per person: Japan vs USA",
+   "subtitle": "GDP per person, thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 2024,
+     "label": "2024",
+     "cue": "In 2024"
+    }
+   ],
+   "draw_secs": 2.5,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "before_after",
+   "chapter": "The comeback?",
+   "bg": "dark",
+   "narration": "And then, a surprise. On the 22nd of February 2024, the Nikkei finally closed above its 1989 record, at 39,099. It had taken thirty-four years and two months.",
+   "before_cue": "its 1989",
+   "strike_cue": "at 39,099",
+   "after_cue": "at 39,099",
+   "strike": true,
+   "before_label": "29 DEC 1989",
+   "before_value": 38915,
+   "after_label": "22 FEB 2024",
+   "after_value": 39099,
+   "decimals": 0,
+   "caption": "Nikkei 225 close",
+   "after_note": "34 years and 2 months later",
+   "after_note_cue": "It had taken",
+   "source": "Source: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The comeback?",
+   "narration": "For comparison, over the same years America's Dow Jones index rose roughly fourteen-fold, from about 2,700 to above 39,000.",
+   "title": "Same 34 years, two markets",
+   "subtitle": "growth of each index, 1989 to Feb 2024",
+   "max": 14.5,
+   "rows": [
+    {
+     "label": "Dow Jones",
+     "value": 14,
+     "color": "navy",
+     "fmt": "×{:.0f}",
+     "cue": "Dow Jones"
+    },
+    {
+     "label": "Nikkei",
+     "value": 1.0,
+     "color": "red",
+     "fmt": "×{:.0f}",
+     "cue": "For comparison"
+    }
+   ],
+   "source": "Source: nippon.com, 'Nikkei Index Sets First Record High Since 1989' (2024)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The comeback?",
+   "narration": "In March 2024, the Bank of Japan raised interest rates for the first time in seventeen years, ending its negative rates. For the first time in a generation, Japan is worrying about prices going up instead of down.",
+   "text": "First hike in 17 years",
+   "text_cue": "raised interest",
+   "sub": "March 2024: negative rates end",
+   "sub_cue": "ending",
+   "icon": "scale",
+   "source": "Source: Bank of Japan, policy decision of 19 March 2024"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So, why didn't Japan overtake America? A bubble built on cheap money and land. Banks that hid their losses for years. And an ageing, shrinking population.",
+   "title": "Why Japan stalled",
+   "items": [
+    {
+     "icon": "chart_up",
+     "title": "The bubble",
+     "sub": "cheap money into land and shares",
+     "cue": "A bubble"
+    },
+    {
+     "icon": "box",
+     "title": "Hidden losses",
+     "sub": "zombie loans, slow clean-up",
+     "cue": "Banks"
+    },
+    {
+     "icon": "tower",
+     "title": "Fewer people",
+     "sub": "population falling since ~2010",
+     "cue": "And an"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Japan is still one of the world's biggest economies. So, a question for you: if you had bought Japanese stocks at the 1989 peak, would you have held on for thirty-four years, or sold? Tell us in the comments, and follow Median World for more.",
+   "line": "Would you have held on for 34 years?",
+   "ask": "Hold or sell? Tell us in the comments.",
+   "ask_cue": "would you have",
+   "button": "FOLLOW FOR MORE",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Japan's Stock Market Took 34 Years to Recover #shorts",
+   "hook": "34 YEARS",
+   "hook_sub": "to get back to even",
+   "description": "Japan's Nikkei peaked at 38,915 on 29 December 1989 and only beat that record on 22 February 2024. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0
+    },
+    {
+     "from": 18,
+     "narration": "Twenty years later, in March 2009, it hit about 7,055. That was more than 80 percent below the 1989 peak.",
+     "pill_cue": "That was"
+    },
+    {
+     "from": 22,
+     "narration": "Only on the 22nd of February 2024 did it finally close above its 1989 record, at 39,099.",
+     "before_cue": "Only on",
+     "strike_cue": "at 39,099",
+     "after_cue": "at 39,099",
+     "after_note_cue": null
+    },
+    {
+     "from": 23,
+     "narration": "Over the same years, America's Dow Jones rose roughly fourteen-fold, from about 2,700 to above 39,000.",
+     "rows": [
+      {
+       "label": "Dow Jones",
+       "value": 14,
+       "color": "navy",
+       "fmt": "×{:.0f}",
+       "cue": "Dow Jones"
+      },
+      {
+       "label": "Nikkei",
+       "value": 1.0,
+       "color": "red",
+       "fmt": "×{:.0f}",
+       "cue": "Over the same"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "So what popped Japan's giant bubble? Would you have held on for thirty-four years? The full story is on Median World.",
+     "line": "What popped the bubble?",
+     "ask": "Hold for 34 years, or sell?",
+     "ask_cue": "Would you",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Japan Was Richer Than America in 1995. Not Anymore #shorts",
+   "hook": "$45,000",
+   "hook_sub": "Japan vs USA, 1995",
+   "description": "In 1995, Japan's GDP per person was about $45,000, against $29,000 in the United States. By 2024 it was $34,000 vs $86,000. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 2,
+     "narration": "In 1995, the average Japanese person produced more than the average American. In dollars, Japan's GDP per person was about 45,000 dollars, against 29,000 in the United States.",
+     "lines": [
+      {
+       "key": "JP_PC",
+       "label": "Japan",
+       "color": "red",
+       "cue": "In 1995"
+      },
+      {
+       "key": "US_PC",
+       "label": "USA",
+       "color": "navy",
+       "cue": "In 1995"
+      }
+     ],
+     "marks": [
+      {
+       "year": 1995,
+       "label": "1995: Japan $45k",
+       "cue": "In dollars"
+      }
+     ]
+    },
+    {
+     "from": 8,
+     "narration": "Land in Tokyo was so expensive that a famous estimate claimed the grounds of the Imperial Palace were worth more than all the real estate in California.",
+     "text_cue": "a famous",
+     "sub_cue": "the grounds"
+    },
+    {
+     "from": 21,
+     "narration": "Then the gap flipped. In 2024, Japan's GDP per person was about 34,000 dollars. America's was about 86,000.",
+     "lines": [
+      {
+       "key": "JP_PC",
+       "label": "Japan",
+       "color": "red",
+       "cue": "Then the gap"
+      },
+      {
+       "key": "US_PC",
+       "label": "USA",
+       "color": "navy",
+       "cue": "Then the gap"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "How did the country that was supposed to overtake America fall so far behind? The full story is on Median World.",
+     "line": "How did Japan fall behind?",
+     "ask": "Full story on Median World",
+     "ask_cue": "How did",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

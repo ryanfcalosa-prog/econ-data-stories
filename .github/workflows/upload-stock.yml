@@ -1,0 +1,39 @@
+name: upload-stock
+# Finished stock videos committed under stock/upload/<date>-<slug>/ on this branch are uploaded as
+# private + publishAt. queue/scheduled/<date>.json goes to main so the daily run skips that day.
+on:
+  push:
+    branches: [claude/project-thread-7occhz]
+    paths: ["stock/upload/**/meta.json", ".github/workflows/upload-stock.yml"]
+
+permissions:
+  contents: write
+
+concurrency: upload-stock
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pyyaml numpy pandas google-api-python-client google-auth
+      - name: Upload new stock folders
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: PYTHONPATH=. python tools/upload_stock.py
+      - name: Record markers (branch) and day files (main)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/sched && cp queue/scheduled/*.json /tmp/sched/ 2>/dev/null || true
+          git add stock/upload/*/uploaded.json queue/scheduled 2>/dev/null || true
+          git commit -m "stock: uploaded markers" && git pull --rebase -q origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} || true
+          git fetch -q origin main && git checkout -q -B main origin/main
+          mkdir -p queue/scheduled && cp /tmp/sched/*.json queue/scheduled/ 2>/dev/null || true
+          git add queue/scheduled && git commit -m "queue: pre-scheduled stock videos" && git push origin main || echo "nothing new for main"

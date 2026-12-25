@@ -1,0 +1,608 @@
+{
+ "title": "Ireland's Economy Grew 26% in One Year. Here's What Really Happened",
+ "voice_seed": 7,
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "The number",
+   "map": "IRL",
+   "narration": "In 2015, Ireland's economy grew by twenty-six percent. In a single year.",
+   "kicker": "IRELAND · 2015",
+   "value": 26,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 0,
+   "caption": "economic growth (GDP)",
+   "pill": "IN ONE YEAR",
+   "pill_cue": "In a single",
+   "source": "Source: Central Statistics Office (CSO) Ireland, National Income and Expenditure 2015, July 2016"
+  },
+  {
+   "type": "before_after",
+   "chapter": "The number",
+   "narration": "That's not a typo. The first official estimate was 7.8 percent. Then, in July 2016, Ireland's Central Statistics Office revised it to 26.3.",
+   "intro": "Not a typo.",
+   "before_cue": "The first",
+   "strike_cue": "Then,",
+   "after_cue": "revised",
+   "before_label": "FIRST ESTIMATE",
+   "before_value": 7.8,
+   "after_label": "REVISED · JULY 2016",
+   "after_value": 26.3,
+   "suffix": "%",
+   "decimals": 1,
+   "caption": "GDP growth, 2015",
+   "after_note": "Central Statistics Office",
+   "source": "Source: CSO Ireland, National Income and Expenditure 2015, July 2016"
+  },
+  {
+   "type": "bars",
+   "chapter": "The number",
+   "narration": "For scale, China grew about seven percent that year. The euro area grew about two.",
+   "title": "GDP growth in 2015",
+   "subtitle": "percent, one year",
+   "max": 26.3,
+   "rows": [
+    {
+     "label": "Ireland",
+     "value": 26.3,
+     "color": "green",
+     "fmt": "{:.1f}%"
+    },
+    {
+     "label": "China",
+     "value": 7.0,
+     "color": "navy",
+     "fmt": "~{:.0f}%",
+     "cue": "China"
+    },
+    {
+     "label": "Euro area",
+     "value": 2.0,
+     "color": "grey",
+     "fmt": "~{:.0f}%",
+     "cue": "The euro"
+    }
+   ],
+   "callout": "≈ 4× China",
+   "callout_cue": "about two",
+   "source": "Sources: CSO Ireland (2016 release); World Bank, GDP growth (annual %)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The number",
+   "narration": "Rich countries don't grow like that. So what happened? The answer says a lot about how we measure wealth.",
+   "text": "So what happened?",
+   "text_cue": "So what",
+   "sub": "how we measure wealth",
+   "sub_cue": "The answer",
+   "icon": "magnifier"
+  },
+  {
+   "type": "cards",
+   "chapter": "The clues",
+   "narration": "The statistics office pointed to three things: companies relocating assets to Ireland, corporate restructuring, and aircraft purchases.",
+   "title": "What the statisticians pointed to",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Assets moved in",
+     "sub": "companies relocating to Ireland",
+     "cue": "companies"
+    },
+    {
+     "icon": "tower",
+     "title": "Restructuring",
+     "sub": "corporate reorganisations",
+     "cue": "corporate"
+    },
+    {
+     "icon": "plane",
+     "title": "Aircraft",
+     "sub": "purchases by leasing firms",
+     "cue": "aircraft"
+    }
+   ],
+   "source": "Source: CSO Ireland statement, 12 July 2016"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The clues",
+   "narration": "Even gross national product, which subtracts profits paid to foreign owners, jumped 18.7 percent. Something had shifted inside the books, not on the streets.",
+   "kicker": "IRELAND · GNP GROWTH, 2015",
+   "value": 18.7,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 1,
+   "caption": "after profits paid abroad",
+   "pill": "STILL HUGE",
+   "pill_cue": "Something",
+   "color": "navy",
+   "map": "IRL",
+   "source": "Source: CSO Ireland, National Income and Expenditure 2015, July 2016"
+  },
+  {
+   "type": "quote",
+   "chapter": "The clues",
+   "narration": "Even the statisticians added a warning. GDP, they wrote, does not always help to understand what is happening in the Irish economy.",
+   "kicker": "CENTRAL STATISTICS OFFICE · JULY 2016",
+   "quote": "GDP and GNP do not always help to understand what is happening in the Irish economy.",
+   "quote_cue": "GDP, they",
+   "size": 76,
+   "source": "Source: CSO Ireland, 'Ireland's Economic Growth Figures', July 2016"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Why Ireland",
+   "narration": "To see why, start with tax. Since 2003, Ireland has charged a corporate tax rate of twelve and a half percent on trading profits.",
+   "kicker": "IRELAND'S CORPORATE TAX RATE",
+   "value": 12.5,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "Since 2003",
+   "caption": "on trading profits, since 2003",
+   "color": "navy",
+   "map": "IRL",
+   "source": "Source: Irish Revenue Commissioners"
+  },
+  {
+   "type": "bars",
+   "chapter": "Why Ireland",
+   "narration": "That was far below big economies. In 2015, the United States charged thirty-five percent at the federal level. Germany, close to thirty. Britain, twenty.",
+   "title": "Headline corporate tax rates, 2015",
+   "subtitle": "percent of profits",
+   "max": 35,
+   "rows": [
+    {
+     "label": "United States",
+     "value": 35,
+     "color": "grey",
+     "fmt": "{:.0f}%",
+     "cue": "the United"
+    },
+    {
+     "label": "Germany",
+     "value": 30,
+     "color": "grey",
+     "fmt": "~{:.0f}%",
+     "cue": "Germany"
+    },
+    {
+     "label": "Britain",
+     "value": 20,
+     "color": "grey",
+     "fmt": "{:.0f}%",
+     "cue": "Britain"
+    },
+    {
+     "label": "Ireland",
+     "value": 12.5,
+     "color": "green",
+     "fmt": "{:.1f}%",
+     "cue": "That was"
+    }
+   ],
+   "source": "Source: OECD Corporate Tax Statistics (statutory rates, 2015); US rate is federal"
+  },
+  {
+   "type": "map_flow",
+   "chapter": "Why Ireland",
+   "map": "IRL",
+   "flyer": "coin",
+   "origin": "towers",
+   "narration": "Add an English-speaking workforce and full access to the EU market, and many of America's biggest tech and drug companies made Ireland their European base.",
+   "origin_label": "US MULTINATIONALS",
+   "cards": [
+    {
+     "kicker": "WHY IRELAND",
+     "title": "Low tax",
+     "sub": "English-speaking · inside the EU",
+     "cue": "Add"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "chapter": "Why Ireland",
+   "narration": "For years, some of them used structures that moved profits through Ireland to places with no corporate tax at all. The best known was nicknamed the Double Irish.",
+   "text": "The “Double Irish”",
+   "text_cue": "For years",
+   "sub": "profits routed through Ireland to zero-tax places",
+   "sub_cue": "The best",
+   "icon": "route"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Why Ireland",
+   "narration": "In 2014, under international pressure, Ireland closed the Double Irish to new companies, with a phase-out by 2020. Companies needed a new plan, and 2015 is when one arrived.",
+   "events": [
+    {
+     "year": "2003",
+     "label": "12.5% rate in force",
+     "cue": "In 2014"
+    },
+    {
+     "year": "2014",
+     "label": "Double Irish closed to newcomers",
+     "cue": "closed"
+    },
+    {
+     "year": "2015",
+     "label": "A new plan arrives",
+     "cue": "and 2015",
+     "hot": true
+    },
+    {
+     "year": "2020",
+     "label": "Old structures phased out",
+     "cue": "phase-out"
+    }
+   ],
+   "source": "Source: Irish Budget 2015 (October 2014)"
+  },
+  {
+   "type": "map_flow",
+   "chapter": "Apple moves in",
+   "map": "IRL",
+   "flyer": "doc",
+   "origin": "card",
+   "narration": "In early 2015, Apple moved the rights to its intellectual property, the patents and know-how behind its products, into an Irish subsidiary.",
+   "cards": [
+    {
+     "kicker": "INTELLECTUAL PROPERTY",
+     "title": "Apple",
+     "sub": "patents & know-how moved to an Irish subsidiary",
+     "cue": "In early"
+    }
+   ],
+   "source": "Sources: Seamus Coffey (January 2018); Paradise Papers reporting (ICIJ, 2017)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Apple moves in",
+   "narration": "Economists later estimated that move at around 300 billion dollars. Irish economist Seamus Coffey identified Apple as the source in January 2018.",
+   "kicker": "APPLE'S IP MOVE, EARLY 2015",
+   "value": 300,
+   "prefix": "~$",
+   "suffix": " bn",
+   "decimals": 0,
+   "caption": "estimated value of the intellectual property",
+   "pill": "IDENTIFIED: JANUARY 2018",
+   "pill_cue": "Irish economist",
+   "color": "red",
+   "source": "Sources: Seamus Coffey, Economic Incentives blog (24 Jan 2018); later analyses"
+  },
+  {
+   "type": "statement",
+   "chapter": "Apple moves in",
+   "narration": "When intellectual property sits in Ireland, the profits it earns are counted in Ireland's economy. Almost overnight, Irish output looked far larger.",
+   "text": "Counted in Ireland",
+   "text_cue": "the profits",
+   "sub": "output looked far larger, overnight",
+   "sub_cue": "Almost",
+   "icon": "chart_up"
+  },
+  {
+   "type": "map_flow",
+   "chapter": "Apple moves in",
+   "map": "IRL",
+   "flyer": "plane",
+   "origin": "card",
+   "narration": "Planes added to the effect. Ireland is a global hub for aircraft leasing, and when leasing firms based there buy planes, they count as Irish investment.",
+   "cards": [
+    {
+     "kicker": "PLUS",
+     "title": "Aircraft leasing",
+     "sub": "planes bought by Irish-based lessors",
+     "cue": "Planes"
+    }
+   ],
+   "source": "Source: CSO Ireland"
+  },
+  {
+   "type": "flow",
+   "chapter": "Apple moves in",
+   "narration": "But most of these profits don't stay. They flow back out to foreign owners. That is why Irish wages did not jump twenty-six percent.",
+   "in_label": "Profits counted here",
+   "out_label": "…then flowed back out",
+   "out_cue": "They flow",
+   "card_label": "Irish wages",
+   "card_value": "+26%",
+   "card_cue": "That is why",
+   "source": "Source: CSO Ireland"
+  },
+  {
+   "type": "quote",
+   "chapter": "Leprechaun economics",
+   "dark": true,
+   "narration": "On the day of the revision, economist Paul Krugman gave it a name: leprechaun economics.",
+   "kicker": "ECONOMIST PAUL KRUGMAN · 12 JULY 2016",
+   "quote": "“Leprechaun economics”",
+   "quote_cue": "leprechaun",
+   "size": 150,
+   "source": "Paul Krugman on Twitter, 12 July 2016"
+  },
+  {
+   "type": "before_after",
+   "chapter": "Leprechaun economics",
+   "narration": "The name stuck. Later revisions trimmed the growth figure to around twenty-five percent. That is still more than ten times the euro area that year.",
+   "before_cue": "Later",
+   "strike_cue": "trimmed",
+   "after_cue": "around",
+   "before_label": "JULY 2016",
+   "before_value": 26.3,
+   "after_label": "LATER REVISIONS",
+   "after_value": 25,
+   "suffix": "%",
+   "decimals": 1,
+   "after_prefix": "~",
+   "caption": "Ireland, GDP growth 2015",
+   "after_note": "> 10× the euro area",
+   "after_note_cue": "That is still",
+   "strike": false,
+   "source": "Sources: CSO Ireland revisions; World Bank"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The €13 billion fight",
+   "narration": "Brussels was watching too. In August 2016, the European Commission ruled that Ireland had given Apple illegal tax benefits worth thirteen billion euros. In 2020, an EU court sided with Ireland and Apple. But in September 2024, Europe's top court reversed that.",
+   "events": [
+    {
+     "year": "2016",
+     "label": "Commission: €13bn illegal aid",
+     "cue": "In August"
+    },
+    {
+     "year": "2020",
+     "label": "General Court annuls ruling",
+     "cue": "In 2020"
+    },
+    {
+     "year": "2024",
+     "label": "Court of Justice: Apple must pay",
+     "cue": "But in",
+     "hot": true
+    }
+   ],
+   "source": "Sources: European Commission (30 Aug 2016); EU General Court (2020); Court of Justice (10 Sep 2024)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The €13 billion fight",
+   "narration": "Ireland collected the money. In 2024, its corporation tax receipts hit a record thirty-nine billion euros, including almost eleven billion from Apple.",
+   "kicker": "IRELAND'S CORPORATION TAX, 2024",
+   "value": 39.1,
+   "prefix": "€",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "In 2024",
+   "caption": "including almost €11 bn from Apple",
+   "caption_cue": "including",
+   "color": "navy",
+   "source": "Source: Irish Department of Finance, Exchequer returns (January 2025)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The €13 billion fight",
+   "narration": "Even without Apple, receipts were about twenty-eight billion. And they are concentrated. Ireland's Fiscal Advisory Council says three firms paid forty-six percent of it, and ten firms paid almost sixty.",
+   "title": "Who pays Ireland's corporation tax",
+   "subtitle": "share of receipts, 2024 (excluding the Apple windfall)",
+   "max": 100,
+   "rows": [
+    {
+     "label": "Top 3 firms",
+     "value": 46,
+     "color": "red",
+     "fmt": "{:.0f}%",
+     "cue": "three firms"
+    },
+    {
+     "label": "Top 10 firms",
+     "value": 59,
+     "color": "navy",
+     "fmt": "~{:.0f}%",
+     "cue": "ten firms"
+    }
+   ],
+   "callout": "≈ €28 bn without Apple",
+   "callout_cue": "Even",
+   "source": "Source: Irish Fiscal Advisory Council (2026); Department of Finance"
+  },
+  {
+   "type": "statement",
+   "chapter": "The real size",
+   "narration": "So how big is Ireland's economy, really? Its statisticians built their own answer.",
+   "text": "How big, really?",
+   "text_cue": "So how",
+   "sub": "Ireland built its own measure",
+   "sub_cue": "Its statisticians",
+   "icon": "ruler"
+  },
+  {
+   "type": "cards",
+   "chapter": "The real size",
+   "narration": "Since 2017, they also publish modified gross national income. It removes the profits of companies that moved their headquarters to Ireland, the wear and tear on foreign-owned intellectual property, and leased aircraft.",
+   "title": "Modified GNI removes…",
+   "items": [
+    {
+     "icon": "tower",
+     "title": "Relocated HQs",
+     "sub": "profits of redomiciled firms",
+     "cue": "the profits"
+    },
+    {
+     "icon": "doc",
+     "title": "Foreign-owned IP",
+     "sub": "its depreciation",
+     "cue": "the wear"
+    },
+    {
+     "icon": "plane",
+     "title": "Leased aircraft",
+     "sub": "their depreciation",
+     "cue": "leased"
+    }
+   ],
+   "source": "Source: CSO Ireland, modified GNI (GNI*), published since 2017"
+  },
+  {
+   "type": "bars",
+   "chapter": "The real size",
+   "narration": "The gap is huge. In 2024, Ireland's GDP was 563 billion euros. Modified GNI was 321 billion, about forty-three percent smaller.",
+   "title": "Two sizes of one economy",
+   "subtitle": "Ireland, 2024, billion euros",
+   "max": 563,
+   "rows": [
+    {
+     "label": "GDP",
+     "value": 562.8,
+     "color": "grey",
+     "fmt": "€{:.0f} bn",
+     "cue": "Ireland's GDP"
+    },
+    {
+     "label": "Modified GNI",
+     "value": 321.1,
+     "color": "green",
+     "fmt": "€{:.0f} bn",
+     "cue": "Modified"
+    }
+   ],
+   "callout": "43% smaller",
+   "callout_cue": "about forty",
+   "source": "Source: CSO Ireland, Annual National Accounts 2024"
+  },
+  {
+   "type": "line",
+   "chapter": "The real size",
+   "narration": "Measured in dollars, Ireland's GDP has more than doubled since 2014. Much of that line tracks where multinationals book their profits, not how Irish households live.",
+   "title": "Ireland's GDP",
+   "subtitle": "billion US dollars, current prices",
+   "series_key": "IRL_GDP",
+   "highlight": [
+    2014,
+    2015
+   ],
+   "highlight_label": "2015",
+   "end_label": "${:.0f} bn",
+   "callout": "×2.3 since 2014",
+   "callout_cue": "Much of",
+   "source": "Data: World Bank, GDP (current US$)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The real size",
+   "narration": "That is why Ireland looks so rich in global rankings. World Bank data put its GDP per person at about 113,000 dollars in 2024, ahead of Switzerland, and far ahead of the United States at 86,000.",
+   "title": "GDP per person, 2024",
+   "subtitle": "US dollars, current prices",
+   "max": 137.8,
+   "rows": [
+    {
+     "label": "Luxembourg",
+     "value": 137.8,
+     "color": "grey",
+     "fmt": "${:.0f}k",
+     "cue": "World Bank"
+    },
+    {
+     "label": "Ireland",
+     "value": 112.7,
+     "color": "green",
+     "fmt": "${:.0f}k",
+     "cue": "about 113"
+    },
+    {
+     "label": "Switzerland",
+     "value": 107.7,
+     "color": "grey",
+     "fmt": "${:.0f}k",
+     "cue": "Switzerland"
+    },
+    {
+     "label": "United States",
+     "value": 86.2,
+     "color": "navy",
+     "fmt": "${:.0f}k",
+     "cue": "United States"
+    }
+   ],
+   "source": "Data: World Bank, GDP (current US$) and population, 2024"
+  },
+  {
+   "type": "statement",
+   "chapter": "The real size",
+   "narration": "Ireland's own government now judges its debt against modified GNI, because GDP would make the burden look smaller than it really is.",
+   "text": "Debt vs GNI*",
+   "text_cue": "now judges",
+   "sub": "GDP would flatter the burden",
+   "sub_cue": "because",
+   "icon": "scale",
+   "source": "Source: Irish Department of Finance"
+  },
+  {
+   "type": "statement",
+   "chapter": "What changes next",
+   "narration": "And the rules are changing. Since 2024, Ireland applies a fifteen percent minimum rate to large multinational groups, under a global deal agreed through the OECD.",
+   "text": "15% minimum",
+   "text_cue": "Since 2024",
+   "sub": "for large groups, since 2024 (OECD deal)",
+   "sub_cue": "under",
+   "icon": "coin",
+   "source": "Source: Irish Finance Act 2023 (Pillar Two, groups with revenue ≥ €750m)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So, three lessons. Low taxes pulled in global giants. Moving intellectual property moved profits onto Irish books. And most of that money left again.",
+   "title": "Three lessons",
+   "items": [
+    {
+     "icon": "coin",
+     "title": "Low tax",
+     "sub": "pulled in global giants",
+     "cue": "Low taxes"
+    },
+    {
+     "icon": "doc",
+     "title": "IP moved",
+     "sub": "profits booked in Ireland",
+     "cue": "Moving"
+    },
+    {
+     "icon": "plane",
+     "title": "Money left",
+     "sub": "to foreign owners",
+     "cue": "And most"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "So next time a number looks too good to be true, ask where the money actually lives. If you enjoyed this story, follow Median World for more.",
+   "line": "Ask where the money actually lives.",
+   "button": "FOLLOW FOR MORE",
+   "button_cue": "If you"
+  }
+ ],
+ "series": {
+  "IRL_GDP": {
+   "2008": 275.3,
+   "2009": 236.3,
+   "2010": 221.6,
+   "2011": 240.8,
+   "2012": 226.8,
+   "2013": 242.6,
+   "2014": 266.2,
+   "2015": 301.9,
+   "2016": 305.3,
+   "2017": 348.2,
+   "2018": 395.5,
+   "2019": 407.0,
+   "2020": 434.8,
+   "2021": 530.4,
+   "2022": 551.0,
+   "2023": 563.1,
+   "2024": 608.2
+  }
+ }
+}

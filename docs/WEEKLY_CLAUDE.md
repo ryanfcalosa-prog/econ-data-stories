@@ -11,9 +11,10 @@ Work in priority order; stop cleanly if the session runs out.
 - Since 21 Dec 2026 a long video goes out **every day** (produce runs daily 08:17 WIB).
 - First count `queue/ready/*.json`. If 7 or more items are already waiting, skip this step
   (only add new items that pass `tools/validate_queue.py` after the existing ones) and go to step 2.
-  **27 Dec 2026:** the queue already holds one Claude-reviewed script per day up to Thu 7 Jan 2027
-  (written 24 Dec). Do NOT write scripts for dates up to 7 Jan; spend the session on step 2 onwards.
-  New scripts, if any, start at 8 Jan, go after the existing files, and must pass `validate_queue.py`.
+  **25 Dec 2026 (Ryan):** the 27 Dec-7 Jan scripts were set aside for new, more interesting topics in the
+  motion style. They now sit in `queue/reserve/` and run only on a day when `queue/ready/` has nothing usable.
+  Do not move them back; new items go in `queue/ready/`. Items with a `motion` key skip the cooldown/format
+  rules in the daily run (only the weekly cap applies), so their order is the order you give them.
 - Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
   Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
 - Top the queue up to 7 stories (one per day, Sun-Sat), plus 1 spare if the candidates allow.

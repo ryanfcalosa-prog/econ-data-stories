@@ -1,7 +1,8 @@
 """Script queue written by the weekly Claude session, and records of published videos.
 
 queue/candidates/latest.json  stories with code-computed facts (made by `econpipe candidates` on Actions)
-queue/ready/*.json            {"story", "script", "meta", "shorts"} written by Claude; used oldest first
+queue/ready/*.json            {"story", "script", "meta", "shorts"[, "motion"]} written by Claude; used oldest first
+queue/reserve/*.json          older scripts kept as fallback; used only when ready/ has nothing usable
 queue/used/, queue/failed/    where ready items go after a run
 published/<video_id>/         title, description, tags and English subtitles of each upload, so Claude can
                               translate them; loc/<lang>.srt + loc/<lang>.json are uploaded by `econpipe localize`
@@ -21,17 +22,30 @@ PUBLISHED = ROOT / "published"
 
 
 def next_ready(history: list[dict], cfg: dict) -> dict | None:
-    for p in sorted((QUEUE / "ready").glob("*.json")):
-        try:
-            item = json.loads(p.read_text(encoding="utf-8"))
-            ok, why = checks.story_allowed(item["story"], history, cfg["anti_repetition"])
-        except Exception as exc:
-            print(f"[queue] {p.name} unreadable: {exc}")
-            continue
-        if ok:
-            item["_path"] = p
-            return item
-        print(f"[queue] {p.name} skipped for now: {why}")
+    """First usable item: queue/ready/ in file order, then queue/reserve/ only if nothing in ready fits.
+
+    Items with a "motion" key (new style, hand-picked and Claude-reviewed, order checked by
+    tools/validate_queue.py) skip the cooldown/format rules; the weekly cap is checked in run().
+    queue/reserve/ holds the older 27 Dec 2026-7 Jan 2027 scripts, set aside by Ryan on 25 Dec 2026
+    for new topics; they only fill a day when no new item is ready.
+    """
+    for folder in ("ready", "reserve"):
+        for p in sorted((QUEUE / folder).glob("*.json")):
+            try:
+                item = json.loads(p.read_text(encoding="utf-8"))
+                if item.get("motion"):
+                    ok, why = True, "motion item"
+                else:
+                    ok, why = checks.story_allowed(item["story"], history, cfg["anti_repetition"])
+            except Exception as exc:
+                print(f"[queue] {p.name} unreadable: {exc}")
+                continue
+            if ok:
+                item["_path"] = p
+                if folder == "reserve":
+                    print(f"[queue] nothing new in ready/; using reserve item {p.name}")
+                return item
+            print(f"[queue] {folder}/{p.name} skipped for now: {why}")
     return None
 
 

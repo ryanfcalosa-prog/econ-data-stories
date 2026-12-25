@@ -159,6 +159,7 @@
           if (humid) { const sw = 1 + 0.15 * Math.sin(t * 2 + i), run = ((t * 0.25 + i * 0.2) % 1) * 30; s += dropP(bx, by + run, 0.9 * sw); for (let j = 0; j < 3; j++) s += vdot(bx + 55 * Math.sin(t * 1.6 + i + j), 120 + j * 70 + 28 * Math.cos(t * 2.2 + i + j), 9, 0.85); s += `<path d="M${bx - 22},${by - 50 - 14 * Math.sin(t * 2.5 + i)} q11,-16 22,0 t22,0" fill="none" stroke="#E0464E" stroke-width="6" stroke-linecap="round" opacity="${0.45 + 0.4 * Math.sin(t * 2.5 + i)}"/>`; }
           else { const q = (t * 0.6 + i / 7) % 1; s += dropP(bx, by, 0.9 * (1 - q * 0.6)) + `<path d="M${bx},${by - 30 - q * 200} q12,-20 0,-40" fill="none" stroke="#9FD3FF" stroke-width="4" opacity="${1 - q}"/>` + aflame(bx + 10, by - 40 - q * 220, 0.8, 1 - q); }
         }
+        if (humid) { for (let j = 0; j < 4; j++) { const q = (t * 0.35 + j / 4) % 1; s += `<ellipse cx="${x + 90 * Math.sin(t * 1.3 + j * 1.6)}" cy="${470 - q * 330}" rx="${150 + 90 * q}" ry="${55 + 25 * q}" fill="#F7A6A0" opacity="${0.42 * Math.sin(q * Math.PI)}"/>`; } }
         s += small(x, 60, humid ? (p.b || 'humid: sweat sits') : (p.a || 'dry: sweat evaporates'), 30, humid ? '#E0464E' : '#2F6FD9');
       });
       return out(p, s, tl, L, 'living_room');

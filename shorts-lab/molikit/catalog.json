@@ -2505,6 +2505,18 @@
    },
    "custom": true
   },
+  "lt_mind": {
+   "desc": "Lightning: after-effects and helping, drawn calmly (no injuries). mode ecg (default): a heart-monitor line runs across, goes flat for a moment, then the beats come back. mode brain: a brain outline with little sparks; some dots fade and light again (memory, confusion). mode scan: a brain-scan picture that looks normal (green tick) while faint sparks flicker inside. mode doc: a factsheet page with lines writing themselves and a small cross badge. mode friends: one person in the middle with six friends around, links lighting up between them. mode smile: a big friendly smiley with soft rays. mode nocharge: a person with a battery reading 0 and calm sparks that fizzle out. mode help: one person kneels beside another, a small speech bubble with a phone. mode phone: a big phone ringing with waves (calling for help).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "lt_meter": {
    "desc": "Lightning: big numbers. mode temp (default): a tall thermometer beside a bolt, its red column racing to the top, with a small Sun next to it for comparison; field b is the big figure. mode count: a big figure (field b) with a row of small person icons lighting up one by one beneath it. mode odds: a wide grid of tiny grey dots with a single yellow dot that blinks; field b is the big figure. mode miles: a storm on the left and a person on the right with a dashed line between them that stretches; field b is the big distance.",
    "fields": {

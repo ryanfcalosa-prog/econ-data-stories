@@ -76,16 +76,17 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_cloud",
    "chapter": "ONE FLASH",
    "title": [
     "WHO",
     "WE ASKED"
    ],
-   "mode": "heart",
+   "mode": "thunder",
    "narration": "We'll use what weather and medical experts say, and flag where science is still unsure.",
    "source": "National Weather Service / Merck Manual",
-   "bg": "city"
+   "bg": "city",
+   "a": "what experts say"
   },
   {
    "template": "lt_cloud",
@@ -387,7 +388,7 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "INSIDE THE BODY",
    "title": [
     "BREATHING",
@@ -395,7 +396,9 @@
    ],
    "narration": "Merck adds that when the heart stops or beats erratically, breathing often stops too.",
    "source": "Merck Manual",
-   "bg": "city"
+   "bg": "city",
+   "mode": "ecg",
+   "a": "breathing stops too"
   },
   {
    "template": "lt_body",
@@ -435,7 +438,7 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_meter",
    "chapter": "INSIDE THE BODY",
    "title": [
     "FEW",
@@ -443,7 +446,9 @@
    ],
    "narration": "The Weather Service agrees that serious burns seldom occur. It's mostly about nerves, not burns.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "mode": "odds",
+   "a": "serious burns are rare"
   },
   {
    "template": "lt_body",
@@ -543,7 +548,7 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "WHAT IT LEAVES",
    "title": [
     "CONFUSED",
@@ -551,7 +556,9 @@
    ],
    "narration": "Right after a strike, Merck says people may be confused and struggle to remember recent events.",
    "source": "Merck Manual",
-   "bg": "city"
+   "bg": "city",
+   "mode": "brain",
+   "a": "confused afterward"
   },
   {
    "template": "lt_body",
@@ -560,10 +567,10 @@
     "LASTING",
     "EFFECTS"
    ],
-   "mode": "heart",
    "narration": "For some, the effects last. Merck says nerve injury often brings long-term problems.",
    "source": "Merck Manual",
-   "bg": "city"
+   "bg": "city",
+   "a": "nerve injury"
   },
   {
    "template": "lt_safe",
@@ -578,7 +585,7 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "THE LONG ROAD",
    "title": [
     "MEMORY",
@@ -586,7 +593,9 @@
    ],
    "narration": "The Weather Service lists problems taking in new information and reaching old memories.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "mode": "scan",
+   "a": "new and old memories"
   },
   {
    "template": "lt_meter",
@@ -602,7 +611,7 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "THE LONG ROAD",
    "title": [
     "HIDDEN",
@@ -610,7 +619,9 @@
    ],
    "narration": "Brain scans often look normal, it says, because the injury is in how the brain works.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "mode": "brain",
+   "a": "how the brain works"
   },
   {
    "template": "lt_safe",
@@ -624,19 +635,20 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_safe",
    "chapter": "THE LONG ROAD",
    "title": [
     "LOOKS",
     "FINE"
    ],
-   "mode": "heart",
+   "mode": "wait",
    "narration": "So a survivor can look completely fine on the outside and still struggle for a long time afterward.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "a": "a long recovery"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "THE LONG ROAD",
    "title": [
     "THE",
@@ -644,10 +656,12 @@
    ],
    "narration": "That factsheet comes from Dr. Mary Ann Cooper, an emergency medicine professor emeritus.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "mode": "doc",
+   "a": "an expert factsheet"
   },
   {
-   "template": "lt_safe",
+   "template": "lt_mind",
    "chapter": "THE LONG ROAD",
    "title": [
     "FAMILY AND",
@@ -655,16 +669,17 @@
    ],
    "narration": "Among the things it says help most: a supportive network of family and friends.",
    "source": "National Weather Service",
-   "bg": "city"
+   "bg": "city",
+   "mode": "friends"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "THE LONG ROAD",
    "title": [
     "A SENSE",
     "OF HUMOR"
    ],
-   "mode": "heart",
+   "mode": "smile",
    "narration": "And, it adds, a sense of humor, because not all of it will go away.",
    "source": "National Weather Service",
    "bg": "city"
@@ -842,19 +857,19 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "MYTHS",
    "title": [
     "MYTH",
     "FIVE"
    ],
-   "mode": "heart",
+   "mode": "nocharge",
    "narration": "And myth five: a person who was struck stays charged. The body doesn't store electricity.",
    "source": "National Weather Service / CDC, Lightning FAQ",
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "MYTHS",
    "title": [
     "SAFE TO",
@@ -862,7 +877,8 @@
    ],
    "narration": "The CDC is blunt: lightning victims do not carry an electrical charge, so help them right away.",
    "source": "CDC, Lightning FAQ / Merck Manual",
-   "bg": "city"
+   "bg": "city",
+   "mode": "help"
   },
   {
    "template": "lt_safe",
@@ -985,13 +1001,13 @@
    "bg": "city"
   },
   {
-   "template": "lt_body",
+   "template": "lt_mind",
    "chapter": "STAYING SAFE",
    "title": [
     "CALL",
     "FOR HELP"
    ],
-   "mode": "heart",
+   "mode": "phone",
    "narration": "If someone is struck, they carry no charge, so it's safe to help. Merck says call for emergency help right away.",
    "source": "Merck Manual",
    "bg": "city"

@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "title": "Why Americans Pay Twice as Much for Healthcare",
+  "description": "The US spends $14,775 per person on healthcare, about twice the average of similar rich countries, yet Americans live 3.7 years less. How a WWII wage freeze tied insurance to jobs, why prices for drugs and surgery are so high, and what all the paperwork costs.",
+  "tags": [
+   "us healthcare",
+   "healthcare costs",
+   "american healthcare",
+   "health insurance",
+   "drug prices",
+   "medicare",
+   "single payer",
+   "economics explained",
+   "data story",
+   "health spending"
+  ],
+  "comment": "The US spends about twice as much per person on healthcare as similar rich countries. Would you accept longer waits for much cheaper healthcare, yes or no? And which country should we explain next?"
+ },
+ "sources": [
+  "Peterson-KFF Health System Tracker, 'How does health spending in the U.S. compare to other countries?' (2024 data) https://www.healthsystemtracker.org/chartcollection/health-spending-u-s-compare-countries/",
+  "KFF, 'How Does U.S. Life Expectancy Compare to Other Countries?' (2024 data) https://www.kff.org/health-costs/life-expectancy-in-the-u-s-and-how-it-compares-to-other-countries-slideshow/",
+  "Federal Reserve Bank of Richmond, Econ Focus 2014 Q1, 'Economic History: Health insurance and the job' https://www.richmondfed.org/publications/research/econ_focus/2014/q1/economic_history",
+  "Commonwealth Fund, 'U.S. Health Care from a Global Perspective, 2019' (Tikkanen & Abrams, 2020) https://www.commonwealthfund.org/publications/issue-briefs/2020/jan/us-health-care-global-perspective-2019",
+  "Anderson, Hussey & Petrosyan, Health Affairs (2019) https://pubmed.ncbi.nlm.nih.gov/30615520/",
+  "RAND, 'Prescription Drug Prices in the U.S. Are 2.78 Times Those in Other Countries' (Feb 2024, 2022 data) https://www.rand.org/news/press/2024/02/01.html",
+  "Health Care Cost Institute / iFHP, 'International Comparisons of Health Care Prices from the 2024 iFHP Study' (2022 data) https://healthcostinstitute.org/all-hcci-reports/international-comparisons-of-health-care-prices-from-the-2024-ifhp-study/",
+  "Himmelstein et al., 'Health Care Administrative Costs in the United States and Canada, 2017', Annals of Internal Medicine (2020), via TIME https://pnhp.org/news/the-u-s-spends-2500-per-person-on-health-care-administrative-costs-canada-spends-550-heres-why/",
+  "US Census Bureau, Health Insurance Coverage in the United States: 2024 (Sept 2025) https://www.census.gov/content/dam/Census/library/visualizations/2025/comm/health-insurance.pdf",
+  "CMS, National Health Expenditure highlights, 2025 and projections 2025–2034 https://www.cms.gov/files/document/highlights.pdf"
+ ],
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "Twice the price",
+   "bg": "dark",
+   "emblem": "flag_us",
+   "narration": "In 2024, the United States spent 14,775 dollars per person on healthcare. Similar rich countries spent 7,860 dollars, about half as much.",
+   "kicker": "USA · HEALTH SPENDING PER PERSON, 2024",
+   "value": 14775,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "14,775",
+   "caption": "similar rich countries: $7,860",
+   "pill": "≈1.9× THE PEER AVERAGE",
+   "pill_cue": "about half",
+   "color": "red",
+   "source": "Source: Peterson-KFF Health System Tracker, 'How does health spending in the U.S. compare to other countries?' (2024 data)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Twice the price",
+   "emblem": "people",
+   "narration": "And yet Americans live shorter lives. In 2024, life expectancy in the US was 79 years. In comparable rich countries, it averaged 82.7 years.",
+   "kicker": "LIFE EXPECTANCY GAP, 2024",
+   "value": 3.7,
+   "suffix": " years",
+   "decimals": 1,
+   "value_cue": "79 years",
+   "caption": "US 79.0 vs peer average 82.7",
+   "color": "navy",
+   "source": "Source: KFF, 'How Does U.S. Life Expectancy Compare to Other Countries?' (2024 data)"
+  },
+  {
+   "type": "bars",
+   "chapter": "Twice the price",
+   "narration": "It was not always like this. In 1970, America spent 6 percent of its economy on health, close to the 4.9 percent of its peers. By 2024, it spent 17.2 percent, while the peer average was 11.2 percent.",
+   "title": "Health spending, % of GDP",
+   "subtitle": "US vs average of similar rich countries",
+   "max": 20,
+   "rows": [
+    {
+     "label": "US 1970",
+     "value": 6.0,
+     "color": "grey",
+     "fmt": "{:.1f}%",
+     "cue": "In 1970"
+    },
+    {
+     "label": "Peers 1970",
+     "value": 4.9,
+     "color": "grey",
+     "fmt": "{:.1f}%",
+     "cue": "close to"
+    },
+    {
+     "label": "US 2024",
+     "value": 17.2,
+     "color": "red",
+     "fmt": "{:.1f}%",
+     "cue": "By 2024"
+    },
+    {
+     "label": "Peers 2024",
+     "value": 11.2,
+     "color": "navy",
+     "fmt": "{:.1f}%",
+     "cue": "while the peer"
+    }
+   ],
+   "source": "Source: Peterson-KFF Health System Tracker, 'How does health spending in the U.S. compare to other countries?' (2024 data)"
+  },
+  {
+   "type": "statement",
+   "chapter": "Twice the price",
+   "narration": "So where does all that money go? The answer starts with an accident of history, and ends with the prices on the bill.",
+   "text": "Where does the money go?",
+   "text_cue": "So where",
+   "sub": "history, then prices",
+   "sub_cue": "The answer",
+   "icon": "magnifier"
+  },
+  {
+   "type": "timeline",
+   "chapter": "An accident of history",
+   "narration": "In 1940, fewer than one in ten Americans had health insurance. In 1942, during the war, the government froze wages. But a ruling said health insurance did not count as wages, so employers offered it to attract workers. In 1954, it was also made tax-free.",
+   "events": [
+    {
+     "year": "1940",
+     "label": "<10% insured",
+     "cue": "In 1940"
+    },
+    {
+     "year": "1942",
+     "label": "wages frozen",
+     "cue": "In 1942",
+     "hot": true
+    },
+    {
+     "year": "WWII",
+     "label": "insurance ≠ wages",
+     "cue": "But a ruling"
+    },
+    {
+     "year": "1954",
+     "label": "made tax-free",
+     "cue": "In 1954",
+     "hot": true
+    }
+   ],
+   "source": "Source: Federal Reserve Bank of Richmond, Econ Focus 2014 Q1, 'Economic History: Health insurance and the job'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "An accident of history",
+   "emblem": "house",
+   "narration": "It spread fast. By 1957, more than three quarters of Americans had health insurance, mostly through their jobs. Healthcare in America became tied to your employer.",
+   "kicker": "AMERICANS WITH HEALTH INSURANCE, 1957",
+   "value": 75,
+   "prefix": ">",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "three quarters",
+   "caption": "up from under 10% in 1940",
+   "pill": "MOSTLY THROUGH JOBS",
+   "pill_cue": "mostly through",
+   "color": "navy",
+   "source": "Source: Federal Reserve Bank of Richmond, Econ Focus 2014 Q1, 'Economic History: Health insurance and the job'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "An accident of history",
+   "narration": "That left out people without a job, especially the old and the poor. So in 1965, the government added two programs on top: Medicare for people 65 and over, and Medicaid for low-income families. In 2010, the Affordable Care Act added subsidised private plans.",
+   "events": [
+    {
+     "year": "1965",
+     "label": "Medicare + Medicaid",
+     "cue": "So in 1965",
+     "hot": true
+    },
+    {
+     "year": "2010",
+     "label": "Affordable Care Act",
+     "cue": "In 2010"
+    }
+   ],
+   "source": "Source: Federal Reserve Bank of Richmond, Econ Focus 2014 Q1, 'Economic History: Health insurance and the job'"
+  },
+  {
+   "type": "cards",
+   "chapter": "An accident of history",
+   "narration": "The result is a patchwork of payers, each with its own rules. Workers get insurance from employers. Older people get Medicare. Low-income people get Medicaid. And each pays doctors and hospitals at different rates.",
+   "title": "Who pays for American healthcare",
+   "items": [
+    {
+     "icon": "bank",
+     "title": "Employers",
+     "sub": "private insurance",
+     "cue": "Workers get"
+    },
+    {
+     "icon": "people",
+     "title": "Medicare",
+     "sub": "older people",
+     "cue": "Older people"
+    },
+    {
+     "icon": "house",
+     "title": "Medicaid",
+     "sub": "low-income people",
+     "cue": "Low-income"
+    }
+   ]
+  },
+  {
+   "type": "big_number",
+   "chapter": "It's the prices",
+   "emblem": "people",
+   "narration": "Do Americans simply use more care? Not really. They see a doctor about four times a year, half as often as Germans or the Dutch, and their hospital stays are shorter than average.",
+   "kicker": "DOCTOR VISITS PER PERSON PER YEAR",
+   "value": 4,
+   "decimals": 0,
+   "value_cue": "four times",
+   "caption": "half the rate of Germany and the Netherlands",
+   "pill": "SHORTER HOSPITAL STAYS",
+   "pill_cue": "and their hospital",
+   "color": "navy",
+   "source": "Source: Commonwealth Fund, 'U.S. Health Care from a Global Perspective, 2019' (Tikkanen & Abrams, 2020)"
+  },
+  {
+   "type": "statement",
+   "chapter": "It's the prices",
+   "bg": "dark",
+   "narration": "Health economists have a famous summary for this. In the words of one well-known paper: it's the prices, stupid. Americans don't get much more care. They pay much more for it.",
+   "text": "It's the prices",
+   "text_cue": "it's the prices",
+   "sub": "same care, bigger bill",
+   "sub_cue": "Americans don't",
+   "icon": "dollar",
+   "source": "Source: Anderson, Hussey & Petrosyan, 'It's Still the Prices, Stupid', Health Affairs (2019)"
+  },
+  {
+   "type": "bars",
+   "chapter": "It's the prices",
+   "narration": "Take medicines. In 2022, US prices for prescription drugs averaged 2.78 times those in 33 other rich countries. For brand-name drugs, it was 4.22 times. Only cheap generics cost less in America.",
+   "title": "US drug prices vs 33 rich countries",
+   "subtitle": "US price as a multiple of other countries (2022)",
+   "max": 4.6,
+   "rows": [
+    {
+     "label": "Brand-name",
+     "value": 4.22,
+     "color": "red",
+     "fmt": "{:.2f}×",
+     "cue": "For brand-name"
+    },
+    {
+     "label": "All drugs",
+     "value": 2.78,
+     "color": "navy",
+     "fmt": "{:.2f}×",
+     "cue": "2.78 times"
+    },
+    {
+     "label": "Generics",
+     "value": 0.67,
+     "color": "green",
+     "fmt": "{:.2f}×",
+     "cue": "Only cheap"
+    }
+   ],
+   "source": "Source: RAND, 'Prescription Drug Prices in the U.S. Are 2.78 Times Those in Other Countries' (Feb 2024, 2022 data)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "It's the prices",
+   "emblem": "house",
+   "narration": "Surgery is the same story. In the 2024 International Federation of Health Plans study, a coronary bypass cost more than eight times as much in the United States as in Spain.",
+   "kicker": "CORONARY BYPASS · US VS SPAIN",
+   "value": 8,
+   "prefix": ">",
+   "suffix": "×",
+   "decimals": 0,
+   "value_cue": "more than eight",
+   "caption": "price paid, 2022 data",
+   "color": "red",
+   "source": "Source: Health Care Cost Institute / iFHP, 'International Comparisons of Health Care Prices from the 2024 iFHP Study' (2022 data)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Paperwork",
+   "emblem": "doc",
+   "narration": "Then there is paperwork. With so many insurers, plans and prices, billing is a huge job. One study found that in 2017, administration cost the US 2,497 dollars per person, against 551 dollars in Canada.",
+   "kicker": "ADMIN COST PER PERSON, 2017",
+   "value": 2497,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "2,497",
+   "caption": "Canada: $551",
+   "pill": "≈34% OF US HEALTH SPENDING",
+   "pill_cue": "One study",
+   "color": "navy",
+   "source": "Source: Himmelstein et al., 'Health Care Administrative Costs in the United States and Canada, 2017', Annals of Internal Medicine (2020), via TIME"
+  },
+  {
+   "type": "cards",
+   "chapter": "Paperwork",
+   "narration": "Every insurer negotiates its own prices with every hospital. Doctors' offices hire staff just to deal with claims, and insurers hire staff to check them. In a single-payer system like Canada's, much of that work disappears.",
+   "title": "Why billing costs so much",
+   "items": [
+    {
+     "icon": "doc",
+     "title": "Many price lists",
+     "sub": "each insurer negotiates",
+     "cue": "Every insurer"
+    },
+    {
+     "icon": "people",
+     "title": "Billing staff",
+     "sub": "on both sides",
+     "cue": "Doctors' offices"
+    },
+    {
+     "icon": "scale",
+     "title": "Single payer",
+     "sub": "one set of rules",
+     "cue": "In a single-payer"
+    }
+   ],
+   "source": "Source: Himmelstein et al., 'Health Care Administrative Costs in the United States and Canada, 2017', Annals of Internal Medicine (2020), via TIME"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Still uninsured",
+   "emblem": "people",
+   "narration": "Even with all that spending, not everyone is covered. In 2024, about 27 million Americans, 8 percent of the population, had no health insurance at all.",
+   "kicker": "UNINSURED AMERICANS, 2024",
+   "value": 27,
+   "suffix": " million",
+   "decimals": 0,
+   "value_cue": "27 million",
+   "caption": "8% of the population",
+   "color": "red",
+   "source": "Source: US Census Bureau, Health Insurance Coverage in the United States: 2024 (Sept 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Still uninsured",
+   "bg": "dark",
+   "emblem": "chart_up",
+   "narration": "And the bill keeps growing. In 2025, total US health spending reached 5.7 trillion dollars, 18.5 percent of the economy. Official projections see it rising to 20.6 percent by 2034.",
+   "kicker": "US HEALTH SPENDING, 2025",
+   "value": 5.7,
+   "prefix": "$",
+   "suffix": " trillion",
+   "decimals": 1,
+   "value_cue": "5.7 trillion",
+   "caption": "18.5% of GDP",
+   "pill": "20.6% OF GDP BY 2034",
+   "pill_cue": "Official projections",
+   "color": "red",
+   "source": "Source: CMS, National Health Expenditure highlights, 2025 and projections 2025–2034"
+  },
+  {
+   "type": "bars",
+   "chapter": "Still uninsured",
+   "narration": "Here is how that bill splits up. In 2025, hospitals took about 1.8 trillion dollars. Doctors and clinics, 1.2 trillion. Prescription drugs bought at pharmacies, about 524 billion. And Americans paid about 588 billion straight out of their own pockets.",
+   "title": "US health spending, 2025",
+   "subtitle": "selected categories, billion dollars",
+   "max": 2000,
+   "rows": [
+    {
+     "label": "Hospitals",
+     "value": 1800,
+     "color": "red",
+     "fmt": "${:,.0f}bn",
+     "cue": "hospitals took"
+    },
+    {
+     "label": "Doctors",
+     "value": 1200,
+     "color": "navy",
+     "fmt": "${:,.0f}bn",
+     "cue": "Doctors and"
+    },
+    {
+     "label": "Out of pocket",
+     "value": 588,
+     "color": "grey",
+     "fmt": "${:,.0f}bn",
+     "cue": "And Americans"
+    },
+    {
+     "label": "Drugs",
+     "value": 524,
+     "color": "grey",
+     "fmt": "${:,.0f}bn",
+     "cue": "Prescription drugs"
+    }
+   ],
+   "source": "Source: CMS, National Health Expenditure highlights, 2025 and projections 2025–2034"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So why do Americans pay about twice as much? A wartime accident tied insurance to jobs and built a patchwork of payers. Prices for drugs and procedures are far higher. And all those payers create a mountain of paperwork.",
+   "title": "Why US healthcare costs twice as much",
+   "items": [
+    {
+     "icon": "route",
+     "title": "An accident",
+     "sub": "insurance tied to jobs",
+     "cue": "A wartime"
+    },
+    {
+     "icon": "dollar",
+     "title": "Higher prices",
+     "sub": "drugs and surgery",
+     "cue": "Prices for drugs"
+    },
+    {
+     "icon": "doc",
+     "title": "Paperwork",
+     "sub": "many payers, many rules",
+     "cue": "And all those"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. Would you accept longer waiting times for much cheaper healthcare, yes or no? Tell us in the comments, and follow Median World for more.",
+   "line": "Cheaper care, longer waits?",
+   "ask": "Longer waits for lower prices: yes or no?",
+   "ask_cue": "Would you accept",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "America Spends $14,775 Per Person on Healthcare #shorts",
+   "hook": "$14,775",
+   "hook_sub": "per American, per year",
+   "description": "In 2024 the US spent $14,775 per person on healthcare, about twice the $7,860 average of similar rich countries (Peterson-KFF). Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 2024, America spent 14,775 dollars per person on healthcare. Similar rich countries spent about half that.",
+     "pill_cue": "about half"
+    },
+    {
+     "from": 1,
+     "narration": "And yet Americans live shorter lives: 79 years, against 82.7 in comparable countries."
+    },
+    {
+     "from": 8,
+     "narration": "They don't even see the doctor more. About four visits a year, half as many as Germans.",
+     "pill": null,
+     "pill_cue": null,
+     "value_cue": "About four"
+    },
+    {
+     "type": "end",
+     "narration": "So where does all the money go? The full story is on Median World.",
+     "line": "Where does it go?",
+     "ask": "Full story on Median World",
+     "ask_cue": "So where",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "US Drug Prices Are 2.78 Times Other Rich Countries #shorts",
+   "hook": "2.78×",
+   "hook_sub": "US drug prices vs 33 countries",
+   "description": "RAND found US prescription drug prices averaged 2.78 times those in 33 other OECD countries in 2022; 4.22 times for brand-name drugs. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 10,
+     "narration": "In 2022, American drug prices averaged 2.78 times those in 33 other rich countries. For brand-name drugs, 4.22 times. Only generics were cheaper.",
+     "rows": [
+      {
+       "label": "Brand-name",
+       "value": 4.22,
+       "color": "red",
+       "fmt": "{:.2f}×",
+       "cue": "For brand-name"
+      },
+      {
+       "label": "All drugs",
+       "value": 2.78,
+       "color": "navy",
+       "fmt": "{:.2f}×",
+       "cue": "2.78 times"
+      },
+      {
+       "label": "Generics",
+       "value": 0.67,
+       "color": "green",
+       "fmt": "{:.2f}×",
+       "cue": "Only generics"
+      }
+     ]
+    },
+    {
+     "from": 11,
+     "narration": "A heart bypass cost more than eight times as much in the US as in Spain."
+    },
+    {
+     "from": 12,
+     "narration": "And billing alone cost 2,497 dollars per American in 2017. In Canada, 551.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "type": "end",
+     "narration": "Would you accept longer waits for cheaper care? The full story is on Median World.",
+     "line": "Cheaper, but slower?",
+     "ask": "Longer waits for lower prices?",
+     "ask_cue": "Would you",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

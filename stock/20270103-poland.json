@@ -1,0 +1,629 @@
+{
+ "meta": {
+  "title": "The Only EU Country That Dodged the 2009 Recession",
+  "description": "In 2009, every economy in the European Union shrank except one: Poland. Twenty years earlier it was broke, with 640% inflation. How shock therapy, EU membership and a floating zloty made Poland Europe's most crisis-proof economy.",
+  "tags": [
+   "poland",
+   "poland economy",
+   "polish economy",
+   "2009 recession",
+   "financial crisis",
+   "shock therapy",
+   "balcerowicz",
+   "zloty",
+   "european union",
+   "economics explained"
+  ],
+  "comment": "Poland was the only EU economy to grow in 2009. Was shock therapy worth the pain, yes or no? And which country should we explain next?"
+ },
+ "sources": [
+  "Eurostat GDP volume growth, via Hungarian Central Statistical Office table 'GDP, percentage change on previous year' https://www.ksh.hu/docs/eng/xstadat/xstadat_annual/i_int026a.html",
+  "Wikipedia, 'Balcerowicz Plan' https://en.wikipedia.org/wiki/Balcerowicz_Plan",
+  "IMF Survey, 'Poland: European Success Story but Challenges Ahead' (26 Mar 2010) https://www.imf.org/en/News/Articles/2015/09/28/04/53/socar032610a",
+  "IMF Survey, 'IMF Provides Poland $20.6 Billion Credit Line' (6 May 2009) https://www.imf.org/en/News/Articles/2015/09/28/04/53/socar050609c",
+  "Obserwator Finansowy, 'Nineteen years of the floating PLN' https://www.obserwatorfinansowy.pl/?p=1475942",
+  "Polskie Radio, 'Poland received EUR 238bn from EU since accession: study' (2023) https://www.polskieradio.pl/395/7786/artykul/3262488,poland-received-eur-238bn-from-eu-since-accession-study",
+  "Al Jazeera, 'Poland in first recession since communist era' (14 Aug 2020) https://www.aljazeera.com/economy/2020/8/14/poland-in-first-recession-since-communist-era-official-data",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "series": {
+  "PL_PC": {
+   "1990": 1.73,
+   "1991": 2.24,
+   "1992": 2.46,
+   "1993": 2.5,
+   "1994": 2.87,
+   "1995": 3.7,
+   "1996": 4.16,
+   "1997": 4.14,
+   "1998": 4.53,
+   "1999": 4.42,
+   "2000": 4.52,
+   "2001": 5.02,
+   "2002": 5.22,
+   "2003": 5.72,
+   "2004": 6.71,
+   "2005": 8.04,
+   "2006": 9.07,
+   "2007": 11.27,
+   "2008": 14.05,
+   "2009": 11.56,
+   "2010": 12.57,
+   "2011": 13.87,
+   "2012": 13.09,
+   "2013": 13.62,
+   "2014": 14.26,
+   "2015": 12.64,
+   "2016": 12.46,
+   "2017": 13.91,
+   "2018": 15.66,
+   "2019": 15.87,
+   "2020": 16.15,
+   "2021": 18.64,
+   "2022": 18.89,
+   "2023": 22.15,
+   "2024": 25.21
+  },
+  "UA_PC": {
+   "1990": 1.56,
+   "1991": 1.48,
+   "1992": 1.41,
+   "1993": 1.25,
+   "1994": 1.01,
+   "1995": 0.93,
+   "1996": 0.87,
+   "1997": 0.99,
+   "1998": 0.83,
+   "1999": 0.63,
+   "2000": 0.65,
+   "2001": 0.8,
+   "2002": 0.9,
+   "2003": 1.08,
+   "2004": 1.4,
+   "2005": 1.88,
+   "2006": 2.37,
+   "2007": 3.16,
+   "2008": 4.02,
+   "2009": 2.61,
+   "2010": 3.04,
+   "2011": 3.66,
+   "2012": 3.95,
+   "2013": 4.13,
+   "2014": 2.9,
+   "2015": 1.99,
+   "2016": 2.05,
+   "2017": 2.47,
+   "2018": 2.9,
+   "2019": 3.42,
+   "2020": 3.51,
+   "2021": 4.51,
+   "2022": 3.95,
+   "2023": 4.8,
+   "2024": 5.04
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "The only one",
+   "bg": "dark",
+   "emblem": "flag_pl",
+   "narration": "In 2009, every economy in the European Union shrank, except one. Poland grew by 2.8 percent, while the EU as a whole shrank by 4.3 percent.",
+   "kicker": "POLAND · GDP GROWTH, 2009",
+   "value": 2.8,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "Poland grew",
+   "caption": "EU as a whole: −4.3%",
+   "pill": "THE ONLY EU ECONOMY TO GROW",
+   "pill_cue": "while the EU",
+   "color": "green",
+   "source": "Source: Eurostat GDP volume growth, via Hungarian Central Statistical Office table 'GDP, percentage change on previous year'"
+  },
+  {
+   "type": "statement",
+   "chapter": "The only one",
+   "narration": "Twenty years earlier, Poland was broke, and prices were rising by hundreds of percent a year. So how did it become the one economy in Europe that the crisis could not knock down?",
+   "text": "How did Poland do it?",
+   "text_cue": "So how",
+   "sub": "from broke to crisis-proof",
+   "sub_cue": "Twenty years",
+   "icon": "magnifier"
+  },
+  {
+   "type": "bars",
+   "chapter": "The only one",
+   "narration": "Look at the gap. France shrank by 2.9 percent, Britain by 4.2, Germany by 5.7, and Lithuania by almost 15 percent. Poland was the only one above zero.",
+   "title": "GDP change, 2009",
+   "subtitle": "real GDP, % change on 2008 (Eurostat)",
+   "max": 16,
+   "rows": [
+    {
+     "label": "Lithuania",
+     "value": 14.8,
+     "color": "red",
+     "fmt": "−{:.1f}%",
+     "cue": "and Lithuania"
+    },
+    {
+     "label": "Germany",
+     "value": 5.7,
+     "color": "red",
+     "fmt": "−{:.1f}%",
+     "cue": "Germany"
+    },
+    {
+     "label": "UK",
+     "value": 4.2,
+     "color": "grey",
+     "fmt": "−{:.1f}%",
+     "cue": "Britain"
+    },
+    {
+     "label": "France",
+     "value": 2.9,
+     "color": "grey",
+     "fmt": "−{:.1f}%",
+     "cue": "France"
+    },
+    {
+     "label": "Poland",
+     "value": 2.8,
+     "color": "green",
+     "fmt": "+{:.1f}%",
+     "cue": "Poland was"
+    }
+   ],
+   "source": "Source: Eurostat GDP volume growth, via Hungarian Central Statistical Office table 'GDP, percentage change on previous year'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Broke in 1989",
+   "emblem": "chart_up",
+   "narration": "The story starts in 1989, as communism collapsed. Shops were empty, the state owed 42 billion dollars abroad, and inflation hit 640 percent.",
+   "kicker": "POLAND · INFLATION, 1989",
+   "value": 640,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "640",
+   "caption": "prices rose more than seven times in a year",
+   "pill": "FOREIGN DEBT $42 BN",
+   "pill_cue": "the state owed",
+   "color": "red",
+   "source": "Source: Wikipedia, 'Balcerowicz Plan'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Shock therapy",
+   "narration": "The new finance minister, Leszek Balcerowicz, chose speed. His plan was announced in October 1989, signed into law on the last day of the year, and on the first of January 1990, prices were freed almost overnight.",
+   "events": [
+    {
+     "year": "Oct 1989",
+     "label": "plan announced",
+     "cue": "announced"
+    },
+    {
+     "year": "31 Dec",
+     "label": "signed into law",
+     "cue": "signed into law"
+    },
+    {
+     "year": "1 Jan 1990",
+     "label": "prices freed",
+     "cue": "on the first",
+     "hot": true
+    }
+   ],
+   "source": "Source: Wikipedia, 'Balcerowicz Plan'"
+  },
+  {
+   "type": "cards",
+   "chapter": "Shock therapy",
+   "narration": "The plan did three big things at once. It let prices find their own level, it made the zloty exchangeable, and it cut off loss-making state companies from easy money.",
+   "title": "The Balcerowicz Plan",
+   "items": [
+    {
+     "icon": "chart_up",
+     "title": "Free prices",
+     "sub": "no more state price lists",
+     "cue": "It let prices"
+    },
+    {
+     "icon": "dollar",
+     "title": "Exchangeable zloty",
+     "sub": "fixed at 9,500 per dollar",
+     "cue": "it made the zloty"
+    },
+    {
+     "icon": "bank",
+     "title": "No more bailouts",
+     "sub": "for loss-making firms",
+     "cue": "and it cut off"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Balcerowicz Plan'"
+  },
+  {
+   "type": "before_after",
+   "chapter": "Shock therapy",
+   "narration": "The pain was real. In January 1990, unemployment was just 0.3 percent. By December, it was 12.2 percent, and it later peaked above 16 percent.",
+   "before_label": "JAN 1990",
+   "before_value": 0.3,
+   "after_label": "DEC 1990",
+   "after_value": 12.2,
+   "suffix": "%",
+   "decimals": 1,
+   "caption": "unemployment rate",
+   "before_cue": "In January",
+   "strike_cue": "By December",
+   "after_cue": "12.2",
+   "source": "Source: Wikipedia, 'Balcerowicz Plan'"
+  },
+  {
+   "type": "bars",
+   "chapter": "Shock therapy",
+   "narration": "Output fell hard at first. The economy shrank by almost 10 percent in 1990 and 7 percent in 1991. Creditor governments helped by writing off about half of the old communist-era debt.",
+   "title": "Poland: GDP change",
+   "subtitle": "% per year (Groningen Growth and Development Centre)",
+   "max": 12,
+   "rows": [
+    {
+     "label": "1990",
+     "value": 9.7,
+     "color": "red",
+     "fmt": "−{:.1f}%",
+     "cue": "almost 10"
+    },
+    {
+     "label": "1991",
+     "value": 7.0,
+     "color": "red",
+     "fmt": "−{:.1f}%",
+     "cue": "7 percent"
+    }
+   ],
+   "callout": "≈50% OF OLD DEBT WRITTEN OFF",
+   "callout_cue": "Creditor governments",
+   "source": "Source: Wikipedia, 'Balcerowicz Plan'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Shock therapy",
+   "bg": "dark",
+   "narration": "But it worked faster than anyone expected. Poland's economy started growing again in 1992, one of the first former communist countries to recover, and it kept growing every single year for almost three decades.",
+   "text": "Growth from 1992",
+   "text_cue": "started growing",
+   "sub": "every year for almost three decades",
+   "sub_cue": "and it kept",
+   "icon": "chart_up",
+   "source": "Sources: Wikipedia, 'Balcerowicz Plan'; Al Jazeera, 'Poland in first recession since communist era' (14 Aug 2020)"
+  },
+  {
+   "type": "line",
+   "chapter": "Poland vs Ukraine",
+   "lines": [
+    {
+     "key": "PL_PC",
+     "label": "Poland",
+     "color": "red",
+     "cue": "Compare"
+    },
+    {
+     "key": "UA_PC",
+     "label": "Ukraine",
+     "color": "navy",
+     "cue": "Compare"
+    }
+   ],
+   "narration": "Compare it with its neighbour Ukraine, which reformed slowly. In 1990, both had about the same income per person. By 2024, Poland's was about 25,000 dollars. Ukraine's was about 5,000.",
+   "title": "GDP per person: Poland vs Ukraine",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 1990,
+     "label": "1990: ~$1.7k vs $1.6k",
+     "cue": "In 1990"
+    },
+    {
+     "year": 2024,
+     "label": "2024: $25k vs $5k",
+     "cue": "By 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Joining Europe",
+   "emblem": "bank",
+   "narration": "Then in 2004, Poland joined the European Union. In its first 19 years as a member, it received about 238 billion euros from the EU budget and paid in about 79 billion. The money built roads, railways and farms.",
+   "kicker": "POLAND · EU TRANSFERS, 2004–2023",
+   "value": 238,
+   "prefix": "€",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "238 billion",
+   "caption": "received, vs about €79 bn paid in",
+   "pill": "ROADS · RAIL · FARMS",
+   "pill_cue": "The money",
+   "color": "navy",
+   "source": "Source: Polskie Radio, 'Poland received EUR 238bn from EU since accession: study' (2023)"
+  },
+  {
+   "type": "statement",
+   "chapter": "2009: the test",
+   "narration": "Then came 2008. Banks failed in America, and the crisis spread to Europe. Poland's neighbours fell into deep recessions. So why didn't Poland?",
+   "text": "Why not Poland?",
+   "text_cue": "So why",
+   "sub": "the crisis spreads to Europe",
+   "sub_cue": "Banks failed",
+   "icon": "scale"
+  },
+  {
+   "type": "big_number",
+   "chapter": "2009: the test",
+   "emblem": "dollar",
+   "bg": "dark",
+   "narration": "Reason one: the zloty was free to fall. Between August 2008 and March 2009, it lost nearly 30 percent against the euro. That made Polish goods cheaper abroad, and imports dearer at home.",
+   "kicker": "ZLOTY VS EURO · AUG 2008–MAR 2009",
+   "value": -30,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "nearly 30",
+   "caption": "Polish exports got cheaper overnight",
+   "color": "red",
+   "source": "Source: Obserwator Finansowy, 'Nineteen years of the floating PLN'"
+  },
+  {
+   "type": "before_after",
+   "chapter": "2009: the test",
+   "narration": "It showed up fast in trade. In 2009, exports measured in zloty rose 4 percent while imports fell 7 percent, and the goods trade deficit shrank from about 92 billion zloty to about 40 billion.",
+   "before_label": "DEFICIT 2008",
+   "before_value": 91.6,
+   "after_label": "DEFICIT 2009",
+   "after_value": 40.1,
+   "suffix": "",
+   "decimals": 1,
+   "caption": "goods trade deficit, billion zloty",
+   "before_cue": "It showed",
+   "strike_cue": "and the goods",
+   "after_cue": "about 40",
+   "source": "Source: Obserwator Finansowy, 'Nineteen years of the floating PLN'"
+  },
+  {
+   "type": "statement",
+   "chapter": "2009: the test",
+   "narration": "There was a cost. Many Polish families had taken mortgages in Swiss francs or euros, and a weaker zloty made those payments much more expensive. But there was no wave of bankruptcies.",
+   "text": "The hidden cost",
+   "text_cue": "There was",
+   "sub": "foreign-currency mortgages got dearer",
+   "sub_cue": "Many Polish",
+   "icon": "house",
+   "source": "Source: Obserwator Finansowy, 'Nineteen years of the floating PLN'"
+  },
+  {
+   "type": "cards",
+   "chapter": "2009: the test",
+   "narration": "Reason two: Poland sold mostly to itself. Its big home market of 38 million people meant it relied less on exports than smaller neighbours. Reason three: its banks were well capitalised and profitable.",
+   "title": "Built to absorb a shock",
+   "items": [
+    {
+     "icon": "people",
+     "title": "Big home market",
+     "sub": "38 million people",
+     "cue": "Reason two"
+    },
+    {
+     "icon": "box",
+     "title": "Less export reliance",
+     "sub": "than smaller neighbours",
+     "cue": "relied less"
+    },
+    {
+     "icon": "bank",
+     "title": "Solid banks",
+     "sub": "well capitalised",
+     "cue": "Reason three"
+    }
+   ],
+   "source": "Source: IMF Survey, 'Poland: European Success Story but Challenges Ahead' (26 Mar 2010)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "2009: the test",
+   "emblem": "bank",
+   "narration": "And reason four: a safety net. The government loosened spending by about four and a half percent of GDP, and in May 2009 the IMF gave Poland a 20.6 billion dollar credit line, kept as a backstop rather than spent.",
+   "kicker": "IMF FLEXIBLE CREDIT LINE · MAY 2009",
+   "value": 20.6,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "20.6 billion",
+   "caption": "precautionary: a backstop, not spent",
+   "pill": "STIMULUS ≈4.5% OF GDP",
+   "pill_cue": "The government loosened",
+   "color": "navy",
+   "source": "Sources: IMF Survey, 'IMF Provides Poland $20.6 Billion Credit Line' (6 May 2009); IMF Survey, 'Poland: European Success Story but Challenges Ahead' (26 Mar 2010)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The streak ends",
+   "narration": "Poland's growth streak finally ended in 2020, when lockdowns brought its first recession since the end of communism, more than 30 years earlier. Growth came back the next year.",
+   "text": "30 years",
+   "text_cue": "more than 30",
+   "sub": "without a recession, until 2020",
+   "sub_cue": "finally ended",
+   "icon": "ruler",
+   "source": "Source: Al Jazeera, 'Poland in first recession since communist era' (14 Aug 2020)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The streak ends",
+   "emblem": "flag_pl",
+   "narration": "Today, Poland's economy is worth about 922 billion dollars a year, around the twentieth largest in the world. Since 1990, its income per person in dollars has grown about fifteen times.",
+   "kicker": "POLAND · GDP, 2024",
+   "value": 922,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "922 billion",
+   "caption": "one of the world's ~20 largest economies",
+   "pill": "INCOME PER PERSON ×15 SINCE 1990",
+   "pill_cue": "Since 1990",
+   "color": "red",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Poland dodge 2009? A painful reset in 1990 gave it free prices and a currency that could move. EU membership brought money and markets. And when the shock came, a falling zloty, a big home market and a safety net did the rest.",
+   "title": "How Poland dodged 2009",
+   "items": [
+    {
+     "icon": "chart_up",
+     "title": "Shock therapy",
+     "sub": "1990 reset",
+     "cue": "A painful"
+    },
+    {
+     "icon": "route",
+     "title": "EU membership",
+     "sub": "money and markets",
+     "cue": "EU membership"
+    },
+    {
+     "icon": "dollar",
+     "title": "Flexible zloty",
+     "sub": "plus a safety net",
+     "cue": "a falling zloty"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. Was shock therapy worth the pain, yes or no? Tell us in the comments, and follow Median World for more stories like this.",
+   "line": "Was shock therapy worth it?",
+   "ask": "Worth the pain: yes or no?",
+   "ask_cue": "Was shock therapy",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Poland Was the Only EU Economy to Grow in 2009 #shorts",
+   "hook": "+2.8%",
+   "hook_sub": "Poland, 2009",
+   "description": "In 2009 every EU economy shrank except Poland, which grew 2.8% (Eurostat). Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 2009, every economy in the European Union shrank, except one. Poland grew by 2.8 percent.",
+     "pill": null,
+     "pill_cue": null,
+     "value_cue": "Poland grew"
+    },
+    {
+     "from": 2,
+     "narration": "Germany shrank by 5.7 percent. Lithuania by almost 15. Poland was the only one above zero.",
+     "rows": [
+      {
+       "label": "Lithuania",
+       "value": 14.8,
+       "color": "red",
+       "fmt": "−{:.1f}%",
+       "cue": "Lithuania"
+      },
+      {
+       "label": "Germany",
+       "value": 5.7,
+       "color": "red",
+       "fmt": "−{:.1f}%",
+       "cue": "Germany"
+      },
+      {
+       "label": "Poland",
+       "value": 2.8,
+       "color": "green",
+       "fmt": "+{:.1f}%",
+       "cue": "Poland was"
+      }
+     ]
+    },
+    {
+     "from": 12,
+     "narration": "One reason: the zloty was free to fall. It lost nearly 30 percent against the euro, so Polish goods got cheaper abroad.",
+     "value_cue": "nearly 30"
+    },
+    {
+     "type": "end",
+     "narration": "And there were three more reasons. The full story is on Median World.",
+     "line": "How did Poland do it?",
+     "ask": "Full story on Median World",
+     "ask_cue": "And there",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Poland and Ukraine Were Equal in 1990. Not Anymore #shorts",
+   "hook": "5×",
+   "hook_sub": "Poland vs Ukraine, 2024",
+   "description": "In 1990 Poland and Ukraine had about the same GDP per person. In 2024 Poland's was about $25,000, Ukraine's about $5,000 (World Bank). Full story on Median World.",
+   "scenes": [
+    {
+     "from": 3,
+     "narration": "In 1989, Poland was broke. Inflation hit 640 percent, and it owed 42 billion dollars abroad.",
+     "value_cue": "640",
+     "pill_cue": "and it owed"
+    },
+    {
+     "from": 4,
+     "narration": "So it chose shock therapy. On the first of January 1990, prices were freed almost overnight.",
+     "events": [
+      {
+       "year": "Oct 1989",
+       "label": "plan announced",
+       "cue": "So it chose"
+      },
+      {
+       "year": "1 Jan 1990",
+       "label": "prices freed",
+       "cue": "On the first",
+       "hot": true
+      }
+     ]
+    },
+    {
+     "from": 9,
+     "narration": "Its neighbour Ukraine reformed slowly. In 1990, both had about the same income per person. By 2024, Poland's was about 25,000 dollars. Ukraine's, about 5,000.",
+     "lines": [
+      {
+       "key": "PL_PC",
+       "label": "Poland",
+       "color": "red",
+       "cue": "Its neighbour"
+      },
+      {
+       "key": "UA_PC",
+       "label": "Ukraine",
+       "color": "navy",
+       "cue": "Its neighbour"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "Was shock therapy worth the pain? The full story is on Median World.",
+     "line": "Worth the pain?",
+     "ask": "Worth the pain?",
+     "ask_cue": "Was shock",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

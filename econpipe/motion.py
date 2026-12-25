@@ -182,6 +182,8 @@ def emblem(d, kind, c, s):
             for k in range(5):
                 a = -math.pi / 2 + k * 2 * math.pi / 5; sx, sy = x - w * .25 + math.cos(a) * h * .2, cy + math.sin(a) * h * .2
                 d.ellipse((sx - h * .05, sy - h * .05, sx + h * .05, sy + h * .05), fill=WHITE)
+        elif code == "pl":
+            d.rounded_rectangle((x - w, y, x + w, y + h), 18, fill=(220, 20, 60)); d.rectangle((x - w, y, x + w, y + h * .5), fill=(220, 20, 60))
         elif code == "us":
             for k in range(7): d.rectangle((x - w, y - h + k * 2 * h / 6.5, x + w, y - h + k * 2 * h / 6.5 + h / 6.5), fill=(178, 34, 52))
             d.rectangle((x - w, y - h, x, y), fill=(60, 59, 110))

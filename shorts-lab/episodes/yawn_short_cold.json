@@ -1,0 +1,153 @@
+{
+ "title": "Cold Pack",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "A Cold Pack Cut Yawns From 41% to 9% #shorts",
+  "description": "The brain-cooling idea.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#body"
+  ],
+  "tags": [
+   "why do we yawn",
+   "contagious yawning",
+   "yawning",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "ice",
+   "title": [
+    "COLD",
+    "TRICK?"
+   ],
+   "narration": "A cold pack on your forehead might make you yawn less. Here's the experiment.",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "THE TEST",
+   "title": [
+    "THE PACK",
+    "TEST"
+   ],
+   "mode": "pack",
+   "narration": "The Smithsonian says researchers held hot or cold packs to people's foreheads and counted their yawns.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "WARM",
+   "title": [
+    "WARM",
+    "PACK"
+   ],
+   "mode": "bars",
+   "b": "warm pack",
+   "narration": "With a warm pack, people caught others' yawns 41 percent of the time.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "COLD",
+   "title": [
+    "COLD",
+    "PACK"
+   ],
+   "mode": "gauge",
+   "a": "9%",
+   "narration": "With a cold pack on instead, that number dropped to just 9 percent, a huge difference.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "THE IDEA",
+   "title": [
+    "COOLING",
+    "THE BRAIN"
+   ],
+   "narration": "The idea behind it: yawning may serve as a thermoregulatory mechanism, helping control brain temperature.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "HOW",
+   "title": [
+    "AIR IN,",
+    "HEAT OUT"
+   ],
+   "narration": "Cleveland Clinic says a yawn's deep breath could help ventilate our sinuses and cool our brain.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "NOT FINAL",
+   "title": [
+    "STILL A",
+    "MYSTERY"
+   ],
+   "mode": "puzzle",
+   "narration": "It's a leading idea, not a final answer. Scientists still can't fully explain why we yawn.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "yawning_face",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "And is it true we yawn because we need more oxygen? Full video below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "holding hot or cold packs to the forehead influenced how often people yawned",
+   "scene": 2,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "41 percent of the time",
+   "scene": 3,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "to 9 percent",
+   "scene": 4,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "may serve as a thermoregulatory mechanism",
+   "scene": 5,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "which could help ventilate our sinuses and further cool our brain.",
+   "scene": 6,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "scientists still can't explain why yawning happens",
+   "scene": 7,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  }
+ ],
+ "music": "lofi"
+}

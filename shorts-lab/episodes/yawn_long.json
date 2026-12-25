@@ -1,0 +1,1287 @@
+{
+ "title": "Yawning",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "You'll Probably Yawn Watching This. Science Still Can't Say Why",
+  "description": "Four suspects for why we yawn, the forehead pack test, why yawns spread, when kids start catching them, and dogs that catch ours.",
+  "hashtags": [
+   "#science",
+   "#body",
+   "#mystery"
+  ],
+  "tags": [
+   "why do we yawn",
+   "contagious yawning",
+   "yawning",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "yawning_face",
+   "title": [
+    "CAUGHT",
+    "YOU YAWNING"
+   ],
+   "narration": "Watch someone yawn, and there's a good chance you'll soon be yawning too.",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE CASE",
+   "title": [
+    "SIX TIMES",
+    "MORE LIKELY"
+   ],
+   "mode": "watch",
+   "narration": "PBS NewsHour cites one study finding the chance of yawning rises sixfold after seeing someone else yawn.",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE CASE",
+   "title": [
+    "A DAILY",
+    "MYSTERY"
+   ],
+   "narration": "We all do it. Yet the Smithsonian says scientists still can't explain why yawning happens.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "THE CASE",
+   "title": [
+    "OPEN THE",
+    "CASE"
+   ],
+   "mode": "puzzle",
+   "narration": "So let's treat it like a case. There are a few suspects, and some have alibis.",
+   "source": "Smithsonian Magazine / Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE CASE",
+   "title": [
+    "THE",
+    "EVIDENCE"
+   ],
+   "narration": "First, the evidence. Cleveland Clinic calls yawning an involuntary opening of the mouth for a deep breath.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "THE CASE",
+   "title": [
+    "A BIG",
+    "BREATH"
+   ],
+   "narration": "During a yawn, it says, we inhale a large amount of air into our lungs.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE CASE",
+   "title": [
+    "A BIG",
+    "STRETCH"
+   ],
+   "narration": "The muscles in our jaw and cheeks stretch, adjust and contract, Cleveland Clinic adds.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE CASE",
+   "title": [
+    "BEFORE",
+    "BIRTH"
+   ],
+   "mode": "womb",
+   "narration": "And it starts early. Ask A Biologist says even babies in the womb yawn before they're born.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "THE CASE",
+   "title": [
+    "NOT JUST",
+    "US"
+   ],
+   "mode": "many",
+   "narration": "PBS adds that birds, reptiles, mammals and some sharks can yawn. So what's it all for?",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "MORE",
+    "OXYGEN?"
+   ],
+   "narration": "Suspect number one is the classic answer: we yawn because we need more oxygen.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "AN OLD",
+    "IDEA"
+   ],
+   "mode": "puzzle",
+   "narration": "The Library of Congress says Hippocrates thought yawning was a way to remove bad air.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "TOPPING",
+    "UP?"
+   ],
+   "mode": "wake",
+   "narration": "It sounds logical. A big breath brings in extra air, so maybe the body is topping up.",
+   "source": "Arizona State University, Ask A Biologist / Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "A",
+    "MYTH"
+   ],
+   "mode": "puzzle",
+   "narration": "This suspect has an alibi. Steven Platek told the Smithsonian the oxygen explanation is actually a myth.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "MOSTLY",
+    "DISPROVEN"
+   ],
+   "narration": "Ask A Biologist agrees that older ideas, like yawning to get more oxygen, have mostly been disproven.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "OBVIOUS",
+    "BUT WRONG"
+   ],
+   "narration": "That's a good reminder: an explanation can feel obvious and still turn out to be wrong.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "SUSPECT 1: OXYGEN",
+   "title": [
+    "CASE",
+    "CLOSED"
+   ],
+   "mode": "bars",
+   "narration": "So the most famous explanation is probably the wrong one. Time for suspect number two.",
+   "source": "Arizona State University, Ask A Biologist / Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "COOLING",
+    "THE BRAIN"
+   ],
+   "narration": "Suspect two is temperature. PBS notes that some proposals say yawning's purpose is to cool the brain.",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "A HEAT",
+    "CONTROL"
+   ],
+   "mode": "puzzle",
+   "narration": "Researcher Andrew Gallup suggests yawning may serve as a thermoregulatory mechanism, a way of controlling temperature.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "THE RIGHT",
+    "TEMPERATURE"
+   ],
+   "narration": "Ask A Biologist explains the idea: the brain works best at a certain temperature, like a phone.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "AIR IN,",
+    "HEAT OUT"
+   ],
+   "narration": "Cleveland Clinic says the deep breath could help ventilate our sinuses and further cool our brain.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "THE PACK",
+    "TEST"
+   ],
+   "mode": "pack",
+   "narration": "Gallup tested it. The Smithsonian says hot or cold forehead packs changed how often people yawned.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "WARM",
+    "PACK"
+   ],
+   "mode": "bars",
+   "b": "warm pack",
+   "narration": "People watching others yawn caught the yawn 41 percent of the time with a warm pack on.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "COLD",
+    "PACK"
+   ],
+   "mode": "gauge",
+   "a": "9%",
+   "narration": "With a cold pack on the forehead, that dropped to just 9 percent.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "A BIG",
+    "GAP"
+   ],
+   "mode": "bars",
+   "b": "41% vs 9%",
+   "narration": "That's a big gap: from 41 percent down to 9, just by cooling the forehead.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "FEWER",
+    "YAWNS"
+   ],
+   "mode": "pack",
+   "narration": "A cooler forehead meant fewer yawns. That fits the idea that yawning helps cool things down.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "STRONG",
+    "SUSPECT"
+   ],
+   "narration": "Cleveland Clinic lists this too: yawning may help regulate brain temperature. A strong suspect, but not convicted.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "HOT",
+    "WEATHER"
+   ],
+   "mode": "bars",
+   "b": "hot days, fewer yawns",
+   "narration": "The Library of Congress notes that when it's hotter outside than usual, people yawn less often.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "SUSPECT 2: COOLING",
+   "title": [
+    "NOT",
+    "SOLVED"
+   ],
+   "mode": "puzzle",
+   "narration": "Still, one experiment isn't the final word. A lead is not the same as a solved case.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 3: WAKING UP",
+   "title": [
+    "WAKE",
+    "UP!"
+   ],
+   "mode": "wake",
+   "narration": "Suspect three: alertness. Cleveland Clinic describes one theory as your brain's way of waking you up.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 3: WAKING UP",
+   "title": [
+    "TIRED",
+    "OR BORED"
+   ],
+   "narration": "That might explain why yawns often come when we're tired, or bored, or just getting going.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "SUSPECT 3: WAKING UP",
+   "title": [
+    "JUST A",
+    "THEORY"
+   ],
+   "mode": "wake",
+   "narration": "A big stretch and deep breath could give the body a jolt. It's a theory, not proof.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "SUSPECT 3: WAKING UP",
+   "title": [
+    "STILL ON",
+    "THE LIST"
+   ],
+   "mode": "puzzle",
+   "narration": "Cleveland Clinic lists it as one theory among several, so this suspect stays on the list.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_ear",
+   "chapter": "SUSPECT 4: PRESSURE",
+   "title": [
+    "EASING",
+    "PRESSURE"
+   ],
+   "narration": "Suspect four: pressure. Cleveland Clinic says one theory is that yawning helps relieve pressure.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 4: PRESSURE",
+   "title": [
+    "EAR",
+    "POPS"
+   ],
+   "narration": "Think of ears popping on a plane. Researchers can't say for sure that's why we yawn.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_ear",
+   "chapter": "SUSPECT 4: PRESSURE",
+   "title": [
+    "SWALLOW",
+    "TOO"
+   ],
+   "narration": "Cleveland Clinic notes swallowing has a similar effect, so pressure is unlikely to be the whole story.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "SUSPECT 4: PRESSURE",
+   "title": [
+    "A SIDE",
+    "BENEFIT"
+   ],
+   "narration": "So pressure relief might be a side benefit of yawning rather than the main reason for it.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "question",
+   "object": "yawning_face",
+   "title": [
+    "WHY DO",
+    "YAWNS SPREAD?"
+   ],
+   "narration": "But none of these explain the strangest part: why do yawns spread from person to person?",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "CONTAGIOUS",
+    "YAWNS"
+   ],
+   "mode": "chain",
+   "narration": "Cleveland Clinic calls this a contagious yawn, and says yes, it's a real thing.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "MOST",
+    "OF US"
+   ],
+   "mode": "gauge",
+   "a": "60-70%",
+   "narration": "Steven Platek told the Smithsonian yawning is contagious in about 60 to 70 percent of people.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "SEE IT,",
+    "DO IT"
+   ],
+   "mode": "watch",
+   "narration": "Seeing someone yawn can set it off, and that one study says the chance jumps sixfold.",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "A RIPPLE",
+    "EFFECT"
+   ],
+   "mode": "crowd",
+   "narration": "One yawn in a meeting room can ripple from person to person, even among strangers.",
+   "source": "PBS NewsHour / Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "NOT",
+    "EVERYONE"
+   ],
+   "mode": "chain",
+   "narration": "And not everyone catches them. Going by those numbers, roughly a third of people usually don't.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "SIX OR",
+    "SEVEN"
+   ],
+   "mode": "gauge",
+   "a": "60-70%",
+   "narration": "Put another way, if ten people watch you yawn, six or seven of them may yawn back.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "A LOWER",
+    "RANGE"
+   ],
+   "mode": "watch",
+   "narration": "The Library of Congress gives a lower range: 42 to 55 percent of adults, watching a video.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "CATCHING YAWNS",
+   "title": [
+    "A BIG",
+    "SHARE"
+   ],
+   "mode": "crowd",
+   "narration": "Different studies, different numbers. Either way, a big share of people catch yawns, but not everyone.",
+   "source": "Smithsonian Magazine / Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "SOCIAL",
+    "MIRRORING"
+   ],
+   "narration": "Why would yawns spread? Georgetown neuroscientist James Giordano told PBS it may relate to social mirroring.",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "COPYING",
+    "OTHERS"
+   ],
+   "mode": "crowd",
+   "narration": "The idea is that our brains copy what we see others doing, often without us noticing.",
+   "source": "PBS NewsHour",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "EMPATHY?",
+    ""
+   ],
+   "narration": "The Smithsonian says yawning may be a product of a quality found in social animals: empathy.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "HIGH",
+    "EMPATHY"
+   ],
+   "mode": "gauge",
+   "narration": "Platek found contagious yawning occurs most often in people who score high on empathy tests.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "OR",
+    "NOT?"
+   ],
+   "mode": "puzzle",
+   "narration": "But the case isn't closed. Cleveland Clinic cites a study finding catching yawns wasn't really about empathy.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "JUST A",
+    "BYPRODUCT"
+   ],
+   "narration": "And researcher Matthew Campbell calls it just a byproduct of how our bodies and brains work.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "MORE LIKE",
+    "A REFLEX"
+   ],
+   "narration": "In that view, catching a yawn is more like a reflex than a feeling.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "THEY",
+    "DISAGREE"
+   ],
+   "mode": "chain",
+   "narration": "So scientists genuinely disagree. Contagious yawning might be about connection, or it might be a reflex.",
+   "source": "Smithsonian Magazine / Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "LEANING",
+    "EMPATHY"
+   ],
+   "mode": "crowd",
+   "narration": "Ask A Biologist leans toward the empathy idea, saying scientists think it's linked to empathy.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHY WE CATCH THEM",
+   "title": [
+    "TWO",
+    "ANSWERS"
+   ],
+   "mode": "puzzle",
+   "narration": "Two careful sources, two different answers. That's how open questions look from the inside.",
+   "source": "Arizona State University, Ask A Biologist / Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "A STUDY",
+    "OF KIDS"
+   ],
+   "mode": "chain",
+   "narration": "Here's a clue. Researchers at the University of Connecticut studied 120 children aged one to six.",
+   "source": "UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "AGE",
+    "FOUR"
+   ],
+   "mode": "age",
+   "narration": "They found contagious yawning doesn't appear in most children until they're about four years old.",
+   "source": "UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "A BIG",
+    "JUMP"
+   ],
+   "mode": "watch",
+   "narration": "At age four, the researchers saw a major jump to adult levels of contagious yawning.",
+   "source": "UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "YAWNING VS",
+    "CATCHING"
+   ],
+   "mode": "womb",
+   "narration": "So babies yawn even before birth, but catching yawns from others comes years later.",
+   "source": "Arizona State University, Ask A Biologist / UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "LEARNING",
+    "SOCIAL"
+   ],
+   "narration": "The researchers suggest the social mind develops over time through mimicry and feedback.",
+   "source": "UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "A CLUE,",
+    "NOT PROOF"
+   ],
+   "mode": "age",
+   "narration": "That fits the idea that catching yawns tracks growing social skills, though it doesn't prove it.",
+   "source": "UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "WHEN IT STARTS",
+   "title": [
+    "GROWING",
+    "UP SOCIAL"
+   ],
+   "mode": "crowd",
+   "narration": "We're born able to yawn, but catching yawns seems to come with growing up around others.",
+   "source": "Arizona State University, Ask A Biologist / UConn Today",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "OUR",
+    "COUSINS"
+   ],
+   "mode": "ape",
+   "narration": "Other animals catch yawns too. The Smithsonian says it's been seen in chimpanzees and bonobos.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "DOGS",
+    "TOO"
+   ],
+   "narration": "Even dogs do it. National Geographic reports a study watching how 29 dogs interacted with a stranger.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "MOST",
+    "DOGS"
+   ],
+   "mode": "gauge",
+   "a": "72%",
+   "narration": "Most of the 29 dogs, 72 percent in total, yawned at least once when the person yawned.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "NOT JUST",
+    "A MOUTH"
+   ],
+   "narration": "But not a single dog yawned when the person merely opened their mouth.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "A SOCIAL",
+    "SIGNAL"
+   ],
+   "mode": "many",
+   "narration": "One idea is that yawn catching evolved as a way to communicate within social groups.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "TUNED TO",
+    "HUMANS"
+   ],
+   "narration": "For dogs, it may be they're more sensitive to human yawns than to other dogs' yawns.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "OR",
+    "STRESS?"
+   ],
+   "mode": "ape",
+   "narration": "A less likely reading, National Geographic says, is that a dog's yawn signals mild tension or stress.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "NOT A",
+    "COINCIDENCE"
+   ],
+   "narration": "So the next time your dog yawns right after you do, it might not be a coincidence.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "ANIMALS TOO",
+   "title": [
+    "BIRDS",
+    "AND FISH"
+   ],
+   "mode": "many",
+   "narration": "The Library of Congress says even birds and fish show a form of mouth gaping like yawning.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "STILL",
+    "OPEN"
+   ],
+   "mode": "puzzle",
+   "narration": "So where does the case stand? Ask A Biologist says scientists are still figuring it out.",
+   "source": "Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "NO",
+    "CONSENSUS"
+   ],
+   "narration": "The Library of Congress agrees scientists have yet to come to any consensus on yawning.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "BEST",
+    "LEAD"
+   ],
+   "narration": "The brain-cooling idea has the most support from experiments like the forehead pack test.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "RULED",
+    "OUT"
+   ],
+   "narration": "The oxygen idea has mostly been ruled out, even though many of us were taught it.",
+   "source": "Arizona State University, Ask A Biologist / Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "STILL",
+    "DEBATED"
+   ],
+   "narration": "Why yawns spread is still debated, with empathy on one side and simple reflex on the other.",
+   "source": "Smithsonian Magazine / Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "STILL",
+    "POSSIBLE"
+   ],
+   "mode": "wake",
+   "narration": "The waking-up and ear-pressure ideas remain possible, though researchers can't say for sure.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "STILL A",
+    "SECRET"
+   ],
+   "mode": "puzzle",
+   "narration": "Even the experts admit it: after centuries of guessing, yawning still hasn't given up its secret.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "STILL UNSOLVED",
+   "title": [
+    "HIDING IN",
+    "PLAIN SIGHT"
+   ],
+   "mode": "chain",
+   "narration": "In the Library of Congress's words, yawning's biological function remains a mystery, hiding in plain sight.",
+   "source": "Library of Congress, Everyday Mysteries",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE VERDICT",
+   "title": [
+    "A DEEP",
+    "BREATH"
+   ],
+   "narration": "So here's the verdict, as best science can give it. A yawn is a deep, stretching breath.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "THE VERDICT",
+   "title": [
+    "THE",
+    "VERDICT"
+   ],
+   "narration": "It may help cool the brain or wake us up, but oxygen probably isn't the reason.",
+   "source": "Smithsonian Magazine / Cleveland Clinic / Arizona State University, Ask A Biologist",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_brain",
+   "chapter": "THE VERDICT",
+   "title": [
+    "TEMPERATURE",
+    "MATTERS"
+   ],
+   "mode": "pack",
+   "narration": "The cold pack test hints that temperature plays a part, though the full story is unclear.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_face",
+   "chapter": "THE VERDICT",
+   "title": [
+    "IT",
+    "SPREADS"
+   ],
+   "mode": "chain",
+   "narration": "Yawns spread in most people, start spreading around age four, and even jump to our dogs.",
+   "source": "Smithsonian Magazine / UConn Today / National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "THE VERDICT",
+   "title": [
+    "A REAL",
+    "MYSTERY"
+   ],
+   "mode": "puzzle",
+   "narration": "Exactly why we yawn, and why it spreads, remains one of science's everyday mysteries.",
+   "source": "Smithsonian Magazine",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "yawning_face",
+   "title": [
+    "DID YOU",
+    "YAWN?"
+   ],
+   "narration": "One for you: did you yawn at least once while watching this? Tell us below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The likelihood of yawning increases sixfold, according to one study, after seeing someone else yawn.",
+   "scene": 2,
+   "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist",
+   "source": "PBS NewsHour"
+  },
+  {
+   "claim": "scientists still can't explain why yawning happens",
+   "scene": 3,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "scientists are still figuring out why",
+   "scene": 4,
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn",
+   "source": "Arizona State University, Ask A Biologist"
+  },
+  {
+   "claim": "Yawning is an involuntary opening of the mouth to take a deep breath.",
+   "scene": 5,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "we inhale a large amount of air into our lungs",
+   "scene": 6,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "the facial muscles in our jaw and cheeks stretch, adjust and contract",
+   "scene": 7,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Even babies in the womb yawn before they\u2019re born.",
+   "scene": 8,
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn",
+   "source": "Arizona State University, Ask A Biologist"
+  },
+  {
+   "claim": "birds, reptiles, mammals and some sharks can yawn",
+   "scene": 9,
+   "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist",
+   "source": "PBS NewsHour"
+  },
+  {
+   "claim": "Older ideas, like yawning to get more oxygen, have mostly been disproven.",
+   "scene": 10,
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn",
+   "source": "Arizona State University, Ask A Biologist"
+  },
+  {
+   "claim": "yawning precedes a fever and is a way to remove bad air from the lungs",
+   "scene": 11,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "this explanation is actually a myth",
+   "scene": 13,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "Other proposals state the purpose of yawning is to cool the brain.",
+   "scene": 17,
+   "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist",
+   "source": "PBS NewsHour"
+  },
+  {
+   "claim": "may serve as a thermoregulatory mechanism",
+   "scene": 18,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "The brain works best at a certain temperature, just like your phone or computer.",
+   "scene": 19,
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn",
+   "source": "Arizona State University, Ask A Biologist"
+  },
+  {
+   "claim": "which could help ventilate our sinuses and further cool our brain.",
+   "scene": 20,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "holding hot or cold packs to the forehead influenced how often people yawned",
+   "scene": 21,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "41 percent of the time",
+   "scene": 22,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "to 9 percent",
+   "scene": 23,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "It helps regulate brain temperature",
+   "scene": 26,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "the organism yawns less frequently",
+   "scene": 27,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "It\u2019s your brain\u2019s way of waking you up",
+   "scene": 29,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "It helps relieve pressure",
+   "scene": 33,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "wasn\u2019t really because of an empathetic or emotional response",
+   "scene": 38,
+   "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "contagious in about 60 to 70 percent of people",
+   "scene": 39,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "42-55% of human adults will yawn during, or after, watching a video tape",
+   "scene": 44,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "James Giordano, a neuroethicist and neuroscientist at Georgetown University",
+   "scene": 46,
+   "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist",
+   "source": "PBS NewsHour"
+  },
+  {
+   "claim": "it may be related to a phenomenon called social mirroring",
+   "scene": 46,
+   "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist",
+   "source": "PBS NewsHour"
+  },
+  {
+   "claim": "yawning may be a product of a quality inherent in social animals: empathy",
+   "scene": 48,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "occurs most often in individuals who score high on measures of empathic understanding",
+   "scene": 49,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "just a byproduct of how our bodies and brains work",
+   "scene": 51,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "Scientists think this is linked to empathy.",
+   "scene": 54,
+   "url": "https://askabiologist.asu.edu/questions/why-do-we-yawn",
+   "source": "Arizona State University, Ask A Biologist"
+  },
+  {
+   "claim": "The first study looked at 120 typically developing children between the ages of one and six.",
+   "scene": 56,
+   "url": "https://today.uconn.edu/2010/09/when-yawning-isnt-contagious",
+   "source": "UConn Today"
+  },
+  {
+   "claim": "contagious yawning doesn't appear in most typically developing children until they are about four years old.",
+   "scene": 57,
+   "url": "https://today.uconn.edu/2010/09/when-yawning-isnt-contagious",
+   "source": "UConn Today"
+  },
+  {
+   "claim": "We saw a major jump to adult levels of contagious yawning at age four.",
+   "scene": 58,
+   "url": "https://today.uconn.edu/2010/09/when-yawning-isnt-contagious",
+   "source": "UConn Today"
+  },
+  {
+   "claim": "the social mind develops over time through a process of mimicry and feedback",
+   "scene": 60,
+   "url": "https://today.uconn.edu/2010/09/when-yawning-isnt-contagious",
+   "source": "UConn Today"
+  },
+  {
+   "claim": "Contagious yawning has been observed in humans' closest relatives, chimpanzees and bonobos",
+   "scene": 63,
+   "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "claim": "watching how 29 different dogs interacted with a stranger",
+   "scene": 64,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "Twenty-one out of the twenty-nine dogs \u2013 72% in total \u2013 yawned at least once when the experimenter yawned.",
+   "scene": 65,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "But not a single one of them yawned when the experimenter merely opened their mouth.",
+   "scene": 66,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "evolved as a way of communicating within social groups of a single species",
+   "scene": 67,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "it may be that they are more sensitive to human yawns than those of their own species",
+   "scene": 68,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "a sign of mild tension or stress",
+   "scene": 69,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "even birds and fish exhibit a form of mouth gaping similar to yawning",
+   "scene": 71,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "scientists have yet to come to any consensus",
+   "scene": 73,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  },
+  {
+   "claim": "the biological function of yawning remains a mystery",
+   "scene": 79,
+   "url": "https://www.loc.gov/everyday-mysteries/biology-and-human-anatomy/item/why-do-we-yawn/",
+   "source": "Library of Congress, Everyday Mysteries"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "lofi"
+}

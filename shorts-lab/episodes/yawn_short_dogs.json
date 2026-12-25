@@ -1,0 +1,152 @@
+{
+ "title": "Dogs Yawn",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Your Dog Can Catch Your Yawn #shorts",
+  "description": "Scientists tested it.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#dogs"
+  ],
+  "tags": [
+   "why do we yawn",
+   "contagious yawning",
+   "yawning",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "dog_face",
+   "title": [
+    "DOGS CATCH",
+    "YAWNS?"
+   ],
+   "narration": "Your dog might catch your yawns, and scientists have actually put it to the test.",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "THE TEST",
+   "title": [
+    "THE",
+    "TEST"
+   ],
+   "narration": "National Geographic reports a study watching how 29 dogs interacted with a yawning stranger.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_meter",
+   "chapter": "THE RESULT",
+   "title": [
+    "MOST",
+    "DOGS"
+   ],
+   "mode": "gauge",
+   "a": "72%",
+   "narration": "Most of the 29 dogs, 72 percent in total, yawned at least once when the person yawned.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "THE CHECK",
+   "title": [
+    "NOT JUST",
+    "A MOUTH"
+   ],
+   "mode": "many",
+   "narration": "But not a single one yawned when the person merely opened their mouth without yawning.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "WHY",
+   "title": [
+    "TUNED TO",
+    "US"
+   ],
+   "narration": "One idea is that dogs may be more sensitive to human yawns than to other dogs' yawns.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_animal",
+   "chapter": "OR",
+   "title": [
+    "OR",
+    "STRESS?"
+   ],
+   "mode": "ape",
+   "narration": "A less likely reading, the article says, is that it's a sign of mild tension or stress.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "yw_mirror",
+   "chapter": "ACROSS SPECIES",
+   "title": [
+    "ACROSS",
+    "SPECIES"
+   ],
+   "mode": "crowd",
+   "narration": "Either way, catching yawns seems to cross the line between us and dogs.",
+   "source": "National Geographic",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "yawning_face",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So why do humans catch yawns from each other in the first place? Full video below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "watching how 29 different dogs interacted with a stranger",
+   "scene": 2,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "Twenty-one out of the twenty-nine dogs \u2013 72% in total \u2013 yawned at least once when the experimenter yawned.",
+   "scene": 3,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "But not a single one of them yawned when the experimenter merely opened their mouth.",
+   "scene": 4,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "it may be that they are more sensitive to human yawns than those of their own species",
+   "scene": 5,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "a sign of mild tension or stress",
+   "scene": 6,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  },
+  {
+   "claim": "evolved as a way of communicating within social groups of a single species",
+   "scene": 7,
+   "url": "https://www.nationalgeographic.com/science/article/dogs-catch-yawns-from-humans",
+   "source": "National Geographic"
+  }
+ ],
+ "music": "lofi"
+}

@@ -4773,6 +4773,78 @@
    },
    "custom": true
   },
+  "yw_face": {
+   "desc": "Yawn: faces. mode yawn (default): one big face slowly opens its mouth wide, eyes squeezing shut, as a curl of air flows in, then closes. mode chain: a row of five faces, each starting to yawn just after the one beside it, like a wave. mode watch: a face watches a small screen where another face yawns; a moment later the watcher yawns too. mode womb: a soft round womb with a curled-up baby inside opening its tiny mouth in a yawn.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "yw_brain": {
+   "desc": "Yawn: the brain. mode cool (default): a warm red brain inside a head outline turns cooler blue as a yawn draws a stream of cool air up toward it, then slowly warms again. mode pack: two foreheads side by side, one with a red warm pack and one with a blue cold pack; above each, a stack of little yawn icons grows, tall over the warm pack and short over the cold one. mode wake: a dim brain with a yawning face beside it; as the yawn finishes, little sparks light up across the brain.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "yw_ear": {
+   "desc": "Yawn: ear pressure. A big ear in cross-section with a curved tube leading to the throat; pressure arrows push on the eardrum until a yawn opens the tube, the arrows ease and a small pop ring appears, while a little airplane climbs in the corner.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "yw_meter": {
+   "desc": "Yawn: study results shown simply. mode gauge (default): a big half-circle gauge whose needle swings up to a value, with the figure from field a under it. mode bars: two tall bars without numbers, a warm red one tall and a cool blue one short, rising from zero. mode age: a row of child icons getting taller from left to right along an age line, and from the middle onward each child yawns when a nearby face yawns.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "yw_animal": {
+   "desc": "Yawn: animals. mode dog (default): a person yawns and a dog sitting beside them watches, then gives a big yawn too. mode ape: a chimpanzee yawns hugely, showing its long teeth, and a second ape beside it yawns after. mode many: a parade of animal outlines, a bird, a lizard, a cat and a shark, each opening its mouth wide in turn.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "yw_mirror": {
+   "desc": "Yawn: the social link. mode link (default): two head outlines face each other with glowing dots inside each brain; when one face yawns, a pulse of light jumps across to the other head and its dots light up. mode crowd: a group of simple figures in a room; one yawns and a ripple spreads outward as others nearby yawn in turn. mode puzzle: a big question mark made of small yawning faces, slowly turning.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "zp_parts": {
    "desc": "Zippers: a whole zipper lying across the scene: two strips of fabric tape, the two rows of teeth along their edges, the slider with its pull tab, two small top stops at the right end and one bottom stop at the left end. On a loop the slider runs right, meshing the teeth behind it, then back left, opening them; the part named in field a glows. mode separating: the left end shows a jacket-style separating zipper: the insertion pin on the lower half slides into the pin box on the upper half before the slider moves.",
    "fields": {

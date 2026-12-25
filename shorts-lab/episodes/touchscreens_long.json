@@ -256,7 +256,7 @@
    "mode": "glove",
    "a": "wool glove",
    "b": "no field path",
-   "narration": "A wool glove is an insulator. It keeps your finger’s electric field from reaching the grid, so the node beneath it barely changes and no touch is registered."
+   "narration": "A wool glove is an insulator. It keeps your finger\u2019s electric field from reaching the grid, so the node beneath it barely changes and no touch is registered."
   },
   {
    "template": "ts_glove",
@@ -326,7 +326,7 @@
     "BIG CONTACT"
    ],
    "mode": "palm",
-   "a": "15 × 30 mm",
+   "a": "15 \u00d7 30 mm",
    "b": "suppressed",
    "narration": "A palm is a big contact. Microsoft says any single touch larger than about 15 by 30 millimeters must be suppressed by the hardware or driver on a touchscreen.",
    "source": "Microsoft, Touch support"
@@ -540,7 +540,7 @@
    "title": [
     "WHAT NEXT?"
    ],
-   "narration": "Next time your phone knows exactly where you touched, remember: it read a tiny change in a grid of capacitors. What should Moli explain next, now that you know the trick?"
+   "narration": "Next time your phone knows exactly where you touched, remember the tiny grid of capacitors. What should Moli explain next? Tell us in the comments."
   }
  ],
  "claims": [
@@ -581,7 +581,7 @@
    "source": "Microsoft, Touch support"
   },
   {
-   "claim": "The touch controller shall report touch points at a pixel-accurate resolution (a resolution that is greater than or equal to the native resolution of the phone’s display).",
+   "claim": "The touch controller shall report touch points at a pixel-accurate resolution (a resolution that is greater than or equal to the native resolution of the phone\u2019s display).",
    "scene": 17,
    "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
    "source": "Microsoft, Touch support"
@@ -593,7 +593,7 @@
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
-   "claim": "Johnson’s initial technology could only process one touch at a time, and what we’d describe today as “multitouch” was still somewhat a ways away.",
+   "claim": "Johnson\u2019s initial technology could only process one touch at a time, and what we\u2019d describe today as \u201cmultitouch\u201d was still somewhat a ways away.",
    "scene": 18,
    "url": "https://arstechnica.com/gadgets/2013/04/from-touch-displays-to-the-surface-a-brief-history-of-touchscreen-technology/",
    "source": "Ars Technica, 2013"
@@ -611,7 +611,7 @@
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
-   "claim": "Any single screen touch larger than approximately 15 mm × 30 mm, equivalent to a contact size of 450 mm squared or larger, shall be suppressed by hardware, or reported and suppressed in the driver.",
+   "claim": "Any single screen touch larger than approximately 15 mm \u00d7 30 mm, equivalent to a contact size of 450 mm squared or larger, shall be suppressed by hardware, or reported and suppressed in the driver.",
    "scene": 26,
    "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
    "source": "Microsoft, Touch support"
@@ -641,7 +641,7 @@
    "source": "STMicroelectronics, FTG2-SLP"
   },
   {
-   "claim": "Ensure that a protective film, case, glove, or stylus aren’t causing interference.",
+   "claim": "Ensure that a protective film, case, glove, or stylus aren\u2019t causing interference.",
    "scene": 33,
    "url": "https://support.apple.com/en-za/101964",
    "source": "Apple Support"

@@ -1,988 +1,988 @@
 {
-  "title": "How GPS Works",
-  "format": "long",
-  "faces": false,
-  "youtube": {
-    "title": "How Does Your Phone Know Where You Are?",
-    "description": "Satellites that only broadcast, clocks that count billionths of a second, spheres that meet at one point, and the Einstein fix that keeps the blue dot in place.",
-    "hashtags": [
-      "#science",
-      "#tech",
-      "#howitworks"
-    ],
-    "tags": [
-      "how gps works",
-      "gps",
-      "satellites",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "space",
-      "hero": "satellite",
-      "title": [
-        "A DOT FROM",
-        "THE SKY"
-      ],
-      "narration": "Open a map on your phone and a blue dot shows exactly where you are, even in the middle of nowhere. Your phone worked that out by listening to the sky."
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "A RING OF",
-        "SATELLITES"
-      ],
-      "narration": "HowStuffWorks says the Global Positioning System is really a constellation of many satellites circling Earth.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "TWICE",
-        "A DAY"
-      ],
-      "narration": "GPS.gov says there are 24 or more of them, and each one circles the planet twice a day in one of six orbits.",
-      "source": "GPS.gov"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "WAY",
-        "UP HIGH"
-      ],
-      "narration": "They fly high. HowStuffWorks puts them at about 12,427 miles up, which is about half the distance around Earth itself.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "ONE LAP",
-        "EVERY HALF DAY"
-      ],
-      "narration": "Physics Today gives the exact trip time: each satellite goes around once every 11 hours and 58 minutes.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "ALWAYS",
-        "IN VIEW"
-      ],
-      "mode": "view",
-      "narration": "The orbits are spread out on purpose. HowStuffWorks says that at any time, anywhere on Earth, at least four satellites are in the sky above you.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "HALF A",
-        "DOZEN"
-      ],
-      "mode": "view",
-      "narration": "Usually it's more than that. Explain that Stuff says you're often in sight of at least half a dozen of them.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "WATCHED",
-        "FROM BELOW"
-      ],
-      "narration": "GPS.gov says a master control station tracks all the satellites through a monitoring network around the world, and ground antennas send them updates.",
-      "source": "GPS.gov"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "FRESH",
-        "SATELLITES"
-      ],
-      "narration": "And when a satellite gets old, GPS.gov says a new one is launched to replace it, so the ring stays full.",
-      "source": "GPS.gov"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE SATELLITES",
-      "title": [
-        "TILTED",
-        "RINGS"
-      ],
-      "narration": "Notice the rings are tilted. GPS.gov says spreading the satellites over six orbits is what gives continuous coverage all over the world.",
-      "source": "GPS.gov"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "WHAT THEY SEND",
-      "title": [
-        "TIME AND",
-        "PLACE"
-      ],
-      "narration": "So what are they doing up there? NIST says the satellites are constantly broadcasting signals that carry their time and their position.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "WHAT THEY SEND",
-      "title": [
-        "WHERE AND",
-        "WHEN"
-      ],
-      "narration": "Each message basically says: this is where I am, and this is exactly when I sent this. That's all your phone needs.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "JUST LISTENING",
-      "title": [
-        "IT ONLY",
-        "LISTENS"
-      ],
-      "mode": "listen",
-      "narration": "Here's the surprise. Your phone doesn't need to send anything. Explain that Stuff calls GPS a broadcast system, and says the receiver just listens out for the signals.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "JUST LISTENING",
-      "title": [
-        "ROOM FOR",
-        "EVERYONE"
-      ],
-      "mode": "listen",
-      "narration": "That's why any number of people can use it at once, anywhere they happen to be. A satellite can't get too busy to answer.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "JUST LISTENING",
-      "title": [
-        "LIKE A",
-        "LIGHTHOUSE"
-      ],
-      "mode": "listen",
-      "narration": "It works like a lighthouse. The light shines for everyone, and every ship works out its own position from it.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "MIND",
-        "THE GAP"
-      ],
-      "narration": "So how does listening tell you where you are? Penn State says the receiver works out distance from the gap between when a signal was sent and when it arrived.",
-      "source": "Penn State"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "LIGHT",
-        "SPEED"
-      ],
-      "narration": "The signals are radio waves, so Explain that Stuff says they travel at the speed of light.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "SPEED",
-        "X TIME"
-      ],
-      "narration": "Penn State sums it up in one line: distance equals the speed of light times the time difference.",
-      "source": "Penn State"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "TIME IT,",
-        "MULTIPLY"
-      ],
-      "narration": "HowStuffWorks says the receiver times how long the signal took, then multiplies that by the speed of light to get how far it traveled.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "A TINY",
-        "DELAY"
-      ],
-      "narration": "Even at light speed, a signal from about 12,427 miles up takes a small fraction of a second to arrive, and the receiver measures that delay.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "LIKE",
-        "THUNDER"
-      ],
-      "narration": "It's like counting seconds between lightning and thunder to judge how far away a storm is, only with light instead of sound.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "TIME IS DISTANCE",
-      "title": [
-        "EVERY TICK",
-        "COUNTS"
-      ],
-      "narration": "The catch is that light is so fast that tiny timing errors turn into big distance errors. So the clocks have to be extremely good.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "ATOMIC",
-        "CLOCKS"
-      ],
-      "narration": "That's why NIST says each satellite carries several atomic clocks on board.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "FLYING",
-        "CLOCKS"
-      ],
-      "narration": "Think of each satellite as a flying clock. It is mostly a very precise timekeeper that keeps announcing the time and where it is.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "BILLIONTHS OF",
-        "A SECOND"
-      ],
-      "narration": "NIST says these clocks keep time to within three billionths of a second, and that accurate time is the basis of the whole system.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "KNOWN",
-        "TIMES"
-      ],
-      "narration": "Penn State adds that because the satellites carry such accurate clocks, the time each signal was sent is always known.",
-      "source": "Penn State"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "TOO",
-        "PRICEY"
-      ],
-      "narration": "Your phone can't carry one of those. HowStuffWorks says atomic clocks cost between $50,000 and $100,000 each.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "A CHEAP",
-        "CLOCK"
-      ],
-      "narration": "Instead, HowStuffWorks says the receiver uses an ordinary quartz clock. Penn State notes that these cheaper clocks are a source of error.",
-      "source": "HowStuffWorks / Penn State"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE CLOCKS",
-      "title": [
-        "COMPARE",
-        "THE TIMES"
-      ],
-      "narration": "NIST says the receiver in your phone compares the time signals from the satellites with its own internal clock.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "TRI-",
-        "LATERATION"
-      ],
-      "narration": "Now the geometry. HowStuffWorks says the whole thing rests on a simple bit of math called trilateration.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "ONE",
-        "SPHERE"
-      ],
-      "narration": "Knowing your distance from one satellite puts you somewhere on a giant sphere around it. Explain that Stuff stresses it's a sphere, not a circle.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "TWO",
-        "SPHERES"
-      ],
-      "mode": "two",
-      "narration": "Add a second satellite and you must be where two spheres meet, which is a circle. That narrows things down a lot.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "TWO",
-        "POINTS"
-      ],
-      "mode": "two",
-      "narration": "HowStuffWorks says a third sphere crosses that circle at just two points.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "PICK THE",
-        "GROUND ONE"
-      ],
-      "mode": "two",
-      "narration": "Usually one of those points is way out in space. Penn State says receivers are smart enough to pick the one nearest Earth's surface.",
-      "source": "Penn State"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHERE SPHERES MEET",
-      "title": [
-        "REALLY",
-        "IN 3D"
-      ],
-      "narration": "That's the drawing on screen, flattened into circles so we can see it. In real life it all happens in three dimensions.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "question",
-      "bg": "space",
-      "object": "satellite",
-      "title": [
-        "A CHEAP",
-        "CLOCK?"
-      ],
-      "narration": "So three satellites give you a spot. But if your phone's clock is cheap and a little off, why doesn't that wreck the whole answer?"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "A FOURTH",
-        "SATELLITE"
-      ],
-      "mode": "view",
-      "narration": "That's where the fourth satellite comes in. Penn State says three satellites are enough for a flat, horizontal fix, but four are needed to include height.",
-      "source": "Penn State"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "FOUR",
-        "OR MORE"
-      ],
-      "mode": "view",
-      "narration": "HowStuffWorks says receivers usually look to four or more satellites to improve accuracy and give precise altitude.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "RESET",
-        "AND CHECK"
-      ],
-      "mode": "reset",
-      "narration": "The extra signal also catches the clock. HowStuffWorks says the receiver keeps resetting and rechecking its time against the satellite signals.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "MAKE THEM",
-        "AGREE"
-      ],
-      "mode": "reset",
-      "narration": "If the phone's clock is off, the distances won't agree on one spot. Adjusting the clock until they do fixes both the time and the position.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_clock",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "BORROWED",
-        "TIME"
-      ],
-      "mode": "reset",
-      "narration": "So the cheap quartz clock in your phone ends up borrowing the accuracy of the atomic clocks overhead, every time a signal comes in.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "ONLY ONE",
-        "FIT"
-      ],
-      "narration": "With four spheres instead of three, only one point can fit them all, and that point gives your place and your height.",
-      "source": "HowStuffWorks / Penn State"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE FOURTH ONE",
-      "title": [
-        "MORE IS",
-        "BETTER"
-      ],
-      "mode": "view",
-      "narration": "Explain that Stuff says you need signals from only three or four satellites to find your position, but more in view makes the answer sturdier.",
-      "source": "Explain that Stuff"
-    },
-    {
-      "template": "gp_error",
-      "bg": "space",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "THICK",
-        "AIR"
-      ],
-      "narration": "The answer isn't perfect, though. HowStuffWorks says Earth's atmosphere slows the signals down a little on the way.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_error",
-      "bg": "space",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "A BIT",
-        "TOO FAR"
-      ],
-      "narration": "A signal that arrives a bit late looks like it came from farther away, so the distance comes out slightly too long.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_error",
-      "bg": "city",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "TALL",
-        "BUILDINGS"
-      ],
-      "mode": "city",
-      "narration": "Cities add their own trouble. HowStuffWorks says large objects like skyscrapers can affect the signals' path.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_error",
-      "bg": "city",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "THE DOT",
-        "WANDERS"
-      ],
-      "mode": "city",
-      "narration": "A signal that bounces off a tower takes a longer route, which is one reason your blue dot can wander when you're walking downtown.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_error",
-      "bg": "space",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "OPEN",
-        "SKY"
-      ],
-      "narration": "That's one reason the blue dot is often sharpest out in the open, with a wide view of the sky and no tall buildings nearby.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_error",
-      "bg": "space",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "EXTRA",
-        "HELP"
-      ],
-      "narration": "There are fixes. HowStuffWorks says receivers that get extra correction information, called DGPS, are much more accurate than ordinary ones.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "WHAT BLURS IT",
-      "title": [
-        "WITHIN",
-        "16 FEET"
-      ],
-      "narration": "Even so, it's impressive. NIST says today's GPS can locate your position to within about 16 feet.",
-      "source": "NIST"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "FAST",
-        "CLOCKS"
-      ],
-      "narration": "There's one more twist, and it comes straight from Einstein. Physics Today says weaker gravity up there makes clocks on GPS satellites run faster than identical clocks on the ground.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "TINY",
-        "BUT REAL"
-      ],
-      "narration": "The difference is tiny, far too small to feel. But a satellite clock that gains even that little throws off every distance it measures.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "MILES",
-        "OFF"
-      ],
-      "mode": "drift",
-      "narration": "Physics Today says that if nobody corrected it, clock errors building up in just one day would throw navigation off by more than 11 kilometers.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "KEEPS",
-        "GROWING"
-      ],
-      "mode": "drift",
-      "narration": "That's roughly seven miles in a single day, and the error would keep growing every day after that.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "SET",
-        "SLOW"
-      ],
-      "mode": "fix",
-      "narration": "So the satellite clocks are set to run slow on purpose. Physics Today says the correction for each satellite is negative.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "EINSTEIN STEPS IN",
-      "title": [
-        "FIXED BEFORE",
-        "LAUNCH"
-      ],
-      "mode": "fix",
-      "narration": "It says that nowadays the rate of every orbiting GPS clock is adjusted before launch, so in orbit it keeps pace with clocks on the ground.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "gp_signal",
-      "bg": "space",
-      "chapter": "THE ANSWER",
-      "title": [
-        "THEY",
-        "BROADCAST"
-      ],
-      "narration": "So here's the answer. Satellites constantly broadcast their time and position, and your phone just listens.",
-      "source": "NIST / Explain that Stuff"
-    },
-    {
-      "template": "gp_orbit",
-      "bg": "space",
-      "chapter": "THE ANSWER",
-      "title": [
-        "THE RING",
-        "OVERHEAD"
-      ],
-      "narration": "It all starts with the ring overhead: 24 or more satellites, each going around twice a day, so several are always above you.",
-      "source": "GPS.gov / HowStuffWorks"
-    },
-    {
-      "template": "gp_time",
-      "bg": "space",
-      "chapter": "THE ANSWER",
-      "title": [
-        "TIME TO",
-        "DISTANCE"
-      ],
-      "narration": "It times each signal and multiplies by the speed of light to get a distance to each satellite.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_sphere",
-      "bg": "space",
-      "chapter": "THE ANSWER",
-      "title": [
-        "WHERE THEY",
-        "MEET"
-      ],
-      "narration": "Spheres of distance from several satellites meet at one spot, and a fourth signal keeps the phone's cheap clock honest.",
-      "source": "HowStuffWorks"
-    },
-    {
-      "template": "gp_relat",
-      "bg": "space",
-      "chapter": "THE ANSWER",
-      "title": [
-        "EINSTEIN",
-        "INCLUDED"
-      ],
-      "mode": "fix",
-      "narration": "And because the satellite clocks are adjusted for Einstein's relativity, that blue dot lands in the right place instead of drifting off.",
-      "source": "Physics Today"
-    },
-    {
-      "template": "outro",
-      "bg": "space",
-      "hero": "satellite",
-      "title": [
-        "WRONG",
-        "PLACE?"
-      ],
-      "narration": "Here's one for you. Where's the strangest place your phone's map has ever placed you? A rooftop, a lake, the wrong side of town? Tell us in the comments."
-    }
+ "title": "How GPS Works",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "How Does Your Phone Know Where You Are?",
+  "description": "Satellites that only broadcast, clocks that count billionths of a second, spheres that meet at one point, and the Einstein fix that keeps the blue dot in place.",
+  "hashtags": [
+   "#science",
+   "#tech",
+   "#howitworks"
   ],
-  "claims": [
-    {
-      "claim": "Global Positioning System (GPS) is actually a constellation of many Earth-orbiting satellites",
-      "scene": 2,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "GPS is a constellation of 24 or more satellites flying 20,350 km above the surface of the Earth.",
-      "scene": 3,
-      "url": "https://www.gps.gov/multimedia/poster/poster.txt",
-      "source": "GPS.gov"
-    },
-    {
-      "claim": "Each one circles the planet twice a day in one of six orbits to provide continuous, worldwide coverage.",
-      "scene": 3,
-      "url": "https://www.gps.gov/multimedia/poster/poster.txt",
-      "source": "GPS.gov"
-    },
-    {
-      "claim": "circles the globe at an altitude of about 12,427 miles (20,000 km), making two complete rotations every day.",
-      "scene": 4,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "all the satellites have periods of 11 hours and 58 minutes.",
-      "scene": 5,
-      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
-      "source": "Physics Today"
-    },
-    {
-      "claim": "there are at least four satellites \"visible\" in the sky.",
-      "scene": 6,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Wherever you are, you're usually in sight of at least half a dozen of them",
-      "scene": 7,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The GPS Master Control Station tracks the satellites via a global monitoring network.",
-      "scene": 8,
-      "url": "https://www.gps.gov/multimedia/poster/poster.txt",
-      "source": "GPS.gov"
-    },
-    {
-      "claim": "send data updates and operational commands to the satellites.",
-      "scene": 8,
-      "url": "https://www.gps.gov/multimedia/poster/poster.txt",
-      "source": "GPS.gov"
-    },
-    {
-      "claim": "The Air Force launches new satellites to replace aging ones when needed.",
-      "scene": 9,
-      "url": "https://www.gps.gov/multimedia/poster/poster.txt",
-      "source": "GPS.gov"
-    },
-    {
-      "claim": "The GPS satellites are constantly broadcasting signals with their time and position over Earth.",
-      "scene": 11,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "a broadcast system",
-      "scene": 13,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The receiver \"listens out\" for these signals",
-      "scene": 13,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "any number of people can use it at once, anywhere they happen to be.",
-      "scene": 14,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "GPS receivers calculate distance as a function of the difference in time of broadcast and reception of a GPS signal.",
-      "scene": 16,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "Since the signals are radio waves, they must travel at the speed of light.",
-      "scene": 17,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "Distance = Speed of Light * Time Difference.",
-      "scene": 18,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "The receiver can figure out how far the GPS signal has traveled by timing how long it took the signal to arrive.",
-      "scene": 19,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "The receiver multiplies this time by the speed of light to determine how far the signal traveled.",
-      "scene": 19,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "This level of precision is only feasible with atomic clocks, but those cost between $50,000 and $100,000 a pop.",
-      "scene": 22,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Each of these satellites has several atomic clocks aboard.",
-      "scene": 23,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "These clocks keep time very accurately (to within three billionths of a second)",
-      "scene": 25,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "They need to be synchronized because accurate time is the basis of GPS location and navigation services.",
-      "scene": 25,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "The satellites are equipped with extremely accurate atomic clocks, so the timing of transmissions is always known.",
-      "scene": 26,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "the receiver itself uses an ordinary quartz clock, which it constantly resets.",
-      "scene": 28,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Receivers contain cheaper clocks, which tend to be sources of measurement error.",
-      "scene": 28,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "The GPS receiver in your mobile device compares the time signals it receives from the satellites with its internal clock.",
-      "scene": 29,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "This operation is based on a simple mathematical principle called trilateration.",
-      "scene": 30,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "you must be somewhere on a",
-      "scene": 31,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "With two signals, from two different satellites, you must be somewhere where two spheres meet",
-      "scene": 32,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "If you know the distance to a third satellite, you get a third sphere, which intersects with this circle at two points.",
-      "scene": 33,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "GPS receivers are usually smart enough to choose the location nearest to the Earth's surface.",
-      "scene": 34,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "At a minimum, three satellites are required for a two-dimensional (horizontal) fix.",
-      "scene": 37,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "Four ranges are needed for a three-dimensional fix (horizontal and vertical).",
-      "scene": 37,
-      "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
-      "source": "Penn State"
-    },
-    {
-      "claim": "Receivers generally look to four or more satellites, however, to improve accuracy and provide precise altitude information.",
-      "scene": 38,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "By constantly resetting and re-checking its time against the GPS signals coming from the satellites",
-      "scene": 39,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "you need signals from only three or four to determine your position",
-      "scene": 43,
-      "url": "https://explainthatstuff.com/howgpsworks.html",
-      "source": "Explain that Stuff"
-    },
-    {
-      "claim": "The earth's atmosphere slows the signals down, and large objects like skyscrapers can also affect their path.",
-      "scene": 44,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "In general, access to this correction information makes DGPS receivers much more accurate than ordinary receivers.",
-      "scene": 49,
-      "url": "https://electronics.howstuffworks.com/gps.htm",
-      "source": "HowStuffWorks"
-    },
-    {
-      "claim": "Today’s GPS is so accurate that it can locate your position to within 4.9 meters (16 feet)",
-      "scene": 50,
-      "url": "https://www.nist.gov/node/1875741",
-      "source": "NIST"
-    },
-    {
-      "claim": "causes clocks in GPS satellites to run faster than otherwise identical clocks on the ground",
-      "scene": 51,
-      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
-      "source": "Physics Today"
-    },
-    {
-      "claim": "satellite clock errors building up in just one day would cause navigational errors of more than 11 km,",
-      "scene": 53,
-      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
-      "source": "Physics Today"
-    },
-    {
-      "claim": "So the net frequency correction for a GPS satellite is negative,",
-      "scene": 55,
-      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
-      "source": "Physics Today"
-    },
-    {
-      "claim": "Nowadays the rate of every orbiting GPS clock is adjusted by this",
-      "scene": 56,
-      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
-      "source": "Physics Today"
-    }
+  "tags": [
+   "how gps works",
+   "gps",
+   "satellites",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "space",
+   "hero": "satellite",
+   "title": [
+    "A DOT FROM",
+    "THE SKY"
+   ],
+   "narration": "Open a map on your phone and a blue dot shows exactly where you are, even in the middle of nowhere. Your phone worked that out by listening to the sky."
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "A RING OF",
+    "SATELLITES"
+   ],
+   "narration": "HowStuffWorks says the Global Positioning System is really a constellation of many satellites circling Earth.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "TWICE",
+    "A DAY"
+   ],
+   "narration": "GPS.gov says there are 24 or more of them, and each one circles the planet twice a day in one of six orbits.",
+   "source": "GPS.gov"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "WAY",
+    "UP HIGH"
+   ],
+   "narration": "They fly high. HowStuffWorks puts them at about 12,427 miles up, which is about half the distance around Earth itself.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "ONE LAP",
+    "EVERY HALF DAY"
+   ],
+   "narration": "Physics Today gives the exact trip time: each satellite goes around once every 11 hours and 58 minutes.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "ALWAYS",
+    "IN VIEW"
+   ],
+   "mode": "view",
+   "narration": "The orbits are spread out on purpose. HowStuffWorks says that at any time, anywhere on Earth, at least four satellites are in the sky above you.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "HALF A",
+    "DOZEN"
+   ],
+   "mode": "view",
+   "narration": "Usually it's more than that. Explain that Stuff says you're often in sight of at least half a dozen of them.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "WATCHED",
+    "FROM BELOW"
+   ],
+   "narration": "GPS.gov says a master control station tracks all the satellites through a monitoring network around the world, and ground antennas send them updates.",
+   "source": "GPS.gov"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "FRESH",
+    "SATELLITES"
+   ],
+   "narration": "And when a satellite gets old, GPS.gov says a new one is launched to replace it, so the ring stays full.",
+   "source": "GPS.gov"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE SATELLITES",
+   "title": [
+    "TILTED",
+    "RINGS"
+   ],
+   "narration": "Notice the rings are tilted. GPS.gov says spreading the satellites over six orbits is what gives continuous coverage all over the world.",
+   "source": "GPS.gov"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "WHAT THEY SEND",
+   "title": [
+    "TIME AND",
+    "PLACE"
+   ],
+   "narration": "So what are they doing up there? NIST says the satellites are constantly broadcasting signals that carry their time and their position.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "WHAT THEY SEND",
+   "title": [
+    "WHERE AND",
+    "WHEN"
+   ],
+   "narration": "Each message basically says: this is where I am, and this is exactly when I sent this. That's all your phone needs.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "JUST LISTENING",
+   "title": [
+    "IT ONLY",
+    "LISTENS"
+   ],
+   "mode": "listen",
+   "narration": "Here's the surprise. Your phone doesn't need to send anything. Explain that Stuff calls GPS a broadcast system, and says the receiver just listens out for the signals.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "JUST LISTENING",
+   "title": [
+    "ROOM FOR",
+    "EVERYONE"
+   ],
+   "mode": "listen",
+   "narration": "That's why any number of people can use it at once, anywhere they happen to be. A satellite can't get too busy to answer.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "JUST LISTENING",
+   "title": [
+    "LIKE A",
+    "LIGHTHOUSE"
+   ],
+   "mode": "listen",
+   "narration": "It works like a lighthouse. The light shines for everyone, and every ship works out its own position from it.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "MIND",
+    "THE GAP"
+   ],
+   "narration": "So how does listening tell you where you are? Penn State says the receiver works out distance from the gap between when a signal was sent and when it arrived.",
+   "source": "Penn State"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "LIGHT",
+    "SPEED"
+   ],
+   "narration": "The signals are radio waves, so Explain that Stuff says they travel at the speed of light.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "SPEED",
+    "X TIME"
+   ],
+   "narration": "Penn State sums it up in one line: distance equals the speed of light times the time difference.",
+   "source": "Penn State"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "TIME IT,",
+    "MULTIPLY"
+   ],
+   "narration": "HowStuffWorks says the receiver times how long the signal took, then multiplies that by the speed of light to get how far it traveled.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "A TINY",
+    "DELAY"
+   ],
+   "narration": "Even at light speed, a signal from about 12,427 miles up takes a small fraction of a second to arrive, and the receiver measures that delay.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "LIKE",
+    "THUNDER"
+   ],
+   "narration": "It's like counting seconds between lightning and thunder to judge how far away a storm is, only with light instead of sound.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "TIME IS DISTANCE",
+   "title": [
+    "EVERY TICK",
+    "COUNTS"
+   ],
+   "narration": "The catch is that light is so fast that tiny timing errors turn into big distance errors. So the clocks have to be extremely good.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "ATOMIC",
+    "CLOCKS"
+   ],
+   "narration": "That's why NIST says each satellite carries several atomic clocks on board.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "FLYING",
+    "CLOCKS"
+   ],
+   "narration": "Think of each satellite as a flying clock. It is mostly a very precise timekeeper that keeps announcing the time and where it is.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "BILLIONTHS OF",
+    "A SECOND"
+   ],
+   "narration": "NIST says these clocks keep time to within three billionths of a second, and that accurate time is the basis of the whole system.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "KNOWN",
+    "TIMES"
+   ],
+   "narration": "Penn State adds that because the satellites carry such accurate clocks, the time each signal was sent is always known.",
+   "source": "Penn State"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "TOO",
+    "PRICEY"
+   ],
+   "narration": "Your phone can't carry one of those. HowStuffWorks says atomic clocks cost between $50,000 and $100,000 each.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "A CHEAP",
+    "CLOCK"
+   ],
+   "narration": "Instead, HowStuffWorks says the receiver uses an ordinary quartz clock. Penn State notes that these cheaper clocks are a source of error.",
+   "source": "HowStuffWorks / Penn State"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE CLOCKS",
+   "title": [
+    "COMPARE",
+    "THE TIMES"
+   ],
+   "narration": "NIST says the receiver in your phone compares the time signals from the satellites with its own internal clock.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "TRI-",
+    "LATERATION"
+   ],
+   "narration": "Now the geometry. HowStuffWorks says the whole thing rests on a simple bit of math called trilateration.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "ONE",
+    "SPHERE"
+   ],
+   "narration": "Knowing your distance from one satellite puts you somewhere on a giant sphere around it. Explain that Stuff stresses it's a sphere, not a circle.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "TWO",
+    "SPHERES"
+   ],
+   "mode": "two",
+   "narration": "Add a second satellite and you must be where two spheres meet, which is a circle. That narrows things down a lot.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "TWO",
+    "POINTS"
+   ],
+   "mode": "two",
+   "narration": "HowStuffWorks says a third sphere crosses that circle at just two points.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "PICK THE",
+    "GROUND ONE"
+   ],
+   "mode": "two",
+   "narration": "Usually one of those points is way out in space. Penn State says receivers are smart enough to pick the one nearest Earth's surface.",
+   "source": "Penn State"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHERE SPHERES MEET",
+   "title": [
+    "REALLY",
+    "IN 3D"
+   ],
+   "narration": "That's the drawing on screen, flattened into circles so we can see it. In real life it all happens in three dimensions.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "question",
+   "bg": "space",
+   "object": "satellite",
+   "title": [
+    "A CHEAP",
+    "CLOCK?"
+   ],
+   "narration": "So three satellites give you a spot. But if your phone's clock is cheap and a little off, why doesn't that wreck the whole answer?"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "A FOURTH",
+    "SATELLITE"
+   ],
+   "mode": "view",
+   "narration": "That's where the fourth satellite comes in. Penn State says three satellites are enough for a flat, horizontal fix, but four are needed to include height.",
+   "source": "Penn State"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "FOUR",
+    "OR MORE"
+   ],
+   "mode": "view",
+   "narration": "HowStuffWorks says receivers usually look to four or more satellites to improve accuracy and give precise altitude.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "RESET",
+    "AND CHECK"
+   ],
+   "mode": "reset",
+   "narration": "The extra signal also catches the clock. HowStuffWorks says the receiver keeps resetting and rechecking its time against the satellite signals.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "MAKE THEM",
+    "AGREE"
+   ],
+   "mode": "reset",
+   "narration": "If the phone's clock is off, the distances won't agree on one spot. Adjusting the clock until they do fixes both the time and the position.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_clock",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "BORROWED",
+    "TIME"
+   ],
+   "mode": "reset",
+   "narration": "So the cheap quartz clock in your phone ends up borrowing the accuracy of the atomic clocks overhead, every time a signal comes in.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "ONLY ONE",
+    "FIT"
+   ],
+   "narration": "With four spheres instead of three, only one point can fit them all, and that point gives your place and your height.",
+   "source": "HowStuffWorks / Penn State"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE FOURTH ONE",
+   "title": [
+    "MORE IS",
+    "BETTER"
+   ],
+   "mode": "view",
+   "narration": "Explain that Stuff says you need signals from only three or four satellites to find your position, but more in view makes the answer sturdier.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "gp_error",
+   "bg": "space",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "THICK",
+    "AIR"
+   ],
+   "narration": "The answer isn't perfect, though. HowStuffWorks says Earth's atmosphere slows the signals down a little on the way.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_error",
+   "bg": "space",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "A BIT",
+    "TOO FAR"
+   ],
+   "narration": "A signal that arrives a bit late looks like it came from farther away, so the distance comes out slightly too long.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_error",
+   "bg": "city",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "TALL",
+    "BUILDINGS"
+   ],
+   "mode": "city",
+   "narration": "Cities add their own trouble. HowStuffWorks says large objects like skyscrapers can affect the signals' path.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_error",
+   "bg": "city",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "THE DOT",
+    "WANDERS"
+   ],
+   "mode": "city",
+   "narration": "A signal that bounces off a tower takes a longer route, which is one reason your blue dot can wander when you're walking downtown.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_error",
+   "bg": "space",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "OPEN",
+    "SKY"
+   ],
+   "narration": "That's one reason the blue dot is often sharpest out in the open, with a wide view of the sky and no tall buildings nearby.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_error",
+   "bg": "space",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "EXTRA",
+    "HELP"
+   ],
+   "narration": "There are fixes. HowStuffWorks says receivers that get extra correction information, called DGPS, are much more accurate than ordinary ones.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "WHAT BLURS IT",
+   "title": [
+    "WITHIN",
+    "16 FEET"
+   ],
+   "narration": "Even so, it's impressive. NIST says today's GPS can locate your position to within about 16 feet.",
+   "source": "NIST"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "FAST",
+    "CLOCKS"
+   ],
+   "narration": "There's one more twist, and it comes straight from Einstein. Physics Today says weaker gravity up there makes clocks on GPS satellites run faster than identical clocks on the ground.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "TINY",
+    "BUT REAL"
+   ],
+   "narration": "The difference is tiny, far too small to feel. But a satellite clock that gains even that little throws off every distance it measures.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "MILES",
+    "OFF"
+   ],
+   "mode": "drift",
+   "narration": "Physics Today says that if nobody corrected it, clock errors building up in just one day would throw navigation off by more than 11 kilometers.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "KEEPS",
+    "GROWING"
+   ],
+   "mode": "drift",
+   "narration": "That's roughly seven miles in a single day, and the error would keep growing every day after that.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "SET",
+    "SLOW"
+   ],
+   "mode": "fix",
+   "narration": "So the satellite clocks are set to run slow on purpose. Physics Today says the correction for each satellite is negative.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "EINSTEIN STEPS IN",
+   "title": [
+    "FIXED BEFORE",
+    "LAUNCH"
+   ],
+   "mode": "fix",
+   "narration": "It says that nowadays the rate of every orbiting GPS clock is adjusted before launch, so in orbit it keeps pace with clocks on the ground.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "gp_signal",
+   "bg": "space",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THEY",
+    "BROADCAST"
+   ],
+   "narration": "So here's the answer. Satellites constantly broadcast their time and position, and your phone just listens.",
+   "source": "NIST / Explain that Stuff"
+  },
+  {
+   "template": "gp_orbit",
+   "bg": "space",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE RING",
+    "OVERHEAD"
+   ],
+   "narration": "It all starts with the ring overhead: 24 or more satellites, each going around twice a day, so several are always above you.",
+   "source": "GPS.gov / HowStuffWorks"
+  },
+  {
+   "template": "gp_time",
+   "bg": "space",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TIME TO",
+    "DISTANCE"
+   ],
+   "narration": "It times each signal and multiplies by the speed of light to get a distance to each satellite.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_sphere",
+   "bg": "space",
+   "chapter": "THE ANSWER",
+   "title": [
+    "WHERE THEY",
+    "MEET"
+   ],
+   "narration": "Spheres of distance from several satellites meet at one spot, and a fourth signal keeps the phone's cheap clock honest.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "gp_relat",
+   "bg": "space",
+   "chapter": "THE ANSWER",
+   "title": [
+    "EINSTEIN",
+    "INCLUDED"
+   ],
+   "mode": "fix",
+   "narration": "And because the satellite clocks are adjusted for Einstein's relativity, that blue dot lands in the right place instead of drifting off.",
+   "source": "Physics Today"
+  },
+  {
+   "template": "outro",
+   "bg": "space",
+   "hero": "satellite",
+   "title": [
+    "WRONG",
+    "PLACE?"
+   ],
+   "narration": "Where's the strangest place your phone's map has ever placed you? A rooftop, a lake, the wrong side of town? Tell us in the comments, and where Moli should go next."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Global Positioning System (GPS) is actually a constellation of many Earth-orbiting satellites",
+   "scene": 2,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "GPS is a constellation of 24 or more satellites flying 20,350 km above the surface of the Earth.",
+   "scene": 3,
+   "url": "https://www.gps.gov/multimedia/poster/poster.txt",
+   "source": "GPS.gov"
+  },
+  {
+   "claim": "Each one circles the planet twice a day in one of six orbits to provide continuous, worldwide coverage.",
+   "scene": 3,
+   "url": "https://www.gps.gov/multimedia/poster/poster.txt",
+   "source": "GPS.gov"
+  },
+  {
+   "claim": "circles the globe at an altitude of about 12,427 miles (20,000 km), making two complete rotations every day.",
+   "scene": 4,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "all the satellites have periods of 11 hours and 58 minutes.",
+   "scene": 5,
+   "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+   "source": "Physics Today"
+  },
+  {
+   "claim": "there are at least four satellites \"visible\" in the sky.",
+   "scene": 6,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Wherever you are, you're usually in sight of at least half a dozen of them",
+   "scene": 7,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The GPS Master Control Station tracks the satellites via a global monitoring network.",
+   "scene": 8,
+   "url": "https://www.gps.gov/multimedia/poster/poster.txt",
+   "source": "GPS.gov"
+  },
+  {
+   "claim": "send data updates and operational commands to the satellites.",
+   "scene": 8,
+   "url": "https://www.gps.gov/multimedia/poster/poster.txt",
+   "source": "GPS.gov"
+  },
+  {
+   "claim": "The Air Force launches new satellites to replace aging ones when needed.",
+   "scene": 9,
+   "url": "https://www.gps.gov/multimedia/poster/poster.txt",
+   "source": "GPS.gov"
+  },
+  {
+   "claim": "The GPS satellites are constantly broadcasting signals with their time and position over Earth.",
+   "scene": 11,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "a broadcast system",
+   "scene": 13,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The receiver \"listens out\" for these signals",
+   "scene": 13,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "any number of people can use it at once, anywhere they happen to be.",
+   "scene": 14,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "GPS receivers calculate distance as a function of the difference in time of broadcast and reception of a GPS signal.",
+   "scene": 16,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "Since the signals are radio waves, they must travel at the speed of light.",
+   "scene": 17,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Distance = Speed of Light * Time Difference.",
+   "scene": 18,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "The receiver can figure out how far the GPS signal has traveled by timing how long it took the signal to arrive.",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The receiver multiplies this time by the speed of light to determine how far the signal traveled.",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This level of precision is only feasible with atomic clocks, but those cost between $50,000 and $100,000 a pop.",
+   "scene": 22,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Each of these satellites has several atomic clocks aboard.",
+   "scene": 23,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "These clocks keep time very accurately (to within three billionths of a second)",
+   "scene": 25,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "They need to be synchronized because accurate time is the basis of GPS location and navigation services.",
+   "scene": 25,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "The satellites are equipped with extremely accurate atomic clocks, so the timing of transmissions is always known.",
+   "scene": 26,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "the receiver itself uses an ordinary quartz clock, which it constantly resets.",
+   "scene": 28,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Receivers contain cheaper clocks, which tend to be sources of measurement error.",
+   "scene": 28,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "The GPS receiver in your mobile device compares the time signals it receives from the satellites with its internal clock.",
+   "scene": 29,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "This operation is based on a simple mathematical principle called trilateration.",
+   "scene": 30,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "you must be somewhere on a",
+   "scene": 31,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "With two signals, from two different satellites, you must be somewhere where two spheres meet",
+   "scene": 32,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "If you know the distance to a third satellite, you get a third sphere, which intersects with this circle at two points.",
+   "scene": 33,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "GPS receivers are usually smart enough to choose the location nearest to the Earth's surface.",
+   "scene": 34,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "At a minimum, three satellites are required for a two-dimensional (horizontal) fix.",
+   "scene": 37,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "Four ranges are needed for a three-dimensional fix (horizontal and vertical).",
+   "scene": 37,
+   "url": "https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796",
+   "source": "Penn State"
+  },
+  {
+   "claim": "Receivers generally look to four or more satellites, however, to improve accuracy and provide precise altitude information.",
+   "scene": 38,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "By constantly resetting and re-checking its time against the GPS signals coming from the satellites",
+   "scene": 39,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "you need signals from only three or four to determine your position",
+   "scene": 43,
+   "url": "https://explainthatstuff.com/howgpsworks.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The earth's atmosphere slows the signals down, and large objects like skyscrapers can also affect their path.",
+   "scene": 44,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In general, access to this correction information makes DGPS receivers much more accurate than ordinary receivers.",
+   "scene": 49,
+   "url": "https://electronics.howstuffworks.com/gps.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Today\u2019s GPS is so accurate that it can locate your position to within 4.9 meters (16 feet)",
+   "scene": 50,
+   "url": "https://www.nist.gov/node/1875741",
+   "source": "NIST"
+  },
+  {
+   "claim": "causes clocks in GPS satellites to run faster than otherwise identical clocks on the ground",
+   "scene": 51,
+   "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+   "source": "Physics Today"
+  },
+  {
+   "claim": "satellite clock errors building up in just one day would cause navigational errors of more than 11 km,",
+   "scene": 53,
+   "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+   "source": "Physics Today"
+  },
+  {
+   "claim": "So the net frequency correction for a GPS satellite is negative,",
+   "scene": 55,
+   "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+   "source": "Physics Today"
+  },
+  {
+   "claim": "Nowadays the rate of every orbiting GPS clock is adjusted by this",
+   "scene": 56,
+   "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+   "source": "Physics Today"
+  }
+ ]
 }

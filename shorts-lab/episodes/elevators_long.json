@@ -1,86 +1,768 @@
 {
+ "title": "How an Elevator Works (And Why It Doesn't Just Fall)",
+ "format": "long",
+ "faces": false,
+ "youtube": {
   "title": "How an Elevator Works (And Why It Doesn't Just Fall)",
-  "format": "long",
-  "faces": false,
-  "youtube": {"title": "How an Elevator Works (And Why It Doesn't Just Fall)", "description": "An elevator is a balanced loop of steel ropes, a driven wheel, and a heavy counterweight, with layered backups that keep it from falling. Here is how it moves you and why it holds.", "hashtags": ["#science", "#engineering", "#elevators"], "tags": ["elevator", "counterweight", "how elevators work", "elevator safety", "molipedia"]},
-  "scenes": [
-    {"template": "hook", "bg": "city", "title": ["WHAT HOLDS", "THE BOX?"], "hero": "elevator", "mood": "think", "narration": "You step in, the doors slide shut, and a whole room lifts you up a tower. No wings, no magic, no trick. So what is actually holding this heavy box in the air?"},
-    {"template": "el_shaft", "bg": "city", "chapter": "THE SHAFT", "title": ["A ROOM ON", "RAILS"], "mode": "ride", "a": "THE CAR", "b": "STEEL ROPES", "narration": "An elevator car is raised and lowered by traction steel ropes, not pushed up from below. The car hangs from steel the whole way, so the ropes themselves do all of the lifting.", "source": "HowStuffWorks"},
-    {"template": "el_shaft", "bg": "city", "chapter": "ABOVE THE CAR", "title": ["ROPES AND", "A WHEEL"], "mode": "top", "a": "HOIST ROPES", "b": "SHEAVE", "narration": "Look above the car. The ropes are attached to the elevator car and looped around the sheave at the top, and that loop over the wheel is what lets the machinery move the car.", "source": "HowStuffWorks"},
-    {"template": "el_sheave", "bg": "lab", "chapter": "THE MACHINE", "title": ["THE SHEAVE"], "mode": "spin", "a": "ELECTRIC MOTOR", "b": "GROOVED WHEEL", "narration": "The sheave is connected to an electric motor. When the motor spins, it turns the grooved wheel, and the ropes riding in those grooves travel along with it, carrying the car up or down.", "source": "HowStuffWorks"},
-    {"template": "el_shaft", "bg": "city", "chapter": "BOTH WAYS", "title": ["UP AND DOWN"], "mode": "ride", "a": "MOTOR TURNS", "b": "CAR MOVES", "narration": "Turn the motor one way and the sheave raises the elevator. Turn it the other way and the sheave lowers it. Same wheel, opposite directions, so the car goes up or down.", "source": "HowStuffWorks"},
-    {"template": "el_sheave", "bg": "lab", "chapter": "GEARLESS", "title": ["GEARLESS"], "mode": "spin", "a": "GEARLESS DRIVE", "b": "DIRECT SHEAVE", "narration": "In gearless elevators, the motor rotates the sheaves directly. There is no gearbox in between them, so the motor shaft turns the big wheel itself, in a simple and direct kind of drive.", "source": "HowStuffWorks"},
-    {"template": "el_sheave", "bg": "lab", "chapter": "GEARED", "title": ["GEARED"], "mode": "gear", "a": "GEARED DRIVE", "b": "GEAR TRAIN", "narration": "In geared elevators, the motor turns a gear train that rotates the sheave. The gears sit between the motor and the wheel, changing how the drive turns the big wheel at the top.", "source": "HowStuffWorks"},
-    {"template": "el_machine", "bg": "lab", "chapter": "MACHINE ROOM", "title": ["MACHINE ROOM"], "mode": "room", "a": "MACHINE ROOM", "b": "ABOVE THE SHAFT", "narration": "Typically, the sheave, the motor and the control system are all housed in a machine room above the elevator shaft, so all the machinery lives at the top of the building, up high.", "source": "HowStuffWorks"},
-    {"template": "el_shaft", "bg": "city", "chapter": "GUIDE RAILS", "title": ["GUIDE RAILS"], "mode": "rails", "a": "THE CAR", "b": "GUIDE RAILS", "narration": "Both the elevator car and the counterweight ride on guide rails along the sides of the elevator shaft, and the rails keep everything lined up and steady as it travels up and down.", "source": "HowStuffWorks"},
-    {"template": "el_balance", "bg": "lab", "chapter": "COUNTERWEIGHT", "title": ["THE HEAVY", "PARTNER"], "mode": "meet", "a": "IRON BLOCKS", "b": "COUNTERWEIGHT", "narration": "The ropes that lift the car are also connected to a counterweight, which hangs on the other side of the wheel, so both sides share the load between them as they move.", "source": "HowStuffWorks"},
-    {"template": "el_balance", "bg": "lab", "chapter": "THE SETUP", "title": ["CAR PLUS", "40% FULL"], "mode": "weight", "a": "CAR + 40% FULL", "b": "COUNTERWEIGHT", "narration": "How heavy is the counterweight? It weighs about the same as the car filled to 40-percent capacity, and that single figure is the target the whole balancing system is built around by design.", "source": "HowStuffWorks"},
-    {"template": "el_balance", "bg": "lab", "chapter": "BALANCED", "title": ["A LEVEL", "SEESAW"], "mode": "match", "a": "NEARLY EVEN", "b": "AVERAGE LOAD", "narration": "In other words, when the car is 40 percent full, an average amount, the counterweight and the car are perfectly balanced, so the sides even out like a perfectly level seesaw at rest.", "source": "HowStuffWorks"},
-    {"template": "el_balance", "bg": "lab", "chapter": "WHY BOTHER", "title": ["LESS WORK", "LESS POWER"], "mode": "effort", "a": "BALANCE", "b": "SAVES ENERGY", "narration": "Why balance the sides at all? The purpose of this balance is to conserve energy, because a nearly matched pair means the motor barely strains, saving power on every single trip it makes.", "source": "HowStuffWorks"},
-    {"template": "el_hydraulic", "bg": "lab", "chapter": "HYDRAULIC", "title": ["PUSH FROM", "BELOW"], "mode": "lift", "a": "HYDRAULIC RAM", "b": "PISTON", "narration": "Not every elevator hangs from ropes. Hydraulic elevator systems lift a car using a hydraulic ram, a fluid-driven piston mounted inside a cylinder, pushing the car up from below instead of hanging it.", "source": "HowStuffWorks"},
-    {"template": "el_hydraulic", "bg": "lab", "chapter": "THE PUMP", "title": ["THE PUMP"], "mode": "lift", "a": "PUMP", "b": "TANK TO CYLINDER", "narration": "The pump forces fluid from the tank into a pipe leading to the cylinder, and as fluid fills the cylinder, the piston rises and carries the car up with it, floor by floor.", "source": "HowStuffWorks"},
-    {"template": "el_hydraulic", "bg": "lab", "chapter": "THE VALVE", "title": ["THE VALVE"], "mode": "lower", "a": "VALVE OPENS", "b": "FLUID RETURNS", "narration": "When the valve is opened, the pressurized fluid takes the path of least resistance and returns to the fluid reservoir, so letting fluid out lets the car come back down to a lower floor.", "source": "HowStuffWorks"},
-    {"template": "el_hydraulic", "bg": "lab", "chapter": "LOW-RISE", "title": ["LOW-RISE"], "mode": "lower", "a": "UP TO 50 FEET", "b": "OR 5 STORIES", "narration": "Hydraulic elevators are used in low rise buildings, up to 50 feet high or 5 stories maximum. For shorter buildings they are a simple, common choice, but not for tall towers at all.", "source": "City Tech CUNY"},
-    {"template": "el_layers", "bg": "lab", "chapter": "SAFETY LAYERS", "title": ["BACKUPS ON", "BACKUPS"], "mode": "scan", "a": "REDUNDANT", "b": "SAFETY SYSTEMS", "narration": "Elevators are built with several redundant safety systems that keep them in position, so if any part quits, another stands ready to catch the car and no single failure ever drops it down.", "source": "HowStuffWorks"},
-    {"template": "el_ropes", "bg": "lab", "chapter": "FIRST DEFENSE", "title": ["FIRST", "DEFENSE"], "mode": "share", "a": "STEEL ROPES", "b": "FIRST DEFENSE", "narration": "The first line of defense is the rope system itself. Before any brake or catch, the steel ropes are what hold the car up in the first place, on every single trip.", "source": "HowStuffWorks"},
-    {"template": "question", "bg": "city", "title": ["WHAT IF", "IT SNAPS?"], "object": "elevator", "narration": "Moli asks: what if a rope snaps? Does the box just fall? Let's open the shaft and look at the safety gear, layer by layer, and see exactly what catches the car here."},
-    {"template": "el_ropes", "bg": "lab", "chapter": "WOUND STEEL", "title": ["WOUND STEEL"], "mode": "build", "a": "WOUND STRANDS", "b": "STEEL", "narration": "Each elevator rope is made from several lengths of steel material wound around one another, and that wound build is what makes the rope so strong, tough, and hard to break at all.", "source": "HowStuffWorks"},
-    {"template": "el_ropes", "bg": "lab", "chapter": "ONE ROPE", "title": ["ONE ROPE", "IS ENOUGH"], "mode": "share", "a": "ONE ROPE", "b": "HOLDS THE CAR", "narration": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own, so all the other ropes are there purely as extra backup for safety.", "source": "HowStuffWorks"},
-    {"template": "el_brake", "bg": "lab", "chapter": "THE BRAKE", "title": ["THE PARKING", "BRAKE"], "mode": "on", "a": "MOTOR SHAFT", "b": "BRAKE PADS", "narration": "Elevators also have electromagnetic brakes that engage when the car comes to a stop, so at every floor that brake clamps on and holds the car still while you step out and away.", "source": "HowStuffWorks"},
-    {"template": "el_brake", "bg": "lab", "chapter": "THE TWIST", "title": ["POWER OPENS", "IT"], "mode": "on", "a": "MAGNET PULLS", "b": "PADS HELD OPEN", "narration": "Here is the twist: the electromagnets actually keep the brakes in the open position, instead of closing them, so power holds the brake off, not on, while you ride every trip.", "source": "HowStuffWorks"},
-    {"template": "el_brake", "bg": "lab", "chapter": "POWER FAILS", "title": ["SPRINGS", "CLAMP SHUT"], "mode": "off", "a": "SPRINGS PUSH", "b": "PADS CLAMP", "narration": "With this design, the brakes will automatically clamp shut if the elevator loses power, so a blackout does not free the car; it stops it and holds it in place by default.", "source": "HowStuffWorks"},
-    {"template": "el_brake", "bg": "lab", "chapter": "END STOPS", "title": ["END STOPS"], "mode": "off", "a": "TOP BRAKE", "b": "BOTTOM BRAKE", "narration": "Elevators also have automatic braking systems near the top and the bottom of the elevator shaft, so there are extra backups waiting to guard both ends of the run as a last safeguard.", "source": "City Tech CUNY"},
-    {"template": "el_governor", "bg": "lab", "chapter": "THE GOVERNOR", "title": ["THE SPEED", "REF"], "mode": "spin", "a": "GOVERNOR", "b": "TOP OF SHAFT", "narration": "Most governor systems are built around a sheave positioned at the top of the elevator shaft, and this governor is the part that watches how fast the car is moving at all times.", "source": "HowStuffWorks"},
-    {"template": "el_governor", "bg": "lab", "chapter": "GOVERNOR ROPE", "title": ["THE LOOP"], "mode": "spin", "a": "GOVERNOR ROPE", "b": "FULL LOOP", "narration": "The governor rope is looped around the governor sheave and another weighted sheave at the bottom of the shaft, so the loop runs the full height of the elevator shaft, top to bottom.", "source": "HowStuffWorks"},
-    {"template": "el_safety", "bg": "lab", "chapter": "THE SAFETIES", "title": ["THE SAFETIES"], "mode": "grab", "a": "SAFETIES", "b": "TOO FAST", "narration": "Safeties are activated by a governor when the elevator moves too quickly, and they are the emergency catch that steps in when the car overspeeds, stopping it before it can fall far at all.", "source": "HowStuffWorks"},
-    {"template": "el_buffer", "bg": "lab", "chapter": "THE BUFFER", "title": ["THE BUFFER"], "mode": "compress", "a": "SHOCK ABSORBER", "b": "OIL CYLINDER", "narration": "The bottom of the shaft has a heavy-duty shock absorber system, typically a piston mounted in an oil-filled cylinder, and it waits down at the very bottom of the elevator shaft.", "source": "HowStuffWorks"},
-    {"template": "el_buffer", "bg": "lab", "chapter": "SOFT LANDING", "title": ["SOFT LANDING"], "mode": "compress", "a": "GIANT CUSHION", "b": "SOFT LANDING", "narration": "The shock absorber works like a giant cushion to soften the elevator car's landing, so it is the last and softest backup in the whole shaft, a true giant cushion at the bottom.", "source": "HowStuffWorks"},
-    {"template": "myth", "bg": "city", "chapter": "MOVIE MYTH", "title": ["THE MOVIE", "DROP"], "hero": "elevator", "myth": "ROPE SNAPS = FREE FALL", "fact": "BACKUPS CATCH THE CAR", "narration": "Movies love the snapped rope and the endless drop. Real elevators stack backups so that scene stays pure fiction. The fall is the myth here, not the real reality in actual life."},
-    {"template": "el_demo", "bg": "city", "chapter": "THE INVENTOR", "title": ["THE INVENTOR"], "mode": "cut", "a": "ELISHA OTIS", "b": "SAFETY ELEVATOR", "narration": "Elisha Otis was an American inventor of the safety elevator, and his idea made it safe to ride a platform high above the ground without fear of a fall at all.", "source": "Britannica"},
-    {"template": "el_demo", "bg": "city", "chapter": "SLOW START", "title": ["SLOW START"], "mode": "cut", "a": "FIRST SOLD", "b": "SLOW BUSINESS", "narration": "Otis sold his first safety elevator in 1853, but business was slow at first, and he needed a dramatic way to show people that his new invention really worked and was truly safe.", "source": "Britannica"},
-    {"template": "el_demo", "bg": "city", "chapter": "THE DEMO", "title": ["THE DEMO"], "mode": "catch", "a": "CRYSTAL PALACE", "b": "ROPE CUT", "narration": "Orders were few until May 1854, when at the Crystal Palace in New York City Otis demonstrated his elevator by riding the platform high and ordering the rope cut in public.", "source": "Britannica"},
-    {"template": "el_demo", "bg": "city", "chapter": "WAGON SPRING", "title": ["WAGON SPRING"], "mode": "catch", "a": "WAGON SPRING", "b": "SAFETY CATCH", "narration": "The key element of Otis' newest contrivance was a huge steel wagon spring, and that spring was the working heart of his entire safety catch, a simple but clever spring at its core.", "source": "American Heritage"},
-    {"template": "el_demo", "bg": "city", "chapter": "SAFETY HOIST", "title": ["SAFETY HOIST"], "mode": "bow", "a": "SAFETY HOIST", "b": "WORLD'S FAIR", "narration": "Otis called it the safety hoist and dramatically demonstrated this design at the 1854 New York World's Fair, where the crowd watched as the rope was cut with an axe before their eyes.", "source": "HowStuffWorks"},
-    {"template": "el_demo", "bg": "city", "chapter": "ALL SAFE", "title": ["ALL SAFE"], "mode": "bow", "a": "ALL SAFE!", "b": "THE BOW", "narration": "Otis would take off his top hat, bow deeply, and announce, all safe, gentlemen, all safe, because the platform had dropped a little, then caught fast, and he was still safe and sound.", "source": "American Heritage"},
-    {"template": "el_doors", "bg": "city", "chapter": "FIRST PASSENGER", "title": ["FIRST", "PASSENGER"], "mode": "open", "a": "PASSENGER LIFT", "b": "HAUGHWOUT STORE", "narration": "On March 23, 1857, Otis installed the first safety elevator for passenger service in the store of E.V. Haughwout and Company in New York City, the very first of its kind.", "source": "Britannica"},
-    {"template": "outro", "bg": "city", "title": ["WHAT WOULD", "YOU ASK?"], "hero": "elevator", "narration": "Moli wants to know: which part surprised you more, the counterweight or the safety catch? Tell us in the comments below, and subscribe for more everyday science explained simply each week."}
+  "description": "An elevator is a balanced loop of steel ropes, a driven wheel, and a heavy counterweight, with layered backups that keep it from falling. Here is how it moves you and why it holds.",
+  "hashtags": [
+   "#science",
+   "#engineering",
+   "#elevators"
   ],
-  "claims": [
-    {"claim": "In roped elevators, the car is raised and lowered by traction steel ropes rather than pushed from below.", "scene": 2, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "The ropes are attached to the elevator car, and looped around the sheave.", "scene": 3, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "The sheave is connected to an electric motor (2).", "scene": 4, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "When the motor turns one way, the sheave raises the elevator; when the motor turns the other way, the sheave lowers the elevator.", "scene": 5, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "In gearless elevators, the motor rotates the sheaves directly.", "scene": 6, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "In geared elevators, the motor turns a gear train that rotates the sheave.", "scene": 7, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "Typically, the sheave, the motor and the control system (1) are all housed in a machine room above the elevator shaft.", "scene": 8, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "Both the elevator car and the counterweight ride on guide rails (5) along the sides of the elevator shaft.", "scene": 9, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "The ropes that lift the car are also connected to a counterweight.", "scene": 10, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "The counterweight weighs about the same as the car filled to 40-percent capacity.", "scene": 11, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "In other words, when the car is 40 percent full (an average amount), the counterweight and the car are perfectly balanced.", "scene": 12, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "The purpose of this balance is to conserve energy.", "scene": 13, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm", "source": "HowStuffWorks"},
-    {"claim": "Hydraulic elevator systems lift a car using a hydraulic ram, a fluid-driven piston mounted inside a cylinder.", "scene": 14, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm", "source": "HowStuffWorks"},
-    {"claim": "The pump forces fluid from the tank into a pipe leading to the cylinder.", "scene": 15, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm", "source": "HowStuffWorks"},
-    {"claim": "When the valve is opened, the pressurized fluid will take the path of least resistance and return to the fluid reservoir.", "scene": 16, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm", "source": "HowStuffWorks"},
-    {"claim": "They are used in low rise buildings up to 50 feet high or 5 stories maximum.", "scene": 17, "url": "https://openlab.citytech.cuny.edu/bt3t1/hydraulic-elevator/", "source": "City Tech CUNY"},
-    {"claim": "Elevators are built with several redundant safety systems that keep them in position.", "scene": 18, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
-    {"claim": "The first line of defense is the rope system itself.", "scene": 19, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
-    {"claim": "Each elevator rope is made from several lengths of steel material wound around one another.", "scene": 21, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
-    {"claim": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own.", "scene": 22, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
-    {"claim": "Elevators also have electromagnetic brakes that engage when the car comes to a stop.", "scene": 23, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "The electromagnets actually keep the brakes in the open position, instead of closing them.", "scene": 24, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "With this design, the brakes will automatically clamp shut if the elevator loses power.", "scene": 25, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "Elevators also have automatic braking systems near the top and the bottom of the elevator shaft.", "scene": 26, "url": "https://openlab.citytech.cuny.edu/bt3t1/hydraulic-elevator/", "source": "City Tech CUNY"},
-    {"claim": "Most governor systems are built around a sheave positioned at the top of the elevator shaft.", "scene": 27, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm", "source": "HowStuffWorks"},
-    {"claim": "The governor rope is looped around the governor sheave and another weighted sheave at the bottom of the shaft.", "scene": 28, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm", "source": "HowStuffWorks"},
-    {"claim": "Safeties are activated by a governor when the elevator moves too quickly.", "scene": 29, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm", "source": "HowStuffWorks"},
-    {"claim": "The bottom of the shaft has a heavy-duty shock absorber system -- typically a piston mounted in an oil-filled cylinder.", "scene": 30, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "The shock absorber works like a giant cushion to soften the elevator car's landing.", "scene": 31, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "Elisha Otis was an American inventor of the safety elevator.", "scene": 33, "url": "https://www.britannica.com/biography/Elisha-Otis", "source": "Britannica"},
-    {"claim": "Otis sold his first safety elevator in 1853, but business was slow until he was given the opportunity to showcase his invention to the world in 1854.", "scene": 34, "url": "https://www.britannica.com/biography/Elisha-Otis", "source": "Britannica"},
-    {"claim": "Orders were few until May 1854 when, at the Crystal Palace in New York City, he demonstrated his elevator by riding the platform high in the air and ordering the rope cut.", "scene": 35, "url": "https://www.britannica.com/biography/Elisha-Otis", "source": "Britannica"},
-    {"claim": "The key element of Otis' newest contrivance was a huge steel wagon spring.", "scene": 36, "url": "https://www.americanheritage.com/all-safe-gentlemen-all-safe", "source": "American Heritage"},
-    {"claim": "Otis called it the \"safety hoist\" and dramatically demonstrated this design at the 1854 New York World's Fair.", "scene": 37, "url": "https://science.howstuffworks.com/innovation/inventions/who-invented-the-elevator.htm", "source": "HowStuffWorks"},
-    {"claim": "Otis would thereupon take off his top hat, bow deeply, and announce, \"All safe, gentlemen, all safe!\"", "scene": 38, "url": "https://www.americanheritage.com/all-safe-gentlemen-all-safe", "source": "American Heritage"},
-    {"claim": "On March 23, 1857, he installed the first safety elevator for passenger service in the store of E.V. Haughwout & Co. in New York City.", "scene": 39, "url": "https://www.britannica.com/biography/Elisha-Otis", "source": "Britannica"}
+  "tags": [
+   "elevator",
+   "counterweight",
+   "how elevators work",
+   "elevator safety",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "title": [
+    "WHAT HOLDS",
+    "THE BOX?"
+   ],
+   "hero": "elevator",
+   "mood": "think",
+   "narration": "You step in, the doors slide shut, and a whole room lifts you up a tower. No wings, no magic, no trick. So what is actually holding this heavy box in the air?"
+  },
+  {
+   "template": "el_shaft",
+   "bg": "city",
+   "chapter": "THE SHAFT",
+   "title": [
+    "A ROOM ON",
+    "RAILS"
+   ],
+   "mode": "ride",
+   "a": "THE CAR",
+   "b": "STEEL ROPES",
+   "narration": "An elevator car is raised and lowered by traction steel ropes, not pushed up from below. The car hangs from steel the whole way, so the ropes themselves do all of the lifting.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_shaft",
+   "bg": "city",
+   "chapter": "ABOVE THE CAR",
+   "title": [
+    "ROPES AND",
+    "A WHEEL"
+   ],
+   "mode": "top",
+   "a": "HOIST ROPES",
+   "b": "SHEAVE",
+   "narration": "Look above the car. The ropes are attached to the elevator car and looped around the sheave at the top, and that loop over the wheel is what lets the machinery move the car.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_sheave",
+   "bg": "lab",
+   "chapter": "THE MACHINE",
+   "title": [
+    "THE SHEAVE"
+   ],
+   "mode": "spin",
+   "a": "ELECTRIC MOTOR",
+   "b": "GROOVED WHEEL",
+   "narration": "The sheave is connected to an electric motor. When the motor spins, it turns the grooved wheel, and the ropes riding in those grooves travel along with it, carrying the car up or down.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_shaft",
+   "bg": "city",
+   "chapter": "BOTH WAYS",
+   "title": [
+    "UP AND DOWN"
+   ],
+   "mode": "ride",
+   "a": "MOTOR TURNS",
+   "b": "CAR MOVES",
+   "narration": "Turn the motor one way and the sheave raises the elevator. Turn it the other way and the sheave lowers it. Same wheel, opposite directions, so the car goes up or down.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_sheave",
+   "bg": "lab",
+   "chapter": "GEARLESS",
+   "title": [
+    "GEARLESS"
+   ],
+   "mode": "spin",
+   "a": "GEARLESS DRIVE",
+   "b": "DIRECT SHEAVE",
+   "narration": "In gearless elevators, the motor rotates the sheaves directly. There is no gearbox in between them, so the motor shaft turns the big wheel itself, in a simple and direct kind of drive.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_sheave",
+   "bg": "lab",
+   "chapter": "GEARED",
+   "title": [
+    "GEARED"
+   ],
+   "mode": "gear",
+   "a": "GEARED DRIVE",
+   "b": "GEAR TRAIN",
+   "narration": "In geared elevators, the motor turns a gear train that rotates the sheave. The gears sit between the motor and the wheel, changing how the drive turns the big wheel at the top.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_machine",
+   "bg": "lab",
+   "chapter": "MACHINE ROOM",
+   "title": [
+    "MACHINE ROOM"
+   ],
+   "mode": "room",
+   "a": "MACHINE ROOM",
+   "b": "ABOVE THE SHAFT",
+   "narration": "Typically, the sheave, the motor and the control system are all housed in a machine room above the elevator shaft, so all the machinery lives at the top of the building, up high.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_shaft",
+   "bg": "city",
+   "chapter": "GUIDE RAILS",
+   "title": [
+    "GUIDE RAILS"
+   ],
+   "mode": "rails",
+   "a": "THE CAR",
+   "b": "GUIDE RAILS",
+   "narration": "Both the elevator car and the counterweight ride on guide rails along the sides of the elevator shaft, and the rails keep everything lined up and steady as it travels up and down.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_balance",
+   "bg": "lab",
+   "chapter": "COUNTERWEIGHT",
+   "title": [
+    "THE HEAVY",
+    "PARTNER"
+   ],
+   "mode": "meet",
+   "a": "IRON BLOCKS",
+   "b": "COUNTERWEIGHT",
+   "narration": "The ropes that lift the car are also connected to a counterweight, which hangs on the other side of the wheel, so both sides share the load between them as they move.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_balance",
+   "bg": "lab",
+   "chapter": "THE SETUP",
+   "title": [
+    "CAR PLUS",
+    "40% FULL"
+   ],
+   "mode": "weight",
+   "a": "CAR + 40% FULL",
+   "b": "COUNTERWEIGHT",
+   "narration": "How heavy is the counterweight? It weighs about the same as the car filled to 40-percent capacity, and that single figure is the target the whole balancing system is built around by design.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_balance",
+   "bg": "lab",
+   "chapter": "BALANCED",
+   "title": [
+    "A LEVEL",
+    "SEESAW"
+   ],
+   "mode": "match",
+   "a": "NEARLY EVEN",
+   "b": "AVERAGE LOAD",
+   "narration": "In other words, when the car is 40 percent full, an average amount, the counterweight and the car are perfectly balanced, so the sides even out like a perfectly level seesaw at rest.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_balance",
+   "bg": "lab",
+   "chapter": "WHY BOTHER",
+   "title": [
+    "LESS WORK",
+    "LESS POWER"
+   ],
+   "mode": "effort",
+   "a": "BALANCE",
+   "b": "SAVES ENERGY",
+   "narration": "Why balance the sides at all? The purpose of this balance is to conserve energy, because a nearly matched pair means the motor barely strains, saving power on every single trip it makes.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_hydraulic",
+   "bg": "lab",
+   "chapter": "HYDRAULIC",
+   "title": [
+    "PUSH FROM",
+    "BELOW"
+   ],
+   "mode": "lift",
+   "a": "HYDRAULIC RAM",
+   "b": "PISTON",
+   "narration": "Not every elevator hangs from ropes. Hydraulic elevator systems lift a car using a hydraulic ram, a fluid-driven piston mounted inside a cylinder, pushing the car up from below instead of hanging it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_hydraulic",
+   "bg": "lab",
+   "chapter": "THE PUMP",
+   "title": [
+    "THE PUMP"
+   ],
+   "mode": "lift",
+   "a": "PUMP",
+   "b": "TANK TO CYLINDER",
+   "narration": "The pump forces fluid from the tank into a pipe leading to the cylinder, and as fluid fills the cylinder, the piston rises and carries the car up with it, floor by floor.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_hydraulic",
+   "bg": "lab",
+   "chapter": "THE VALVE",
+   "title": [
+    "THE VALVE"
+   ],
+   "mode": "lower",
+   "a": "VALVE OPENS",
+   "b": "FLUID RETURNS",
+   "narration": "When the valve is opened, the pressurized fluid takes the path of least resistance and returns to the fluid reservoir, so letting fluid out lets the car come back down to a lower floor.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_hydraulic",
+   "bg": "lab",
+   "chapter": "LOW-RISE",
+   "title": [
+    "LOW-RISE"
+   ],
+   "mode": "lower",
+   "a": "UP TO 50 FEET",
+   "b": "OR 5 STORIES",
+   "narration": "Hydraulic elevators are used in low rise buildings, up to 50 feet high or 5 stories maximum. For shorter buildings they are a simple, common choice, but not for tall towers at all.",
+   "source": "City Tech CUNY"
+  },
+  {
+   "template": "el_layers",
+   "bg": "lab",
+   "chapter": "SAFETY LAYERS",
+   "title": [
+    "BACKUPS ON",
+    "BACKUPS"
+   ],
+   "mode": "scan",
+   "a": "REDUNDANT",
+   "b": "SAFETY SYSTEMS",
+   "narration": "Elevators are built with several redundant safety systems that keep them in position, so if any part quits, another stands ready to catch the car and no single failure ever drops it down.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_ropes",
+   "bg": "lab",
+   "chapter": "FIRST DEFENSE",
+   "title": [
+    "FIRST",
+    "DEFENSE"
+   ],
+   "mode": "share",
+   "a": "STEEL ROPES",
+   "b": "FIRST DEFENSE",
+   "narration": "The first line of defense is the rope system itself. Before any brake or catch, the steel ropes are what hold the car up in the first place, on every single trip.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "question",
+   "bg": "city",
+   "title": [
+    "WHAT IF",
+    "IT SNAPS?"
+   ],
+   "object": "elevator",
+   "narration": "Moli asks: what if a rope snaps? Does the box just fall? Let's open the shaft and look at the safety gear, layer by layer, and see exactly what catches the car here."
+  },
+  {
+   "template": "el_ropes",
+   "bg": "lab",
+   "chapter": "WOUND STEEL",
+   "title": [
+    "WOUND STEEL"
+   ],
+   "mode": "build",
+   "a": "WOUND STRANDS",
+   "b": "STEEL",
+   "narration": "Each elevator rope is made from several lengths of steel material wound around one another, and that wound build is what makes the rope so strong, tough, and hard to break at all.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_ropes",
+   "bg": "lab",
+   "chapter": "ONE ROPE",
+   "title": [
+    "ONE ROPE",
+    "IS ENOUGH"
+   ],
+   "mode": "share",
+   "a": "ONE ROPE",
+   "b": "HOLDS THE CAR",
+   "narration": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own, so all the other ropes are there purely as extra backup for safety.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_brake",
+   "bg": "lab",
+   "chapter": "THE BRAKE",
+   "title": [
+    "THE PARKING",
+    "BRAKE"
+   ],
+   "mode": "on",
+   "a": "MOTOR SHAFT",
+   "b": "BRAKE PADS",
+   "narration": "Elevators also have electromagnetic brakes that engage when the car comes to a stop, so at every floor that brake clamps on and holds the car still while you step out and away.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_brake",
+   "bg": "lab",
+   "chapter": "THE TWIST",
+   "title": [
+    "POWER OPENS",
+    "IT"
+   ],
+   "mode": "on",
+   "a": "MAGNET PULLS",
+   "b": "PADS HELD OPEN",
+   "narration": "Here is the twist: the electromagnets actually keep the brakes in the open position, instead of closing them, so power holds the brake off, not on, while you ride every trip.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_brake",
+   "bg": "lab",
+   "chapter": "POWER FAILS",
+   "title": [
+    "SPRINGS",
+    "CLAMP SHUT"
+   ],
+   "mode": "off",
+   "a": "SPRINGS PUSH",
+   "b": "PADS CLAMP",
+   "narration": "With this design, the brakes will automatically clamp shut if the elevator loses power, so a blackout does not free the car; it stops it and holds it in place by default.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_brake",
+   "bg": "lab",
+   "chapter": "END STOPS",
+   "title": [
+    "END STOPS"
+   ],
+   "mode": "off",
+   "a": "TOP BRAKE",
+   "b": "BOTTOM BRAKE",
+   "narration": "Elevators also have automatic braking systems near the top and the bottom of the elevator shaft, so there are extra backups waiting to guard both ends of the run as a last safeguard.",
+   "source": "City Tech CUNY"
+  },
+  {
+   "template": "el_governor",
+   "bg": "lab",
+   "chapter": "THE GOVERNOR",
+   "title": [
+    "THE SPEED",
+    "REF"
+   ],
+   "mode": "spin",
+   "a": "GOVERNOR",
+   "b": "TOP OF SHAFT",
+   "narration": "Most governor systems are built around a sheave positioned at the top of the elevator shaft, and this governor is the part that watches how fast the car is moving at all times.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_governor",
+   "bg": "lab",
+   "chapter": "GOVERNOR ROPE",
+   "title": [
+    "THE LOOP"
+   ],
+   "mode": "spin",
+   "a": "GOVERNOR ROPE",
+   "b": "FULL LOOP",
+   "narration": "The governor rope is looped around the governor sheave and another weighted sheave at the bottom of the shaft, so the loop runs the full height of the elevator shaft, top to bottom.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_safety",
+   "bg": "lab",
+   "chapter": "THE SAFETIES",
+   "title": [
+    "THE SAFETIES"
+   ],
+   "mode": "grab",
+   "a": "SAFETIES",
+   "b": "TOO FAST",
+   "narration": "Safeties are activated by a governor when the elevator moves too quickly, and they are the emergency catch that steps in when the car overspeeds, stopping it before it can fall far at all.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_buffer",
+   "bg": "lab",
+   "chapter": "THE BUFFER",
+   "title": [
+    "THE BUFFER"
+   ],
+   "mode": "compress",
+   "a": "SHOCK ABSORBER",
+   "b": "OIL CYLINDER",
+   "narration": "The bottom of the shaft has a heavy-duty shock absorber system, typically a piston mounted in an oil-filled cylinder, and it waits down at the very bottom of the elevator shaft.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_buffer",
+   "bg": "lab",
+   "chapter": "SOFT LANDING",
+   "title": [
+    "SOFT LANDING"
+   ],
+   "mode": "compress",
+   "a": "GIANT CUSHION",
+   "b": "SOFT LANDING",
+   "narration": "The shock absorber works like a giant cushion to soften the elevator car's landing, so it is the last and softest backup in the whole shaft, a true giant cushion at the bottom.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "myth",
+   "bg": "city",
+   "chapter": "MOVIE MYTH",
+   "title": [
+    "THE MOVIE",
+    "DROP"
+   ],
+   "hero": "elevator",
+   "myth": "ROPE SNAPS = FREE FALL",
+   "fact": "BACKUPS CATCH THE CAR",
+   "narration": "Movies love the snapped rope and the endless drop. Real elevators stack backups so that scene stays pure fiction. The fall is the myth here, not the real reality in actual life."
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "THE INVENTOR",
+   "title": [
+    "THE INVENTOR"
+   ],
+   "mode": "cut",
+   "a": "ELISHA OTIS",
+   "b": "SAFETY ELEVATOR",
+   "narration": "Elisha Otis was an American inventor of the safety elevator, and his idea made it safe to ride a platform high above the ground without fear of a fall at all.",
+   "source": "Britannica"
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "SLOW START",
+   "title": [
+    "SLOW START"
+   ],
+   "mode": "cut",
+   "a": "FIRST SOLD",
+   "b": "SLOW BUSINESS",
+   "narration": "Otis sold his first safety elevator in 1853, but business was slow at first, and he needed a dramatic way to show people that his new invention really worked and was truly safe.",
+   "source": "Britannica"
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "THE DEMO",
+   "title": [
+    "THE DEMO"
+   ],
+   "mode": "catch",
+   "a": "CRYSTAL PALACE",
+   "b": "ROPE CUT",
+   "narration": "Orders were few until May 1854, when at the Crystal Palace in New York City Otis demonstrated his elevator by riding the platform high and ordering the rope cut in public.",
+   "source": "Britannica"
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "WAGON SPRING",
+   "title": [
+    "WAGON SPRING"
+   ],
+   "mode": "catch",
+   "a": "WAGON SPRING",
+   "b": "SAFETY CATCH",
+   "narration": "The key element of Otis' newest contrivance was a huge steel wagon spring, and that spring was the working heart of his entire safety catch, a simple but clever spring at its core.",
+   "source": "American Heritage"
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "SAFETY HOIST",
+   "title": [
+    "SAFETY HOIST"
+   ],
+   "mode": "bow",
+   "a": "SAFETY HOIST",
+   "b": "WORLD'S FAIR",
+   "narration": "Otis called it the safety hoist and dramatically demonstrated this design at the 1854 New York World's Fair, where the crowd watched as the rope was cut with an axe before their eyes.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_demo",
+   "bg": "city",
+   "chapter": "ALL SAFE",
+   "title": [
+    "ALL SAFE"
+   ],
+   "mode": "bow",
+   "a": "ALL SAFE!",
+   "b": "THE BOW",
+   "narration": "Otis would take off his top hat, bow deeply, and announce, all safe, gentlemen, all safe, because the platform had dropped a little, then caught fast, and he was still safe and sound.",
+   "source": "American Heritage"
+  },
+  {
+   "template": "el_doors",
+   "bg": "city",
+   "chapter": "FIRST PASSENGER",
+   "title": [
+    "FIRST",
+    "PASSENGER"
+   ],
+   "mode": "open",
+   "a": "PASSENGER LIFT",
+   "b": "HAUGHWOUT STORE",
+   "narration": "On March 23, 1857, Otis installed the first safety elevator for passenger service in the store of E.V. Haughwout and Company in New York City, the very first of its kind.",
+   "source": "Britannica"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "title": [
+    "WHAT WOULD",
+    "YOU ASK?"
+   ],
+   "hero": "elevator",
+   "narration": "Which part surprised you more, the counterweight or the safety catch? Tell us in the comments, and what Moli should explain next."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In roped elevators, the car is raised and lowered by traction steel ropes rather than pushed from below.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ropes are attached to the elevator car, and looped around the sheave.",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The sheave is connected to an electric motor (2).",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When the motor turns one way, the sheave raises the elevator; when the motor turns the other way, the sheave lowers the elevator.",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In gearless elevators, the motor rotates the sheaves directly.",
+   "scene": 6,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In geared elevators, the motor turns a gear train that rotates the sheave.",
+   "scene": 7,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Typically, the sheave, the motor and the control system (1) are all housed in a machine room above the elevator shaft.",
+   "scene": 8,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Both the elevator car and the counterweight ride on guide rails (5) along the sides of the elevator shaft.",
+   "scene": 9,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ropes that lift the car are also connected to a counterweight.",
+   "scene": 10,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The counterweight weighs about the same as the car filled to 40-percent capacity.",
+   "scene": 11,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In other words, when the car is 40 percent full (an average amount), the counterweight and the car are perfectly balanced.",
+   "scene": 12,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The purpose of this balance is to conserve energy.",
+   "scene": 13,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Hydraulic elevator systems lift a car using a hydraulic ram, a fluid-driven piston mounted inside a cylinder.",
+   "scene": 14,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The pump forces fluid from the tank into a pipe leading to the cylinder.",
+   "scene": 15,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When the valve is opened, the pressurized fluid will take the path of least resistance and return to the fluid reservoir.",
+   "scene": 16,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator1.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "They are used in low rise buildings up to 50 feet high or 5 stories maximum.",
+   "scene": 17,
+   "url": "https://openlab.citytech.cuny.edu/bt3t1/hydraulic-elevator/",
+   "source": "City Tech CUNY"
+  },
+  {
+   "claim": "Elevators are built with several redundant safety systems that keep them in position.",
+   "scene": 18,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The first line of defense is the rope system itself.",
+   "scene": 19,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Each elevator rope is made from several lengths of steel material wound around one another.",
+   "scene": 21,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own.",
+   "scene": 22,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Elevators also have electromagnetic brakes that engage when the car comes to a stop.",
+   "scene": 23,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The electromagnets actually keep the brakes in the open position, instead of closing them.",
+   "scene": 24,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "With this design, the brakes will automatically clamp shut if the elevator loses power.",
+   "scene": 25,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Elevators also have automatic braking systems near the top and the bottom of the elevator shaft.",
+   "scene": 26,
+   "url": "https://openlab.citytech.cuny.edu/bt3t1/hydraulic-elevator/",
+   "source": "City Tech CUNY"
+  },
+  {
+   "claim": "Most governor systems are built around a sheave positioned at the top of the elevator shaft.",
+   "scene": 27,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The governor rope is looped around the governor sheave and another weighted sheave at the bottom of the shaft.",
+   "scene": 28,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Safeties are activated by a governor when the elevator moves too quickly.",
+   "scene": 29,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The bottom of the shaft has a heavy-duty shock absorber system -- typically a piston mounted in an oil-filled cylinder.",
+   "scene": 30,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The shock absorber works like a giant cushion to soften the elevator car's landing.",
+   "scene": 31,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Elisha Otis was an American inventor of the safety elevator.",
+   "scene": 33,
+   "url": "https://www.britannica.com/biography/Elisha-Otis",
+   "source": "Britannica"
+  },
+  {
+   "claim": "Otis sold his first safety elevator in 1853, but business was slow until he was given the opportunity to showcase his invention to the world in 1854.",
+   "scene": 34,
+   "url": "https://www.britannica.com/biography/Elisha-Otis",
+   "source": "Britannica"
+  },
+  {
+   "claim": "Orders were few until May 1854 when, at the Crystal Palace in New York City, he demonstrated his elevator by riding the platform high in the air and ordering the rope cut.",
+   "scene": 35,
+   "url": "https://www.britannica.com/biography/Elisha-Otis",
+   "source": "Britannica"
+  },
+  {
+   "claim": "The key element of Otis' newest contrivance was a huge steel wagon spring.",
+   "scene": 36,
+   "url": "https://www.americanheritage.com/all-safe-gentlemen-all-safe",
+   "source": "American Heritage"
+  },
+  {
+   "claim": "Otis called it the \"safety hoist\" and dramatically demonstrated this design at the 1854 New York World's Fair.",
+   "scene": 37,
+   "url": "https://science.howstuffworks.com/innovation/inventions/who-invented-the-elevator.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Otis would thereupon take off his top hat, bow deeply, and announce, \"All safe, gentlemen, all safe!\"",
+   "scene": 38,
+   "url": "https://www.americanheritage.com/all-safe-gentlemen-all-safe",
+   "source": "American Heritage"
+  },
+  {
+   "claim": "On March 23, 1857, he installed the first safety elevator for passenger service in the store of E.V. Haughwout & Co. in New York City.",
+   "scene": 39,
+   "url": "https://www.britannica.com/biography/Elisha-Otis",
+   "source": "Britannica"
+  }
+ ]
 }

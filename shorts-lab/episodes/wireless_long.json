@@ -2,146 +2,1322 @@
  "title": "Wireless Chargers",
  "format": "long",
  "faces": false,
- "youtube": {"title": "There's No Wire. So How Does the Power Get In?", "description": "Two coils, a current that keeps flipping, a field that pushes charges around a coil in your phone, and why the phone has to sit close and centered.", "hashtags": ["#science", "#tech", "#howitworks"], "tags": ["how wireless charging works", "wireless charger", "qi charging", "molipedia"]},
+ "youtube": {
+  "title": "There's No Wire. So How Does the Power Get In?",
+  "description": "Two coils, a current that keeps flipping, a field that pushes charges around a coil in your phone, and why the phone has to sit close and centered.",
+  "hashtags": [
+   "#science",
+   "#tech",
+   "#howitworks"
+  ],
+  "tags": [
+   "how wireless charging works",
+   "wireless charger",
+   "qi charging",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "mobile_phone", "title": ["NO WIRE", "NEEDED?"], "narration": "Your phone can fill its battery while lying on a pad, with no wire plugged in."},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "NO WIRES", "title": ["PLUG IT", "IN"], "mode": "cable", "narration": "Normally, power reaches your phone through metal: a cable, a plug, and contacts pressed together."},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "NO WIRES", "title": ["NOTHING", "TOUCHES"], "narration": "A wireless charger skips all of that. Nothing metal touches the phone, yet the battery fills.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "NO WIRES", "title": ["TWO", "COILS"], "narration": "The trick is a pair of wire coils, one in the pad and one inside the phone.", "source": "Wireless Power Consortium / HowStuffWorks"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "NO WIRES", "title": ["YOUR", "TOOTHBRUSH"], "mode": "wet", "narration": "You've probably used this trick for years. Electric toothbrushes charge on their bases in a similar way.", "source": "Explain that Stuff"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "NO WIRES", "title": ["A MAGNETIC", "FIELD"], "mode": "field", "narration": "The pad doesn't push electricity across the gap. HowStuffWorks says its coils make a magnetic field instead.", "source": "HowStuffWorks"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "NO WIRES", "title": ["THE", "HANDOFF"], "narration": "That field then makes electricity inside the phone. The whole story is how that handoff happens.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "NO WIRES", "title": ["JUST", "WIRE"], "mode": "flat", "narration": "Those coils are just wire wound round and round, lying flat inside the pad and the phone.", "source": "Wikipedia / HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "TWO COILS", "title": ["SEND AND", "RECEIVE"], "a": "sender and receiver", "narration": "The Wireless Power Consortium puts it simply: you need two coils, a transmitter and a receiver.", "source": "Wireless Power Consortium"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "TWO COILS", "title": ["MATCHING", "COILS"], "a": "a coil in each", "narration": "HowStuffWorks says the mat holds one or more coils, and the phone carries a matching coil.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "TWO COILS", "title": ["THE", "TRANSMITTER"], "mode": "field", "narration": "A science page from a Hong Kong university labels the coil in the pad the transmitter coil.", "source": "HKUST Science Focus"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "TWO COILS", "title": ["FLAT", "SPIRALS"], "mode": "flat", "narration": "Wikipedia says Qi chargers rely on induction between flat coils, each one wound like a spiral.", "source": "Wikipedia"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "TWO COILS", "title": ["THE QI", "LOGO"], "a": "the Qi standard", "narration": "Qi is the logo on many boxes. Belkin says the Wireless Power Consortium owns that standard.", "source": "Belkin"},
-  {"template": "wc_ac", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["NOT", "STEADY"], "narration": "Here's the key detail. The current going into the pad's coil doesn't flow one steady way.", "source": "Wireless Power Consortium"},
-  {"template": "wc_ac", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["POLES", "SWITCH"], "mode": "poles", "narration": "It's alternating current. HKUST says that turns the coil into an electromagnet whose poles keep switching.", "source": "HKUST Science Focus"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["ALWAYS", "CHANGING"], "mode": "field", "narration": "Every switch turns the magnetic field around, so the field near the pad is always changing.", "source": "HKUST Science Focus"},
-  {"template": "wc_ac", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["VERY", "FAST"], "a": "105 to 205 kHz", "narration": "Wikipedia says Qi designs run at 105 to 205 kilohertz, so the field flips extremely fast.", "source": "Wikipedia"},
-  {"template": "wc_ac", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["FLIP, FLIP,", "FLIP"], "mode": "poles", "narration": "Picture a magnet flipped over and over under your phone. That's roughly what the pad's coil does.", "source": "HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "A FLIPPING CURRENT", "title": ["CHANGE", "MATTERS"], "mode": "still", "narration": "Why does the change matter? It's the changing field, not the field alone, that does the work.", "source": "HowStuffWorks / HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "THE CATCH", "title": ["CURRENT", "APPEARS"], "narration": "HowStuffWorks says a coil of wire in a changing magnetic field can have electricity flow through it.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE CATCH", "title": ["FARADAY'S", "LAW"], "mode": "field", "narration": "HKUST points to Faraday's law: a changing magnetic field can induce a voltage in a wire.", "source": "HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "THE CATCH", "title": ["A PUSH", "ON CHARGES"], "mode": "meter", "narration": "That voltage is called an electromotive force, a push that gets current flowing through the device.", "source": "HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "THE CATCH", "title": ["NO WIRE", "ACROSS"], "narration": "No wire carries that current across. It appears in the phone's coil because the field keeps changing.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE CATCH", "title": ["READY TO", "CHARGE"], "a": "voltage in the phone", "narration": "The Wireless Power Consortium says that voltage in the receiver coil can charge a battery.", "source": "Wireless Power Consortium"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE CATCH", "title": ["FIELD TO", "CURRENT"], "mode": "field", "narration": "So energy crosses the gap as a magnetic field, then turns back into current inside the phone.", "source": "HowStuffWorks / HKUST Science Focus"},
-  {"template": "question", "bg": "living_room", "object": "mobile_phone", "title": ["NOW", "WHAT?"], "narration": "But there's a problem. The phone's current keeps flipping too. How does a battery use that?"},
-  {"template": "wc_rect", "bg": "living_room", "chapter": "ONE WAY ONLY", "title": ["THE", "RECTIFIER"], "narration": "HKUST says a part called a rectifier turns the flipping current into current that flows one way.", "source": "HKUST Science Focus"},
-  {"template": "wc_rect", "bg": "living_room", "chapter": "ONE WAY ONLY", "title": ["ONE WAY", "ONLY"], "mode": "out", "narration": "It lets electrons move in only one direction, and that steady flow can fill the battery.", "source": "HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "ONE WAY ONLY", "title": ["CATCH,", "STRAIGHTEN"], "mode": "meter", "narration": "So the phone does two jobs in a row: catch the field, then straighten the current.", "source": "HKUST Science Focus"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["THE IRON", "PEG"], "narration": "Explain that Stuff says a toothbrush base holds a coil, with an iron peg on top.", "source": "Explain that Stuff"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["A PERFECT", "FIT"], "mode": "wet", "narration": "The brush has a hole in its bottom, so it sits securely on that peg.", "source": "Explain that Stuff"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["UP THE", "PEG"], "a": "energy flows up", "narration": "Energy flows from the coil in the base to the brush's coil, through the iron peg.", "source": "Explain that Stuff"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["IRON", "HELPS"], "mode": "transformer", "a": "iron guides the field", "narration": "Explain that Stuff says the iron core concentrates the magnetism from one coil into the other.", "source": "Explain that Stuff"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["NO BARE", "METAL"], "mode": "wet", "narration": "And the base needs no exposed metal leads, which matters for something that typically gets wet.", "source": "Explain that Stuff"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["A", "TRANSFORMER"], "mode": "transformer", "narration": "Explain that Stuff calls the setup a transformer, the same part found in an ordinary phone charger.", "source": "Explain that Stuff"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["STEPPING", "DOWN"], "mode": "cable", "a": "a transformer inside", "narration": "Inside a plug-in charger, it says, a transformer steps the electricity down to a much lower voltage.", "source": "Explain that Stuff"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE TOOTHBRUSH", "title": ["SPLIT IN", "TWO"], "a": "one transformer, split", "narration": "A wireless charger splits that transformer in two: half in the pad, half in the phone.", "source": "Explain that Stuff / HowStuffWorks"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["THE", "DRAWBACK"], "mode": "lift", "narration": "Here's the catch. HowStuffWorks says the biggest drawback is that it doesn't work over large distances.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["TOO", "FAR"], "mode": "far", "narration": "As the coils move apart, less and less of the changing field reaches the phone's coil.", "source": "HowStuffWorks"},
-  {"template": "wc_loss", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["STAY", "CLOSE"], "mode": "close", "narration": "Wikipedia says close spacing of the two coils is what keeps the power transfer efficient.", "source": "Wikipedia"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["A FEW", "MILLIMETERS"], "mode": "lift", "a": "8 mm or less", "narration": "Belkin's own note says its charger needs the phone within 8 millimeters of the charging coil.", "source": "Belkin"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["OFF", "CENTER"], "mode": "side", "narration": "Sideways matters too. HowStuffWorks says a phone a little too far to one side might not charge.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["OUT OF", "LINE"], "mode": "offset", "narration": "That's misalignment between the coils, which HKUST lists among the challenges engineers still have to solve.", "source": "HKUST Science Focus"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["LINE THEM", "UP"], "a": "coils lined up", "narration": "Belkin says the coils in the phone and the charger must be connected and aligned to work.", "source": "Belkin"},
-  {"template": "wc_magnet", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["MAGNETS", "HELP"], "narration": "Some chargers fix it with magnets. Wikipedia describes a ring of permanent magnets around the charging coil.", "source": "Wikipedia"},
-  {"template": "wc_magnet", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["SNAP", "INTO PLACE"], "mode": "ring", "narration": "The magnets give magnetic attachment and alignment, pulling the phone's coil right over the pad's coil.", "source": "Wikipedia"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["THE QI2", "LOGO"], "a": "Qi2 with magnets", "narration": "Wikipedia says this magnetic version carries the Qi2 logo, and it's based on a design from Apple.", "source": "Wikipedia"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["MORE", "FREEDOM"], "mode": "flat", "narration": "Other pads take a different route. Wikipedia describes designs that don't need direct alignment with one coil.", "source": "Wikipedia"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["MORE", "COILS"], "a": "one or more coils", "narration": "HowStuffWorks notes a mat can hold more than one coil, giving a phone more places to land.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["A WHOLE", "METER?"], "mode": "far", "a": "resonant designs", "narration": "Explain that Stuff also mentions resonant systems that allow charging about a meter away.", "source": "Explain that Stuff"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "CLOSE AND CENTERED", "title": ["RIGHT ON", "TOP"], "narration": "Those work differently, though. Your nightstand pad wants the phone sitting right on top of it.", "source": "Belkin"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "THE HANDSHAKE", "title": ["ANYONE", "THERE?"], "narration": "A pad doesn't just start blasting. Belkin says its coil first sends out a signal.", "source": "Belkin"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "THE HANDSHAKE", "title": ["FOUND", "ONE"], "narration": "When it senses one, Belkin says, electromagnetic induction begins and the phone starts to charge.", "source": "Belkin"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "THE HANDSHAKE", "title": ["THE PHONE", "TALKS"], "mode": "talk", "narration": "Then the phone talks back. The Wireless Power Consortium says it sends control signals to the charger.", "source": "Wireless Power Consortium"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE HANDSHAKE", "title": ["ONE-WAY", "MESSAGES"], "mode": "field", "a": "messages ride along", "narration": "Wikipedia says these messages travel one way, from phone to pad, using backscatter modulation.", "source": "Wikipedia"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "THE HANDSHAKE", "title": ["ALL", "DONE"], "mode": "stop", "narration": "One message matters most: the phone must be able to shut the pad down when it's full.", "source": "Wireless Power Consortium"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["CARS", "TOO"], "mode": "car", "narration": "The same idea scales up. TÜV Nord describes charging electric cars through the air, not a cable.", "source": "TÜV Nord"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["A GROUND", "COIL"], "mode": "field", "narration": "A coil in the ground is fed with power and makes a magnetic field, TÜV Nord explains.", "source": "TÜV Nord"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["PICKED", "UP"], "mode": "car", "a": "a coil in the car", "narration": "A coil in the car picks up that field, and it becomes current for the battery.", "source": "TÜV Nord"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["PARK", "ON TARGET"], "mode": "offset", "narration": "Alignment still matters. TÜV Nord says the system checks that the car sits directly above the coil.", "source": "TÜV Nord"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["SENSORS", "WATCH"], "mode": "cat", "narration": "Sensors also watch for living beings or unknown objects coming close to the charging area, it says.", "source": "TÜV Nord"},
-  {"template": "wc_metal", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["STRAY", "METAL"], "mode": "coin", "narration": "Unknown objects matter, because stray metal near a pad is what chargers try to keep track of.", "source": "TÜV Nord / Wikipedia"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["THE CAT", "IS FINE"], "mode": "cat", "narration": "TÜV Nord even says a cat running under the car during charging wouldn't come to harm.", "source": "TÜV Nord"},
-  {"template": "wc_loss", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["A HIGH", "BAR"], "a": "80 to 85 percent", "narration": "TÜV Nord says car systems must reach at least 80 to 85 percent efficiency under their standard.", "source": "TÜV Nord"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "BIGGER PADS", "title": ["CABLE", "WINS"], "mode": "car", "a": "cable: 93 to 95%", "narration": "By cable, it says, about 93 to 95 percent of the electricity flows into a car's battery.", "source": "TÜV Nord"},
-  {"template": "wc_loss", "bg": "living_room", "chapter": "WHERE POWER LEAKS", "title": ["NOT ALL", "ARRIVES"], "narration": "Phones face the same tradeoff. Sending power through the air means not all of it arrives.", "source": "HowStuffWorks"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "WHERE POWER LEAKS", "title": ["CONTACTS", "WIN"], "mode": "cable", "a": "direct contact", "narration": "HowStuffWorks notes that charging through direct metal strips can be more efficient than inductive coupling.", "source": "HowStuffWorks"},
-  {"template": "wc_loss", "bg": "living_room", "chapter": "WHERE POWER LEAKS", "title": ["HALF TO", "MOST"], "a": "50 to 70 percent", "narration": "Citing the Wireless Power Consortium, it puts inductive efficiency at an average of 50 to 70 percent.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "WHERE POWER LEAKS", "title": ["MISSED", "ENERGY"], "mode": "far", "narration": "Field that spreads out and misses the phone's coil is energy that never reaches the battery.", "source": "Explain that Stuff"},
-  {"template": "wc_loss", "bg": "living_room", "chapter": "WHERE POWER LEAKS", "title": ["NO", "LEAKING"], "mode": "close", "narration": "Explain that Stuff praises the iron core: energy passes over instead of just leaking out uselessly.", "source": "Explain that Stuff"},
-  {"template": "wc_metal", "bg": "living_room", "chapter": "METAL ON THE PAD", "title": ["KEYS ON", "THE PAD"], "narration": "Now picture dropping your keys on the pad instead of your phone. What happens then?"},
-  {"template": "wc_metal", "bg": "living_room", "chapter": "METAL ON THE PAD", "title": ["FOREIGN", "OBJECTS"], "mode": "coin", "narration": "Wikipedia says Qi added foreign object detection, to prevent heating of metal objects near the pad.", "source": "Wikipedia"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "METAL ON THE PAD", "title": ["CHECK", "FIRST"], "narration": "Checking before charging helps here too: Belkin says induction begins only when the pad senses a phone.", "source": "Belkin"},
-  {"template": "wc_metal", "bg": "living_room", "chapter": "METAL ON THE PAD", "title": ["NOT FOR", "KEYS"], "narration": "That's the aim: stop stray keys and coins warming up while the pad waits for a phone.", "source": "Wikipedia"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "METAL ON THE PAD", "title": ["KEYS", "CAN'T TALK"], "mode": "talk", "narration": "The phone's control signals help too, since a set of keys can't send any messages back.", "source": "Wireless Power Consortium"},
-  {"template": "wc_history", "bg": "living_room", "chapter": "A LITTLE HISTORY", "title": ["AN OLD", "IDEA"], "narration": "The idea is older than phones. Explain that Stuff says Nikola Tesla first proposed wireless power.", "source": "Explain that Stuff"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "A LITTLE HISTORY", "title": ["SAME", "PHYSICS"], "narration": "Your charger uses the same basic physics, only across a gap of a few millimeters.", "source": "Belkin / Wireless Power Consortium"},
-  {"template": "wc_ac", "bg": "living_room", "chapter": "THE ANSWER", "title": ["A CHANGING", "FIELD"], "mode": "poles", "narration": "So here's the answer. The pad's current keeps flipping, which makes a magnetic field that keeps changing.", "source": "Wireless Power Consortium / HKUST Science Focus"},
-  {"template": "wc_induce", "bg": "living_room", "chapter": "THE ANSWER", "title": ["CURRENT", "IN THE PHONE"], "narration": "That changing field pushes current around the phone's coil, and a rectifier makes it flow one way.", "source": "HKUST Science Focus"},
-  {"template": "wc_magnet", "bg": "living_room", "chapter": "THE ANSWER", "title": ["NO WIRE", "NEEDED"], "narration": "Keep the coils close and lined up, and energy crosses the gap without a single wire.", "source": "Wikipedia / Belkin"},
-  {"template": "wc_brush", "bg": "living_room", "chapter": "THE ANSWER", "title": ["A SPLIT", "TRANSFORMER"], "mode": "transformer", "narration": "In the end, it's a transformer split across two objects, with a small gap in the middle.", "source": "Explain that Stuff"},
-  {"template": "wc_talk", "bg": "living_room", "chapter": "THE ANSWER", "title": ["CHECK AND", "LISTEN"], "narration": "Before any of that, the pad checks that a phone is really there, then listens to it.", "source": "Belkin / Wireless Power Consortium"},
-  {"template": "outro", "bg": "living_room", "hero": "mobile_phone", "title": ["CABLE", "OR PAD?"], "narration": "Here's one for you. Do you charge with a cable or a pad? Tell us below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mobile_phone",
+   "title": [
+    "NO WIRE",
+    "NEEDED?"
+   ],
+   "narration": "Your phone can fill its battery while lying on a pad, with no wire plugged in."
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "PLUG IT",
+    "IN"
+   ],
+   "mode": "cable",
+   "narration": "Normally, power reaches your phone through metal: a cable, a plug, and contacts pressed together."
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "NOTHING",
+    "TOUCHES"
+   ],
+   "narration": "A wireless charger skips all of that. Nothing metal touches the phone, yet the battery fills.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "TWO",
+    "COILS"
+   ],
+   "narration": "The trick is a pair of wire coils, one in the pad and one inside the phone.",
+   "source": "Wireless Power Consortium / HowStuffWorks"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "YOUR",
+    "TOOTHBRUSH"
+   ],
+   "mode": "wet",
+   "narration": "You've probably used this trick for years. Electric toothbrushes charge on their bases in a similar way.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "A MAGNETIC",
+    "FIELD"
+   ],
+   "mode": "field",
+   "narration": "The pad doesn't push electricity across the gap. HowStuffWorks says its coils make a magnetic field instead.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "THE",
+    "HANDOFF"
+   ],
+   "narration": "That field then makes electricity inside the phone. The whole story is how that handoff happens.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "NO WIRES",
+   "title": [
+    "JUST",
+    "WIRE"
+   ],
+   "mode": "flat",
+   "narration": "Those coils are just wire wound round and round, lying flat inside the pad and the phone.",
+   "source": "Wikipedia / HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "SEND AND",
+    "RECEIVE"
+   ],
+   "a": "sender and receiver",
+   "narration": "The Wireless Power Consortium puts it simply: you need two coils, a transmitter and a receiver.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "MATCHING",
+    "COILS"
+   ],
+   "a": "a coil in each",
+   "narration": "HowStuffWorks says the mat holds one or more coils, and the phone carries a matching coil.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "THE",
+    "TRANSMITTER"
+   ],
+   "mode": "field",
+   "narration": "A science page from a Hong Kong university labels the coil in the pad the transmitter coil.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "FLAT",
+    "SPIRALS"
+   ],
+   "mode": "flat",
+   "narration": "Wikipedia says Qi chargers rely on induction between flat coils, each one wound like a spiral.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "THE QI",
+    "LOGO"
+   ],
+   "a": "the Qi standard",
+   "narration": "Qi is the logo on many boxes. Belkin says the Wireless Power Consortium owns that standard.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_ac",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "NOT",
+    "STEADY"
+   ],
+   "narration": "Here's the key detail. The current going into the pad's coil doesn't flow one steady way.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_ac",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "POLES",
+    "SWITCH"
+   ],
+   "mode": "poles",
+   "narration": "It's alternating current. HKUST says that turns the coil into an electromagnet whose poles keep switching.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "ALWAYS",
+    "CHANGING"
+   ],
+   "mode": "field",
+   "narration": "Every switch turns the magnetic field around, so the field near the pad is always changing.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_ac",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "VERY",
+    "FAST"
+   ],
+   "a": "105 to 205 kHz",
+   "narration": "Wikipedia says Qi designs run at 105 to 205 kilohertz, so the field flips extremely fast.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_ac",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "FLIP, FLIP,",
+    "FLIP"
+   ],
+   "mode": "poles",
+   "narration": "Picture a magnet flipped over and over under your phone. That's roughly what the pad's coil does.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "A FLIPPING CURRENT",
+   "title": [
+    "CHANGE",
+    "MATTERS"
+   ],
+   "mode": "still",
+   "narration": "Why does the change matter? It's the changing field, not the field alone, that does the work.",
+   "source": "HowStuffWorks / HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "CURRENT",
+    "APPEARS"
+   ],
+   "narration": "HowStuffWorks says a coil of wire in a changing magnetic field can have electricity flow through it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "FARADAY'S",
+    "LAW"
+   ],
+   "mode": "field",
+   "narration": "HKUST points to Faraday's law: a changing magnetic field can induce a voltage in a wire.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "A PUSH",
+    "ON CHARGES"
+   ],
+   "mode": "meter",
+   "narration": "That voltage is called an electromotive force, a push that gets current flowing through the device.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "NO WIRE",
+    "ACROSS"
+   ],
+   "narration": "No wire carries that current across. It appears in the phone's coil because the field keeps changing.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "READY TO",
+    "CHARGE"
+   ],
+   "a": "voltage in the phone",
+   "narration": "The Wireless Power Consortium says that voltage in the receiver coil can charge a battery.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE CATCH",
+   "title": [
+    "FIELD TO",
+    "CURRENT"
+   ],
+   "mode": "field",
+   "narration": "So energy crosses the gap as a magnetic field, then turns back into current inside the phone.",
+   "source": "HowStuffWorks / HKUST Science Focus"
+  },
+  {
+   "template": "question",
+   "bg": "living_room",
+   "object": "mobile_phone",
+   "title": [
+    "NOW",
+    "WHAT?"
+   ],
+   "narration": "But there's a problem. The phone's current keeps flipping too. How does a battery use that?"
+  },
+  {
+   "template": "wc_rect",
+   "bg": "living_room",
+   "chapter": "ONE WAY ONLY",
+   "title": [
+    "THE",
+    "RECTIFIER"
+   ],
+   "narration": "HKUST says a part called a rectifier turns the flipping current into current that flows one way.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_rect",
+   "bg": "living_room",
+   "chapter": "ONE WAY ONLY",
+   "title": [
+    "ONE WAY",
+    "ONLY"
+   ],
+   "mode": "out",
+   "narration": "It lets electrons move in only one direction, and that steady flow can fill the battery.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "ONE WAY ONLY",
+   "title": [
+    "CATCH,",
+    "STRAIGHTEN"
+   ],
+   "mode": "meter",
+   "narration": "So the phone does two jobs in a row: catch the field, then straighten the current.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "THE IRON",
+    "PEG"
+   ],
+   "narration": "Explain that Stuff says a toothbrush base holds a coil, with an iron peg on top.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "A PERFECT",
+    "FIT"
+   ],
+   "mode": "wet",
+   "narration": "The brush has a hole in its bottom, so it sits securely on that peg.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "UP THE",
+    "PEG"
+   ],
+   "a": "energy flows up",
+   "narration": "Energy flows from the coil in the base to the brush's coil, through the iron peg.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "IRON",
+    "HELPS"
+   ],
+   "mode": "transformer",
+   "a": "iron guides the field",
+   "narration": "Explain that Stuff says the iron core concentrates the magnetism from one coil into the other.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "NO BARE",
+    "METAL"
+   ],
+   "mode": "wet",
+   "narration": "And the base needs no exposed metal leads, which matters for something that typically gets wet.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "A",
+    "TRANSFORMER"
+   ],
+   "mode": "transformer",
+   "narration": "Explain that Stuff calls the setup a transformer, the same part found in an ordinary phone charger.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "STEPPING",
+    "DOWN"
+   ],
+   "mode": "cable",
+   "a": "a transformer inside",
+   "narration": "Inside a plug-in charger, it says, a transformer steps the electricity down to a much lower voltage.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE TOOTHBRUSH",
+   "title": [
+    "SPLIT IN",
+    "TWO"
+   ],
+   "a": "one transformer, split",
+   "narration": "A wireless charger splits that transformer in two: half in the pad, half in the phone.",
+   "source": "Explain that Stuff / HowStuffWorks"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "THE",
+    "DRAWBACK"
+   ],
+   "mode": "lift",
+   "narration": "Here's the catch. HowStuffWorks says the biggest drawback is that it doesn't work over large distances.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "TOO",
+    "FAR"
+   ],
+   "mode": "far",
+   "narration": "As the coils move apart, less and less of the changing field reaches the phone's coil.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_loss",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "STAY",
+    "CLOSE"
+   ],
+   "mode": "close",
+   "narration": "Wikipedia says close spacing of the two coils is what keeps the power transfer efficient.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "A FEW",
+    "MILLIMETERS"
+   ],
+   "mode": "lift",
+   "a": "8 mm or less",
+   "narration": "Belkin's own note says its charger needs the phone within 8 millimeters of the charging coil.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "OFF",
+    "CENTER"
+   ],
+   "mode": "side",
+   "narration": "Sideways matters too. HowStuffWorks says a phone a little too far to one side might not charge.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "OUT OF",
+    "LINE"
+   ],
+   "mode": "offset",
+   "narration": "That's misalignment between the coils, which HKUST lists among the challenges engineers still have to solve.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "LINE THEM",
+    "UP"
+   ],
+   "a": "coils lined up",
+   "narration": "Belkin says the coils in the phone and the charger must be connected and aligned to work.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_magnet",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "MAGNETS",
+    "HELP"
+   ],
+   "narration": "Some chargers fix it with magnets. Wikipedia describes a ring of permanent magnets around the charging coil.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_magnet",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "SNAP",
+    "INTO PLACE"
+   ],
+   "mode": "ring",
+   "narration": "The magnets give magnetic attachment and alignment, pulling the phone's coil right over the pad's coil.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "THE QI2",
+    "LOGO"
+   ],
+   "a": "Qi2 with magnets",
+   "narration": "Wikipedia says this magnetic version carries the Qi2 logo, and it's based on a design from Apple.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "MORE",
+    "FREEDOM"
+   ],
+   "mode": "flat",
+   "narration": "Other pads take a different route. Wikipedia describes designs that don't need direct alignment with one coil.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "MORE",
+    "COILS"
+   ],
+   "a": "one or more coils",
+   "narration": "HowStuffWorks notes a mat can hold more than one coil, giving a phone more places to land.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "A WHOLE",
+    "METER?"
+   ],
+   "mode": "far",
+   "a": "resonant designs",
+   "narration": "Explain that Stuff also mentions resonant systems that allow charging about a meter away.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "CLOSE AND CENTERED",
+   "title": [
+    "RIGHT ON",
+    "TOP"
+   ],
+   "narration": "Those work differently, though. Your nightstand pad wants the phone sitting right on top of it.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "THE HANDSHAKE",
+   "title": [
+    "ANYONE",
+    "THERE?"
+   ],
+   "narration": "A pad doesn't just start blasting. Belkin says its coil first sends out a signal.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "THE HANDSHAKE",
+   "title": [
+    "FOUND",
+    "ONE"
+   ],
+   "narration": "When it senses one, Belkin says, electromagnetic induction begins and the phone starts to charge.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "THE HANDSHAKE",
+   "title": [
+    "THE PHONE",
+    "TALKS"
+   ],
+   "mode": "talk",
+   "narration": "Then the phone talks back. The Wireless Power Consortium says it sends control signals to the charger.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE HANDSHAKE",
+   "title": [
+    "ONE-WAY",
+    "MESSAGES"
+   ],
+   "mode": "field",
+   "a": "messages ride along",
+   "narration": "Wikipedia says these messages travel one way, from phone to pad, using backscatter modulation.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "THE HANDSHAKE",
+   "title": [
+    "ALL",
+    "DONE"
+   ],
+   "mode": "stop",
+   "narration": "One message matters most: the phone must be able to shut the pad down when it's full.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "CARS",
+    "TOO"
+   ],
+   "mode": "car",
+   "narration": "The same idea scales up. T\u00dcV Nord describes charging electric cars through the air, not a cable.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "A GROUND",
+    "COIL"
+   ],
+   "mode": "field",
+   "narration": "A coil in the ground is fed with power and makes a magnetic field, T\u00dcV Nord explains.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "PICKED",
+    "UP"
+   ],
+   "mode": "car",
+   "a": "a coil in the car",
+   "narration": "A coil in the car picks up that field, and it becomes current for the battery.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "PARK",
+    "ON TARGET"
+   ],
+   "mode": "offset",
+   "narration": "Alignment still matters. T\u00dcV Nord says the system checks that the car sits directly above the coil.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "SENSORS",
+    "WATCH"
+   ],
+   "mode": "cat",
+   "narration": "Sensors also watch for living beings or unknown objects coming close to the charging area, it says.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_metal",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "STRAY",
+    "METAL"
+   ],
+   "mode": "coin",
+   "narration": "Unknown objects matter, because stray metal near a pad is what chargers try to keep track of.",
+   "source": "T\u00dcV Nord / Wikipedia"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "THE CAT",
+    "IS FINE"
+   ],
+   "mode": "cat",
+   "narration": "T\u00dcV Nord even says a cat running under the car during charging wouldn't come to harm.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_loss",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "A HIGH",
+    "BAR"
+   ],
+   "a": "80 to 85 percent",
+   "narration": "T\u00dcV Nord says car systems must reach at least 80 to 85 percent efficiency under their standard.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "BIGGER PADS",
+   "title": [
+    "CABLE",
+    "WINS"
+   ],
+   "mode": "car",
+   "a": "cable: 93 to 95%",
+   "narration": "By cable, it says, about 93 to 95 percent of the electricity flows into a car's battery.",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "template": "wc_loss",
+   "bg": "living_room",
+   "chapter": "WHERE POWER LEAKS",
+   "title": [
+    "NOT ALL",
+    "ARRIVES"
+   ],
+   "narration": "Phones face the same tradeoff. Sending power through the air means not all of it arrives.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "WHERE POWER LEAKS",
+   "title": [
+    "CONTACTS",
+    "WIN"
+   ],
+   "mode": "cable",
+   "a": "direct contact",
+   "narration": "HowStuffWorks notes that charging through direct metal strips can be more efficient than inductive coupling.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_loss",
+   "bg": "living_room",
+   "chapter": "WHERE POWER LEAKS",
+   "title": [
+    "HALF TO",
+    "MOST"
+   ],
+   "a": "50 to 70 percent",
+   "narration": "Citing the Wireless Power Consortium, it puts inductive efficiency at an average of 50 to 70 percent.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "WHERE POWER LEAKS",
+   "title": [
+    "MISSED",
+    "ENERGY"
+   ],
+   "mode": "far",
+   "narration": "Field that spreads out and misses the phone's coil is energy that never reaches the battery.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_loss",
+   "bg": "living_room",
+   "chapter": "WHERE POWER LEAKS",
+   "title": [
+    "NO",
+    "LEAKING"
+   ],
+   "mode": "close",
+   "narration": "Explain that Stuff praises the iron core: energy passes over instead of just leaking out uselessly.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_metal",
+   "bg": "living_room",
+   "chapter": "METAL ON THE PAD",
+   "title": [
+    "KEYS ON",
+    "THE PAD"
+   ],
+   "narration": "Now picture dropping your keys on the pad instead of your phone. What happens then?"
+  },
+  {
+   "template": "wc_metal",
+   "bg": "living_room",
+   "chapter": "METAL ON THE PAD",
+   "title": [
+    "FOREIGN",
+    "OBJECTS"
+   ],
+   "mode": "coin",
+   "narration": "Wikipedia says Qi added foreign object detection, to prevent heating of metal objects near the pad.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "METAL ON THE PAD",
+   "title": [
+    "CHECK",
+    "FIRST"
+   ],
+   "narration": "Checking before charging helps here too: Belkin says induction begins only when the pad senses a phone.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_metal",
+   "bg": "living_room",
+   "chapter": "METAL ON THE PAD",
+   "title": [
+    "NOT FOR",
+    "KEYS"
+   ],
+   "narration": "That's the aim: stop stray keys and coins warming up while the pad waits for a phone.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "METAL ON THE PAD",
+   "title": [
+    "KEYS",
+    "CAN'T TALK"
+   ],
+   "mode": "talk",
+   "narration": "The phone's control signals help too, since a set of keys can't send any messages back.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_history",
+   "bg": "living_room",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "AN OLD",
+    "IDEA"
+   ],
+   "narration": "The idea is older than phones. Explain that Stuff says Nikola Tesla first proposed wireless power.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "SAME",
+    "PHYSICS"
+   ],
+   "narration": "Your charger uses the same basic physics, only across a gap of a few millimeters.",
+   "source": "Belkin / Wireless Power Consortium"
+  },
+  {
+   "template": "wc_ac",
+   "bg": "living_room",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A CHANGING",
+    "FIELD"
+   ],
+   "mode": "poles",
+   "narration": "So here's the answer. The pad's current keeps flipping, which makes a magnetic field that keeps changing.",
+   "source": "Wireless Power Consortium / HKUST Science Focus"
+  },
+  {
+   "template": "wc_induce",
+   "bg": "living_room",
+   "chapter": "THE ANSWER",
+   "title": [
+    "CURRENT",
+    "IN THE PHONE"
+   ],
+   "narration": "That changing field pushes current around the phone's coil, and a rectifier makes it flow one way.",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "template": "wc_magnet",
+   "bg": "living_room",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NO WIRE",
+    "NEEDED"
+   ],
+   "narration": "Keep the coils close and lined up, and energy crosses the gap without a single wire.",
+   "source": "Wikipedia / Belkin"
+  },
+  {
+   "template": "wc_brush",
+   "bg": "living_room",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A SPLIT",
+    "TRANSFORMER"
+   ],
+   "mode": "transformer",
+   "narration": "In the end, it's a transformer split across two objects, with a small gap in the middle.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wc_talk",
+   "bg": "living_room",
+   "chapter": "THE ANSWER",
+   "title": [
+    "CHECK AND",
+    "LISTEN"
+   ],
+   "narration": "Before any of that, the pad checks that a phone is really there, then listens to it.",
+   "source": "Belkin / Wireless Power Consortium"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "mobile_phone",
+   "title": [
+    "CABLE",
+    "OR PAD?"
+   ],
+   "narration": "Here's one for you. Do you charge with a cable or a pad? Tell us below, and what Moli should power up next."
+  }
  ],
  "claims": [
-  {"claim": "The inductor coils inside the mat generate the magnetic field that induces electricity inside your device", "scene": 3, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "You need two coils, a transmitter coil and a receiver coil.", "scene": 4, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "Inside the mat are one or more inductive coupling coils.", "scene": 4, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "An electric toothbrush and its charger use a transformer just like a cellphone or an MP3 player.", "scene": 5, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "it's just electromagnetic induction again!", "scene": 5, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "rely on electromagnetic induction between planar coils.", "scene": 8, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "The sleeve or adapter will have the matching coil to the surface's inductor coils.", "scene": 10, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "This is the transmitter coil installed in the charging pad.", "scene": 11, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "Qi is an established, evolving wireless charging standard owned by The Wireless Power Consortium", "scene": 13, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "An alternating current in the transmitter coil generates a magnetic field which induces a voltage in the receiver coil.", "scene": 14, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "an electromagnet with the two poles switching constantly, creating a changing magnetic field.", "scene": 15, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "These designs allow operation at frequencies from 105 to 205 kHz", "scene": 17, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "exposing a coil of wire to a changing magnetic field can induce electricity to flow through that wire.", "scene": 19, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "a changing magnetic field can induce a voltage called an electromotive force", "scene": 19, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "eventually inducing a current to flow through the device.", "scene": 22, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "This voltage can be used to power a mobile device or charge a battery.", "scene": 24, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "there is an electrical device called a rectifier to convert the induced a.c. into d.c.", "scene": 27, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "by restricting the electron flow to only one direction.", "scene": 28, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "The primary coil is in the charger base and it has an iron peg on top of it covered in plastic.", "scene": 30, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "has a hole in it so it sits securely on the", "scene": 31, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "energy flows from the coil in the base to the coil in the toothbrush via the iron peg that links them.", "scene": 32, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "the core concentrates the magnetism", "scene": 33, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "you don't need a power cable or exposed leads coming out of the base of your toothbrush, which typically gets wet.", "scene": 34, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "the electricity to a much lower voltage.", "scene": 36, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "The largest drawback is that it doesn't work over large distances.", "scene": 38, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "Close spacing of the two coils ensures the inductive power transfer is efficient.", "scene": 40, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "Charging device must be no more than 8mm from the charging coil", "scene": 41, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "Placing a device a little too far to one side might mean that you aren't actually recharging the battery.", "scene": 42, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "misalignment between coils", "scene": 43, "url": "https://sciencefocus.hkust.edu.hk/node/237", "source": "HKUST Science Focus"},
-  {"claim": "The charging coils inside the phone and the charger must be connected and aligned.", "scene": 44, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "a ring of permanent magnets around the charging coil", "scene": 45, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "This enables magnetic attachment and alignment", "scene": 46, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "Devices that implement MPP use a new logo and branding, Qi2", "scene": 47, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "an optional part of the specification based on Apple's", "scene": 47, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "does not require the user to place the Mobile Device in direct alignment with the transmitting coil.", "scene": 48, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "allow charging at a distance of a meter or so (several feet) from the charger.", "scene": 50, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "A transmitter coil in the charging base sends out a signal.", "scene": 52, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "When it senses one, electromagnetic induction begins.", "scene": 53, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "The phone, therefore, needs to send control signals to the charging station.", "scene": 54, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "Communication is unidirectional from the power receiver to the power transmitter via backscatter modulation.", "scene": 55, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "For energy-efficient power transfer the phone must be able to shut down the transmitter when the battery is full.", "scene": 56, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "is not transmitted via a cable, but through the air", "scene": 57, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "The charging infrastructure features a coil which is fed with electrical power, generating a magnetic field.", "scene": 58, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "This magnetic field is picked up in turn by a coil in the vehicle, thereby generating induction current.", "scene": 59, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "a check is carried out to ensure that the car is directly above the induction coil", "scene": 60, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "the system uses suitable sensors to detect that living beings or unknown objects are approaching the charging area", "scene": 61, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "foreign object detection to prevent heating of metal objects near transmitter", "scene": 62, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
-  {"claim": "even if a cat were to run under the car during charging", "scene": 63, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "they must achieve, at the very least, an efficiency rate of between 80 and 85 percent.", "scene": 64, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "in which about 93 to 95 percent of the electricity flows into the battery.", "scene": 65, "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/", "source": "TÜV Nord"},
-  {"claim": "averages between 50 and 70 percent efficiency", "scene": 66, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "conductive strips can be more efficient than inductive coupling", "scene": 67, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "so energy is passed more efficiently from one to the other instead of just leaking out uselessly.", "scene": 69, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"},
-  {"claim": "Wireless power transmission was originally proposed by Nikola Tesla", "scene": 76, "url": "https://www.explainthatstuff.com/inductionchargers.html", "source": "Explain that Stuff"}
+  {
+   "claim": "The inductor coils inside the mat generate the magnetic field that induces electricity inside your device",
+   "scene": 3,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "You need two coils, a transmitter coil and a receiver coil.",
+   "scene": 4,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "Inside the mat are one or more inductive coupling coils.",
+   "scene": 4,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "An electric toothbrush and its charger use a transformer just like a cellphone or an MP3 player.",
+   "scene": 5,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "it's just electromagnetic induction again!",
+   "scene": 5,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "rely on electromagnetic induction between planar coils.",
+   "scene": 8,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The sleeve or adapter will have the matching coil to the surface's inductor coils.",
+   "scene": 10,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This is the transmitter coil installed in the charging pad.",
+   "scene": 11,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "Qi is an established, evolving wireless charging standard owned by The Wireless Power Consortium",
+   "scene": 13,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "An alternating current in the transmitter coil generates a magnetic field which induces a voltage in the receiver coil.",
+   "scene": 14,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "an electromagnet with the two poles switching constantly, creating a changing magnetic field.",
+   "scene": 15,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "These designs allow operation at frequencies from 105 to 205 kHz",
+   "scene": 17,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "exposing a coil of wire to a changing magnetic field can induce electricity to flow through that wire.",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "a changing magnetic field can induce a voltage called an electromotive force",
+   "scene": 19,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "eventually inducing a current to flow through the device.",
+   "scene": 22,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "This voltage can be used to power a mobile device or charge a battery.",
+   "scene": 24,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "there is an electrical device called a rectifier to convert the induced a.c. into d.c.",
+   "scene": 27,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "by restricting the electron flow to only one direction.",
+   "scene": 28,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "The primary coil is in the charger base and it has an iron peg on top of it covered in plastic.",
+   "scene": 30,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "has a hole in it so it sits securely on the",
+   "scene": 31,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "energy flows from the coil in the base to the coil in the toothbrush via the iron peg that links them.",
+   "scene": 32,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the core concentrates the magnetism",
+   "scene": 33,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "you don't need a power cable or exposed leads coming out of the base of your toothbrush, which typically gets wet.",
+   "scene": 34,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the electricity to a much lower voltage.",
+   "scene": 36,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The largest drawback is that it doesn't work over large distances.",
+   "scene": 38,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Close spacing of the two coils ensures the inductive power transfer is efficient.",
+   "scene": 40,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Charging device must be no more than 8mm from the charging coil",
+   "scene": 41,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "Placing a device a little too far to one side might mean that you aren't actually recharging the battery.",
+   "scene": 42,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "misalignment between coils",
+   "scene": 43,
+   "url": "https://sciencefocus.hkust.edu.hk/node/237",
+   "source": "HKUST Science Focus"
+  },
+  {
+   "claim": "The charging coils inside the phone and the charger must be connected and aligned.",
+   "scene": 44,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "a ring of permanent magnets around the charging coil",
+   "scene": 45,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This enables magnetic attachment and alignment",
+   "scene": 46,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Devices that implement MPP use a new logo and branding, Qi2",
+   "scene": 47,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "an optional part of the specification based on Apple's",
+   "scene": 47,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "does not require the user to place the Mobile Device in direct alignment with the transmitting coil.",
+   "scene": 48,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "allow charging at a distance of a meter or so (several feet) from the charger.",
+   "scene": 50,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "A transmitter coil in the charging base sends out a signal.",
+   "scene": 52,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "When it senses one, electromagnetic induction begins.",
+   "scene": 53,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "The phone, therefore, needs to send control signals to the charging station.",
+   "scene": 54,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "Communication is unidirectional from the power receiver to the power transmitter via backscatter modulation.",
+   "scene": 55,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "For energy-efficient power transfer the phone must be able to shut down the transmitter when the battery is full.",
+   "scene": 56,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "is not transmitted via a cable, but through the air",
+   "scene": 57,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "The charging infrastructure features a coil which is fed with electrical power, generating a magnetic field.",
+   "scene": 58,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "This magnetic field is picked up in turn by a coil in the vehicle, thereby generating induction current.",
+   "scene": 59,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "a check is carried out to ensure that the car is directly above the induction coil",
+   "scene": 60,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "the system uses suitable sensors to detect that living beings or unknown objects are approaching the charging area",
+   "scene": 61,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "foreign object detection to prevent heating of metal objects near transmitter",
+   "scene": 62,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "even if a cat were to run under the car during charging",
+   "scene": 63,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "they must achieve, at the very least, an efficiency rate of between 80 and 85 percent.",
+   "scene": 64,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "in which about 93 to 95 percent of the electricity flows into the battery.",
+   "scene": 65,
+   "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
+   "source": "T\u00dcV Nord"
+  },
+  {
+   "claim": "averages between 50 and 70 percent efficiency",
+   "scene": 66,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "conductive strips can be more efficient than inductive coupling",
+   "scene": 67,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "so energy is passed more efficiently from one to the other instead of just leaking out uselessly.",
+   "scene": 69,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Wireless power transmission was originally proposed by Nikola Tesla",
+   "scene": 76,
+   "url": "https://www.explainthatstuff.com/inductionchargers.html",
+   "source": "Explain that Stuff"
+  }
  ]
 }

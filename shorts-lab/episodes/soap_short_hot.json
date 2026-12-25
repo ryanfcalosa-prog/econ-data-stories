@@ -50,7 +50,9 @@
    ],
    "note": "no real difference",
    "narration": "Researchers at Rutgers had 21 volunteers wash in water at 60, 79 and 100 degrees Fahrenheit. No significant difference.",
-   "source": "TIME, Cold water works as well as hot"
+   "source": "TIME, Cold water works as well as hot",
+   "panscale": 0.7,
+   "pan": 0.5
   },
   {
    "template": "sp_temps",
@@ -71,7 +73,9 @@
     }
    ],
    "narration": "The CDC says the same thing: warm and cold water remove the same number of germs.",
-   "source": "CDC, Hand Hygiene FAQ"
+   "source": "CDC, Hand Hygiene FAQ",
+   "panscale": 0.7,
+   "pan": 0.5
   },
   {
    "template": "number",
@@ -81,10 +85,12 @@
    "title": [
     "TOO HOT"
    ],
-   "value": "104\u2013131\u00b0F",
-   "label": "typical hot tap",
+   "value": 131,
+   "label": "hot tap: up to",
    "narration": "Hot tap water for handwashing usually runs about 104 to 131 degrees. To kill germs with heat, it would have to stay on your skin long enough to scald it.",
-   "source": "National Geographic, Hot water handwashing"
+   "source": "National Geographic, Hot water handwashing",
+   "from": 104,
+   "unit": "\u00b0F"
   },
   {
    "template": "sp_micelle",

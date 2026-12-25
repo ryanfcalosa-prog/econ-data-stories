@@ -158,7 +158,14 @@
    "a": "head: loves water",
    "b": " ",
    "narration": "Charged things are exactly what water loves, so the head is hydrophilic, water-loving.",
-   "source": "OpenStax Organic Chemistry 27.2, Soap"
+   "source": "OpenStax Organic Chemistry 27.2, Soap",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_agent",
@@ -168,7 +175,14 @@
     "FEARS WATER"
    ],
    "narration": "The rest is a long tail of carbon and hydrogen, the same kind of chain oil is made of. Water ignores it. The tail is hydrophobic, water-fearing.",
-   "source": "OpenStax Organic Chemistry 27.2, Soap"
+   "source": "OpenStax Organic Chemistry 27.2, Soap",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_agent",
@@ -258,7 +272,14 @@
    ],
    "mode": "drift",
    "narration": "Tails in, heads out. That ball is called a micelle. From the outside it looks like nothing but water-loving heads, so water happily carries it off.",
-   "source": "OpenStax Organic Chemistry 27.2, Soap"
+   "source": "OpenStax Organic Chemistry 27.2, Soap",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_micelle",
@@ -281,7 +302,14 @@
    "mode": "drift",
    "a": "disguised",
    "narration": "Micelles can even wrap up fragments of viruses and bacteria. Soap didn't dissolve the grease. It disguised it as something water would accept.",
-   "source": "Yale School of Medicine, Why Soap Works"
+   "source": "Yale School of Medicine, Why Soap Works",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_micelle",
@@ -292,7 +320,14 @@
    ],
    "mode": "drift",
    "a": "water drives",
-   "narration": "Think of it as a getaway car. Grease and germs in the back seat, water-loving heads on the outside, and the water itself doing the driving."
+   "narration": "Think of it as a getaway car. Grease and germs in the back seat, water-loving heads on the outside, and the water itself doing the driving.",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "question",
@@ -442,7 +477,14 @@
    "pct": 18,
    "a": "fewer colds",
    "narration": "And it pays off. In the general population, teaching handwashing cuts colds and other respiratory illnesses by 16 to 21 percent.",
-   "source": "CDC, Handwashing facts and stats"
+   "source": "CDC, Handwashing facts and stats",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_board",
@@ -583,7 +625,14 @@
    ],
    "narration": "Third, sanitizer on greasy hands. The CDC's advice is sanitizer for hands that aren't visibly dirty. Grease is soap's job.",
    "source": "CDC, Hand Hygiene FAQ",
-   "mode": "compare"
+   "mode": "compare",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_board",
@@ -623,7 +672,14 @@
    ],
    "a": "soap scum",
    "narration": "Its calcium and magnesium grab soap molecules and turn them into insoluble scum. That ring around your bathtub is a pile of captured agents.",
-   "source": "OpenStax Organic Chemistry 27.2, Soap"
+   "source": "OpenStax Organic Chemistry 27.2, Soap",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "sp_count",

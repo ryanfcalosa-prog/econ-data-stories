@@ -6,8 +6,11 @@
   const WS = { w: 1760, h: 600 };
   function wide(L, inner) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
-    const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
-    return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
+    const s = MK.PANSCALE || 0.86, view = L.W / s, room = WS.w - view, tl = MK.SCENE_TL || 0;
+    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + 0.03 * Math.sin(tl * 0.9)) * room : room / 2 + 18 * Math.sin(tl * 0.9))
+      : room * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
+    const y = 520 + (0.86 - s) * WS.h / 2;
+    return `<g data-pan="1" transform="translate(0 ${y}) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 34) => {
     if (k <= 0 || !text || !String(text).trim()) return '';
@@ -100,8 +103,8 @@
         s += `<path d="M700,0 L700,80 Q700,120 740,120 L820,120" fill="none" stroke="#9AA3AE" stroke-width="40"/>`;
         for (let i = 0; i < 10; i++) { const q = (t * 1.2 + i / 10) % 1, y = 140 + q * 420, x = y > 300 ? 800 + (i % 2 ? 1 : -1) * Math.min(120, (y - 300) * 0.8) : 800; s += `<ellipse cx="${x}" cy="${y}" rx="12" ry="18" fill="#8FD3FF" stroke="#2F6FD9" stroke-width="3"/>`; }
         s += `<ellipse cx="800" cy="340" rx="140" ry="40" fill="${GREASE}" stroke="#9A6A1A" stroke-width="5"/>` + germ(760, 335, 0.6, t) + germ(850, 340, 0.6, t, 'virus');
-        s += `<path d="M560,600 L560,380 Q560,330 620,330 L980,330 Q1040,330 1040,380 L1040,600" fill="${lg('#F6C9A8', '#D99C78')}" stroke="#8C5A3C" stroke-width="6" opacity="0.9"/>`;
-        s += `<ellipse cx="800" cy="320" rx="140" ry="36" fill="${GREASE}" stroke="#9A6A1A" stroke-width="5"/>` + germ(760, 318, 0.6, t) + germ(850, 322, 0.6, t, 'virus');
+        s += `<g transform="translate(${40 * Math.sin(t * 1.1)} ${14 * Math.sin(t * 1.7)})"><path d="M560,600 L560,380 Q560,330 620,330 L980,330 Q1040,330 1040,380 L1040,600" fill="${lg('#F6C9A8', '#D99C78')}" stroke="#8C5A3C" stroke-width="6" opacity="0.9"/>`;
+        s += `<ellipse cx="800" cy="320" rx="140" ry="36" fill="${GREASE}" stroke="#9A6A1A" stroke-width="5"/>` + germ(760, 318, 0.6, t) + germ(850, 322, 0.6, t, 'virus') + '</g>';
         s += lab(1350, 240, p.a || 'water slides past', seg(tl, 0.8, 1.3), '#2F6FD9', 30);
         return out(p, s, tl, L, 'bathroom');
       }
@@ -145,10 +148,12 @@
     draw(p, tl, d, t, L) {
       let s = '';
       if (p.mode === 'ash') {
-        s += `<path d="M560,120 L820,120 L760,330 L620,330 Z" fill="#B88A55" stroke="${INK}" stroke-width="6"/><ellipse cx="690" cy="130" rx="130" ry="26" fill="#8C8C8C"/>`;
+        s += `<g transform="rotate(${5 * Math.sin(t * 1.3)} 690 120)"><path d="M560,120 L820,120 L760,330 L620,330 Z" fill="#B88A55" stroke="${INK}" stroke-width="6"/><ellipse cx="690" cy="130" rx="130" ry="26" fill="#8C8C8C"/>`;
+        for (let i = 0; i < 5; i++) { const q = (t * 0.6 + i / 5) % 1; s += `<circle cx="${620 + i * 35 + 10 * Math.sin(t * 2 + i)}" cy="${110 - q * 90}" r="${8 + 10 * q}" fill="#BDBDBD" opacity="${0.7 * (1 - q)}"/>`; }
+        s += '</g>';
         for (let i = 0; i < 6; i++) { const q = (t * 0.9 + i / 6) % 1; s += `<ellipse cx="${690 + (i % 3 - 1) * 20}" cy="${340 + q * 160}" rx="9" ry="13" fill="#C9B6F2" stroke="#6B4FB8" stroke-width="3"/>`; }
         s += `<path d="M590,500 L790,500 L770,580 L610,580 Z" fill="#E8E0FF" stroke="${INK}" stroke-width="5"/>` + lab(1100, 470, p.a || 'lye (alkali)', seg(tl, 0.8, 1.3), '#6B4FB8', 32);
-        if (p.year) s += big(1200, 200, p.year, 80, '#B45309');
+        if (p.year) s += `<g transform="translate(1200 200) scale(${1 + 0.05 * Math.sin(t * 2.2)}) translate(-1200 -200)">${big(1200, 200, p.year, 80, '#B45309')}</g>`;
         return out(p, s, tl, L, 'kitchen');
       }
       const k = eio(seg(tl, 0.8, d * 0.75));
@@ -273,7 +278,7 @@
         s += `<path d="M${x - 180},360 Q${x},520 ${x + 180},360 Z" fill="${lg('#FFFFFF', '#C9D0D8')}" stroke="#5B6470" stroke-width="7"/><rect x="${x - 10}" y="200" width="20" height="60" fill="#9AA3AE"/>`;
         for (let j = 0; j < 5; j++) { const q = (t * 1.3 + j / 5 + i * 0.2) % 1; s += `<ellipse cx="${x + 4 * Math.sin(t * 9 + j)}" cy="${270 + q * 110}" rx="12" ry="18" fill="${['#8FC4F5', '#9FD3FF', '#FFB38A'][i]}" opacity="0.9"/>`; }
         const n = Math.round(8 - 6 * k);
-        for (let j = 0; j < n; j++) s += germ(x - 80 + (j % 4) * 50 + 6 * Math.sin(t * 3 + j), 110 + Math.floor(j / 4) * 40 + 8 * Math.cos(t * 2.5 + j), 0.6, t + j);
+        for (let j = 0; j < n; j++) s += germ(x - 80 + (j % 4) * 50 + 18 * Math.sin(t * 2.4 + j), 110 + Math.floor(j / 4) * 40 + 16 * Math.cos(t * 2.1 + j), 0.6, t + j);
         s += small(x, L.name === 'long' ? 560 : 50, it.label, 40, INK);
       });
       if (p.note) s += lab(880, 470, p.note, seg(tl, d * 0.6, d * 0.6 + 0.5), '#3E7A2F', 28);

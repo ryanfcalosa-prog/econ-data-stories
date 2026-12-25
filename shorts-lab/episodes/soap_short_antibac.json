@@ -48,7 +48,9 @@
    ],
    "show": 1,
    "narration": "In 2016, the FDA ruled that 19 antibacterial ingredients, including triclosan and triclocarban, could no longer be marketed in consumer hand soaps and body washes.",
-   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+   "source": "US FDA, Antibacterial Soap? You Can Skip It",
+   "panscale": 0.7,
+   "pan": 0.5
   },
   {
    "template": "sp_board",
@@ -69,7 +71,9 @@
    ],
    "show": 2,
    "narration": "Makers hadn't shown they were safe for long-term daily use and more effective than plain soap and water.",
-   "source": "US FDA, Antibacterial Soap? You Can Skip It"
+   "source": "US FDA, Antibacterial Soap? You Can Skip It",
+   "panscale": 0.7,
+   "pan": 0.5
   },
   {
    "template": "sp_micelle",
@@ -81,7 +85,9 @@
    "mode": "drift",
    "a": " ",
    "narration": "Plain soap already does the job. It wraps grease and germs into tiny balls that water carries away.",
-   "source": "OpenStax Organic Chemistry 27.2, Soap"
+   "source": "OpenStax Organic Chemistry 27.2, Soap",
+   "panscale": 0.7,
+   "pan": 0.5
   },
   {
    "template": "sp_virus",

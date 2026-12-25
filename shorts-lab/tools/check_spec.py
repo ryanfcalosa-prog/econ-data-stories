@@ -241,6 +241,11 @@ def check(spec, fmt="short"):
             errs.append(f"scene {i}: number(s) {', '.join(f'{n:g}' for n in unbacked)} not in any claim; add the claim with its source or drop the number")
         if said and not s.get("source") and s.get("template") not in ("hook", "outro", "question"):
             errs.append(f"scene {i}: states a number, so it needs a short on-screen 'source' (e.g. 'Nature, 2002')")
+    if spec.get("music"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import sfx
+        if spec["music"] not in sfx.STYLES:
+            errs.append(f"music '{spec['music']}' unknown; use one of {', '.join(sfx.STYLES)}")
     yt = spec.get("youtube") or {}
     if not yt.get("title") or len(yt.get("title", "")) > 90:
         errs.append("youtube.title missing or over 90 characters")

@@ -48,3 +48,9 @@ Checked by hand before a spec is made, on top of `check_sources.py`:
 3. **Two sources that disagree mean the claim is cut or softened** (e.g. "nobody was buying" vs
    "sold much of what remained" for Tudor's 1806 ice: the script now says only what both allow).
 4. Every scene that states a number has `source`, and the claim list quotes the page.
+
+## Camera shots, lean text and music (Dec 2026 style)
+- Scene `"shots": [[x, y, zoom], ...]` (long videos): framings of the 1760x600 wide stage, cut through evenly over the scene. First framing wide (`[880, 300, 1.0]`), then close-ups (zoom 1.5-2.0) centred on the part the narration names. About one framing per 4 s: a 20-30 word scene gets 2-3. Labels or widget text the framing cuts are dropped automatically; keep the drawing itself inside the frame.
+- Spec `"lean": true`: the scene title and chapter pill show only on the first framing.
+- Spec `"music": "<style>"`: pluck (warm/home), lofi (relaxed), mallet (playful/curious), ambient (calm/wide), pulse (techy), mystery (minor/myths). All synthesised in tools/sfx.py, no licences. Never give two consecutive uploads the same style.
+- Spec `"sample": true`: a cut for review, not an upload (length/hook/outro rules off).

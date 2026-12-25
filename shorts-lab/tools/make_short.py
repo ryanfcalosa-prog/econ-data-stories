@@ -283,7 +283,7 @@ def match_words(text, toks, d):
 
 
 # ------------------------------------------------------------------ assembly
-def audio_track(out, durs, n, bell_at, music_seed=None):
+def audio_track(out, durs, n, bell_at, music_seed=None, music_style="pluck"):
     total = int(sum(durs) * SR) + SR
     mix = np.zeros(total, dtype=np.float32)
     acc = 0.0
@@ -301,7 +301,7 @@ def audio_track(out, durs, n, bell_at, music_seed=None):
         s = int((acc2 - 0.15) * SR)
         mix[s:s + len(wh)] += wh[: total - s] * 0.5
     if music_seed is not None:             # quiet plucked bed under the voice, different per video
-        m = sfx.music(sum(durs), music_seed)
+        m = sfx.music_style(music_style or "pluck", sum(durs), music_seed)
         mix[:len(m)] += m * 0.13
     bell = os.path.join(out, "bell.wav")
     subprocess.run([sys.executable, os.path.join(HERE, "bell_sfx.py"), bell, str(SR)], check=True)
@@ -497,7 +497,7 @@ def main():
         tl = {"durs": durs, "words": words, "tail": TAIL}
         json.dump(tl, open(os.path.join(out, "timeline.json"), "w"))
         total = sum(durs)
-    if not lo <= total <= hi and not a.force:
+    if not lo <= total <= hi and not a.force and not spec.get("sample"):
         REPORT["problems"].append(f"voice is {total:.1f} s, outside {lo}-{hi} s")
         return finish(False, "the narration is too long or too short")
     # 3 layout check (text boxes measured in the real page)
@@ -520,7 +520,7 @@ def main():
         bell_at = sum(durs[:-1]) + durs[-1] - TAIL + 1.4
         import zlib
         seed = None if a.no_music else zlib.crc32((spec.get("title") or "").encode()) % 100000
-        mix = audio_track(out, durs, len(durs), bell_at, seed)
+        mix = audio_track(out, durs, len(durs), bell_at, seed, spec.get("music") or "pluck")
         mp4 = os.path.join(out, "video.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(a.fps), "-i", os.path.join(frames, "frame_%05d.jpg"),
                         "-i", mix, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "20",

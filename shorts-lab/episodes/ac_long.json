@@ -82,7 +82,14 @@
    ],
    "a": "warm air holds more",
    "narration": "That vapor is invisible. It's water as a gas, single molecules wandering around with the air. Warm air can carry more of it than cold air.",
-   "source": "NOAA SciJinks, What is humidity?"
+   "source": "NOAA SciJinks, What is humidity?",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_mirror",
@@ -141,7 +148,14 @@
    "va": 96,
    "vb": 0,
    "narration": "The National Weather Service puts numbers on this with the heat index. At 100 degrees in the shade with 15 percent humidity, it feels like 96.",
-   "source": "National Weather Service, Heat Index"
+   "source": "National Weather Service, Heat Index",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_sweat",
@@ -156,8 +170,15 @@
    "va": 96,
    "vb": 124,
    "note": "same 100\u00b0F",
-   "narration": "At the same 100 degrees with 55 percent humidity, it feels like 124. Same thermometer, 28 degrees apart, all because of water you can't see.",
-   "source": "National Weather Service, Heat Index"
+   "narration": "At the same 100 degrees with 55 percent humidity, it feels like 124. Same thermometer, a huge gap, all because of water you can't see.",
+   "source": "National Weather Service, Heat Index",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_dew",
@@ -188,7 +209,14 @@
    ],
    "year": "1902",
    "narration": "In 1902, a Brooklyn printing plant had a problem. Color printing meant running the same sheet through the press more than once, one color at a time.",
-   "source": "Carrier, Invention of Air Conditioning"
+   "source": "Carrier, Invention of Air Conditioning",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_press",
@@ -222,7 +250,14 @@
    ],
    "mode": "fixed",
    "narration": "The company that carries his name calls it the first modern air-conditioning system. Notice what it was built for. Not cooling people. Pulling water out of the air.",
-   "source": "Carrier, Invention of Air Conditioning"
+   "source": "Carrier, Invention of Air Conditioning",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_coil",
@@ -452,7 +487,14 @@
    "mode": "clog",
    "a": "drain clogged",
    "narration": "One culprit is a clogged drain. The Department of Energy warns it stops an air conditioner from reducing humidity, and the moisture can discolor walls and carpet.",
-   "source": "US DOE, Air Conditioner Maintenance"
+   "source": "US DOE, Air Conditioner Maintenance",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_clammy",

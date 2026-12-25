@@ -60,7 +60,9 @@
    ],
    "mode": "nolatent",
    "narration": "Inside your AC is a coil kept colder than about 55 degrees. Muggy air blows across it, and water condenses right on the fins.",
-   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
+   "source": "Minnesota Dept. of Commerce, Humidity Control (2005)",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ac_jug",
@@ -71,7 +73,9 @@
    ],
    "value": "5\u201320",
    "narration": "It runs into a pan and out the back, or down a drain line. An AC can drain 5 to 20 gallons a day, depending on size, run time and humidity.",
-   "source": "ACCA, Guide to HVAC Condensate"
+   "source": "ACCA, Guide to HVAC Condensate",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "outro",

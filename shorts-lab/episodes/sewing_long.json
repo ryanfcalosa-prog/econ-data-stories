@@ -70,7 +70,8 @@
     "THE POINT"
    ],
    "narration": "That's why the needle looks backward. HowStuffWorks says on a machine needle, the eye is right behind the sharp point, not at the end.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "mode": "groove"
   },
   {
    "template": "sm_needle",
@@ -119,7 +120,7 @@
    "source": "Sailrite"
   },
   {
-   "template": "sm_loop",
+   "template": "sm_needle",
    "bg": "living_room",
    "chapter": "THE LOOP",
    "title": [
@@ -127,7 +128,8 @@
     "DRAGS"
    ],
    "narration": "On the way up, the thread on the grooved side slips freely, but the other side drags against the cloth and bunches up.",
-   "source": "Sailrite"
+   "source": "Sailrite",
+   "mode": "groove"
   },
   {
    "template": "sm_loop",
@@ -152,7 +154,7 @@
    "source": "Explain that Stuff"
   },
   {
-   "template": "sm_loop",
+   "template": "sm_hook",
    "bg": "living_room",
    "chapter": "THE LOOP",
    "title": [
@@ -228,7 +230,7 @@
    "narration": "So there's a thread on top and a thread underneath. But how can a machine tie those two threads together, stitch after stitch, without ever letting go?"
   },
   {
-   "template": "sm_hook",
+   "template": "sm_lock",
    "bg": "living_room",
    "chapter": "THE PUZZLE",
    "title": [
@@ -250,7 +252,7 @@
    "source": "American Mathematical Society"
   },
   {
-   "template": "sm_hook",
+   "template": "sm_loop",
    "bg": "living_room",
    "chapter": "THE PUZZLE",
    "title": [
@@ -283,7 +285,7 @@
    "source": "American Mathematical Society"
   },
   {
-   "template": "sm_hook",
+   "template": "sm_loop",
    "bg": "living_room",
    "chapter": "THE PUZZLE",
    "title": [
@@ -327,7 +329,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "sm_hook",
+   "template": "sm_lock",
    "bg": "living_room",
    "chapter": "THE HOOK",
    "title": [
@@ -474,7 +476,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "sm_drive",
+   "template": "sm_lock",
    "bg": "living_room",
    "chapter": "INSIDE THE ARM",
    "title": [
@@ -496,7 +498,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "sm_drive",
+   "template": "sm_hook",
    "bg": "living_room",
    "chapter": "INSIDE THE ARM",
    "title": [
@@ -504,7 +506,8 @@
     "IN STEP"
    ],
    "narration": "Because one motor drives these parts together, carefully timed, the needle and the hook stay in step with each other.",
-   "source": "Explain that Stuff / HowStuffWorks"
+   "source": "Explain that Stuff / HowStuffWorks",
+   "mode": "timing"
   },
   {
    "template": "sm_drive",
@@ -518,7 +521,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "sm_feed",
+   "template": "sm_drive",
    "bg": "living_room",
    "chapter": "MOVING THE CLOTH",
    "title": [
@@ -573,7 +576,7 @@
    "source": "Wikipedia"
   },
   {
-   "template": "sm_feed",
+   "template": "sm_lock",
    "bg": "living_room",
    "chapter": "MOVING THE CLOTH",
    "title": [
@@ -592,7 +595,8 @@
     "BACK"
    ],
    "narration": "The last piece is tension. Explain that Stuff says the needle thread is held back so too much thread doesn't pull off too quickly.",
-   "source": "Explain that Stuff"
+   "source": "Explain that Stuff",
+   "mode": "tension"
   },
   {
    "template": "sm_lock",
@@ -989,5 +993,8 @@
    "url": "https://home.howstuffworks.com/sewing-machine.htm",
    "source": "HowStuffWorks"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
 }

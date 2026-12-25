@@ -71,6 +71,7 @@ function usedObjects(spec, pack) {
       const name = only ? `still_${times[i].toFixed(2)}.jpg` : `frame_${String(i + 1).padStart(5, '0')}.jpg`;
       await p.screenshot({ path: path.join(out, name), type: 'jpeg', quality: 92 });
     }
+    if (process.env.MK_DUMP) console.log(JSON.stringify(await p.evaluate(() => [MK.AUTO, MK.PROBED])));
     console.log(`${times.length} frames (${format}) in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   }
   await b.close();

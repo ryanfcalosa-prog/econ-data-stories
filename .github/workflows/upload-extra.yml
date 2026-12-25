@@ -1,0 +1,31 @@
+name: upload-extra
+# Scheduled upload of a hand-made extra video committed under extra/<dir>/ on this branch.
+on:
+  push:
+    branches: [claude/project-thread-7occhz]
+    paths: ["extra/20261227-ireland/meta.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pyyaml numpy pandas google-api-python-client google-auth
+      - name: Upload (private + publishAt)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python tools/upload_extra.py extra/20261227-ireland
+      - name: Record upload
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add extra/20261227-ireland/uploaded.json && git commit -m "extra: uploaded Ireland trial" && git push || true

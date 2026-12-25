@@ -682,7 +682,7 @@
    "a": "oil smokes first",
    "narration": "With oil in the pan, the order goes like this. Chemours says oils start smoking around 400. The coating's limit comes later, around 500. So smoke is an early warning.",
    "source": "Chemours (Teflon maker)",
-   "oil": "oil in the pan"
+   "oil": "oil smokes"
   },
   {
    "template": "ns_heat",

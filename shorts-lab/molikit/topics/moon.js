@@ -7,8 +7,11 @@
   const WS = { w: 1760, h: 600 };
   function wide(L, inner) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
-    const s = 0.86, view = L.W / s, pan = (WS.w - view) * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
-    return `<g data-pan="1" transform="translate(0 520) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
+    const s = MK.PANSCALE || 0.86, view = L.W / s, room = WS.w - view, tl = MK.SCENE_TL || 0;
+    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + 0.03 * Math.sin(tl * 0.9)) * room : room / 2 + 18 * Math.sin(tl * 0.9))
+      : room * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
+    const y = 520 + (0.86 - s) * WS.h / 2;
+    return `<g data-pan="1" transform="translate(0 ${y}) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 30) => {
     if (k <= 0 || !text || !String(text).trim()) return '';
@@ -75,7 +78,7 @@
       else if (m === 'hunt') { const k = (t * 0.3) % 1, lit = k < 0.5 ? 1 : Math.max(0.05, 1 - (k - 0.5) * 3); s += night(1) + `<rect x="0" y="0" width="1760" height="600" fill="#495057" opacity="${0.4 * lit}"/>` + ground; s += `<g opacity="${0.6 + 0.4 * Math.sin(t * 3)}"><circle cx="400" cy="200" r="40" fill="${MO_Y}"/><circle cx="520" cy="200" r="40" fill="${MO_Y}"/><circle cx="400" cy="200" r="16" fill="${INK}"/><circle cx="520" cy="200" r="16" fill="${INK}"/></g><g opacity="${lit}" transform="translate(${700 + 700 * k} 500)"><ellipse rx="50" ry="28" fill="#ADB5BD"/><circle cx="46" cy="-14" r="18" fill="#ADB5BD"/><path d="M-50,0 q-40,10 -70,-10" fill="none" stroke="#ADB5BD" stroke-width="5"/></g>`; }
       else { let c = ''; c += `<rect x="0" y="0" width="1760" height="600" fill="#0B3D63"/><ellipse cx="880" cy="110" rx="500" ry="90" fill="#FFF9DB" opacity="0.2"/>`; for (let i = 0; i < 7; i++) { const x = 160 + i * 230; c += `<path d="M${x - 80},560 Q${x - 60},440 ${x},420 Q${x + 60},440 ${x + 80},560 Z" fill="${['#F783AC', '#FFA94D', '#69DB7C'][i % 3]}" stroke="${INK}" stroke-width="4"/>`; } for (let i = 0; i < 40; i++) { const k = (t * 0.25 + rnd(i)) % 1; c += `<circle cx="${160 + (i % 7) * 230 + 40 * Math.sin(t + i)}" cy="${420 - 360 * k}" r="${7 + 5 * rnd(i + 2)}" fill="${i % 2 ? '#FFDEEB' : '#FFF'}" opacity="${1 - k * 0.8}"/>`; } s += panel(c); }
       const def = { coral: 'spawning by the Moon', moth: 'steering by moonlight', hunt: 'hunting by moonlight' }[m];
-      s += '</g>' + L1(m === 'coral' ? 880 : 1300, m === 'coral' ? 505 : 505, p.a || def, seg(tl, 0.6, 1.1), MO_Y);
+      s += '</g>' + L1(m === 'coral' ? 880 : 1300, m === 'coral' ? 165 : 505, p.a || def, seg(tl, 0.6, 1.1), MO_Y);
       return out(p, s, tl, L, 'space');
     },
   };

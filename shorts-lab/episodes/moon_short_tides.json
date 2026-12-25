@@ -37,7 +37,9 @@
    ],
    "narration": "NOAA says the Moon is the dominant force behind Earth's tides, so you'd expect them to stop.",
    "source": "NOAA National Ocean Service (tides)",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "mo_tide",
@@ -49,7 +51,9 @@
    "mode": "sun",
    "narration": "But Live Science notes the Sun also stretches and squeezes the Earth, just less strongly.",
    "source": "Live Science",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "mo_tide",
@@ -60,7 +64,9 @@
    ],
    "narration": "NOAA says the Sun's tide-generating force is about half that of the Moon.",
    "source": "NOAA National Ocean Service (tides)",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "mo_tide",
@@ -72,7 +78,9 @@
    "mode": "shore",
    "narration": "So tides would shrink, not vanish. Astronomy says they'd be less than half as big as now.",
    "source": "Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "mo_tide",
@@ -84,7 +92,9 @@
    "mode": "churn",
    "narration": "Live Science says coastal ecosystems rely on tides to churn up material from the sea floor.",
    "source": "Live Science",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "mo_life",
@@ -95,7 +105,9 @@
    ],
    "narration": "And NOAA says corals time their spawning partly by cues from the lunar cycle.",
    "source": "NOAA National Ocean Service (coral)",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "outro",

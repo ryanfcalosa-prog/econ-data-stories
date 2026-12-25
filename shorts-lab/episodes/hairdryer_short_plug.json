@@ -1,0 +1,149 @@
+{
+ "title": "Square Plug",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Your Hair Dryer Has That Square Plug #shorts",
+  "description": "It is a safety device.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
+  ],
+  "tags": [
+   "how hair dryers work",
+   "hair dryer",
+   "evaporation",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "electric_plug",
+   "title": [
+    "THE SQUARE",
+    "PLUG"
+   ],
+   "narration": "Ever wonder why your hair dryer has a chunky square plug with a button on it?"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "THE PLUG",
+   "title": [
+    "A RESET",
+    "BUTTON"
+   ],
+   "narration": "The CPSC says these dryers can be spotted by their rectangular plugs with a reset button.",
+   "source": "CPSC",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "THE LAW",
+   "title": [
+    "REQUIRED",
+    "SINCE 1991"
+   ],
+   "mode": "drop",
+   "narration": "HowStuffWorks says that since 1991, US law requires portable dryers to protect against electrocution.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "BUILT IN",
+   "title": [
+    "A FAULT",
+    "DETECTOR"
+   ],
+   "narration": "Ingenia says a ground-fault circuit interrupter is built right into the dryer to prevent electrocution.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "THE RULE",
+   "title": [
+    "ON EVERY",
+    "DRYER"
+   ],
+   "narration": "Wikipedia says the CPSC has required that interrupter on all dryers since that same year.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "POWER CUT",
+   "title": [
+    "POWER",
+    "OFF"
+   ],
+   "mode": "drop",
+   "narration": "If the dryer ever meets water, that built-in device is designed to cut off the power.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "TOO HOT",
+   "title": [
+    "HEAT",
+    "CUTOFF"
+   ],
+   "narration": "Inside, HowStuffWorks says, a bimetallic strip also cuts power if the dryer overheats.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "electric_plug",
+   "title": [
+    "WHY WARM",
+    "AIR?"
+   ],
+   "narration": "So the plug guards against water. But why does warm air dry your hair so much faster? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The new hair dryers can be identified by the rectangular-shaped plugs with a 'reset' button at the end of the cords.",
+   "scene": 2,
+   "url": "https://www.cpsc.gov/Newsroom/News-Releases/1990/Some-New-Hair-Dryers-Offer-Improved-Electrocution-Protection-When-Immersed-In-Water",
+   "source": "CPSC"
+  },
+  {
+   "claim": "Since 1991, all portable hair dryers have been required by U.S. federal law to protect you against electrocution",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ground-fault circuit interrupter is built into the hairdryer to prevent electrocution.",
+   "scene": 4,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "Since 1991 the CPSC has mandated that all dryers must use a ground fault circuit interrupter",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This hair dryer and many others rely on a simple bimetallic strip as a cut off switch.",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When it reaches a certain point, it trips a switch that cuts off power to the hair dryer.",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "music": "pluck"
+}

@@ -1792,6 +1792,102 @@
    },
    "custom": true
   },
+  "hd_dryer": {
+   "desc": "Hair dryer: a big pink hair dryer. mode blow (default): it blows wavy orange streaks of warm air from its nozzle. mode cut: a cutaway shows the fan at the back pulling air in, the coiled wire in the barrel glowing, and air streaming out the front. mode switch: a close-up of the handle switch clicking between three positions while the air streaks grow and shrink. mode nozzle: a narrow nozzle on the front squeezes the air into a tight jet.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_hair": {
+   "desc": "Hair dryer: a giant strand of hair. mode wet (default): water drops cling to the strand and shrink away as warm air sweeps over it. mode absorb: a cutaway of the strand swelling as blue water dots soak into it. mode evap: tiny water specks lift off the strand into the air, and a cool blue glow spreads along the strand where they leave. mode bonds: two long hair chains linked by short rungs; blue water dots slip in and pop the rungs apart, then as the dots leave the rungs click back in a new spot.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_air": {
+   "desc": "Hair dryer: what air can carry. mode hold (default): two big glass boxes of air side by side, a cool blue one holding only a few water drops and a warm orange one holding many, with drops drifting in. mode move: a gust sweeps damp, drop-filled air away from a strand of hair and fresh dry air flows in behind it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_fan": {
+   "desc": "Hair dryer: the fan. mode spin (default): a big motor with a fan on its shaft spinning fast, air arrows flowing past. mode intake: a close-up of the air holes on the side of the dryer covered by a wire screen; air arrows stream in while a few hairs and bits of fluff get stopped at the screen.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_coil": {
+   "desc": "Hair dryer: the heating element. mode glow (default): a coiled nichrome wire wound around a cross of mica boards glows orange while current dots flow and air passes through it, warming as it goes. mode compare: a thick copper wire stays cool and dark while a thin nichrome wire carrying the same current glows hot. mode watts: two hair dryers side by side, a small old one giving a thin warm puff and a modern one giving a big blast, with a big wattage figure from field a above.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_safety": {
+   "desc": "Hair dryer: built-in safety parts. mode bimetal (default): a two-layer metal strip warms, bends upward and pops a switch open, and the coil glow fades. mode fuse: a small thermal fuse with a thin wire inside gets hot and the wire snaps, breaking the circuit. mode shield: a cutaway of the dryer barrel with a silver heat shield lining the plastic, heat waves bouncing off it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_plug": {
+   "desc": "Hair dryer: the electrical safety plug. mode plug (default): a big rectangular plug block with a reset button glowing, its cord running off to a dryer. mode drop: a hair dryer tips toward a sink full of water while a plug block on the wall flashes and a crossed-out lightning bolt shows the power cut.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "hd_history": {
+   "desc": "Hair dryer: history. mode old (default): a bulky metal hand-held dryer from long ago puffing a little warm air, with a big year from field a. mode bonnet: a salon chair with a big domed bonnet dryer over it, warm air glowing evenly inside the dome.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "nc_wave": {
    "desc": "Headphones: sound as squeezed air. A speaker cone on the left pushes back and forth; rows of air dots in front of it bunch together (squeezes) and spread apart, and those bands travel right toward an ear. A wavy line above the dots shows the same pattern. mode loud: the cone moves further, the bunches are tighter and the wave is taller.",
    "fields": {

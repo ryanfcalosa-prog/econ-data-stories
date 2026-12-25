@@ -1,0 +1,138 @@
+{
+ "title": "Not Boiling",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Your Hair Dryer Isn't Boiling the Water #shorts",
+  "description": "Warm, moving air does the work.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
+  ],
+  "tags": [
+   "how hair dryers work",
+   "hair dryer",
+   "evaporation",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "droplet",
+   "title": [
+    "NOT",
+    "BOILING"
+   ],
+   "narration": "A hair dryer doesn't boil the water off your hair. It does something much gentler."
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "EVAPORATION",
+   "title": [
+    "SPEEDING",
+    "IT UP"
+   ],
+   "mode": "evap",
+   "narration": "HowStuffWorks says a dryer works by speeding up the evaporation of water from your hair.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "WARM AIR",
+   "title": [
+    "WARM AIR",
+    "HOLDS MORE"
+   ],
+   "narration": "Warm air can hold more moisture than room-temperature air, so more water moves into it.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE HEAT",
+   "title": [
+    "WARMING",
+    "THE AIR"
+   ],
+   "narration": "HowStuffWorks says the hot air raises the temperature of the air around each strand.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "THE FLOW",
+   "title": [
+    "KEEP IT",
+    "MOVING"
+   ],
+   "mode": "move",
+   "narration": "Moving air matters too. Lab Muffin says air movement also helps hair dry.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "COOLING",
+   "title": [
+    "A COOLING",
+    "EFFECT"
+   ],
+   "mode": "evap",
+   "narration": "And the evaporating water cools your hair, Lab Muffin says, so it doesn't heat up as much.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "THE TRICK",
+   "title": [
+    "JUST",
+    "FASTER"
+   ],
+   "narration": "So the water isn't boiled away. Warm, moving air just helps it leave a lot faster.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "droplet",
+   "title": [
+    "WHY THE",
+    "SQUARE PLUG?"
+   ],
+   "narration": "So it never boils the water. But why does a hair dryer have a square plug with a button? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The hair dryer dries your hair by speeding up the evaporation of water from the hair's surface.",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Since warm air can contain more moisture than air at room temperature, more water can move from your hair into the air.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The hot air emitted from a hair dryer increases the temperature of the air surrounding each strand of hair.",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The water evaporating cools down your hair so it doesn't heat up as much, and air movement also helps hair dry.",
+   "scene": 5,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  }
+ ],
+ "music": "pluck"
+}

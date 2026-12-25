@@ -1,0 +1,1277 @@
+{
+ "title": "Hair Dryers",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Your Hair Dryer Doesn't Boil Water Away. So What Does It Do?",
+  "description": "A fan, a hot wire, warm air that holds more water, the safety parts inside, the square plug, and why drying sets a shape.",
+  "hashtags": [
+   "#science",
+   "#home",
+   "#howitworks"
+  ],
+  "tags": [
+   "how hair dryers work",
+   "hair dryer",
+   "evaporation",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "droplet",
+   "title": [
+    "WHERE DOES",
+    "IT GO?"
+   ],
+   "narration": "Every drop of water in your wet hair has to go somewhere. A hair dryer hurries it."
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "A WARM WIND",
+   "title": [
+    "SOAKING",
+    "WET"
+   ],
+   "narration": "Step out of the shower and your hair is heavy with water clinging to every strand.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "A WARM WIND",
+   "title": [
+    "GONE IN",
+    "MINUTES"
+   ],
+   "narration": "Point a hair dryer at it, and minutes later that water seems to have vanished.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "A WARM WIND",
+   "title": [
+    "SPEEDING",
+    "IT UP"
+   ],
+   "mode": "evap",
+   "narration": "HowStuffWorks says a dryer works by speeding up the evaporation of water from the hair's surface.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "A WARM WIND",
+   "title": [
+    "TWO JOBS",
+    "AT ONCE"
+   ],
+   "mode": "move",
+   "narration": "A dryer helps in two ways at once: it warms the air and keeps it moving.",
+   "source": "HowStuffWorks / Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "A WARM WIND",
+   "title": [
+    "SIMPLE",
+    "INSIDE"
+   ],
+   "mode": "cut",
+   "narration": "And it does that with surprisingly few parts: a spinning fan and a wire that gets hot.",
+   "source": "HowStuffWorks / Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "A WARM WIND",
+   "title": [
+    "WARM AND",
+    "MOVING"
+   ],
+   "narration": "But the real trick is what warm, moving air can do with water. That's where we start.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "A THIRD",
+    "OF ITS WEIGHT"
+   ],
+   "mode": "absorb",
+   "narration": "How much water? Lab Muffin says hair can absorb about a third of its weight.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "ON AND",
+    "INSIDE"
+   ],
+   "narration": "Some of that water sits on the surface, and some has soaked into the strand itself.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "SLOW",
+    "ESCAPE"
+   ],
+   "mode": "evap",
+   "narration": "Left alone, the water slowly evaporates, turning into vapor and drifting off into the air.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "THE SLOW",
+    "WAY"
+   ],
+   "narration": "Air drying works, but it can take a long while for every bit of water to leave.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "WARM AIR",
+    "HOLDS MORE"
+   ],
+   "narration": "HowStuffWorks says warm air can hold more moisture than air at room temperature.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "WHERE HEAT",
+    "COMES FROM"
+   ],
+   "narration": "A hot coil inside the dryer is what warms that air as the fan blows it through.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "MORE ROOM",
+    "FOR WATER"
+   ],
+   "mode": "evap",
+   "narration": "So with warmer air around your hair, more water can move from hair into it.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "WARM THE",
+    "AIR"
+   ],
+   "narration": "That's the dryer's first job. HowStuffWorks says hot air warms the air around each strand.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "KEEP IT",
+    "MOVING"
+   ],
+   "mode": "move",
+   "narration": "Its second job is moving damp air away. Lab Muffin says air movement helps hair dry.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "A COOLING",
+    "EFFECT"
+   ],
+   "mode": "evap",
+   "narration": "Lab Muffin adds that evaporating water cools your hair, so the strands don't heat up as much.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "WHERE WATER GOES",
+   "title": [
+    "SOAKED",
+    "UP"
+   ],
+   "narration": "Ingenia says when warm air reaches wet hair, it absorbs the moisture and dries it.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "JUST TWO PARTS",
+   "title": [
+    "ONLY TWO",
+    "PARTS"
+   ],
+   "mode": "cut",
+   "narration": "HowStuffWorks says a hair dryer needs only two parts to make its blast of hot air.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "JUST TWO PARTS",
+   "title": [
+    "FAN AND",
+    "HEATER"
+   ],
+   "narration": "One is a motor-driven fan. The other is a heating element that the air flows across.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "JUST TWO PARTS",
+   "title": [
+    "COILS",
+    "AND A FAN"
+   ],
+   "narration": "Wikipedia says most hair dryers consist of electric heating coils and a fan that blows the air.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "JUST TWO PARTS",
+   "title": [
+    "THE",
+    "REST"
+   ],
+   "narration": "Everything else, the handle, the switch, the safety parts, is there to support those two.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "JUST TWO PARTS",
+   "title": [
+    "ONE",
+    "SWITCH"
+   ],
+   "mode": "switch",
+   "narration": "The switch decides how much power each of those two parts gets, as we'll see shortly.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "question",
+   "bg": "bathroom",
+   "object": "droplet",
+   "title": [
+    "HOW DOES",
+    "IT WORK?"
+   ],
+   "narration": "So how do a little fan and a coil of wire make a blast of hot air?"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "SPIN",
+    "UP"
+   ],
+   "narration": "HowStuffWorks says that when power reaches the motor, the motor and the attached fan both spin.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "ACROSS",
+    "THE COIL"
+   ],
+   "mode": "cut",
+   "narration": "Next, Ingenia says, the fan rotates and blows that air across the heating element.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "NO FAN,",
+    "NO FLOW"
+   ],
+   "narration": "The fan does the pushing, so without it, the hot coil would just sit in still air.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "AIR",
+    "COMES IN"
+   ],
+   "mode": "intake",
+   "narration": "That air comes in first, pulled through holes in the side of the dryer.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "A WIRE",
+    "SCREEN"
+   ],
+   "narration": "HowStuffWorks says a wire screen covers those air holes on either side of the dryer.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "NO HAIR",
+    "INSIDE"
+   ],
+   "mode": "intake",
+   "narration": "The screen keeps hair and fluff from being sucked into the spinning fan along with the air.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "INTO THE",
+    "BARREL"
+   ],
+   "mode": "cut",
+   "narration": "From the intake, the air rushes past the spinning fan and on into the barrel.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE SPINNING FAN",
+   "title": [
+    "OUT THE",
+    "FRONT"
+   ],
+   "mode": "nozzle",
+   "narration": "At the front, Ingenia says, hot air exits through a nozzle that concentrates the flow.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "THE",
+    "NICHROME"
+   ],
+   "narration": "HowStuffWorks says the heating element in most dryers is a bare, coiled nichrome wire.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "A POOR",
+    "CONDUCTOR"
+   ],
+   "mode": "compare",
+   "narration": "Nichrome is a poor conductor of electricity compared with copper wire, HowStuffWorks says.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "RESISTANCE",
+    "MEANS HEAT"
+   ],
+   "narration": "That resistance is the point. It lets the wire get hot from the current flowing in.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "NOT",
+    "COPPER"
+   ],
+   "mode": "compare",
+   "narration": "A copper wire would barely warm up with the same current, so the coil isn't copper.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "A SPRING",
+    "ON MICA"
+   ],
+   "narration": "Ingenia says the wire looks like a coiled spring, on an insulating board usually made of mica.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "HEATED",
+    "IN PASSING"
+   ],
+   "mode": "cut",
+   "narration": "As the fan pushes air through the coil, the air picks up heat on its way.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "A LOT OF",
+    "HEAT"
+   ],
+   "mode": "watts",
+   "a": "2,000 W",
+   "narration": "Ingenia says the heating element can turn electrical energy into heat of up to 2,000 watts.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "MORE",
+    "WATTS"
+   ],
+   "narration": "HowStuffWorks adds that the higher the wattage, the more heat goes from the element into the air.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE HOT WIRE",
+   "title": [
+    "KEEPING",
+    "IT SAFE"
+   ],
+   "mode": "cut",
+   "narration": "That much heat in a small plastic body is why the dryer also carries safety parts.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "SETTINGS",
+   "title": [
+    "THREE",
+    "SETTINGS"
+   ],
+   "mode": "switch",
+   "narration": "Ingenia says a three-way switch in the handle controls power to the motor and the heating element.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_fan",
+   "chapter": "SETTINGS",
+   "title": [
+    "FASTER",
+    "FAN"
+   ],
+   "narration": "More power to the motor means a faster fan and a stronger push of air.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "SETTINGS",
+   "title": [
+    "HOTTER",
+    "COIL"
+   ],
+   "narration": "More power to the element means a hotter coil, and warmer air coming out the front.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SETTINGS",
+   "title": [
+    "FASTER",
+    "DRYING"
+   ],
+   "mode": "evap",
+   "narration": "With more heat and more flow, the water leaves faster, so higher settings tend to dry quicker.",
+   "source": "HowStuffWorks / Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "SETTINGS",
+   "title": [
+    "FOCUSED",
+    "AIR"
+   ],
+   "mode": "nozzle",
+   "narration": "A narrow nozzle squeezes that flow into a focused stream, concentrating the air where you point it.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "SETTINGS",
+   "title": [
+    "FLOW",
+    "MATTERS"
+   ],
+   "mode": "move",
+   "narration": "Strong flow matters too, because moving air keeps carrying the damp air away.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "SETTINGS",
+   "title": [
+    "A LOW",
+    "SETTING"
+   ],
+   "mode": "switch",
+   "narration": "A low setting gives gentler air, sending less power to the fan and the heating coil.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "A METAL",
+    "WATCHDOG"
+   ],
+   "narration": "A coil that hot needs a watchdog. HowStuffWorks says many dryers use a simple bimetallic strip.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "TOO",
+    "HOT"
+   ],
+   "narration": "If the dryer overheats, it says, the strip reaches a certain point and trips a switch.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "POWER",
+    "OFF"
+   ],
+   "narration": "That switch cuts the power. Ingenia says the strip shuts the unit down when necessary.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "A",
+    "BACKUP"
+   ],
+   "mode": "fuse",
+   "narration": "There's a backup. Ingenia says a thermal fuse in the circuit adds another layer of safety.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "BLOWN",
+    "FUSE"
+   ],
+   "narration": "HowStuffWorks says the fuse blows and breaks the circuit if the temperature and current get excessively high.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "A HEAT",
+    "SHIELD"
+   ],
+   "mode": "shield",
+   "narration": "And HowStuffWorks says a heat shield of insulating material lines the plastic barrel.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "SHELL",
+    "PROTECTED"
+   ],
+   "mode": "cut",
+   "narration": "That lining keeps the hot coil's heat away from the plastic shell around it.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "BUILT-IN SAFETY",
+   "title": [
+    "THREE",
+    "GUARDS"
+   ],
+   "narration": "So a strip, a fuse and a shield all stand between that hot coil and you.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "WATER AND",
+    "WIRES"
+   ],
+   "narration": "Dryers are used near sinks and tubs, so the big danger is water meeting electricity.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "REQUIRED",
+    "BY LAW"
+   ],
+   "mode": "drop",
+   "narration": "HowStuffWorks says that since 1991, US federal law requires portable dryers to protect you against electrocution.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "A FAULT",
+    "DETECTOR"
+   ],
+   "narration": "Wikipedia says the CPSC has required a ground fault circuit interrupter since that same year.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "BUILT",
+    "IN"
+   ],
+   "narration": "Ingenia says this ground-fault circuit interrupter is built into the hair dryer to prevent electrocution.",
+   "source": "Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "THE SQUARE",
+    "PLUG"
+   ],
+   "narration": "The CPSC says these dryers can be spotted by their rectangular plugs with a reset button.",
+   "source": "CPSC",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "CUT",
+    "POWER"
+   ],
+   "mode": "drop",
+   "narration": "If the dryer lands in water, that device is designed to cut the power.",
+   "source": "Ingenia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "MORE THAN",
+    "A PLUG"
+   ],
+   "narration": "So that chunky block on the cord isn't just a plug. It's a safety device.",
+   "source": "CPSC / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_plug",
+   "chapter": "WATER AND WIRES",
+   "title": [
+    "ON OR",
+    "OFF"
+   ],
+   "mode": "drop",
+   "narration": "HowStuffWorks says this protection applies whether the hair dryer is on or off.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "SHAPE",
+    "AND STYLE"
+   ],
+   "mode": "bonds",
+   "narration": "Dryers do more than dry. Wikipedia says they give better control over hair's shape and style.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "BREAKING",
+    "BONDS"
+   ],
+   "mode": "absorb",
+   "narration": "Lab Muffin says the most important thing water does to hair is break hydrogen bonds.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "TEMPORARY",
+    "BONDS"
+   ],
+   "mode": "bonds",
+   "narration": "When hair gets wet, it says, water breaks a whole bunch of temporary bonds, mostly hydrogen bonds.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "STRETCHY",
+    "WHEN WET"
+   ],
+   "narration": "Lab Muffin says that's exactly why your hair feels stretchier when it's wet.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "EASY TO",
+    "RESHAPE"
+   ],
+   "mode": "absorb",
+   "narration": "Wet hair is easier to reshape because so many of those temporary bonds are already broken.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "A NEW",
+    "SHAPE"
+   ],
+   "mode": "bonds",
+   "narration": "As the hair dries, the temporary bonds that re-form hold it in its new shape.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "HEAT",
+    "THEN COOL"
+   ],
+   "narration": "Lab Muffin adds that heat can also break temporary bonds, and cooling lets new ones form.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "A COOL",
+    "FINISH"
+   ],
+   "mode": "switch",
+   "narration": "So a cool blast at the end can help new bonds form and hold that shape.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "SHAPING HAIR",
+   "title": [
+    "BOND",
+    "BY BOND"
+   ],
+   "mode": "evap",
+   "narration": "So drying hair into a shape is really about bonds breaking, then re-forming as the water leaves.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "AN OLD",
+    "IDEA"
+   ],
+   "a": "1920",
+   "narration": "Hair dryers are older than you might think. Wikipedia says handheld household dryers first appeared in 1920.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "VERY",
+    "WEAK"
+   ],
+   "mode": "watts",
+   "a": "100 W",
+   "narration": "Early dryers were weak. HowStuffWorks says they put out only about 100 watts of heat.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "THE",
+    "BONNET"
+   ],
+   "mode": "bonnet",
+   "a": "1951",
+   "narration": "Wikipedia says the bonnet dryer reached consumers in 1951, heating the whole head evenly at once.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_coil",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "MUCH",
+    "STRONGER"
+   ],
+   "mode": "watts",
+   "a": "2,000 W",
+   "narration": "Today, Wikipedia says, the average dryer can use up to 2,000 watts of heat.",
+   "source": "Wikipedia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "FIRST",
+    "SOLD"
+   ],
+   "narration": "HowStuffWorks says hair dryers, also called blow dryers, were first sold in the 1920s.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "SAME",
+    "RECIPE"
+   ],
+   "narration": "From weak early models to today's, the basic recipe stays much the same: fan plus hot coil.",
+   "source": "Wikipedia / HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE ANSWER",
+   "title": [
+    "FAN",
+    "AND COIL"
+   ],
+   "mode": "cut",
+   "narration": "Here's the answer. A motor spins a fan that pushes air across a hot coil.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "THE ANSWER",
+   "title": [
+    "MORE ROOM",
+    "FOR WATER"
+   ],
+   "narration": "That warm air can hold more moisture, so water leaves your hair faster.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_air",
+   "chapter": "THE ANSWER",
+   "title": [
+    "FRESH",
+    "AIR"
+   ],
+   "mode": "move",
+   "narration": "The moving air carries the damp air away, and fresh air takes its place.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_safety",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ON",
+    "GUARD"
+   ],
+   "narration": "Meanwhile, a metal strip, a fuse, and a special plug stand guard against heat and water.",
+   "source": "HowStuffWorks / Ingenia",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_hair",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SHAPE",
+    "SET"
+   ],
+   "mode": "bonds",
+   "narration": "And as your hair dries and cools, new bonds form that hold whatever shape you gave it.",
+   "source": "Lab Muffin Beauty Science",
+   "bg": "bathroom"
+  },
+  {
+   "template": "hd_dryer",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THANK",
+    "THE WIND"
+   ],
+   "narration": "Next time your hair dries in minutes, thank warm air, a fast fan and a glowing wire.",
+   "source": "HowStuffWorks",
+   "bg": "bathroom"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "droplet",
+   "title": [
+    "DRYER OR",
+    "AIR?"
+   ],
+   "narration": "One for you: do you blow-dry your hair or let it air dry? Tell us below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Undamaged hair can absorb about 1/3 of its own weight in water.",
+   "scene": 2,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "The hair dryer dries your hair by speeding up the evaporation of water from the hair's surface.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The hot air emitted from a hair dryer increases the temperature of the air surrounding each strand of hair.",
+   "scene": 5,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The water evaporating cools down your hair so it doesn't heat up as much, and air movement also helps hair dry.",
+   "scene": 5,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "A hair dryer needs only two parts to generate the blast of hot air that dries your hair:",
+   "scene": 6,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Most hair dryers consist of electric heating coils and a fan that blows the air",
+   "scene": 6,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Since warm air can contain more moisture than air at room temperature, more water can move from your hair into the air.",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When hair gets wet, water comes in and breaks a whole bunch of temporary bonds (mostly hydrogen bonds).",
+   "scene": 9,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "The electric fan rotates and blows air across the heating element.",
+   "scene": 13,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "When it reaches wet hair, it absorbs the moisture and dries the hair.",
+   "scene": 18,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "The three-way switch in the handle controls the power to the motor and heating element",
+   "scene": 23,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "When you supply power to the motor, the motor and the attached fan both spin.",
+   "scene": 25,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This is why you'll find a wire screen covering the air holes on either side of the dryer.",
+   "scene": 28,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The hot air exits the dryer through a nozzle, to concentrate the air flow.",
+   "scene": 32,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "The heating element in most hair dryers is a bare, coiled nichrome wire that's wrapped around insulating mica boards.",
+   "scene": 33,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It's a poor conductor of electricity compared to something like copper wire.",
+   "scene": 34,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This gives the alloy enough resistance to get hot from all of the current flowing into it.",
+   "scene": 35,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The wire looks like a coiled spring.",
+   "scene": 37,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "This insulating board is usually made of mica.",
+   "scene": 37,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "The heating element converts the electrical energy into heat of up to 2,000 watts.",
+   "scene": 39,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "The higher the wattage, the more heat is generated by the heating element and transferred to the air.",
+   "scene": 40,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "To prevent this, hair dryers have a heat shield of insulating material that lines the plastic barrel.",
+   "scene": 41,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This hair dryer and many others rely on a simple bimetallic strip as a cut off switch.",
+   "scene": 41,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When it reaches a certain point, it trips a switch that cuts off power to the hair dryer.",
+   "scene": 50,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A cut-off switch made from a bimetallic strip shuts the unit down when necessary.",
+   "scene": 51,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "A thermal fuse built into the circuit provides another layer of safety.",
+   "scene": 52,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "This fuse will blow and break the circuit if the temperature and current are excessively high.",
+   "scene": 53,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Since 1991, all portable hair dryers have been required by U.S. federal law to protect you against electrocution",
+   "scene": 57,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Since 1991 the CPSC has mandated that all dryers must use a ground fault circuit interrupter",
+   "scene": 59,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The ground-fault circuit interrupter is built into the hairdryer to prevent electrocution.",
+   "scene": 60,
+   "url": "https://ingenia.org.uk/articles/how-does-a-hairdryer-work/",
+   "source": "Ingenia"
+  },
+  {
+   "claim": "The new hair dryers can be identified by the rectangular-shaped plugs with a 'reset' button at the end of the cords.",
+   "scene": 61,
+   "url": "https://www.cpsc.gov/Newsroom/News-Releases/1990/Some-New-Hair-Dryers-Offer-Improved-Electrocution-Protection-When-Immersed-In-Water",
+   "source": "CPSC"
+  },
+  {
+   "claim": "This applies whether the hair dryer is on or off.",
+   "scene": 64,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Hair dryers enable better control over the shape and style of hair",
+   "scene": 65,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The most important impact of water on hair is that it breaks hydrogen bonds.",
+   "scene": 66,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "If you've ever noticed that your hair is stretchier when it's wet, this is why.",
+   "scene": 68,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "the temporary bonds that re-form hold your hair in the new shape.",
+   "scene": 70,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "Heat can also break temporary bonds, and cooling allows new ones to form.",
+   "scene": 71,
+   "url": "https://labmuffin.com/how-to-dry-your-hair-according-to-science/",
+   "source": "Lab Muffin Beauty Science"
+  },
+  {
+   "claim": "Handheld, household hair dryers first appeared in 1920.",
+   "scene": 74,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Early hair dryers put out only about 100 watts of heat",
+   "scene": 75,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The bonnet dryer was introduced to consumers in 1951.",
+   "scene": 76,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This worked by giving an even amount of heat to the whole head at once.",
+   "scene": 76,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the average dryer today can use up to 2,000 W of heat",
+   "scene": 77,
+   "url": "https://en.wikipedia.org/wiki/Hair_dryer",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Hair dryers, also known as blow dryers, were first sold in the 1920s.",
+   "scene": 78,
+   "url": "https://home.howstuffworks.com/hair-dryer.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
+}

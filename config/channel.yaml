@@ -80,7 +80,7 @@ anti_repetition:
   title_similarity_max: 0.62    # difflib ratio against the last 80 titles
   script_ngram: 8
   script_overlap_max: 0.04      # share of 8-grams seen in the last 12 scripts
-  max_long_videos_per_week: 8   # daily schedule (Ryan 21 Dec) + room for one manual extra run
+  max_long_videos_per_week: 9   # daily schedule (Ryan 21 Dec) + extra runs; 8 blocked the planned 25 Dec video (two uploads on 19 Dec)
 
 data:
   min_population: 5000000       # keeps micro-states from dominating rankings

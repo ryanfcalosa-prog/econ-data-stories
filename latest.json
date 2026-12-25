@@ -1,14 +1,36 @@
 {
- "at": "2026-12-24T18:58:23Z",
+ "at": "2026-12-25T01:28:19Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 15,
   "subscribers_hidden": false,
   "views": 749,
-  "videos": 41
+  "videos": 43
  },
  "videos": [
+  {
+   "id": "lCMXsyN5B7g",
+   "title": "Kazakhstan vs China: births per woman #Shorts",
+   "published": "2026-12-24T21:16:49Z",
+   "type": "short",
+   "duration_s": 23,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Yo_7CLLcB9k",
+   "title": "US exports vs the typical country #Shorts",
+   "published": "2026-12-24T19:42:05Z",
+   "type": "short",
+   "duration_s": 24,
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "-kn8JYii_40",
    "title": "Kazakhstan vs China: Same Start, Opposite Directions",
@@ -32,17 +54,6 @@
    "comments": 0
   },
   {
-   "id": "lCMXsyN5B7g",
-   "title": "Kazakhstan vs China: births per woman #Shorts",
-   "published": "2026-12-24T09:16:11Z",
-   "type": "short",
-   "duration_s": 23,
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "X74ZImylvE8",
    "title": "US GDP per person vs the median country #Shorts",
    "published": "2026-12-23T19:42:33Z",
@@ -60,20 +71,9 @@
    "type": "long",
    "duration_s": 533,
    "privacy": "public",
-   "views": 27,
+   "views": 39,
    "likes": 1,
    "comments": 1
-  },
-  {
-   "id": "Yo_7CLLcB9k",
-   "title": "US exports vs the typical country #Shorts",
-   "published": "2026-12-23T07:42:03Z",
-   "type": "short",
-   "duration_s": 24,
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
   },
   {
    "id": "rNgzCx0N0FA",
@@ -181,7 +181,7 @@
    "type": "long",
    "duration_s": 559,
    "privacy": "public",
-   "views": 64,
+   "views": 65,
    "likes": 0,
    "comments": 0
   },
@@ -214,7 +214,7 @@
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -236,7 +236,7 @@
    "type": "long",
    "duration_s": 484,
    "privacy": "public",
-   "views": 31,
+   "views": 34,
    "likes": 0,
    "comments": 1
   },
@@ -258,7 +258,7 @@
    "type": "short",
    "duration_s": 25,
    "privacy": "public",
-   "views": 35,
+   "views": 37,
    "likes": 0,
    "comments": 0
   },
@@ -269,7 +269,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0
   },
@@ -280,7 +280,7 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 148,
+   "views": 149,
    "likes": 0,
    "comments": 0
   },

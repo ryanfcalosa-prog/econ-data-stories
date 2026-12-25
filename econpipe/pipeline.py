@@ -568,6 +568,8 @@ def localize() -> list[str]:
         vid = loc_dir.parent.name
         loc = {}
         failed = False
+        mf = loc_dir.parent / "meta.json"
+        loc_titles = (json.loads(mf.read_text(encoding="utf-8")).get("loc_titles") or {}) if mf.exists() else {}
         for jf in sorted(loc_dir.glob("*.json")):
             lang = jf.stem
             tr = json.loads(jf.read_text(encoding="utf-8"))
@@ -585,6 +587,8 @@ def localize() -> list[str]:
                         done.append("quota exceeded: stopping, the next run retries the rest")
                         return done
             if tr.get("title") and tr.get("description"):
+                # a video retitled after publishing keeps its newer translated titles (published/<id>/meta.json loc_titles)
+                tr["title"] = loc_titles.get(lang) or tr["title"]
                 loc[lang] = tr
         if loc:
             cur = youtube.get_snippet(yt, vid)

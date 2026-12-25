@@ -1,5 +1,5 @@
 {
- "title": "Renewable Electricity: Who Went Green, and Who Went the Other Way?",
+ "title": "Sierra Leone Went From 11% to 95% Renewable Power. Tanzania Went Backwards",
  "description": "Between 2000 and 2024, the median country raised its share of electricity from renewables from 20.0% to 35.2%. Sierra Leone went from 11.1% to 95.2% and Denmark from 15.5% to 89.2%.\n\nBut 34 of 123 countries fell, including the Republic of the Congo (100.0% to 20.9%) and Ghana (91.4% to 36.2%). Data: Our World in Data (CC BY 4.0).\n\n#data #energy #renewables\n\nChapters\n0:00 Intro\n0:29 The median country: Electricity from renewables\n1:21 The spread of countries, 2000–2024\n2:07 Every country, 2000 and 2024\n2:49 Electricity from renewables, 2024\n3:20 Biggest increases, 2000 → 2024\n4:21 Smallest changes or declines, 2000 → 2024\n5:16 Region by region (median country)\n6:04 Spotlight: Sierra Leone\n6:41 Spotlight: Republic of the Congo\n7:22 2000 → 2024, all 123 countries\n8:10 Sources and recap\n\nData sources\n- Our World in Data (share-electricity-renewables) · CC BY 4.0\n  https://ourworldindata.org/grapher/share-electricity-renewables\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
  "tags": [
   "renewable energy",
@@ -13,5 +13,16 @@
   "then vs now",
   "economics explained"
  ],
- "published_at": "2026-12-22T05:06:15.333802+00:00"
+ "published_at": "2026-12-22T05:06:15.333802+00:00",
+ "old_title": "Renewable Electricity: Who Went Green, and Who Went the Other Way?",
+ "loc_titles": {
+  "es": "Sierra Leona pasó del 11 % al 95 % de electricidad renovable. Tanzania retrocedió",
+  "pt": "Serra Leoa foi de 11% a 95% de eletricidade renovável. A Tanzânia regrediu",
+  "hi": "सिएरा लियोन 11% से 95% नवीकरणीय बिजली तक पहुँचा, तंज़ानिया पीछे गया",
+  "de": "Sierra Leone stieg von 11 % auf 95 % Ökostrom. Tansania ging zurück",
+  "id": "Sierra Leone Naik dari 11% ke 95% Listrik Terbarukan. Tanzania Mundur",
+  "fr": "La Sierra Leone est passée de 11 % à 95 % d'électricité renouvelable. La Tanzanie a reculé",
+  "ja": "シエラレオネは再エネ電力11%→95%、タンザニアは後退",
+  "ar": "سيراليون انتقلت من 11% إلى 95% كهرباء متجددة، وتنزانيا تراجعت"
+ }
 }

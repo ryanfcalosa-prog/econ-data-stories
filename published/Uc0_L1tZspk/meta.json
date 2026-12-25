@@ -1,5 +1,5 @@
 {
- "title": "Internet Users: How 116 Countries Changed from 1990 to 2024",
+ "title": "In 1990, Almost Nobody Was Online. Now Saudi Arabia Is at 100%",
  "description": "In 1990, the median rate of internet users across 116 countries with at least five million people stood at 0.0%. By 2024, that median figure climbed to 81.5%, showing a major shift in public statistics across nations and regions over this period.\n\nIndividual country results varied widely by 2024. Saudi Arabia and the United Arab Emirates reached 100.0%, while Burundi recorded 8.6%. Across the entire dataset of 116 countries, every single nation recorded an increase between 1990 and 2024. #internet #data #statistics\n\nChapters\n0:00 Intro\n0:34 The median country: Internet users\n1:40 The spread of countries, 1990–2024\n2:53 Every country, 1990 and 2024\n4:03 Biggest increases, 1990 → 2024\n5:25 Smallest changes or declines, 1990 → 2024\n6:40 Region by region (median country)\n7:55 Spotlight: Saudi Arabia\n9:08 Spotlight: Burundi\n10:16 1990 → 2024, all 116 countries\n11:20 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (IT.NET.USER.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/IT.NET.USER.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed above.",
  "tags": [
   "internet users",
@@ -11,5 +11,16 @@
   "internet adoption",
   "world data",
   "connectivity"
- ]
+ ],
+ "old_title": "Internet Users: How 116 Countries Changed from 1990 to 2024",
+ "loc_titles": {
+  "es": "En 1990 casi nadie estaba en internet. Hoy Arabia Saudí está al 100 %",
+  "pt": "Em 1990, quase ninguém estava on-line. Hoje a Arábia Saudita está em 100%",
+  "hi": "1990 में लगभग कोई ऑनलाइन नहीं था, आज सऊदी अरब 100% पर है",
+  "de": "1990 war fast niemand online. Heute liegt Saudi-Arabien bei 100 %",
+  "id": "Tahun 1990 Hampir Tak Ada yang Online. Kini Arab Saudi 100%",
+  "fr": "En 1990, presque personne n'était en ligne. Aujourd'hui, l'Arabie saoudite est à 100 %",
+  "ja": "1990年はほぼ誰もネットを使っていなかった。今やサウジアラビアは100%",
+  "ar": "في 1990 لم يكن أحد تقريبًا متصلًا بالإنترنت، والآن السعودية عند 100%"
+ }
 }

@@ -1,5 +1,5 @@
 {
- "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+ "title": "Sri Lanka Is Only 20% Urban, Yet 100% of People Have Electricity",
  "description": "This video examines global data on urban population share and access to electricity across 126 countries in 2024. The figures show a rank correlation of 0.63 between the two measures, with several nations sitting noticeably above or below the general pattern.\n\nWe also compare these figures with data from 1990, when the rank correlation across 46 countries stood at 0.15, and trace how specific national numbers changed across recent decades.\n\n#Data #GlobalStats #Urbanization\n\nChapters\n0:00 Intro\n0:25 Urban population share vs Access to electricity, 2024\n1:21 Above the trend, 2024\n2:21 Below the trend, 2024\n3:20 The same chart in 1990\n4:18 Sri Lanka over time\n5:20 Tajikistan over time\n6:24 Central African Republic over time\n7:18 South Sudan over time\n8:17 What the chart says, and what it doesn't\n9:28 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
  "tags": [
   "urbanization",
@@ -11,5 +11,16 @@
   "tajikistan",
   "south sudan",
   "public data"
- ]
+ ],
+ "old_title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+ "loc_titles": {
+  "es": "Sri Lanka es solo un 20 % urbano, pero el 100 % tiene electricidad",
+  "pt": "O Sri Lanka é só 20% urbano, mas 100% da população tem eletricidade",
+  "hi": "श्रीलंका सिर्फ़ 20% शहरी है, फिर भी 100% लोगों के पास बिजली है",
+  "de": "Sri Lanka ist nur zu 20 % städtisch, doch 100 % haben Strom",
+  "id": "Sri Lanka Hanya 20% Perkotaan, tapi 100% Penduduk Punya Listrik",
+  "fr": "Le Sri Lanka n'est urbain qu'à 20 %, pourtant 100 % ont l'électricité",
+  "ja": "スリランカの都市人口はわずか20%、それでも電化率100%",
+  "ar": "سريلانكا حضرية بنسبة 20% فقط، ومع ذلك يحصل 100% على الكهرباء"
+ }
 }

@@ -1,5 +1,5 @@
 {
- "title": "Tertiary School Enrollment: 1990 vs 2024 Across 60 Nations",
+ "title": "Greece's University Enrollment Rate Hit 165%. Here Is the World Since 1990",
  "description": "Tertiary school enrollment, the share of young adults in universities and similar programs, rose in every one of sixty large countries between 1990 and 2024. The median country went from 15.3% to 50.7%.\n\nBut the spread widened: Greece reached 165.4% while Madagascar reached 6.4%. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #education #economics\n\nChapters\n0:00 Intro\n0:26 The median country: Tertiary school enrollment\n1:12 The spread of countries, 1990–2024\n2:01 Every country, 1990 and 2024\n2:48 Tertiary school enrollment, 2024\n3:37 Biggest increases, 1990 → 2024\n4:42 Smallest changes or declines, 1990 → 2024\n5:41 Region by region (median country)\n6:40 Spotlight: Greece\n7:30 Spotlight: Madagascar\n8:20 1990 → 2024, all 60 countries\n9:11 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SE.TER.ENRR) · CC BY 4.0\n  https://data.worldbank.org/indicator/SE.TER.ENRR\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
  "tags": [
   "tertiary education",
@@ -12,5 +12,16 @@
   "data story",
   "economics explained",
   "then vs now"
- ]
+ ],
+ "old_title": "Tertiary School Enrollment: 1990 vs 2024 Across 60 Nations",
+ "loc_titles": {
+  "es": "La tasa de matrícula universitaria de Grecia llegó al 165 %. El mundo desde 1990",
+  "pt": "A taxa de matrícula universitária da Grécia chegou a 165%. O mundo desde 1990",
+  "hi": "ग्रीस में विश्वविद्यालय नामांकन दर 165% पहुँची: 1990 से दुनिया",
+  "de": "Griechenlands Studierendenquote erreichte 165 %. Die Welt seit 1990",
+  "id": "Angka Partisipasi Kuliah Yunani Mencapai 165%. Dunia Sejak 1990",
+  "fr": "Le taux d'inscription à l'université en Grèce a atteint 165 %. Le monde depuis 1990",
+  "ja": "ギリシャの大学就学率が165%に：1990年以降の世界",
+  "ar": "معدل الالتحاق بالجامعات في اليونان بلغ 165%: العالم منذ 1990"
+ }
 }

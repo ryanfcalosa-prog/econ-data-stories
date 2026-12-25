@@ -1,5 +1,5 @@
 {
- "title": "Kazakhstan vs China: Same Start, Opposite Directions",
+ "title": "China Fell to 1 Birth per Woman. Kazakhstan Rose to 3",
  "description": "In 1990, Kazakhstan and China had almost the same fertility rate: 2.75 and 2.51 births per woman. By 2024, Kazakhstan was at 2.98 and China at 1.01.\n\nWe follow both paths, compare them with the median of 126 large countries, and look at how their global ranks moved. Data: World Bank World Development Indicators (CC BY 4.0).\n\n#data #demographics #fertility\n\nChapters\n0:00 Intro\n0:31 Fertility rate, 1990\n1:22 Kazakhstan and China\n1:57 The first half: 1990–2007\n2:51 The second half: 2007–2024\n3:46 Kazakhstan vs China, 1990–2024\n4:41 Against the global middle\n5:39 Rank among countries with 5M+ people\n6:29 Fertility rate, 2024\n7:09 Average yearly change, 1990–2024\n7:56 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SP.DYN.TFRT.IN) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.DYN.TFRT.IN\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
  "tags": [
   "fertility rate",
@@ -13,5 +13,16 @@
   "same start different paths",
   "economics explained"
  ],
- "published_at": "2026-12-24T09:16:08.689807+00:00"
+ "published_at": "2026-12-24T09:16:08.689807+00:00",
+ "old_title": "Kazakhstan vs China: Same Start, Opposite Directions",
+ "loc_titles": {
+  "es": "China bajó a 1 hijo por mujer. Kazajistán subió a 3",
+  "pt": "A China caiu para 1 filho por mulher. O Cazaquistão subiu para 3",
+  "hi": "चीन 1 जन्म प्रति महिला पर गिरा, कज़ाखस्तान 3 पर पहुँचा",
+  "de": "China fiel auf 1 Geburt pro Frau. Kasachstan stieg auf 3",
+  "id": "China Turun ke 1 Kelahiran per Perempuan. Kazakhstan Naik ke 3",
+  "fr": "La Chine est tombée à 1 naissance par femme. Le Kazakhstan est monté à 3",
+  "ja": "中国は女性1人あたり出生数1に低下、カザフスタンは3に上昇",
+  "ar": "الصين انخفضت إلى ولادة واحدة لكل امرأة، وكازاخستان ارتفعت إلى 3"
+ }
 }

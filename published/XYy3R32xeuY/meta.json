@@ -1,5 +1,5 @@
 {
- "title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+ "title": "Venezuela Lost 60% of Its Income per Person. Turkmenistan More Than Doubled",
  "description": "In 1990, Turkmenistan recorded a gross domestic product per person of 3,498 dollars, while Venezuela stood at 3,762 dollars. By 2025, Turkmenistan reached 8,605 dollars, while Venezuela recorded 1,519 dollars per person. This video presents public data comparing both nations on output per person, global rankings, and demographic trends over thirty-five years.\n\nThe figures also track changing age distributions from 1990 to 2025, a middle benchmark of 118 nations, and electricity access reaching 100.0 percent in both countries by 2024.\n\n#Economics #Data #Statistics\n\nChapters\n0:00 Intro\n0:29 GDP per person, 1990\n1:19 Turkmenistan vs Venezuela, RB, 1990–2025\n2:17 GDP per person, 2025\n3:05 Against the global middle\n4:03 The first half: 1990–2007\n4:55 The second half: 2007–2025\n5:49 Rank among countries with 5M+ people\n6:34 Another lens: Population aged 65+\n7:28 Another lens: Access to electricity\n8:20 Another lens: Female labor force participation\n9:10 Average yearly change, 1990–2025\n9:59 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (NY.GDP.PCAP.KD) · CC BY 4.0\n  https://data.worldbank.org/indicator/NY.GDP.PCAP.KD\n- World Bank, World Development Indicators (SP.POP.65UP.TO.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n- World Bank, World Development Indicators (SL.TLF.CACT.FE.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
  "tags": [
   "turkmenistan",
@@ -11,5 +11,16 @@
   "demographics",
   "data visualization",
   "global economy"
- ]
+ ],
+ "old_title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+ "loc_titles": {
+  "es": "Venezuela perdió el 60 % de su ingreso por persona. Turkmenistán lo duplicó con creces",
+  "pt": "A Venezuela perdeu 60% da renda por pessoa. O Turcomenistão mais que dobrou",
+  "hi": "वेनेज़ुएला की प्रति व्यक्ति आय 60% घटी, तुर्कमेनिस्तान की दोगुनी से ज़्यादा हुई",
+  "de": "Venezuela verlor 60 % seines Pro-Kopf-Einkommens. Turkmenistan hat es mehr als verdoppelt",
+  "id": "Venezuela Kehilangan 60% Pendapatan per Orang. Turkmenistan Naik Lebih dari Dua Kali",
+  "fr": "Le Venezuela a perdu 60 % de son revenu par habitant. Le Turkménistan l'a plus que doublé",
+  "ja": "ベネズエラは1人あたり所得の60%を失い、トルクメニスタンは2倍以上に",
+  "ar": "فنزويلا خسرت 60% من دخل الفرد، وتركمانستان ضاعفته أكثر من مرتين"
+ }
 }

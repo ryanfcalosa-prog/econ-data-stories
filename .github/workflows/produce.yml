@@ -7,6 +7,7 @@ on:
     # if a video was already made that day (~45-55 min x 30 runs = ~1,500 of 2,000 free min).
     - cron: "17 1 * * *"   # 08:17 WIB
     - cron: "43 4 * * *"   # 11:43 WIB backup
+    - cron: "43 8 * * *"   # 15:43 WIB last backup: uses queue/reserve if no new video is ready
   workflow_dispatch:
     inputs:
       mode:

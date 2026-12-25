@@ -246,6 +246,13 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     datasets, pop, regions = load_data(offline)
     from . import queue as q
     item = None if offline else q.next_ready(state["history"], cfg)
+    # A new (ready/) video may still be in the making: scheduled runs before the cutoff wait for it
+    # instead of spending the day on a reserve item; the last backup run uses the reserve (25 Dec 2026).
+    cutoff = cfg.get("queue", {}).get("reserve_after_utc_hour", 0)
+    if item and item.get("_folder") == "reserve" and os.environ.get("GITHUB_EVENT_NAME") == "schedule" \
+            and not dry_run and checks.utcnow().hour < cutoff:
+        log(f"[queue] only reserve items left; waiting for a new video until {cutoff:02d}:00 UTC")
+        return {"status": "waiting_for_new"}
     script, story, queued_shorts, queued_meta, motion_story = None, None, None, {}, None
     if item:
         story = Story(**item["story"])

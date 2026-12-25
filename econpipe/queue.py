@@ -41,7 +41,7 @@ def next_ready(history: list[dict], cfg: dict) -> dict | None:
                 print(f"[queue] {p.name} unreadable: {exc}")
                 continue
             if ok:
-                item["_path"] = p
+                item["_path"], item["_folder"] = p, folder
                 if folder == "reserve":
                     print(f"[queue] nothing new in ready/; using reserve item {p.name}")
                 return item

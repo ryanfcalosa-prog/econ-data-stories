@@ -68,7 +68,7 @@
    "source": "Family Handyman"
   },
   {
-   "template": "tl_cut",
+   "template": "tl_trap",
    "bg": "bathroom",
    "chapter": "THE PARTS",
    "title": [
@@ -78,10 +78,11 @@
    "a": "tank",
    "b": "bowl and trapway",
    "narration": "The clever part is how the bowl empties. It isn't simply pushed out. The curved tube behind it turns into a siphon for a moment. Let's start at the top.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "mode": "siphon"
   },
   {
-   "template": "tl_cut",
+   "template": "tl_tank",
    "bg": "bathroom",
    "chapter": "THE TANK",
    "title": [
@@ -213,7 +214,7 @@
    "source": "HowStuffWorks / Family Handyman"
   },
   {
-   "template": "tl_bowl",
+   "template": "tl_tank",
    "bg": "bathroom",
    "chapter": "INTO THE BOWL",
    "title": [
@@ -223,7 +224,8 @@
    "a": "rim holes",
    "b": "siphon jet",
    "narration": "So a flush isn't a gentle pour. It's a fast shove of water, aimed straight into the curved tube hiding behind the bowl.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "mode": "lift"
   },
   {
    "template": "tl_trap",
@@ -240,14 +242,13 @@
    "source": "Roto-Rooter"
   },
   {
-   "template": "tl_trap",
+   "template": "tl_cut",
    "bg": "bathroom",
    "chapter": "THE TRAPWAY",
    "title": [
     "A SIDEWAYS",
     "S"
    ],
-   "mode": "seal",
    "a": "up, over, down",
    "b": "to the drain",
    "narration": "Follow its shape. The trapway climbs up from the bottom of the bowl, curves over a hump, and then drops away toward the drain, a bit like a sideways S.",
@@ -296,14 +297,13 @@
    "source": "Roto-Rooter"
   },
   {
-   "template": "tl_trap",
+   "template": "tl_cut",
    "bg": "bathroom",
    "chapter": "THE TRAPWAY",
    "title": [
     "BUILT",
     "IN"
    ],
-   "mode": "seal",
    "a": "trapway",
    "b": "sewer gas",
    "narration": "It's built right into the toilet. Roto-Rooter notes that toilets don't use a separate P-trap pipe. Instead, they're built with an internal trapway.",
@@ -365,14 +365,13 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "tl_trap",
+   "template": "tl_cut",
    "bg": "bathroom",
    "chapter": "THE SIPHON",
    "title": [
     "THEN IT",
     "RUNS ITSELF"
    ],
-   "mode": "siphon",
    "a": "tube full",
    "b": "down the drain",
    "narration": "HowStuffWorks puts it simply: once the tube was filled, the rest was automatic. The siphon sucked the water out of the bowl and down the sewer pipe.",
@@ -468,7 +467,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "template": "tl_pour",
+   "template": "tl_timer",
    "bg": "bathroom",
    "chapter": "SLOW OR FAST",
    "title": [
@@ -478,7 +477,8 @@
    "a": "slow: no flush",
    "b": "fast: flush",
    "narration": "So it isn't only how much water goes in. It's how fast it arrives. Only a quick rush can fill the whole tube and start the siphon.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "mode": "empty"
   },
   {
    "template": "tl_timer",
@@ -941,5 +941,8 @@
    "url": "https://www.epa.gov/watersense/residential-toilets",
    "source": "EPA WaterSense"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
 }

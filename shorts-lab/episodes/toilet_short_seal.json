@@ -2,21 +2,136 @@
  "title": "Always a Little Water",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Is There Always Water in the Toilet Bowl? #shorts", "description": "It is a seal.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#toilet"], "tags": ["toilet", "how does a toilet flush", "toilet siphon", "molipedia"]},
+ "youtube": {
+  "title": "Why Is There Always Water in the Toilet Bowl? #shorts",
+  "description": "It is a seal.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#toilet"
+  ],
+  "tags": [
+   "toilet",
+   "how does a toilet flush",
+   "toilet siphon",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "bathroom", "hero": "toilet", "title": ["WHY IS IT", "ALWAYS WET?"], "narration": "Every toilet keeps a little pool of water in the bowl. It isn't leftover from the last flush. It's there on purpose, doing a quiet job."},
-  {"template": "tl_trap", "bg": "bathroom", "chapter": "THE BEND", "title": ["THE", "TRAPWAY"], "mode": "seal", "a": "water at rest", "b": "sewer gas", "narration": "Behind the bowl is a curved passage called the trapway. Between flushes, water rests in its low bend, just below the top.", "source": "Roto-Rooter / Family Handyman"},
-  {"template": "tl_trap", "bg": "bathroom", "chapter": "THE SEAL", "title": ["A WATER", "SEAL"], "mode": "seal", "a": "water seal", "b": "sewer gas", "narration": "Roto-Rooter says that water forms an airtight seal that blocks sewer gases from traveling back up the pipe.", "source": "Roto-Rooter"},
-  {"template": "tl_tank", "bg": "bathroom", "chapter": "THE TOP-UP", "title": ["TOPPED", "BACK UP"], "mode": "fill", "a": "refill tube", "b": "overflow tube", "narration": "After every flush, a refill tube sends water down the overflow tube and into the bowl, slowly topping the seal back up.", "source": "Family Handyman / HowStuffWorks"},
-  {"template": "tl_trap", "bg": "bathroom", "chapter": "THE BONUS", "title": ["A HANDY", "BEND"], "mode": "catch", "a": "trapway", "b": "caught", "narration": "The bend has a bonus job too. It can come in handy if a toy or a set of keys goes down the toilet.", "source": "Roto-Rooter"},
-  {"template": "outro", "bg": "bathroom", "hero": "toilet", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know how the bowl empties so fast. Full video below."}
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "toilet",
+   "title": [
+    "WHY IS IT",
+    "ALWAYS WET?"
+   ],
+   "narration": "Every toilet keeps a little pool of water in the bowl. It isn't leftover from the last flush. It's there on purpose, doing a quiet job."
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE BEND",
+   "title": [
+    "THE",
+    "TRAPWAY"
+   ],
+   "mode": "seal",
+   "a": "water at rest",
+   "b": "sewer gas",
+   "narration": "Behind the bowl is a curved passage called the trapway. Between flushes, water rests in its low bend, just below the top.",
+   "source": "Roto-Rooter / Family Handyman"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE SEAL",
+   "title": [
+    "A WATER",
+    "SEAL"
+   ],
+   "mode": "seal",
+   "a": "water seal",
+   "b": "sewer gas",
+   "narration": "Roto-Rooter says that water forms an airtight seal that blocks sewer gases from traveling back up the pipe.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "tl_tank",
+   "bg": "bathroom",
+   "chapter": "THE TOP-UP",
+   "title": [
+    "TOPPED",
+    "BACK UP"
+   ],
+   "mode": "fill",
+   "a": "refill tube",
+   "b": "overflow tube",
+   "narration": "After every flush, a refill tube sends water down the overflow tube and into the bowl, slowly topping the seal back up.",
+   "source": "Family Handyman / HowStuffWorks"
+  },
+  {
+   "template": "tl_trap",
+   "bg": "bathroom",
+   "chapter": "THE BONUS",
+   "title": [
+    "A HANDY",
+    "BEND"
+   ],
+   "mode": "catch",
+   "a": "trapway",
+   "b": "caught",
+   "narration": "The bend has a bonus job too. It can come in handy if a toy or a set of keys goes down the toilet.",
+   "source": "Roto-Rooter"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "toilet",
+   "title": [
+    "HOW DOES",
+    "IT EMPTY?"
+   ],
+   "narration": "But how does the bowl empty so fast? The full video shows the hidden siphon."
+  }
  ],
  "claims": [
-  {"claim": "This is a curved passage inside the toilet that traps water to block sewer gases.", "scene": 2, "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains", "source": "Roto-Rooter"},
-  {"claim": "just below the top of the trapway.", "scene": 2, "url": "https://www.familyhandyman.com/list/how-a-toilet-works/", "source": "Family Handyman"},
-  {"claim": "This water forms an airtight seal that blocks sewer gases from traveling back up the pipe.", "scene": 3, "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains", "source": "Roto-Rooter"},
-  {"claim": "The refill tube sends water down the overflow tube to the bowl.", "scene": 4, "url": "https://www.familyhandyman.com/list/how-a-toilet-works/", "source": "Family Handyman"},
-  {"claim": "This refills the bowl slowly.", "scene": 4, "url": "https://home.howstuffworks.com/toilet.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "This built-in toilet trap can also come in handy, especially if you've dropped a toy or flushed keys down the toilet.", "scene": 5, "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains", "source": "Roto-Rooter"}
- ]
+  {
+   "claim": "This is a curved passage inside the toilet that traps water to block sewer gases.",
+   "scene": 2,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "just below the top of the trapway.",
+   "scene": 2,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "This water forms an airtight seal that blocks sewer gases from traveling back up the pipe.",
+   "scene": 3,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  },
+  {
+   "claim": "The refill tube sends water down the overflow tube to the bowl.",
+   "scene": 4,
+   "url": "https://www.familyhandyman.com/list/how-a-toilet-works/",
+   "source": "Family Handyman"
+  },
+  {
+   "claim": "This refills the bowl slowly.",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/toilet.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This built-in toilet trap can also come in handy, especially if you've dropped a toy or flushed keys down the toilet.",
+   "scene": 5,
+   "url": "https://www.rotorooter.com/blog/toilet/what-is-the-point-of-toilet-traps-and-drains",
+   "source": "Roto-Rooter"
+  }
+ ],
+ "music": "mallet"
 }

@@ -2,21 +2,133 @@
  "title": "Why Washers Spin So Fast",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Does the Washer Spin So Fast? #shorts", "description": "The drum pushes the clothes in a circle, and the water goes straight out through the holes.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#laundry"], "tags": ["washing machine", "how a washing machine works", "laundry science", "molipedia"]},
+ "youtube": {
+  "title": "Why Does the Washer Spin So Fast? #shorts",
+  "description": "The drum pushes the clothes in a circle, and the water goes straight out through the holes.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#laundry"
+  ],
+  "tags": [
+   "washing machine",
+   "how a washing machine works",
+   "laundry science",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "bathroom", "hero": "washing_machine", "title": ["WHY SPIN", "SO FAST?"], "narration": "Your washer spins so fast it rattles the floor. It's not showing off. That spin is how the water gets out of your clothes."},
-  {"template": "wm_spin", "bg": "bathroom", "chapter": "THE WALL PUSHES", "title": ["ROUND AND", "ROUND"], "a": "wall pushes clothes", "b": "water slips out", "narration": "The spinning drum separates clothes and water very efficiently. The drum wall pushes the clothes around in a circle.", "source": "Explain that Stuff"},
-  {"template": "wm_spin", "bg": "bathroom", "chapter": "STRAIGHT OUT", "title": ["STRAIGHT", "LINES"], "a": "clothes: circle", "b": "water: straight", "narration": "Nothing gives the water that same push, so it slips straight through the holes in the drum. The water just keeps going in a straight line.", "source": "Explain that Stuff"},
-  {"template": "wm_spin", "bg": "bathroom", "chapter": "NO SUCH FORCE", "title": ["NOT", "REALLY"], "a": "clothes: circle", "b": "water: straight", "narration": "That's what people call centrifugal force, though science teachers will tell you there's really no such force.", "source": "Explain that Stuff"},
-  {"template": "wm_spin", "bg": "bathroom", "chapter": "DRIER, SOONER", "title": ["FASTER", "DRYING"], "mode": "dry", "a": "high spin", "b": "shorter drying", "narration": "And the faster spin pays off later. ENERGY STAR says a high spin speed, when appropriate, cuts the time it takes to dry your clothes.", "source": "ENERGY STAR"},
-  {"template": "outro", "bg": "bathroom", "hero": "washing_machine", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know what cleans better, an agitator or a tumbling drum. Full video below."}
+  {
+   "template": "hook",
+   "bg": "bathroom",
+   "hero": "washing_machine",
+   "title": [
+    "WHY SPIN",
+    "SO FAST?"
+   ],
+   "narration": "Your washer spins so fast it rattles the floor. It's not showing off. That spin is how the water gets out of your clothes."
+  },
+  {
+   "template": "wm_spin",
+   "bg": "bathroom",
+   "chapter": "THE WALL PUSHES",
+   "title": [
+    "ROUND AND",
+    "ROUND"
+   ],
+   "a": "wall pushes clothes",
+   "b": "water slips out",
+   "narration": "The spinning drum separates clothes and water very efficiently. The drum wall pushes the clothes around in a circle.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wm_spin",
+   "bg": "bathroom",
+   "chapter": "STRAIGHT OUT",
+   "title": [
+    "STRAIGHT",
+    "LINES"
+   ],
+   "a": "clothes: circle",
+   "b": "water: straight",
+   "narration": "Nothing gives the water that same push, so it slips straight through the holes in the drum. The water just keeps going in a straight line.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wm_spin",
+   "bg": "bathroom",
+   "chapter": "NO SUCH FORCE",
+   "title": [
+    "NOT",
+    "REALLY"
+   ],
+   "a": "clothes: circle",
+   "b": "water: straight",
+   "narration": "That's what people call centrifugal force, though science teachers will tell you there's really no such force.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "wm_spin",
+   "bg": "bathroom",
+   "chapter": "DRIER, SOONER",
+   "title": [
+    "FASTER",
+    "DRYING"
+   ],
+   "mode": "dry",
+   "a": "high spin",
+   "b": "shorter drying",
+   "narration": "And the faster spin pays off later. ENERGY STAR says a high spin speed, when appropriate, cuts the time it takes to dry your clothes.",
+   "source": "ENERGY STAR"
+  },
+  {
+   "template": "outro",
+   "bg": "bathroom",
+   "hero": "washing_machine",
+   "title": [
+    "AGITATOR OR",
+    "TUMBLE?"
+   ],
+   "narration": "But what cleans better, an agitator or a tumbling drum? The full video compares them."
+  }
  ],
  "claims": [
-  {"claim": "A washing machine is a mixture of clothes and water and the spinning drum separates those very efficiently.", "scene": 2, "url": "https://explainthatstuff.com/centrifuges.html", "source": "Explain that Stuff"},
-  {"claim": "Centripetal force between your clothes and the inside of the drum pushes them around in a circle.", "scene": 2, "url": "https://explainthatstuff.com/centrifuges.html", "source": "Explain that Stuff"},
-  {"claim": "There's nothing to give the water the same kind of push because it can slip straight through the drum holes.", "scene": 3, "url": "https://explainthatstuff.com/centrifuges.html", "source": "Explain that Stuff"},
-  {"claim": "The clothes go round in a circle, the water goes in a straight line—straight through the holes.", "scene": 3, "url": "https://explainthatstuff.com/centrifuges.html", "source": "Explain that Stuff"},
-  {"claim": "Science teachers will tell you this is wrong: there is actually no such thing as centrifugal force.", "scene": 4, "url": "https://explainthatstuff.com/centrifuges.html", "source": "Explain that Stuff"},
-  {"claim": "choose a high spin speed or the extended spin option when appropriate ... This decreases the amount of time it takes to dry your clothes.", "scene": 5, "url": "https://www.energystar.gov/products/clothes_washers", "source": "ENERGY STAR"}
- ]
+  {
+   "claim": "A washing machine is a mixture of clothes and water and the spinning drum separates those very efficiently.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/centrifuges.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Centripetal force between your clothes and the inside of the drum pushes them around in a circle.",
+   "scene": 2,
+   "url": "https://explainthatstuff.com/centrifuges.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "There's nothing to give the water the same kind of push because it can slip straight through the drum holes.",
+   "scene": 3,
+   "url": "https://explainthatstuff.com/centrifuges.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The clothes go round in a circle, the water goes in a straight line\u2014straight through the holes.",
+   "scene": 3,
+   "url": "https://explainthatstuff.com/centrifuges.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Science teachers will tell you this is wrong: there is actually no such thing as centrifugal force.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/centrifuges.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "choose a high spin speed or the extended spin option when appropriate ... This decreases the amount of time it takes to dry your clothes.",
+   "scene": 5,
+   "url": "https://www.energystar.gov/products/clothes_washers",
+   "source": "ENERGY STAR"
+  }
+ ],
+ "music": "lofi"
 }

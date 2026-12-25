@@ -595,7 +595,7 @@
    "source": "Hackaday / Thermos"
   },
   {
-   "template": "th_steel",
+   "template": "th_flask",
    "bg": "kitchen",
    "chapter": "GLASS OR STEEL",
    "title": [
@@ -802,7 +802,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "Convection is eliminated — there's no air to circulate and carry heat.",
+   "claim": "Convection is eliminated \u2014 there's no air to circulate and carry heat.",
    "scene": 18,
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"
@@ -820,13 +820,13 @@
    "source": "Hackaday"
   },
   {
-   "claim": "Drinks typically stay cold for 3–6 hours.",
+   "claim": "Drinks typically stay cold for 3\u20136 hours.",
    "scene": 22,
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"
   },
   {
-   "claim": "typically keep drinks cold 4–6x longer than an air-gap double-wall bottle.",
+   "claim": "typically keep drinks cold 4\u20136x longer than an air-gap double-wall bottle.",
    "scene": 23,
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"
@@ -909,5 +909,8 @@
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

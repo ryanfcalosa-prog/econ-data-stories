@@ -50,7 +50,9 @@
    ],
    "note": "less air = cooler boil",
    "narration": "Boiling depends on pressure. Water boils at 212 degrees at sea level, but on top of Everest, at about 162.",
-   "source": "Pew Research Center, 2015"
+   "source": "Pew Research Center, 2015",
+   "panscale": 0.6,
+   "pan": 0.5
   },
   {
    "template": "fr_loop",

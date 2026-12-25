@@ -65,7 +65,7 @@
    "mode": "canister",
    "a": "COLD",
    "b": "nothing comes out",
-   "narration": "So cold isn't a substance. It's an absence, the way darkness is the absence of light. You can't pour cold into a box any more than you can pour darkness into a room."
+   "narration": "So cold isn't a substance. It's an absence, like darkness. You can't pour cold into a box any more than you can pour darkness into a room."
   },
   {
    "template": "fr_jiggle",
@@ -584,7 +584,7 @@
     }
    ],
    "label": "warming power",
-   "narration": "American fridges first switched to a gas called HFC-134a in the mid-1990s. It doesn't harm the ozone layer, but on the scale that measures how much a gas warms the planet, it scores 1,430.",
+   "narration": "American fridges switched to a gas called HFC-134a in the mid-1990s. It spares the ozone layer, but on the scale of how much a gas warms the planet, it scores 1,430.",
    "source": "EPA, Low-GWP domestic refrigeration"
   },
   {
@@ -757,13 +757,13 @@
   {
    "claim": "An air-source heat pump moves heat into or out of a home.",
    "scene": 35,
-   "url": "https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
+   "url": "https://web.archive.org/web/20231231230912/https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
    "source": "US Dept. of Energy, Air-Source Heat Pumps"
   },
   {
    "claim": "An air-source heat pump can deliver up to two to four times more heat energy to a home than the electrical energy it consumes.",
    "scene": 36,
-   "url": "https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
+   "url": "https://web.archive.org/web/20231231230912/https://www.energy.gov/energysaver/heat-pump-systems/air-source-heat-pumps",
    "source": "US Dept. of Energy, Air-Source Heat Pumps"
   },
   {

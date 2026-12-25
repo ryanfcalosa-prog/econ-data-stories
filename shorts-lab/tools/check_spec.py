@@ -132,7 +132,7 @@ def check(spec, fmt="short"):
             errs.append(f"{w}: narration has {nw} words, max 34 per scene (split the scene)")
         fields = T[tp]["fields"]
         for k in s:
-            if k not in fields and k not in ("template", "narration", "source", "chapter", "notes", "shots"):
+            if k not in fields and k not in ("template", "narration", "source", "chapter", "notes", "shots", "pan", "panscale"):
                 errs.append(f"{w}: field '{k}' is not used by template {tp}")
         for k, typ in fields.items():
             v = s.get(k)

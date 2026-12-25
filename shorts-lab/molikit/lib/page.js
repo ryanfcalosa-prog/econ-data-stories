@@ -17,6 +17,9 @@
     const tpl = MK.TEMPLATES[p.template];
     MK.SCENE_K = d > 0 ? Math.min(1, Math.max(0, tl / d)) : 0;
     MK.SCENE_TL = tl;   // scene progress, for camera moves
+    // Shorts pan camera: scene field pan (0..1) holds the camera at that point of the wide stage with a small sway,
+    // panscale overrides the zoom (1080/1760 shows the whole stage)
+    MK.PANFIX = typeof p.pan === 'number' ? p.pan : null; MK.PANSCALE = typeof p.panscale === 'number' ? p.panscale : null;
     // shots: a list of [x, y, zoom] framings of the wide stage, cut through evenly over the scene, so a new picture
     // shows every few seconds without new drawing. spec.lean: title and chapter pill only on the first framing.
     let shots = (L.name === 'long' && Array.isArray(p.shots) && p.shots.length) ? p.shots : null;

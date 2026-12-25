@@ -364,7 +364,14 @@
    "mode": "shore",
    "narration": "So tides wouldn't vanish. Astronomy says coast dwellers would see tides less than half as big.",
    "source": "Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_tide",
@@ -388,7 +395,14 @@
    "mode": "shore",
    "narration": "Both are estimates, but they agree on the direction: much smaller rises and falls on every shore.",
    "source": "Astronomy magazine / American Institute of Physics, Inside Science",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_tide",
@@ -400,7 +414,14 @@
    "mode": "churn",
    "narration": "Live Science says coastal ecosystems rely on tides to churn up material from the sea floor.",
    "source": "Live Science",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_tide",
@@ -412,7 +433,14 @@
    "mode": "shore",
    "narration": "Weaker tides would stir less, so coastlines could change in ways nobody can fully predict.",
    "source": "Live Science / Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_time",
@@ -435,7 +463,14 @@
    ],
    "narration": "Some sea life keeps time by the Moon. NOAA says corals spawn on lunar cycle cues.",
    "source": "NOAA National Ocean Service (coral)",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_tide",
@@ -447,7 +482,14 @@
    "mode": "churn",
    "narration": "Once a year, NOAA says, mature corals release their eggs and sperm all at the same time.",
    "source": "NOAA National Ocean Service (coral)",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_life",
@@ -458,7 +500,14 @@
    ],
    "narration": "Timing is everything, because NOAA says those cells survive for only a few hours.",
    "source": "NOAA National Ocean Service (coral)",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_tide",
@@ -470,7 +519,14 @@
    "mode": "shore",
    "narration": "NOAA lists water temperature as a cue too. Without the Moon, how corals would cope is unknown.",
    "source": "NOAA National Ocean Service (coral)",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_life",
@@ -973,7 +1029,14 @@
    "mode": "shore",
    "narration": "Tides would shrink to somewhere between a third and a half of today's, pulled by the Sun.",
    "source": "Astronomy magazine / American Institute of Physics, Inside Science / NOAA National Ocean Service (tides)",
-   "bg": "space"
+   "bg": "space",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "mo_sky",

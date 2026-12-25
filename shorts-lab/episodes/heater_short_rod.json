@@ -1,112 +1,113 @@
 {
-  "title": "The Rod That Rots",
-  "format": "short",
-  "faces": false,
-  "youtube": {
-    "title": "The Rod Inside Your Water Heater #shorts",
-    "description": "It corrodes on purpose.\n\nFull video: {LONG_URL}",
-    "hashtags": [
-      "#shorts",
-      "#science",
-      "#home"
-    ],
-    "tags": [
-      "how water heaters work",
-      "water heater",
-      "hot water",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "kitchen",
-      "hero": "water_heater",
-      "title": [
-        "THE ROD",
-        "THAT ROTS"
-      ],
-      "narration": "Inside your water heater, there's a metal rod that's slowly being eaten away, and that's exactly what it's supposed to do."
-    },
-    {
-      "template": "question",
-      "bg": "kitchen",
-      "object": "water_heater",
-      "title": [
-        "ROTTING",
-        "ON PURPOSE?"
-      ],
-      "narration": "It's there to protect the tank. But how can a rod that rots away protect anything?"
-    },
-    {
-      "template": "wh_anode",
-      "bg": "micro",
-      "chapter": "THE ANODE ROD",
-      "title": [
-        "SOFTER",
-        "METAL"
-      ],
-      "narration": "It's called the anode rod, and it hangs down into the water. iFixit says it's made of a less noble metal than steel, like aluminum, magnesium or zinc.",
-      "source": "iFixit"
-    },
-    {
-      "template": "wh_anode",
-      "bg": "micro",
-      "chapter": "ROD FIRST",
-      "title": [
-        "IT TAKES",
-        "THE HIT"
-      ],
-      "narration": "That means the water attacks the rod first. iFixit says this leaves the tank's inner lining alone, as long as there's still some rod left to eat.",
-      "source": "iFixit"
-    },
-    {
-      "template": "wh_anode",
-      "bg": "micro",
-      "chapter": "SACRIFICE",
-      "title": [
-        "YEARS OF",
-        "SERVICE"
-      ],
-      "mode": "worn",
-      "narration": "Penn State says the anode sacrifices itself to protect the tank, and most rods last four to six years, depending on your water.",
-      "source": "Penn State"
-    },
-    {
-      "template": "outro",
-      "bg": "kitchen",
-      "hero": "water_heater",
-      "title": [
-        "FULL VIDEO",
-        "BELOW"
-      ],
-      "narration": "Moli also wants to know why your hot shower suddenly turns cold halfway through. Full video below."
-    }
+ "title": "The Rod That Rots",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "The Rod Inside Your Water Heater #shorts",
+  "description": "It corrodes on purpose.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
   ],
-  "claims": [
-    {
-      "claim": "The rod is made out of a less noble metal than steel (aluminium, magnesium, or zinc)",
-      "scene": 3,
-      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
-      "source": "iFixit"
-    },
-    {
-      "claim": "which results in the water attacking the anode rod first, leaving the inner lining alone.",
-      "scene": 4,
-      "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
-      "source": "iFixit"
-    },
-    {
-      "claim": "Like a lighting rod the anode attracts the corrosive elements in the water, sacrificing itself to protect the tank.",
-      "scene": 5,
-      "url": "https://courses.ems.psu.edu/egee102/node/2348",
-      "source": "Penn State"
-    },
-    {
-      "claim": "Most anode rods will last 4 - 6 years, but this depends on the pH and purity of the water.",
-      "scene": 5,
-      "url": "https://courses.ems.psu.edu/egee102/node/2348",
-      "source": "Penn State"
-    }
+  "tags": [
+   "how water heaters work",
+   "water heater",
+   "hot water",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "water_heater",
+   "title": [
+    "THE ROD",
+    "THAT ROTS"
+   ],
+   "narration": "Inside your water heater, there's a metal rod that's slowly being eaten away, and that's exactly what it's supposed to do."
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "water_heater",
+   "title": [
+    "ROTTING",
+    "ON PURPOSE?"
+   ],
+   "narration": "It's there to protect the tank. But how can a rod that rots away protect anything?"
+  },
+  {
+   "template": "wh_anode",
+   "bg": "micro",
+   "chapter": "THE ANODE ROD",
+   "title": [
+    "SOFTER",
+    "METAL"
+   ],
+   "narration": "It's called the anode rod, and it hangs down into the water. iFixit says it's made of a less noble metal than steel, like aluminum, magnesium or zinc.",
+   "source": "iFixit"
+  },
+  {
+   "template": "wh_anode",
+   "bg": "micro",
+   "chapter": "ROD FIRST",
+   "title": [
+    "IT TAKES",
+    "THE HIT"
+   ],
+   "narration": "That means the water attacks the rod first. iFixit says this leaves the tank's inner lining alone, as long as there's still some rod left to eat.",
+   "source": "iFixit"
+  },
+  {
+   "template": "wh_anode",
+   "bg": "micro",
+   "chapter": "SACRIFICE",
+   "title": [
+    "YEARS OF",
+    "SERVICE"
+   ],
+   "mode": "worn",
+   "narration": "Penn State says the anode sacrifices itself to protect the tank, and most rods last four to six years, depending on your water.",
+   "source": "Penn State"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "water_heater",
+   "title": [
+    "WHY DOES IT",
+    "GO COLD?"
+   ],
+   "narration": "So the rod takes the rust. But why does a hot shower suddenly turn cold halfway through? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The rod is made out of a less noble metal than steel (aluminium, magnesium, or zinc)",
+   "scene": 3,
+   "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+   "source": "iFixit"
+  },
+  {
+   "claim": "which results in the water attacking the anode rod first, leaving the inner lining alone.",
+   "scene": 4,
+   "url": "https://www.ifixit.com/News/32668/how-water-heaters-work",
+   "source": "iFixit"
+  },
+  {
+   "claim": "Like a lighting rod the anode attracts the corrosive elements in the water, sacrificing itself to protect the tank.",
+   "scene": 5,
+   "url": "https://courses.ems.psu.edu/egee102/node/2348",
+   "source": "Penn State"
+  },
+  {
+   "claim": "Most anode rods will last 4 - 6 years, but this depends on the pH and purity of the water.",
+   "scene": 5,
+   "url": "https://courses.ems.psu.edu/egee102/node/2348",
+   "source": "Penn State"
+  }
+ ],
+ "music": "pulse"
 }

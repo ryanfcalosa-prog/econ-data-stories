@@ -508,7 +508,14 @@
     "KEEP IT COOL"
    ],
    "narration": "Bonus tip. Typical super glue lasts about a year unopened and a month once opened. One maker recommends storing it between 35 and 45 degrees Fahrenheit.",
-   "source": "Permabond 200 technical datasheet"
+   "source": "Permabond 200 technical datasheet",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "gl_fridge",
@@ -518,7 +525,14 @@
     "WARM IT FIRST"
    ],
    "narration": "But let the bottle warm up before you open it. A cold bottle collects condensation, and condensation is water. You know what the glue has been waiting for.",
-   "source": "Permabond 200 technical datasheet"
+   "source": "Permabond 200 technical datasheet",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "outro",

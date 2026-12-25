@@ -113,7 +113,7 @@
     MK.PROBE = true; MK.SHOT = null; MK.SCENE_K = 0.5; MK.SCENE_TL = d * 0.5;
     let boxes = [];
     // probe early, middle and late in the scene so moving parts are framed over their whole path
-    for (const q of [0.15, 0.5, 0.85]) {
+    for (const q of [0.03, 0.15, 0.3, 0.5, 0.7, 0.85, 0.97]) {
       MK.SCENE_K = q; MK.SCENE_TL = d * q;
       try { const r = tpl.draw(p, d * q, d, 0, L, 0); boxes = boxes.concat(probeBoxes((r.stage || '') + (r.over || ''))); } catch (e) { /* keep what we have */ }
     }

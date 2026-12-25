@@ -84,10 +84,10 @@
         if (sq > 0.9) s += lab(1300, 200, p.a || 'NO', eb(seg(tl, 2.4, 2.8)), '#D7301E', 60);
         return out(p, s, tl, L, 'lab');
       }
-      const y = 40 + 220 * pos, wob = 1 + 0.06 * Math.sin(t * 5);
+      const y = 40 + 220 * pos + 34 * Math.sin(t * 1.6), wob = 1 + 0.06 * Math.sin(t * 5);   // the drop hangs and sways, never a still frame
       s += `<ellipse cx="560" cy="${y + 120}" rx="${36 * wob}" ry="${44 / wob}" fill="#DFF3FF" stroke="#2F6FD9" stroke-width="5"/><ellipse cx="552" cy="${y + 110}" rx="7" ry="10" fill="#FFF"/>`;
       for (let i = 0; i < 3; i++) s += `<circle cx="560" cy="${y + 120}" r="${44 + 26 * ((t * 0.8 + i / 3) % 1)}" fill="none" stroke="#9FD3FF" stroke-width="3" opacity="${1 - ((t * 0.8 + i / 3) % 1)}"/>`;
-      s += finger(560, 540, 1.1);
+      s += finger(560 + 18 * Math.sin(t * 1.1), 540 - 30 * Math.sin(t * 1.3), 1.1);
       s += `<line x1="760" y1="${y + 120}" x2="760" y2="460" stroke="${INK}" stroke-width="5" stroke-dasharray="10 8"/>` + small(940, (y + 680) / 2, p.a || 'distance left', 28, INK);
       return out(p, s, tl, L, 'lab');
     },

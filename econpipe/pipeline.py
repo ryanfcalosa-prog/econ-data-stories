@@ -223,6 +223,29 @@ def description(meta: dict, story: Story, cfg: dict, chap: str) -> str:
 
 
 # ------------------------------------------------------------------ main run
+def prescheduled_today(state: dict, dry_run: bool) -> dict | None:
+    """A finished video uploaded ahead (private + publishAt) owns today's slot: queue/scheduled/YYYY-MM-DD.json
+    ({video_id, title, publish_at[, format, indicators, countries]}, UTC date). Record it once in history so
+    cooldowns, the weekly cap and the already-ran guard count it, and make nothing else (25 Dec 2026)."""
+    today = checks.utcnow().strftime("%Y-%m-%d")
+    p = ROOT / "queue" / "scheduled" / f"{today}.json"
+    if not p.exists():
+        return None
+    try:
+        pre = json.loads(p.read_text(encoding="utf-8"))
+    except Exception as exc:
+        log(f"[queue] {p.name} unreadable, ignoring it: {exc}")
+        return None
+    log(f"[queue] today is prescheduled: {pre.get('title')} ({pre.get('video_id')}, {pre.get('publish_at')})")
+    if not dry_run and not any(h.get("video_id") == pre.get("video_id") for h in state["history"]):
+        state["history"].append({"created_at": checks.utcnow().isoformat(), "title": pre.get("title", ""),
+                                 "format": pre.get("format", "motion"), "indicators": pre.get("indicators", []),
+                                 "countries": pre.get("countries", []), "opener": "", "ngram_hashes": [],
+                                 "video_id": pre.get("video_id"), "prescheduled": True})
+        st_mod.save(state)
+    return {"status": "prescheduled", "video_id": pre.get("video_id")}
+
+
 def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -> dict:
     cfg = settings()
     state = st_mod.load()
@@ -230,6 +253,9 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         log("[run] paused via Telegram (/resume to continue)")
         return {"status": "paused"}
     import os
+    pre = prescheduled_today(state, dry_run)
+    if pre:
+        return pre
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not dry_run and any(
             h.get("created_at", "")[:10] == checks.utcnow().strftime("%Y-%m-%d") for h in state["history"]):
         log("[run] a video was already made today; backup schedule does nothing")

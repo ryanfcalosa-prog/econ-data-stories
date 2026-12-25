@@ -15,6 +15,8 @@ Work in priority order; stop cleanly if the session runs out.
   motion style. They now sit in `queue/reserve/` and run only on a day when `queue/ready/` has nothing usable.
   Do not move them back; new items go in `queue/ready/`. Items with a `motion` key skip the cooldown/format
   rules in the daily run (only the weekly cap applies), so their order is the order you give them.
+  Finished videos uploaded ahead (private + publishAt) get `queue/scheduled/YYYY-MM-DD.json`
+  (`{video_id, title, publish_at}`, UTC date): the daily run then makes nothing that day and records it in history.
 - Input: `queue/candidates/latest.json` (refreshed Saturday 23:00 UTC by the `candidates` workflow).
   Each candidate is a story with `facts` computed in code. **Only these facts may be used.**
 - Top the queue up to 7 stories (one per day, Sun-Sat), plus 1 spare if the candidates allow.

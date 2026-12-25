@@ -1,0 +1,23 @@
+{
+ "title": "Keys on the Pad",
+ "format": "short",
+ "faces": false,
+ "youtube": {"title": "What If Your Keys Land on a Wireless Charger? #shorts", "description": "It checks before it charges.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#tech"], "tags": ["how wireless charging works", "wireless charger", "qi charging", "molipedia"]},
+ "scenes": [
+  {"template": "hook", "bg": "living_room", "hero": "key", "title": ["KEYS ON", "THE PAD"], "narration": "Drop your keys on a wireless charger, and a well-designed pad is built to notice."},
+  {"template": "wc_talk", "bg": "living_room", "chapter": "CHECKING", "title": ["ANYONE", "THERE?"], "narration": "Belkin says the pad's coil first sends out a signal, checking for a phone before charging.", "source": "Belkin"},
+  {"template": "wc_pad", "bg": "living_room", "chapter": "FOUND ONE", "title": ["CHARGING", "STARTS"], "narration": "Only when it senses a phone does electromagnetic induction begin, Belkin says, and charging starts.", "source": "Belkin"},
+  {"template": "wc_metal", "bg": "living_room", "chapter": "METAL", "title": ["STRAY", "METAL"], "mode": "coin", "narration": "Wikipedia says Qi added foreign object detection, to stop nearby metal from heating up.", "source": "Wikipedia"},
+  {"template": "wc_talk", "bg": "living_room", "chapter": "TALKING BACK", "title": ["THE PHONE", "TALKS"], "mode": "talk", "narration": "The phone talks back. The Wireless Power Consortium says it sends control signals to the pad.", "source": "Wireless Power Consortium"},
+  {"template": "wc_metal", "bg": "living_room", "chapter": "NOT KEYS", "title": ["CHECK", "FIRST"], "narration": "So the pad doesn't push power at whatever lands on it. It checks and listens first.", "source": "Belkin / Wireless Power Consortium"},
+  {"template": "wc_talk", "bg": "living_room", "chapter": "ALL DONE", "title": ["SWITCH", "OFF"], "mode": "stop", "narration": "And when the battery is full, the phone must be able to shut the pad down.", "source": "Wireless Power Consortium"},
+  {"template": "outro", "bg": "living_room", "hero": "mobile_phone", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wonders why your phone must sit in the right spot. Full video below."}
+ ],
+ "claims": [
+  {"claim": "A transmitter coil in the charging base sends out a signal.", "scene": 2, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
+  {"claim": "When it senses one, electromagnetic induction begins.", "scene": 3, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
+  {"claim": "foreign object detection to prevent heating of metal objects near transmitter", "scene": 4, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"},
+  {"claim": "The phone, therefore, needs to send control signals to the charging station.", "scene": 5, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
+  {"claim": "For energy-efficient power transfer the phone must be able to shut down the transmitter when the battery is full.", "scene": 7, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"}
+ ]
+}

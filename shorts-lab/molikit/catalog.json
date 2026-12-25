@@ -4077,6 +4077,138 @@
    },
    "custom": true
   },
+  "wc_pad": {
+   "desc": "Wireless charger: a big phone and a round charging pad. mode cable: the phone with a charging cable plugged into its bottom, the cable wiggling. mode pad (default): the phone lies on the glowing pad and its battery bar fills. mode side: the phone sits off to one side of the pad, battery not filling, a red X blinking. mode lift: the phone hovers above the pad with a growing gap arrow and the glow fading. mode car: an electric car parked over a flat charging pad in the ground, purple field lines rising. mode cat: the same car while a cat walks underneath.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_coils": {
+   "desc": "Wireless charger: a large cutaway with two flat copper coils, one in the phone above and one in the pad below. mode pair (default): the two coils stacked, both glowing gently. mode field: blue dashed field loops run from the bottom coil up through the top coil. mode far: the top coil drifts far up and only faint field lines reach it. mode offset: the top coil slides sideways so it only half covers the bottom one. mode flat: one big flat spiral coil seen from above with current dots circling it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_ac": {
+   "desc": "Wireless charger: the current in the pad coil. mode wave (default): a big wave scrolling left to right, a dot riding it up and down, plus and minus swapping. mode poles: the pad coil seen side-on as an electromagnet with big N and S letters that swap ends over and over while field arrows flip direction.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_induce": {
+   "desc": "Wireless charger: the phone coil catching the changing field. mode flow (default): orange electrons race around the big phone coil while blue field lines pulse through its middle, switching direction. mode still: the same coil under a steady field that does not change, the electrons sitting still. mode meter: a big dial needle wired to the coil swinging left and right as the field changes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_rect": {
+   "desc": "Wireless charger: inside the phone, a big rectifier box. mode gate (default): back-and-forth current dots arrive on the left; a one-way gate arrow lets dots through only in one direction, the others bounce back. mode out: a smooth one-way stream flows from the box into a big battery that fills.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_brush": {
+   "desc": "Wireless charger: an electric toothbrush and its base. mode peg (default): a cutaway of the base with a coil around an iron peg poking up into the hollow bottom of the brush, which has its own coil; magnetism glows along the peg. mode wet: the brush on its base by a sink with water drops falling and no metal contacts showing. mode transformer: a classic transformer, two coils on an iron ring, that splits apart into a base half and a brush half.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_magnet": {
+   "desc": "Wireless charger: alignment magnets. mode snap (default): a phone slides toward a puck-shaped charger and snaps into the center, a ring of small magnets glowing. mode ring: a close-up of the charging coil with a ring of red and blue magnet blocks around it, pulsing.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_talk": {
+   "desc": "Wireless charger: phone and pad signalling. mode ping (default): an empty pad sends out small test pulses, then a phone lands and the pad lights up. mode talk: the phone on the pad sends little green message bubbles down into the pad. mode stop: the phone battery reads full and the pad rings fade out to off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_loss": {
+   "desc": "Wireless charger: where energy goes. mode leak (default): a wide orange energy arrow leaves the pad, a thick share curls into the phone battery and thinner gray arrows peel off and fade away. mode close: two coils pressed close together with tight field lines and almost no stray arrows, beside two coils far apart with field lines spilling out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_metal": {
+   "desc": "Wireless charger: stray metal on the pad. mode keys (default): a ring of keys drops onto the pad, which flashes a warning and stops sending power. mode coin: a big coin sits on the pad between the coils with faint red heat waves, then a sensor eye spots it and the field switches off.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "wc_history": {
+   "desc": "Wireless charger: an old-time laboratory with a tall coil on a wooden stand, sparks crackling at its top and a glowing bulb nearby with no wire to it, and a big year from field a if given.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "zp_parts": {
    "desc": "Zippers: a whole zipper lying across the scene: two strips of fabric tape, the two rows of teeth along their edges, the slider with its pull tab, two small top stops at the right end and one bottom stop at the left end. On a loop the slider runs right, meshing the teeth behind it, then back left, opening them; the part named in field a glows. mode separating: the left end shows a jacket-style separating zipper: the insertion pin on the lower half slides into the pin box on the upper half before the slider moves.",
    "fields": {

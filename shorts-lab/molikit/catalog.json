@@ -3934,6 +3934,42 @@
    },
    "custom": true
   },
+  "vc_rug": {
+   "desc": "Vacuum cleaner opening: an upright vacuum glides back and forth over a striped rug; crumbs in its path lift and vanish up the nozzle. mode push: big blue air arrows from the room point INTO the nozzle (the room air does the pushing), with a red \"?\" on a fake pulling hand-arrow crossed out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_press": {
+   "desc": "Vacuum cleaner: air pressure. A light paper scrap floats in the middle of a room full of jiggling blue air dots; equal arrows press on it from every side, so it stays put. mode break: the right side empties out (a red low-pressure zone), the arrows on the left grow, and the scrap and the nearby dots are shoved right into the gap.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "vc_gauge": {
+   "desc": "Vacuum cleaner: not a true vacuum. Three round dials without numbers: ROOM (needle high), INSIDE THE VACUUM (needle a little lower, trembling), and a grey TRUE VACUUM dial with the needle on empty, crossed out with a red X.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "wm_load": {
    "desc": "Washer: a front-loading washer; a white shirt with a green grass stain flies in an arc into the open door. mode spin: the door is shut and the drum turns with clothes inside; clean: the shirt comes back out with no stain.",
    "fields": {

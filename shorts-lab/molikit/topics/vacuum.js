@@ -138,4 +138,72 @@
       return out(p, s, tl, L, 'living_room');
     },
   };
+  // ================================================================ vc_rug  (opening: what the first sentence says)
+  T.vc_rug = {
+    custom: true,
+    desc: 'Vacuum cleaner opening: an upright vacuum glides back and forth over a striped rug; crumbs in its path lift and vanish up the nozzle. mode push: big blue air arrows from the room point INTO the nozzle (the room air does the pushing), with a red "?" on a fake pulling hand-arrow crossed out.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const push = p.mode === 'push', vx = 880 + 330 * Math.sin(t * 0.55), tilt = 4 * Math.cos(t * 0.55);
+      let s = vcDrift(t, 6);
+      s += `<rect x="60" y="470" width="1640" height="90" rx="20" fill="#B5838D" stroke="${INK}" stroke-width="6"/>`;
+      for (let i = 0; i < 16; i++) s += `<rect x="${90 + i * 102}" y="478" width="48" height="74" fill="#9D6B76" opacity="0.6"/>`;
+      // crumbs: the ones the head has passed are gone; the others wait, the nearest lift toward the nozzle
+      for (let i = 0; i < 26; i++) {
+        const cx = 120 + i * 60 + 10 * rnd(i), dist = cx - vx, near = Math.abs(dist) < 140;
+        const gone = ((Math.floor((t * 0.55 + Math.PI / 2) / Math.PI) + (i % 3)) % 2 === 0) && Math.abs(dist) > 140 && rnd(i + 40) > 0.4;
+        if (gone) continue;
+        const lift = near ? (1 - Math.abs(dist) / 140) : 0, x = cx - dist * lift * 0.8, y = 462 - 70 * lift;
+        s += `<rect x="${x - 7}" y="${y - 6}" width="${12 + 6 * rnd(i + 3)}" height="${9 + 4 * rnd(i + 5)}" rx="3" fill="${VC_DU}" stroke="${INK}" stroke-width="2" opacity="${1 - 0.8 * lift}" transform="rotate(${t * 90 * lift + i * 20} ${x} ${y})"/>`;
+      }
+      // upright vacuum: head on the rug, body + handle
+      s += `<g transform="translate(${vx} 0) rotate(${tilt} 0 460) translate(0 460) scale(1.3) translate(0 -460)"><rect x="-130" y="400" width="260" height="66" rx="22" fill="#E03131" stroke="${INK}" stroke-width="7"/><rect x="-110" y="452" width="220" height="16" rx="8" fill="#343A40"/>
+        <rect x="-50" y="170" width="100" height="240" rx="40" fill="#FA5252" stroke="${INK}" stroke-width="7"/><rect x="-30" y="200" width="60" height="120" rx="24" fill="#FFE3E3" stroke="${INK}" stroke-width="4"/>
+        <path d="M0,170 L30,110" stroke="${INK}" stroke-width="16" stroke-linecap="round"/><rect x="0" y="84" width="70" height="34" rx="16" fill="#343A40" transform="rotate(-20 35 101)"/></g>`;
+      if (push) {
+        for (let i = 0; i < 5; i++) { const a = -0.5 - i * 0.5, kk = (t * 0.9 + i / 5) % 1, r = 360 - 220 * kk, x = vx + r * Math.cos(a) * 1.2, y = 430 + r * Math.sin(a) * 0.9; s += `<path d="M-30,-18 L18,0 L-30,18 Z" fill="${VC_B}" stroke="${INK}" stroke-width="4" transform="translate(${x} ${y}) rotate(${a * 57.3 + 180}) scale(1.6)"/>`; }
+        s += `<g transform="translate(${vx} 120)" opacity="${eo(seg(tl, 0.8, 1.2))}"><text y="20" text-anchor="middle" font-weight="900" font-size="120" fill="${VC_R}" stroke="${INK}" stroke-width="10" paint-order="stroke">?</text></g>`;
+      }
+      s += lab(260, 112, p.a, seg(tl, 0.6, 1.1), VC_D) + lab(1500, 112, p.b, seg(tl, 1.1, 1.6), VC_R);
+      return out(p, s, tl, L, 'living_room');
+    },
+  };
+
+  // ================================================================ vc_press  (air presses on everything)
+  T.vc_press = {
+    custom: true,
+    desc: 'Vacuum cleaner: air pressure. A light paper scrap floats in the middle of a room full of jiggling blue air dots; equal arrows press on it from every side, so it stays put. mode break: the right side empties out (a red low-pressure zone), the arrows on the left grow, and the scrap and the nearby dots are shoved right into the gap.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const br = p.mode === 'break', k = br ? eo(seg(tl, 0.15, 0.9)) : 0, push = br ? ((t * 0.35) % 1) : 0;
+      let s = '';
+      if (br) s += `<rect x="1000" y="80" width="700" height="440" rx="60" fill="#FFE3E3" stroke="${VC_R}" stroke-width="6" stroke-dasharray="18 12" opacity="${0.4 + 0.6 * k}"/>`;
+      s += air(80, 90, 900, 420, 1, t, 41, VC_B, br ? 160 * k : 0) + air(1000, 90, 700, 420, 1 - 0.8 * k, t, 61);
+      const px = 880 + (br ? 520 * eio(push) : 12 * Math.sin(t * 2)), py = 300 + 10 * Math.sin(t * 1.7);
+      s += `<g transform="translate(${px} ${py}) rotate(${br ? push * 200 : 6 * Math.sin(t * 1.3)})"><path d="M-70,-50 L60,-60 L75,45 L-60,58 Z" fill="#FFF9DB" stroke="${INK}" stroke-width="6"/><path d="M-40,-20 h70 M-40,5 h80 M-40,30 h50" stroke="#CED4DA" stroke-width="6"/></g>`;
+      const arr = (ang, len, col) => `<g transform="translate(${px} ${py}) rotate(${ang})"><path d="M${-150 - len},0 L-120,0" stroke="${col}" stroke-width="18" stroke-linecap="round"/><path d="M-130,-26 L-96,0 L-130,26 Z" fill="${col}" stroke="${INK}" stroke-width="4"/></g>`;
+      const pulse = 10 * Math.sin(t * 4);
+      [0, 90, 180, 270].forEach(a => { const right = a === 180, left = a === 0; const len = br ? (left ? 80 + 60 * k : right ? 60 * (1 - k) : 40) : 50 + pulse; if (len > 4) s += arr(a, len, left && br ? VC_D : VC_B); });
+      s += lab(300, 112, p.a || (br ? 'more push' : 'equal on all sides'), seg(tl, 0.6, 1.1), VC_D) + lab(1350, 112, p.b || (br ? 'low pressure' : ''), seg(tl, 1.1, 1.6), VC_R);
+      return out(p, s, tl, L, 'living_room');
+    },
+  };
+
+  // ================================================================ vc_gauge  (lower, not zero)
+  T.vc_gauge = {
+    custom: true,
+    desc: 'Vacuum cleaner: not a true vacuum. Three round dials without numbers: ROOM (needle high), INSIDE THE VACUUM (needle a little lower, trembling), and a grey TRUE VACUUM dial with the needle on empty, crossed out with a red X.',
+    fields: F,
+    draw(p, tl, d, t, L) {
+      const dial = (x, lab0, frac, col, ghost) => { const a = -210 + 240 * frac, r = 150; let g = `<g transform="translate(${x} 310)" opacity="${ghost ? 0.55 : 1}"><circle r="${r}" fill="#FFF" stroke="${INK}" stroke-width="8"/>`;
+        for (let i = 0; i <= 8; i++) { const aa = (-210 + i * 30) / 57.3; g += `<line x1="${(r - 14) * Math.cos(aa)}" y1="${(r - 14) * Math.sin(aa)}" x2="${(r - 36) * Math.cos(aa)}" y2="${(r - 36) * Math.sin(aa)}" stroke="${INK}" stroke-width="6"/>`; }
+        g += `<path d="M0,0 L${(r - 30) * Math.cos(a / 57.3)},${(r - 30) * Math.sin(a / 57.3)}" stroke="${col}" stroke-width="12" stroke-linecap="round"/><circle r="16" fill="${INK}"/></g>`;
+        return g + small(x, 520, lab0, 34, ghost ? VC_K : INK); };
+      const k = eo(seg(tl, 0.2, 1.0));
+      let s = dial(380, 'ROOM', 0.85 + 0.01 * Math.sin(t * 3), VC_B) + dial(880, 'INSIDE', 0.85 - 0.22 * k + 0.02 * Math.sin(t * 6), VC_R) + dial(1380, 'TRUE VACUUM', 0, VC_K, true);
+      const x = eb(seg(tl, 0.9, 1.4)); if (x > 0) s += `<g transform="translate(1380 310) scale(${x})" stroke="${VC_R}" stroke-width="22" stroke-linecap="round"><path d="M-110,-110 L110,110 M110,-110 L-110,110"/></g>`;
+      s += vcDrift(t, 6) + (MK.SHOT && !MK.HIDE_TITLE ? '' : lab(880, 70, p.a || 'lower, not empty', MK.SHOT ? 1 : seg(tl, 0.6, 1.1), VC_R));
+      return out(p, s, tl, L, 'living_room');
+    },
+  };
 })(MK);

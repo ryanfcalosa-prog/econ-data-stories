@@ -1,0 +1,419 @@
+{
+ "title": "Vacuum style sample",
+ "format": "long",
+ "faces": false,
+ "lean": true,
+ "youtube": {
+  "title": "STYLE SAMPLE - not for upload",
+  "description": "",
+  "hashtags": [],
+  "tags": []
+ },
+ "scenes": [
+  {
+   "template": "vc_rug",
+   "bg": "living_room",
+   "title": [
+    "WHO IS",
+    "PULLING?"
+   ],
+   "narration": "Push a vacuum over a rug and crumbs vanish up the nozzle, as if the machine is pulling them in.",
+   "shots": [
+    [
+     880,
+     330,
+     1.15
+    ],
+    [
+     880,
+     430,
+     1.8
+    ]
+   ],
+   "chapter": "THE TWIST"
+  },
+  {
+   "template": "vc_rug",
+   "mode": "push",
+   "bg": "living_room",
+   "title": [
+    "NOTHING",
+    "PULLS"
+   ],
+   "narration": "But here's the twist: nothing inside is really pulling.",
+   "a": "room air",
+   "b": "no pulling",
+   "shots": [
+    [
+     880,
+     340,
+     1.35
+    ]
+   ],
+   "chapter": "THE TWIST"
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "LIKE A",
+    "STRAW"
+   ],
+   "narration": "Cosmos says the simplest way to understand a vacuum cleaner is to think of it like a drinking straw.",
+   "source": "Cosmos",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     880,
+     330,
+     1.7
+    ]
+   ]
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "PRESSURE",
+    "DROP"
+   ],
+   "narration": "HowStuffWorks explains that when you sip, you create a pressure drop between the bottom of the straw and the top.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     190,
+     2.0
+    ],
+    [
+     880,
+     440,
+     1.8
+    ]
+   ]
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "PUSHED,",
+    "NOT PULLED"
+   ],
+   "narration": "With more pressure at the bottom than the top, it says, the soda is pushed up to your mouth. Your mouth lowers the pressure; the air outside does the pushing.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     420,
+     240,
+     1.7
+    ],
+    [
+     880,
+     300,
+     1.8
+    ]
+   ]
+  },
+  {
+   "template": "vc_press",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "AIR",
+    "PRESSES"
+   ],
+   "narration": "The air around us is always pressing on everything. Normally it presses equally on all sides, so nothing moves.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     880,
+     300,
+     1.8
+    ]
+   ]
+  },
+  {
+   "template": "vc_press",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "BALANCE",
+    "BROKEN"
+   ],
+   "narration": "Lower the pressure in one spot and the balance breaks. The higher pressure outside shoves air, and anything light in it, toward the low spot.",
+   "source": "HowStuffWorks / Cosmos",
+   "mode": "break",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     1250,
+     300,
+     1.6
+    ]
+   ]
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "NEGATIVE",
+    "PRESSURE"
+   ],
+   "mode": "vac",
+   "narration": "A vacuum cleaner does the same thing. Cosmos says it creates a negative pressure inside, which causes a flow of air into it.",
+   "source": "Cosmos",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     900,
+     360,
+     1.7
+    ]
+   ]
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "ALONG FOR",
+    "THE RIDE"
+   ],
+   "mode": "vac",
+   "narration": "So the crumbs aren't pulled in. They ride in on a rush of room air that's being pushed toward the lower pressure inside.",
+   "source": "Cosmos / Reviewed",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     880,
+     430,
+     2.0
+    ],
+    [
+     1180,
+     220,
+     1.5
+    ]
+   ]
+  },
+  {
+   "template": "vc_gauge",
+   "bg": "living_room",
+   "chapter": "THE STRAW TRICK",
+   "title": [
+    "NOT A REAL",
+    "VACUUM"
+   ],
+   "narration": "And despite the name, there's no true vacuum in there. Explain that Stuff says there's a difference in air pressure, but nowhere an absolute vacuum.",
+   "source": "Explain that Stuff",
+   "shots": [
+    [
+     880,
+     300,
+     1.1
+    ],
+    [
+     880,
+     360,
+     1.9
+    ],
+    [
+     1380,
+     360,
+     1.8
+    ]
+   ]
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "THE FAN",
+   "title": [
+    "MOTOR",
+    "AND FAN"
+   ],
+   "narration": "So what lowers the pressure? HowStuffWorks says an electric motor turns a fan with angled blades, a bit like an airplane propeller.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     1080,
+     300,
+     1.9
+    ]
+   ]
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "THE FAN",
+   "title": [
+    "AIR",
+    "SHOVED OUT"
+   ],
+   "narration": "As the blades turn, HowStuffWorks says, they force air forward toward the exhaust port at the back of the machine.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     1420,
+     300,
+     1.7
+    ]
+   ]
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "THE FAN",
+   "title": [
+    "FEWER",
+    "MOLECULES"
+   ],
+   "narration": "That leaves fewer air molecules behind the fan. HowStuffWorks says the pressure there drops below the pressure outside the vacuum cleaner.",
+   "source": "HowStuffWorks",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     660,
+     300,
+     1.7
+    ],
+    [
+     200,
+     300,
+     1.6
+    ]
+   ]
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "THE FAN",
+   "title": [
+    "A PARTIAL",
+    "VACUUM"
+   ],
+   "narration": "It calls the result suction, a partial vacuum inside the cleaner. That's the low spot the room air rushes toward.",
+   "source": "HowStuffWorks",
+   "mode": "ports",
+   "shots": [
+    [
+     880,
+     300,
+     1.0
+    ],
+    [
+     400,
+     330,
+     1.8
+    ]
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The simplest way to explain how the vacuum cleaner can suck up debris is to think of it like a straw.",
+   "scene": 3,
+   "url": "https://cosmosmagazine.com/technology/how-do-vacuum-cleaners-work",
+   "source": "Cosmos"
+  },
+  {
+   "claim": "Sucking the soda up causes a pressure drop between the bottom of the straw and the top of the straw.",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "With greater fluid pressure at the bottom than the top, the soda is pushed up to your mouth.",
+   "scene": 5,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "a vacuum cleaner creates a negative pressure inside, which causes a flow of air into it.",
+   "scene": 7,
+   "url": "https://cosmosmagazine.com/technology/how-do-vacuum-cleaners-work",
+   "source": "Cosmos"
+  },
+  {
+   "claim": "Air rushes in the intake port just as rapidly to replace the lost air.",
+   "scene": 9,
+   "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work",
+   "source": "Reviewed"
+  },
+  {
+   "claim": "There is a difference in air pressure, but nowhere is there is an absolute vacuum.",
+   "scene": 10,
+   "url": "https://explainthatstuff.com/vacuumcleaner.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The motor is attached to the fan, which has angled blades (like an airplane propeller).",
+   "scene": 11,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "As the fan blades turn, they force air forward, toward the exhaust port",
+   "scene": 12,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The pressure level in the area behind the fan drops below the pressure level outside the vacuum cleaner",
+   "scene": 13,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This creates suction, a partial vacuum, inside the vacuum cleaner.",
+   "scene": 14,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "sample": true
+}

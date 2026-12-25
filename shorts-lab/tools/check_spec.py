@@ -109,11 +109,12 @@ def check(spec, fmt="short"):
         if isinstance(v, str) and len(v) > n:
             errs.append(f"{where}: '{v}' is {len(v)} characters, max {n}")
 
-    if not lim["scenes"][0] <= len(sc) <= lim["scenes"][1]:
+    sample = bool(spec.get("sample"))   # a style sample: a cut of a video, not a whole upload (length/hook/outro rules off)
+    if not sample and not lim["scenes"][0] <= len(sc) <= lim["scenes"][1]:
         errs.append(f"need {lim['scenes'][0]}-{lim['scenes'][1]} scenes, got {len(sc)}")
-    if sc and sc[0].get("template") != "hook":
+    if not sample and sc and sc[0].get("template") != "hook":
         errs.append("scene 1 must use the hook template")
-    if sc and sc[-1].get("template") != "outro":
+    if not sample and sc and sc[-1].get("template") != "outro":
         errs.append("the last scene must use the outro template")
     total_words = 0
     for i, s in enumerate(sc, 1):
@@ -131,7 +132,7 @@ def check(spec, fmt="short"):
             errs.append(f"{w}: narration has {nw} words, max 34 per scene (split the scene)")
         fields = T[tp]["fields"]
         for k in s:
-            if k not in fields and k not in ("template", "narration", "source", "chapter", "notes"):
+            if k not in fields and k not in ("template", "narration", "source", "chapter", "notes", "shots"):
                 errs.append(f"{w}: field '{k}' is not used by template {tp}")
         for k, typ in fields.items():
             v = s.get(k)
@@ -209,7 +210,7 @@ def check(spec, fmt="short"):
         if tp == "inside" and not 1 <= len(s.get("groups") or []) <= 2:
             errs.append(f"{w}: inside needs 1-2 groups")
     secs = total_words / WORDS_PER_SEC + 3.5
-    if not lim["secs"][0] <= secs <= lim["secs"][1]:
+    if not sample and not lim["secs"][0] <= secs <= lim["secs"][1]:
         errs.append(f"narration is {total_words} words (~{secs:.0f} s); aim for {int((lim['secs'][0] - 3.5) * WORDS_PER_SEC)}-{int((lim['secs'][1] - 3.5) * WORDS_PER_SEC)} words")
     # every number that is said must come from a claim with a source
     claims = spec.get("claims") or []
@@ -243,7 +244,7 @@ def check(spec, fmt="short"):
     yt = spec.get("youtube") or {}
     if not yt.get("title") or len(yt.get("title", "")) > 90:
         errs.append("youtube.title missing or over 90 characters")
-    if not yt.get("description"):
+    if not yt.get("description") and not sample:
         errs.append("youtube.description missing")
     # fake numbers: placeholder units or 0/1 values only there to fill a widget
     for i, s in enumerate(sc, 1):

@@ -17,17 +17,31 @@
     const tpl = MK.TEMPLATES[p.template];
     MK.SCENE_K = d > 0 ? Math.min(1, Math.max(0, tl / d)) : 0;
     MK.SCENE_TL = tl;   // scene progress, for camera moves
+    // shots: a list of [x, y, zoom] framings of the wide stage, cut through evenly over the scene, so a new picture
+    // shows every few seconds without new drawing. spec.lean: title and chapter pill only on the first framing.
+    const shots = (L.name === 'long' && Array.isArray(p.shots) && p.shots.length) ? p.shots : null;
+    if (shots) {
+      const nb = shots.length, b = Math.min(nb - 1, Math.floor((d > 0 ? tl / d : 0) * nb)), t0 = b * d / nb;
+      MK.SHOT = { cur: shots[b], prev: shots[Math.max(0, b - 1)], k: b ? clamp((tl - t0) / 0.45) : 1, kb: clamp((tl - t0) / (d / nb)), b };
+    } else MK.SHOT = null;
+    MK.HIDE_TITLE = !!(spec.lean && MK.SHOT && MK.SHOT.b > 0);
     const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
     const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
     const bgName = p.bg || r.bg || 'kitchen';
     const bg = (MK.BG[bgName] || MK.BG.kitchen).draw(L, t, p);
     const st = L.stage;
     let s = bg + `<g transform="translate(${st.x} ${st.y}) scale(${st.s})">${r.stage}</g>`;
-    s += MK.pill(L, S.chapters[i], p.chapter, seg(tl, 0, 0.3)) + (r.over || '');
+    s += (MK.HIDE_TITLE ? '' : MK.pill(L, S.chapters[i], p.chapter, seg(tl, 0, 0.3))) + (r.over || '');
     return { s, noText: r.noText };
   }
   // slow camera for the wide stage in long videos: a gentle push-in plus a sideways sway, so no scene is a still frame
   MK.wideCam = (inner) => {
+    if (MK.SHOT) {
+      const { cur, prev, k, kb } = MK.SHOT, e = eio(k), tl = MK.SCENE_TL || 0;
+      const fx = prev[0] + (cur[0] - prev[0]) * e, fy = prev[1] + (cur[1] - prev[1]) * e, z0 = prev[2] || 1, z1 = cur[2] || 1;
+      const z = (z0 + (z1 - z0) * e) * (1 + 0.04 * kb), dx = 14 * Math.sin(tl * 0.9), dy = 5 * Math.sin(tl * 0.6 + 1);
+      return `<g transform="translate(${960 + dx} ${462 + dy}) scale(${z}) translate(${-fx} ${-fy})">${inner}</g>`;
+    }
     const tl = MK.SCENE_TL || 0, z = 1 + 0.025 * (MK.SCENE_K || 0), dx = 22 * Math.sin(tl * 0.9), dy = -6 + 6 * Math.sin(tl * 0.6 + 1);
     return `<g transform="translate(${960 + dx} ${462 + dy}) scale(${z}) translate(-880 -200)">${inner}</g>`;
   };
@@ -51,6 +65,7 @@
     const total = durs.reduce((a, b) => a + b, 0);
     if (!MK.CLEAN) s += `<rect x="0" y="0" width="${L.W}" height="10" fill="#FFF" opacity="0.6"/><rect x="0" y="0" width="${L.W * clamp(t / total)}" height="10" fill="#FF8A1F"/>`;
     document.getElementById('dyn').innerHTML = s;
+    if (MK.SHOT) document.querySelectorAll('#dyn [data-k="label"], #dyn [data-k="widget"]').forEach(e => { const el = e.dataset.k === 'label' ? e.parentNode : e, r = el.getBoundingClientRect(); if (r.left < 40 || r.right > L.W - 40 || r.top < 20 || r.bottom > L.caption.y - 70) el.remove(); });
     // clean mode (thumbnails): drop the scene title and chapter pill too
     if (MK.CLEAN) document.querySelectorAll('#dyn [data-k="title"], #dyn [data-k="pill"], #dyn [data-k="label"]').forEach(e => (e.dataset.k === 'title' ? e : e.parentNode).remove());
     const n = Object.keys(MK.DEFS).length;

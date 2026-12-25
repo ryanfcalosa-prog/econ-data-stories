@@ -19,7 +19,7 @@
   }
   // big outlined title; shrinks itself to fit the layout width
   function title(L, lines, k, o = {}) {
-    if (k <= 0 || !lines || !lines.length) return '';
+    if (k <= 0 || !lines || !lines.length || MK.HIDE_TITLE) return '';
     let size = o.size || L.titleSize;
     const maxW = L.titleMaxW;
     const widest = Math.max(...lines.map(l => textW(l, size)));

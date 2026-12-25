@@ -411,7 +411,14 @@
     "THE SLINGER"
    ],
    "narration": "Many use a ring on the outdoor fan that picks up that water and flings it onto the hot outside coil. It evaporates there, helping the coil shed heat.",
-   "source": "US Patent 6,067,812"
+   "source": "US Patent 6,067,812",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_slinger",
@@ -421,7 +428,14 @@
     "ON PURPOSE"
    ],
    "narration": "It disposes of the water at the same time. Your AC is sweating on itself, on purpose. Whatever it doesn't use can drip out the back.",
-   "source": "US Patent 6,067,812"
+   "source": "US Patent 6,067,812",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "ac_drop",
@@ -641,7 +655,7 @@
    "source": "National Weather Service, Heat Index"
   },
   {
-   "claim": "Heat index at 100\u00b0F and 55% relative humidity is 124\u00b0F, in shade; difference 28\u00b0F.",
+   "claim": "Heat index at 100\u00b0F and 55% relative humidity is 124\u00b0F, in shade.",
    "scene": 12,
    "url": "https://www.weather.gov/ama/heatindex",
    "source": "National Weather Service, Heat Index"

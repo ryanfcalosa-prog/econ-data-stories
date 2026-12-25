@@ -7,10 +7,11 @@
   function wide(L, inner) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = MK.PANSCALE || 0.86, view = L.W / s, room = WS.w - view, tl = MK.SCENE_TL || 0;
-    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + 0.03 * Math.sin(tl * 0.9)) * room : room / 2 + 18 * Math.sin(tl * 0.9))
+    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + Math.min(0.08, 60 / room) * Math.sin(tl * 1.1)) * room : room / 2 + 45 * Math.sin(tl * 1.1))
       : room * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     const y = 520 + (0.86 - s) * WS.h / 2;
-    return `<g data-pan="1" transform="translate(0 ${y}) scale(${s}) translate(${-pan} 0)">${inner}</g>`;
+    const zs = MK.PANFIX !== null && MK.PANFIX !== undefined ? s * (1 + 0.03 * Math.sin(tl * 1.4)) : s;
+    return `<g data-pan="1" transform="translate(0 ${y}) scale(${zs}) translate(${-pan} 0)">${inner}</g>`;
   }
   const lab = (x, y, text, k = 1, col = INK, size = 34) => {
     if (k <= 0 || !text) return '';

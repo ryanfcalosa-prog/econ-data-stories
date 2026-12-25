@@ -2,20 +2,119 @@
  "title": "It Does Not Suck",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Your Vacuum Doesn't Actually Suck #shorts", "description": "The room air does the pushing.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how vacuum cleaners work", "vacuum cleaner", "air pressure", "molipedia"]},
+ "youtube": {
+  "title": "Your Vacuum Doesn't Actually Suck #shorts",
+  "description": "The room air does the pushing.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
+  ],
+  "tags": [
+   "how vacuum cleaners work",
+   "vacuum cleaner",
+   "air pressure",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "broom", "title": ["IT DOESN'T", "SUCK"], "narration": "Your vacuum cleaner doesn't actually suck anything up. The dirt is pushed in by the air in your room. Here's how that works."},
-  {"template": "vc_fan", "bg": "living_room", "chapter": "THE FAN", "title": ["LOW", "PRESSURE"], "narration": "HowStuffWorks says the motor spins a fan that forces air toward the exhaust, so the pressure behind the fan drops below the pressure outside.", "source": "HowStuffWorks"},
-  {"template": "vc_straw", "bg": "living_room", "chapter": "THE STRAW", "title": ["PUSHED", "UP"], "narration": "Think of a straw. HowStuffWorks says that with greater pressure at the bottom than the top, the soda is pushed up to your mouth.", "source": "HowStuffWorks"},
-  {"template": "vc_straw", "bg": "living_room", "chapter": "THE PUSH", "title": ["ALONG FOR", "THE RIDE"], "mode": "vac", "narration": "A vacuum works the same way. Cosmos says the negative pressure inside causes a flow of air into it, and the crumbs ride along.", "source": "Cosmos"},
-  {"template": "vc_fan", "bg": "living_room", "chapter": "NO REAL VACUUM", "title": ["JUST LESS", "AIR"], "narration": "And there's no true vacuum inside. Explain that Stuff says there's only a difference in air pressure, never an absolute vacuum.", "source": "Explain that Stuff"},
-  {"template": "outro", "bg": "living_room", "hero": "broom", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why your vacuum gets weaker the longer you clean. Full video below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "broom",
+   "title": [
+    "IT DOESN'T",
+    "SUCK"
+   ],
+   "narration": "Your vacuum cleaner doesn't actually suck anything up. The dirt is pushed in by the air in your room. Here's how that works."
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "THE FAN",
+   "title": [
+    "LOW",
+    "PRESSURE"
+   ],
+   "narration": "HowStuffWorks says the motor spins a fan that forces air toward the exhaust, so the pressure behind the fan drops below the pressure outside.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE STRAW",
+   "title": [
+    "PUSHED",
+    "UP"
+   ],
+   "narration": "Think of a straw. HowStuffWorks says that with greater pressure at the bottom than the top, the soda is pushed up to your mouth.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "vc_straw",
+   "bg": "living_room",
+   "chapter": "THE PUSH",
+   "title": [
+    "ALONG FOR",
+    "THE RIDE"
+   ],
+   "mode": "vac",
+   "narration": "A vacuum works the same way. Cosmos says the negative pressure inside causes a flow of air into it, and the crumbs ride along.",
+   "source": "Cosmos"
+  },
+  {
+   "template": "vc_fan",
+   "bg": "living_room",
+   "chapter": "NO REAL VACUUM",
+   "title": [
+    "JUST LESS",
+    "AIR"
+   ],
+   "narration": "And there's no true vacuum inside. Explain that Stuff says there's only a difference in air pressure, never an absolute vacuum.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "broom",
+   "title": [
+    "WHY DOES IT",
+    "GET WEAKER?"
+   ],
+   "narration": "So the room air does the pushing. But why does a vacuum get weaker the longer you clean? The full video explains."
+  }
  ],
  "claims": [
-  {"claim": "As the fan blades turn, they force air forward, toward the exhaust port", "scene": 2, "url": "https://home.howstuffworks.com/vacuum-cleaner.htm", "source": "HowStuffWorks"},
-  {"claim": "The pressure level in the area behind the fan drops below the pressure level outside the vacuum cleaner", "scene": 2, "url": "https://home.howstuffworks.com/vacuum-cleaner.htm", "source": "HowStuffWorks"},
-  {"claim": "With greater fluid pressure at the bottom than the top, the soda is pushed up to your mouth.", "scene": 3, "url": "https://home.howstuffworks.com/vacuum-cleaner.htm", "source": "HowStuffWorks"},
-  {"claim": "a vacuum cleaner creates a negative pressure inside, which causes a flow of air into it.", "scene": 4, "url": "https://cosmosmagazine.com/technology/how-do-vacuum-cleaners-work", "source": "Cosmos"},
-  {"claim": "There is a difference in air pressure, but nowhere is there is an absolute vacuum.", "scene": 5, "url": "https://explainthatstuff.com/vacuumcleaner.html", "source": "Explain that Stuff"}
- ]
+  {
+   "claim": "As the fan blades turn, they force air forward, toward the exhaust port",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The pressure level in the area behind the fan drops below the pressure level outside the vacuum cleaner",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "With greater fluid pressure at the bottom than the top, the soda is pushed up to your mouth.",
+   "scene": 3,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "a vacuum cleaner creates a negative pressure inside, which causes a flow of air into it.",
+   "scene": 4,
+   "url": "https://cosmosmagazine.com/technology/how-do-vacuum-cleaners-work",
+   "source": "Cosmos"
+  },
+  {
+   "claim": "There is a difference in air pressure, but nowhere is there is an absolute vacuum.",
+   "scene": 5,
+   "url": "https://explainthatstuff.com/vacuumcleaner.html",
+   "source": "Explain that Stuff"
+  }
+ ],
+ "music": "lofi"
 }

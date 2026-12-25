@@ -2,20 +2,119 @@
  "title": "Losing Power",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Your Vacuum Gets Weaker #shorts", "description": "It is all about airflow.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#home"], "tags": ["how vacuum cleaners work", "vacuum cleaner", "air pressure", "molipedia"]},
+ "youtube": {
+  "title": "Why Your Vacuum Gets Weaker #shorts",
+  "description": "It is all about airflow.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#home"
+  ],
+  "tags": [
+   "how vacuum cleaners work",
+   "vacuum cleaner",
+   "air pressure",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "broom", "title": ["LOSING", "POWER?"], "narration": "Your vacuum feels strong with a fresh bag, then gets weaker and weaker as you clean. The motor isn't tired. The air is getting stuck."},
-  {"template": "vc_bag", "bg": "living_room", "chapter": "THE FILTER", "title": ["A BAG", "FILTER"], "narration": "HowStuffWorks says the bag is simply a filter that lets air pass through but keeps the dirt in.", "source": "HowStuffWorks"},
-  {"template": "vc_bag", "bg": "living_room", "chapter": "AIRFLOW", "title": ["FLOW IS", "EVERYTHING"], "narration": "Explain that Stuff says a vacuum only works well if it keeps a powerful airflow going the whole time.", "source": "Explain that Stuff"},
-  {"template": "vc_bag", "bg": "living_room", "chapter": "CLOGGED", "title": ["CHOKED", "BAG"], "mode": "full", "narration": "As the bag fills or the filter clogs, it says, airflow drops sharply and the cleaner stops picking up dust.", "source": "Explain that Stuff"},
-  {"template": "vc_cyclone", "bg": "living_room", "chapter": "NO BAG", "title": ["SPIN IT", "OUT"], "narration": "Bagless vacuums dodge this. Reviewed says the air spirals like a tiny cyclone that flings dirt to the edges, away from the airstream.", "source": "Reviewed"},
-  {"template": "outro", "bg": "living_room", "hero": "broom", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wants to know why a vacuum doesn't really suck at all. Full video below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "broom",
+   "title": [
+    "LOSING",
+    "POWER?"
+   ],
+   "narration": "Your vacuum feels strong with a fresh bag, then gets weaker and weaker as you clean. The motor isn't tired. The air is getting stuck."
+  },
+  {
+   "template": "vc_bag",
+   "bg": "living_room",
+   "chapter": "THE FILTER",
+   "title": [
+    "A BAG",
+    "FILTER"
+   ],
+   "narration": "HowStuffWorks says the bag is simply a filter that lets air pass through but keeps the dirt in.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "vc_bag",
+   "bg": "living_room",
+   "chapter": "AIRFLOW",
+   "title": [
+    "FLOW IS",
+    "EVERYTHING"
+   ],
+   "narration": "Explain that Stuff says a vacuum only works well if it keeps a powerful airflow going the whole time.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "vc_bag",
+   "bg": "living_room",
+   "chapter": "CLOGGED",
+   "title": [
+    "CHOKED",
+    "BAG"
+   ],
+   "mode": "full",
+   "narration": "As the bag fills or the filter clogs, it says, airflow drops sharply and the cleaner stops picking up dust.",
+   "source": "Explain that Stuff"
+  },
+  {
+   "template": "vc_cyclone",
+   "bg": "living_room",
+   "chapter": "NO BAG",
+   "title": [
+    "SPIN IT",
+    "OUT"
+   ],
+   "narration": "Bagless vacuums dodge this. Reviewed says the air spirals like a tiny cyclone that flings dirt to the edges, away from the airstream.",
+   "source": "Reviewed"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "broom",
+   "title": [
+    "DOES IT",
+    "REALLY SUCK?"
+   ],
+   "narration": "So airflow is everything. But does a vacuum really suck at all? The full video has a surprise."
+  }
  ],
  "claims": [
-  {"claim": "The vacuum cleaner bag is simply a filter that lets air pass through but keeps dirt in.", "scene": 2, "url": "https://home.howstuffworks.com/vacuum-cleaner.htm", "source": "HowStuffWorks"},
-  {"claim": "for a vacuum cleaner to work effectively, it has to maintain powerful airflow the whole time.", "scene": 3, "url": "https://explainthatstuff.com/vacuumcleaner.html", "source": "Explain that Stuff"},
-  {"claim": "If its bag is full or its filters are clogged up, its airflow will be dramatically reduced and it won't pick up dust.", "scene": 4, "url": "https://explainthatstuff.com/vacuumcleaner.html", "source": "Explain that Stuff"},
-  {"claim": "In these vacuums, the airstream spirals around inside the dirt container, like a tiny cyclone.", "scene": 5, "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work", "source": "Reviewed"},
-  {"claim": "The centrifugal force flings dirt to the outer edges of the container, away from the airstream.", "scene": 5, "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work", "source": "Reviewed"}
- ]
+  {
+   "claim": "The vacuum cleaner bag is simply a filter that lets air pass through but keeps dirt in.",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/vacuum-cleaner.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "for a vacuum cleaner to work effectively, it has to maintain powerful airflow the whole time.",
+   "scene": 3,
+   "url": "https://explainthatstuff.com/vacuumcleaner.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "If its bag is full or its filters are clogged up, its airflow will be dramatically reduced and it won't pick up dust.",
+   "scene": 4,
+   "url": "https://explainthatstuff.com/vacuumcleaner.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "In these vacuums, the airstream spirals around inside the dirt container, like a tiny cyclone.",
+   "scene": 5,
+   "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work",
+   "source": "Reviewed"
+  },
+  {
+   "claim": "The centrifugal force flings dirt to the outer edges of the container, away from the airstream.",
+   "scene": 5,
+   "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work",
+   "source": "Reviewed"
+  }
+ ],
+ "music": "lofi"
 }

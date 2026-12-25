@@ -1,139 +1,140 @@
 {
-  "title": "Why Glass Is Clear",
-  "format": "short",
-  "faces": false,
-  "youtube": {
-    "title": "Why Is Glass See-Through? #shorts",
-    "description": "Sand scatters light at its grain edges. Glass has no grains, and its electrons cannot absorb visible light.\n\nFull video: {LONG_URL}",
-    "hashtags": [
-      "#shorts",
-      "#science",
-      "#glass"
-    ],
-    "tags": [
-      "glass",
-      "why is glass transparent",
-      "tempered glass",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "outdoors",
-      "hero": "window",
-      "title": [
-        "WHY IS GLASS",
-        "CLEAR?"
-      ],
-      "narration": "Sand is cloudy. Melt it into glass and you can see right through it. Mostly the same stuff, totally different result. So why is glass clear?"
-    },
-    {
-      "template": "gs_grains",
-      "bg": "micro",
-      "chapter": "SAND SCATTERS",
-      "title": [
-        "GRAIN EDGES"
-      ],
-      "a": "quartz grains",
-      "b": "edges scatter light",
-      "narration": "Sand is made of tiny quartz crystals. The edges between those grains reflect and scatter light, so a pile of sand looks cloudy.",
-      "source": "Corning / Penn State MATSE 81"
-    },
-    {
-      "template": "gs_atoms",
-      "bg": "micro",
-      "chapter": "NO GRAINS",
-      "title": [
-        "NO EDGES"
-      ],
-      "mode": "both",
-      "a": "crystal: grains",
-      "b": "glass: no grains",
-      "narration": "Melted and cooled fast, the atoms freeze in a jumble with no grains, so there are no edges to scatter the light.",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "template": "gs_ladder",
-      "bg": "micro",
-      "chapter": "THE BIG GAP",
-      "title": [
-        "TOO BIG",
-        "A JUMP"
-      ],
-      "mode": "visible",
-      "a": "visible light",
-      "b": "big gap",
-      "narration": "To absorb light, an electron must jump to the next free rung. In glass that gap is too big for visible light, so it passes through.",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "template": "gs_ladder",
-      "bg": "micro",
-      "chapter": "UV GETS CAUGHT",
-      "title": [
-        "UV IS",
-        "ABSORBED"
-      ],
-      "mode": "uv",
-      "a": "ultraviolet",
-      "b": "jump made",
-      "narration": "Ultraviolet photons carry enough energy for the jump, so glass absorbs them.",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "template": "outro",
-      "bg": "living_room",
-      "hero": "window",
-      "title": [
-        "FULL VIDEO",
-        "BELOW"
-      ],
-      "narration": "So Moli wants to know if that's why windows feel warm in the sun. That's another story. Full video below."
-    }
+ "title": "Why Glass Is Clear",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Is Glass See-Through? #shorts",
+  "description": "Sand scatters light at its grain edges. Glass has no grains, and its electrons cannot absorb visible light.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#glass"
   ],
-  "claims": [
-    {
-      "claim": "The sand commonly used to make glass is comprised of small grains of quartz crystals",
-      "scene": 2,
-      "url": "https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html",
-      "source": "Corning"
-    },
-    {
-      "claim": "the edges of the rigidly formed grains and smaller defects within the crystal structure reflect and disperse light",
-      "scene": 2,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "claim": "Unlike water, though, liquid silicon dioxide does not reform into a crystal solid when it cools.",
-      "scene": 3,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "claim": "This makes the surface of glass uniform on a microscopic level, allowing light to strike it without being scattered in different directions.",
-      "scene": 3,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "claim": "The energy from the photon has to be the right amount to get an electron to the next row.",
-      "scene": 4,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "claim": "in glass, the rows are so far apart that a photon of visible light can't provide enough energy",
-      "scene": 4,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    },
-    {
-      "claim": "Photons from ultraviolet light, on the other hand, give just the right amount of energy, and are absorbed",
-      "scene": 5,
-      "url": "https://courses.ems.psu.edu/matse81/node/2154",
-      "source": "Penn State MATSE 81"
-    }
+  "tags": [
+   "glass",
+   "why is glass transparent",
+   "tempered glass",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "outdoors",
+   "hero": "window",
+   "title": [
+    "WHY IS GLASS",
+    "CLEAR?"
+   ],
+   "narration": "Sand is cloudy. Melt it into glass and you can see right through it. Mostly the same stuff, totally different result. So why is glass clear?"
+  },
+  {
+   "template": "gs_grains",
+   "bg": "micro",
+   "chapter": "SAND SCATTERS",
+   "title": [
+    "GRAIN EDGES"
+   ],
+   "a": "quartz grains",
+   "b": "edges scatter light",
+   "narration": "Sand is made of tiny quartz crystals. The edges between those grains reflect and scatter light, so a pile of sand looks cloudy.",
+   "source": "Corning / Penn State MATSE 81"
+  },
+  {
+   "template": "gs_atoms",
+   "bg": "micro",
+   "chapter": "NO GRAINS",
+   "title": [
+    "NO EDGES"
+   ],
+   "mode": "both",
+   "a": "crystal: grains",
+   "b": "glass: no grains",
+   "narration": "Melted and cooled fast, the atoms freeze in a jumble with no grains, so there are no edges to scatter the light.",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "template": "gs_ladder",
+   "bg": "micro",
+   "chapter": "THE BIG GAP",
+   "title": [
+    "TOO BIG",
+    "A JUMP"
+   ],
+   "mode": "visible",
+   "a": "visible light",
+   "b": "big gap",
+   "narration": "To absorb light, an electron must jump to the next free rung. In glass that gap is too big for visible light, so it passes through.",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "template": "gs_ladder",
+   "bg": "micro",
+   "chapter": "UV GETS CAUGHT",
+   "title": [
+    "UV IS",
+    "ABSORBED"
+   ],
+   "mode": "uv",
+   "a": "ultraviolet",
+   "b": "jump made",
+   "narration": "Ultraviolet photons carry enough energy for the jump, so glass absorbs them.",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "window",
+   "title": [
+    "WHY DOES",
+    "IT SHATTER?"
+   ],
+   "narration": "So glass is clear. But why does something this clear shatter so easily? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The sand commonly used to make glass is comprised of small grains of quartz crystals",
+   "scene": 2,
+   "url": "https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html",
+   "source": "Corning"
+  },
+  {
+   "claim": "the edges of the rigidly formed grains and smaller defects within the crystal structure reflect and disperse light",
+   "scene": 2,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "claim": "Unlike water, though, liquid silicon dioxide does not reform into a crystal solid when it cools.",
+   "scene": 3,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "claim": "This makes the surface of glass uniform on a microscopic level, allowing light to strike it without being scattered in different directions.",
+   "scene": 3,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "claim": "The energy from the photon has to be the right amount to get an electron to the next row.",
+   "scene": 4,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "claim": "in glass, the rows are so far apart that a photon of visible light can't provide enough energy",
+   "scene": 4,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  },
+  {
+   "claim": "Photons from ultraviolet light, on the other hand, give just the right amount of energy, and are absorbed",
+   "scene": 5,
+   "url": "https://courses.ems.psu.edu/matse81/node/2154",
+   "source": "Penn State MATSE 81"
+  }
+ ],
+ "music": "mystery"
 }

@@ -2,22 +2,139 @@
  "title": "Why Regular Corn Won't Pop",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Doesn't Regular Corn Pop? #shorts", "description": "It is all about a hull that traps the steam.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#popcorn"], "tags": ["popcorn", "why does popcorn pop", "popcorn science", "molipedia"]},
+ "youtube": {
+  "title": "Why Doesn't Regular Corn Pop? #shorts",
+  "description": "It is all about a hull that traps the steam.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#popcorn"
+  ],
+  "tags": [
+   "popcorn",
+   "why does popcorn pop",
+   "popcorn science",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "kitchen", "hero": "popcorn", "title": ["WHY ONLY", "POPCORN?"], "narration": "Put ordinary corn in a hot pan and it just toasts. Popcorn explodes into fluff. The difference is the shell around each kernel."},
-  {"template": "po_kernel", "bg": "micro", "chapter": "THE WATER", "title": ["A DROP OF", "WATER"], "mode": "water", "a": "hard hull", "b": "about 14%", "narration": "Each popcorn kernel holds a small drop of water inside soft starch, about 14 percent of the kernel.", "source": "Popcorn Board / Science Buddies"},
-  {"template": "po_heat", "bg": "micro", "chapter": "THE STEAM", "title": ["NOWHERE", "TO GO"], "mode": "pressure", "a": "trapped steam", "b": "pressure builds", "narration": "Heat turns that water into steam, and the hard, mostly non-porous shell gives the steam nowhere to go.", "source": "Popcorn Board / Science Buddies"},
-  {"template": "po_hull", "bg": "micro", "chapter": "THE HULL", "title": ["THE RIGHT", "THICKNESS"], "a": "tight hull", "b": "steam leaks", "narration": "The Popcorn Board says popcorn's hull has just the right thickness. That's the part other kinds of corn are missing.", "source": "Popcorn Board"},
-  {"template": "po_burst", "bg": "kitchen", "chapter": "THE BURST", "title": ["BURST"], "a": "hull cracks", "b": "starch foams out", "narration": "In popcorn, the pressure climbs to about 135 pounds per square inch, the hull bursts, and the starch puffs out.", "source": "Popcorn Board"},
-  {"template": "outro", "bg": "kitchen", "hero": "popcorn", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know why the popped kernel jumps and flips. Spoiler, it grows a leg made of starch. Full video below."}
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "popcorn",
+   "title": [
+    "WHY ONLY",
+    "POPCORN?"
+   ],
+   "narration": "Put ordinary corn in a hot pan and it just toasts. Popcorn explodes into fluff. The difference is the shell around each kernel."
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE WATER",
+   "title": [
+    "A DROP OF",
+    "WATER"
+   ],
+   "mode": "water",
+   "a": "hard hull",
+   "b": "about 14%",
+   "narration": "Each popcorn kernel holds a small drop of water inside soft starch, about 14 percent of the kernel.",
+   "source": "Popcorn Board / Science Buddies"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "NOWHERE",
+    "TO GO"
+   ],
+   "mode": "pressure",
+   "a": "trapped steam",
+   "b": "pressure builds",
+   "narration": "Heat turns that water into steam, and the hard, mostly non-porous shell gives the steam nowhere to go.",
+   "source": "Popcorn Board / Science Buddies"
+  },
+  {
+   "template": "po_hull",
+   "bg": "micro",
+   "chapter": "THE HULL",
+   "title": [
+    "THE RIGHT",
+    "THICKNESS"
+   ],
+   "a": "tight hull",
+   "b": "steam leaks",
+   "narration": "The Popcorn Board says popcorn's hull has just the right thickness. That's the part other kinds of corn are missing.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "BURST"
+   ],
+   "a": "hull cracks",
+   "b": "starch foams out",
+   "narration": "In popcorn, the pressure climbs to about 135 pounds per square inch, the hull bursts, and the starch puffs out.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "popcorn",
+   "title": [
+    "WHY DOES",
+    "IT JUMP?"
+   ],
+   "narration": "So why does a popped kernel jump and flip? The full video shows the starch leg that launches it."
+  }
  ],
  "claims": [
-  {"claim": "Each kernel of popcorn contains a small drop of water stored inside a circle of soft starch.", "scene": 2, "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop", "source": "Popcorn Board"},
-  {"claim": "The ideal popcorn kernel has an optimal moisture content of about 14%", "scene": 2, "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn", "source": "Science Buddies"},
-  {"claim": "Around 212 degrees the water turns into steam", "scene": 3, "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop", "source": "Popcorn Board"},
-  {"claim": "Due to the hard and mostly non-porous shell, the steam has nowhere to go", "scene": 3, "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn", "source": "Science Buddies"},
-  {"claim": "Popcorn differs from other types of corn in that its hull has just the right thickness", "scene": 4, "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop", "source": "Popcorn Board"},
-  {"claim": "The pressure inside the grain will reach 135 pounds per square inch", "scene": 5, "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop", "source": "Popcorn Board"},
-  {"claim": "The soft starch inside the popcorn becomes inflated and spills out", "scene": 5, "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop", "source": "Popcorn Board"}
- ]
+  {
+   "claim": "Each kernel of popcorn contains a small drop of water stored inside a circle of soft starch.",
+   "scene": 2,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "The ideal popcorn kernel has an optimal moisture content of about 14%",
+   "scene": 2,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Around 212 degrees the water turns into steam",
+   "scene": 3,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "Due to the hard and mostly non-porous shell, the steam has nowhere to go",
+   "scene": 3,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Popcorn differs from other types of corn in that its hull has just the right thickness",
+   "scene": 4,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "The pressure inside the grain will reach 135 pounds per square inch",
+   "scene": 5,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "The soft starch inside the popcorn becomes inflated and spills out",
+   "scene": 5,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  }
+ ],
+ "music": "pluck"
 }

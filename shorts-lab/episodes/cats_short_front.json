@@ -2,20 +2,122 @@
  "title": "Front Half First",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Falling Cats Turn in Two Steps #shorts", "description": "A twisty chest spine lets the front half turn first.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#cats"], "tags": ["cats", "why do cats land on their feet", "cat righting reflex", "molipedia"]},
+ "youtube": {
+  "title": "Falling Cats Turn in Two Steps #shorts",
+  "description": "A twisty chest spine lets the front half turn first.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#cats"
+  ],
+  "tags": [
+   "cats",
+   "why do cats land on their feet",
+   "cat righting reflex",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "cat", "title": ["TWO STEPS,", "NOT ONE"], "narration": "Scientists filmed falling cats in slow motion. The cats didn't flip in one smooth move. They turned in two quick steps. Here's what they saw."},
-  {"template": "ct_spine", "bg": "micro", "chapter": "THE CHEST", "title": ["A TWISTY", "CHEST"], "narration": "A Yamaguchi University study found that the chest part of a cat's spine has an extremely high capacity for twisting.", "source": "Yamaguchi University"},
-  {"template": "ct_spine", "bg": "micro", "chapter": "THE BACK", "title": ["ABOUT 3", "TIMES"], "narration": "Its range of motion was about three times that of the lower back, which stays much stiffer.", "source": "ScienceAlert"},
-  {"template": "ct_order", "bg": "lab", "chapter": "THE ORDER", "title": ["FRONT", "FIRST"], "a": "94 ms", "b": "72 ms", "narration": "On video, the front half rotated first, then the back half followed, around 94 milliseconds later for one cat and 72 for the other.", "source": "ScienceAlert"},
-  {"template": "ct_order", "bg": "lab", "chapter": "THE TWIST", "title": ["TWIST", "RIGHT?"], "a": "twist right?", "b": "both ways", "narration": "Physicist Greg Gbur said cats seem to have some natural tendency to twist right, even though they clearly can go both ways.", "source": "Smithsonian"},
-  {"template": "outro", "bg": "living_room", "hero": "cat", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants to know how a cat starts turning with nothing to push against. Full video below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "cat",
+   "title": [
+    "TWO STEPS,",
+    "NOT ONE"
+   ],
+   "narration": "Scientists filmed falling cats in slow motion. The cats didn't flip in one smooth move. They turned in two quick steps. Here's what they saw."
+  },
+  {
+   "template": "ct_spine",
+   "bg": "micro",
+   "chapter": "THE CHEST",
+   "title": [
+    "A TWISTY",
+    "CHEST"
+   ],
+   "narration": "A Yamaguchi University study found that the chest part of a cat's spine has an extremely high capacity for twisting.",
+   "source": "Yamaguchi University"
+  },
+  {
+   "template": "ct_spine",
+   "bg": "micro",
+   "chapter": "THE BACK",
+   "title": [
+    "ABOUT 3",
+    "TIMES"
+   ],
+   "narration": "Its range of motion was about three times that of the lower back, which stays much stiffer.",
+   "source": "ScienceAlert"
+  },
+  {
+   "template": "ct_order",
+   "bg": "lab",
+   "chapter": "THE ORDER",
+   "title": [
+    "FRONT",
+    "FIRST"
+   ],
+   "a": "94 ms",
+   "b": "72 ms",
+   "narration": "On video, the front half rotated first, then the back half followed, around 94 milliseconds later for one cat and 72 for the other.",
+   "source": "ScienceAlert"
+  },
+  {
+   "template": "ct_order",
+   "bg": "lab",
+   "chapter": "THE TWIST",
+   "title": [
+    "TWIST",
+    "RIGHT?"
+   ],
+   "a": "twist right?",
+   "b": "both ways",
+   "narration": "Physicist Greg Gbur said cats seem to have some natural tendency to twist right, even though they clearly can go both ways.",
+   "source": "Smithsonian"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "cat",
+   "title": [
+    "NOTHING TO",
+    "PUSH ON?"
+   ],
+   "narration": "But how can a cat start turning with nothing to push against? The full video explains."
+  }
  ],
  "claims": [
-  {"claim": "The study revealed for the first time that the feline thoracic vertebrae possess an extremely high capacity for twisting.", "scene": 2, "url": "https://ds0n.cc.yamaguchi-u.ac.jp/~celldesign/en_news/260430en/", "source": "Yamaguchi University"},
-  {"claim": "about three times that of the lumbar spines.", "scene": 3, "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet", "source": "ScienceAlert"},
-  {"claim": "around 94 milliseconds for one cat and 72 milliseconds for the other.", "scene": 4, "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet", "source": "ScienceAlert"},
-  {"claim": "the front half rotated first, then the back half followed.", "scene": 4, "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet", "source": "ScienceAlert"},
-  {"claim": "Apparently there is some natural tendency for cats to twist right, even though they clearly can go both ways,", "scene": 5, "url": "https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/", "source": "Smithsonian"}
- ]
+  {
+   "claim": "The study revealed for the first time that the feline thoracic vertebrae possess an extremely high capacity for twisting.",
+   "scene": 2,
+   "url": "https://ds0n.cc.yamaguchi-u.ac.jp/~celldesign/en_news/260430en/",
+   "source": "Yamaguchi University"
+  },
+  {
+   "claim": "about three times that of the lumbar spines.",
+   "scene": 3,
+   "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+   "source": "ScienceAlert"
+  },
+  {
+   "claim": "around 94 milliseconds for one cat and 72 milliseconds for the other.",
+   "scene": 4,
+   "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+   "source": "ScienceAlert"
+  },
+  {
+   "claim": "the front half rotated first, then the back half followed.",
+   "scene": 4,
+   "url": "https://www.sciencealert.com/scientists-discover-a-new-twist-in-why-falling-cats-land-on-their-feet",
+   "source": "ScienceAlert"
+  },
+  {
+   "claim": "Apparently there is some natural tendency for cats to twist right, even though they clearly can go both ways,",
+   "scene": 5,
+   "url": "https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/",
+   "source": "Smithsonian"
+  }
+ ],
+ "music": "mallet"
 }

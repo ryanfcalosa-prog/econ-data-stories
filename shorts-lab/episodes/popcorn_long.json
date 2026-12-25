@@ -1,854 +1,858 @@
 {
-  "title": "Why Only Popcorn Pops",
-  "format": "long",
-  "faces": false,
-  "youtube": {
-    "title": "Why Does Popcorn Pop When Other Corn Doesn't?",
-    "description": "A drop of water, soft starch and a hull tight enough to trap the steam. Then a starch leg launches it, and the escaping steam makes the pop.",
-    "hashtags": [
-      "#science",
-      "#popcorn",
-      "#physics"
-    ],
-    "tags": [
-      "popcorn",
-      "why does popcorn pop",
-      "popcorn science",
-      "molipedia"
-    ]
-  },
-  "scenes": [
-    {
-      "template": "hook",
-      "bg": "kitchen",
-      "hero": "popcorn",
-      "title": [
-        "WHY ONLY",
-        "THIS CORN?"
-      ],
-      "narration": "Drop a handful of dry yellow seeds into a hot pan, and a few minutes later they explode into white puffs. Try the same thing with ordinary corn, and nothing happens. Why?"
-    },
-    {
-      "template": "po_pan",
-      "bg": "kitchen",
-      "chapter": "THE PUZZLE",
-      "title": [
-        "SAME HEAT"
-      ],
-      "a": "popcorn",
-      "b": "other corn",
-      "narration": "Here's the test. Two pans, the same heat. On the left, popcorn kernels start to rattle and then burst. On the right, other corn kernels just sit there and slowly brown.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_pan",
-      "bg": "kitchen",
-      "chapter": "THE PUZZLE",
-      "title": [
-        "A SPECIAL",
-        "VARIETY"
-      ],
-      "a": "popcorn",
-      "b": "other corn",
-      "narration": "Science Buddies puts it simply: popcorn is a special variety of corn, and it is the only one that pops. It isn't just dried sweet corn from the cob.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_pan",
-      "bg": "kitchen",
-      "chapter": "THE PUZZLE",
-      "title": [
-        "LOOK",
-        "ALIKE"
-      ],
-      "a": "popcorn",
-      "b": "other corn",
-      "narration": "It's the same pan, the same flame and, to the eye, nearly the same little yellow seed. Whatever makes the difference has to be hiding inside the kernel."
-    },
-    {
-      "template": "po_field",
-      "bg": "outdoors",
-      "chapter": "THE PUZZLE",
-      "title": [
-        "A SMALL",
-        "SLICE"
-      ],
-      "a": "field corn",
-      "b": "popcorn",
-      "narration": "It's also a small slice of the crop. Purdue University notes that only about 1.5 percent of Indiana's corn pops, and it credits that to one feature: the hull.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_field",
-      "bg": "outdoors",
-      "chapter": "THE PUZZLE",
-      "title": [
-        "INSIDE THE",
-        "KERNEL"
-      ],
-      "a": "field corn",
-      "b": "popcorn",
-      "narration": "So the secret isn't the field or the farmer. It's packed inside each tiny kernel, in a space smaller than a pea. Let's cut one open and take a look."
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "INSIDE A KERNEL",
-      "title": [
-        "THE HARD",
-        "HULL"
-      ],
-      "a": "hard hull",
-      "b": "pericarp",
-      "narration": "On the outside is a very hard shell called the pericarp. Science Buddies describes it as mostly non-porous, which means it lets very little through.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "INSIDE A KERNEL",
-      "title": [
-        "STARCH",
-        "AND SEED"
-      ],
-      "a": "hard hull",
-      "b": "soft starch",
-      "narration": "Inside the shell is starch, plus the seed for a new corn plant tucked at the base. The starch is the part that will become the fluffy white snack.",
-      "source": "Science Buddies / Popcorn Board"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "INSIDE A KERNEL",
-      "title": [
-        "A DROP OF",
-        "WATER"
-      ],
-      "a": "hard hull",
-      "b": "drop of water",
-      "narration": "And hidden in that starch is the key ingredient. The Popcorn Board says each kernel holds a small drop of water stored inside a circle of soft starch.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "INSIDE A KERNEL",
-      "title": [
-        "THREE",
-        "PARTS"
-      ],
-      "a": "hard hull",
-      "b": "water inside",
-      "narration": "So a kernel is really three things working together: a tough wrapper, a soft filling and a little water. Each one matters, and if any of them fails, there's no pop.",
-      "source": "Science Buddies / Popcorn Board"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "THE WATER",
-      "title": [
-        "ABOUT 14",
-        "PERCENT"
-      ],
-      "mode": "water",
-      "a": "hard hull",
-      "b": "about 14%",
-      "narration": "How much water? Science Buddies puts the ideal moisture at about 14 percent of the kernel. Purdue gives a range of about 13 to 14.5 percent of its weight.",
-      "source": "Science Buddies / Purdue University"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "THE WATER",
-      "title": [
-        "JUST",
-        "ENOUGH"
-      ],
-      "mode": "water",
-      "a": "hard hull",
-      "b": "about 14%",
-      "narration": "That small amount is enough. The Popcorn Board puts the range it needs at 13.5 to 14 percent moisture. Fall well below that, and the trouble starts.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "THE WATER",
-      "title": [
-        "TOO",
-        "DRY"
-      ],
-      "mode": "dry",
-      "a": "water escapes",
-      "b": "no pop",
-      "narration": "If the water percentage in the kernel is too low, Science Buddies says, the kernels won't pop at all. Old, dried-out popcorn has a water problem.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "WATER TO",
-        "STEAM"
-      ],
-      "mode": "boil",
-      "a": "water heats",
-      "b": "water to steam",
-      "narration": "Now turn on the heat. As the kernel warms up, the water drop inside heats too. The water drop inside heats up too, and it starts turning into steam.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "NEEDS",
-        "ROOM"
-      ],
-      "mode": "boil",
-      "a": "steam spreads",
-      "b": "steam spreads",
-      "narration": "Steam takes up far more room than liquid water. Inside a tiny closed kernel, it starts pushing on everything around it, including the starch and the hull.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "NOWHERE",
-        "TO GO"
-      ],
-      "mode": "pressure",
-      "a": "trapped steam",
-      "b": "pressure builds",
-      "narration": "Because the shell is hard and mostly non-porous, the steam has nowhere to go. Purdue describes the kernel building force as the water inside heats and vaporizes.",
-      "source": "Science Buddies / Purdue University"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "135 PSI"
-      ],
-      "mode": "pressure",
-      "a": "trapped steam",
-      "b": "135 psi",
-      "narration": "The squeeze gets serious. The Popcorn Board says the pressure inside the grain will reach 135 pounds per square inch before the hull gives way.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "ONE",
-        "DROP"
-      ],
-      "mode": "pressure",
-      "a": "trapped steam",
-      "b": "135 psi",
-      "narration": "That's a lot of push packed into something smaller than a pea, and all of it comes from one small drop of water turning into vapor.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE STEAM",
-      "title": [
-        "SOFT",
-        "STARCH"
-      ],
-      "mode": "pressure",
-      "a": "trapped steam",
-      "b": "starch softens",
-      "narration": "Meanwhile the heat is changing the starch. According to Science Buddies, at high temperatures the starch gelatinizes, softening into a hot, gooey gel.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_hull",
-      "bg": "micro",
-      "chapter": "THE HULL",
-      "title": [
-        "THE RIGHT",
-        "THICKNESS"
-      ],
-      "a": "tight hull",
-      "b": "other corn",
-      "narration": "So why doesn't other corn do this? The Popcorn Board says popcorn differs from other types of corn in that its hull has just the right thickness.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_hull",
-      "bg": "micro",
-      "chapter": "THE HULL",
-      "title": [
-        "THE WRAPPER",
-        "DECIDES"
-      ],
-      "a": "tight hull",
-      "b": "other corn",
-      "narration": "Purdue makes the same point: the hard outer hull, the pericarp, is what explains why popcorn pops. The wrapper decides whether the steam stays in.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_hull",
-      "bg": "micro",
-      "chapter": "THE HULL",
-      "title": [
-        "A LEAKY",
-        "BALLOON"
-      ],
-      "a": "tight hull",
-      "b": "steam leaks",
-      "narration": "One way to picture it: if steam can escape before the pressure builds up, it's like a balloon with a pinhole. You can blow all day and it never bursts.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_hull",
-      "bg": "micro",
-      "chapter": "THE HULL",
-      "title": [
-        "HOLDS",
-        "TIGHT"
-      ],
-      "a": "tight hull",
-      "b": "pressure climbs",
-      "narration": "Popcorn's hull holds tight, so the steam stays in and the pressure keeps climbing. The tough wrapper is exactly what lets it pop.",
-      "source": "Science Buddies / Popcorn Board"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "THE BREAKING",
-        "POINT"
-      ],
-      "temp": "356°F",
-      "a": "hull cracks",
-      "b": "180°C",
-      "narration": "Eventually the hull can't hold. A lab study found that 96 percent of kernels popped at about 180 degrees Celsius, which Scientific American gives as 356 degrees Fahrenheit.",
-      "source": "J. R. Soc. Interface (2015) / Scientific American"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "STARCH",
-        "SPILLS OUT"
-      ],
-      "temp": "356°F",
-      "a": "hull cracks",
-      "b": "starch foams out",
-      "narration": "When the hull breaks, the hot starch is suddenly free. The Popcorn Board says the soft starch becomes inflated and spills out, then cools into its familiar shape.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "A STARCH",
-        "FOAM"
-      ],
-      "temp": "356°F",
-      "a": "starch foams out",
-      "b": "sets as it cools",
-      "narration": "Science Buddies describes the gelatinized starch expanding with the rapid burst of the kernel. The steam puffs it up like a foam, and the foam sets as it cools.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "INSIDE",
-        "OUT"
-      ],
-      "temp": "356°F",
-      "a": "inside out",
-      "b": "hull left over",
-      "narration": "Purdue sums it up neatly: essentially, the kernel turns inside out. The white part you eat was on the inside a moment ago, and the hull ends up as a scrap.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "THE OLD",
-        "WRAPPER"
-      ],
-      "temp": "356°F",
-      "a": "inside out",
-      "b": "hull left over",
-      "narration": "Think of a sock pulled inside out. What was hidden in the middle is now on the outside, and the wrapper that held it all in is left as a torn scrap.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE BURST",
-      "title": [
-        "40 TO 50",
-        "TIMES"
-      ],
-      "temp": "356°F",
-      "a": "tiny kernel",
-      "b": "40 to 50 times",
-      "narration": "And it grows a lot. According to the Popcorn Board, a single kernel can swell to 40 to 50 times its original size. That's a big change for a tiny seed.",
-      "source": "Popcorn Board"
-    },
-    {
-      "template": "question",
-      "bg": "kitchen",
-      "object": "popcorn",
-      "title": [
-        "JUMP AND",
-        "POP?"
-      ],
-      "narration": "So steam, trapped by the hull, blows the kernel inside out. Moli has noticed two more things. Why does popcorn jump out of the pan, and what actually makes the pop?"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "A LEG OF",
-        "STARCH"
-      ],
-      "a": "starch leg",
-      "b": "slow motion",
-      "narration": "Researchers filmed popping kernels with high-speed cameras. They saw that popcorn jumps with a leg of starch, which is compressed on the ground.",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "LIKE A",
-        "SPRING"
-      ],
-      "a": "starch leg",
-      "b": "spring launch",
-      "narration": "Scientific American describes the leg compressing and releasing like a spring, vaulting the kernel into the air. It's starch, acting as a launch pad.",
-      "source": "Scientific American"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "A FEW",
-        "CENTIMETERS"
-      ],
-      "a": "starch leg",
-      "b": "a few cm high",
-      "narration": "The jump isn't huge. The study says popcorn jumps from a few millimeters to several centimeters high. That's enough to hop right out of a shallow pan.",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "A",
-        "SOMERSAULT"
-      ],
-      "a": "starch leg",
-      "b": "somersault",
-      "narration": "And it spins on the way up. Scientific American says the push causes the kernel to somersault, so a popping kernel tumbles through the air.",
-      "source": "Scientific American"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "BETTER THAN",
-        "A GYMNAST"
-      ],
-      "mode": "gym",
-      "a": "popcorn",
-      "b": "gymnast",
-      "narration": "The researchers even compared it to athletes. They wrote that the jump is slightly better than the somersault of a running gymnast, for something far, far smaller.",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE JUMP",
-      "title": [
-        "CRACK, LEG,",
-        "LAUNCH"
-      ],
-      "a": "starch leg",
-      "b": "a split second",
-      "narration": "In slow motion, the order is clear. First the hull cracks, then the leg pushes out, then the launch. The whole show is over in a fraction of a second.",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_sound",
-      "bg": "kitchen",
-      "chapter": "THE POP",
-      "title": [
-        "NOT THE",
-        "CRACK"
-      ],
-      "a": "crack: silent",
-      "b": "steam: pop!",
-      "narration": "Now the sound. You'd guess the pop is the hull cracking. But according to Scientific American, the kernel's splitting is not the source of the sound.",
-      "source": "Scientific American"
-    },
-    {
-      "template": "po_sound",
-      "bg": "kitchen",
-      "chapter": "THE POP",
-      "title": [
-        "QUIET",
-        "CRACKS"
-      ],
-      "a": "crack: silent",
-      "b": "no sound yet",
-      "narration": "The study found that most of the fractures weren't linked to any sound at all. The crack happens, and on its own it stays quiet.",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_sound",
-      "bg": "kitchen",
-      "chapter": "THE POP",
-      "title": [
-        "IT'S THE",
-        "STEAM"
-      ],
-      "a": "crack: silent",
-      "b": "steam: pop!",
-      "narration": "Instead, the researchers proposed that the familiar pop is caused by the release of water vapor. The trapped steam rushing out is what you hear.",
-      "source": "J. R. Soc. Interface (2015) / Scientific American"
-    },
-    {
-      "template": "po_sound",
-      "bg": "kitchen",
-      "chapter": "THE POP",
-      "title": [
-        "THREE",
-        "JOBS"
-      ],
-      "a": "crack, puff",
-      "b": "and pop",
-      "narration": "So the same steam does three jobs. It cracks the hull, it puffs up the starch and it makes the noise on its way out. One drop of water, three effects.",
-      "source": "Purdue University / Science Buddies / J. R. Soc. Interface (2015)"
-    },
-    {
-      "template": "po_bars",
-      "bg": "kitchen",
-      "chapter": "THE DUDS",
-      "title": [
-        "THE",
-        "DUDS"
-      ],
-      "items": [
-        {
-          "label": "best variety",
-          "val": 4
-        },
-        {
-          "label": "worst variety",
-          "val": 47
-        }
-      ],
-      "a": "% that did not pop",
-      "narration": "Not every kernel makes it. In research by Purdue's Bruce Hamaker, between 4 and 47 percent of kernels didn't pop, depending on the variety.",
-      "source": "Purdue University"
-    },
-    {
-      "template": "po_bars",
-      "bg": "kitchen",
-      "chapter": "THE DUDS",
-      "title": [
-        "SAME",
-        "SUSPECTS"
-      ],
-      "items": [
-        {
-          "label": "best variety",
-          "val": 4
-        },
-        {
-          "label": "worst variety",
-          "val": 47
-        }
-      ],
-      "a": "% that did not pop",
-      "narration": "That's a big spread, and it points back to the same suspects: the water inside and the hull around it. A kernel that's too dry won't pop at all.",
-      "source": "Science Buddies / Purdue University"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "THE DUDS",
-      "title": [
-        "OUT OF",
-        "STEAM"
-      ],
-      "mode": "dry",
-      "a": "water escapes",
-      "b": "no pop",
-      "narration": "Here's one way a kernel ends up a dud. If its water slipped away, it can't build enough steam to crack a hull that tough.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_pan",
-      "bg": "kitchen",
-      "chapter": "THE ANSWER",
-      "title": [
-        "BACK TO",
-        "THE PANS"
-      ],
-      "a": "traps steam",
-      "b": "leaks steam",
-      "narration": "So back to the two pans. The popcorn bursts because its tight hull traps the steam. The other corn lets its steam drift away and just toasts.",
-      "source": "Popcorn Board / Science Buddies"
-    },
-    {
-      "template": "po_kernel",
-      "bg": "micro",
-      "chapter": "THE ANSWER",
-      "title": [
-        "THE",
-        "RECIPE"
-      ],
-      "mode": "water",
-      "a": "hard hull",
-      "b": "about 14%",
-      "narration": "The recipe is simple. Take a drop of water, about 14 percent of the kernel, wrapped in soft starch and sealed inside a hard, nearly non-porous shell.",
-      "source": "Science Buddies"
-    },
-    {
-      "template": "po_heat",
-      "bg": "micro",
-      "chapter": "THE ANSWER",
-      "title": [
-        "HEAT AND",
-        "PRESSURE"
-      ],
-      "mode": "pressure",
-      "a": "trapped steam",
-      "b": "pressure climbs",
-      "narration": "Heat it until the water becomes steam. The steam can't escape, the pressure climbs, and the starch inside turns soft and gooey.",
-      "source": "Popcorn Board / Science Buddies"
-    },
-    {
-      "template": "po_burst",
-      "bg": "kitchen",
-      "chapter": "THE ANSWER",
-      "title": [
-        "STEAM IS",
-        "THE SECRET"
-      ],
-      "temp": "356°F",
-      "a": "inside out",
-      "b": "up to 50 times",
-      "narration": "At around 356 degrees Fahrenheit the hull gives way, and the kernel turns inside out into a foam up to 50 times bigger. Steam is the secret ingredient.",
-      "source": "Scientific American / Purdue University / Popcorn Board"
-    },
-    {
-      "template": "po_jump",
-      "bg": "kitchen",
-      "chapter": "THE ANSWER",
-      "title": [
-        "SPRING",
-        "AND POP"
-      ],
-      "a": "starch leg",
-      "b": "somersault",
-      "narration": "Then a leg of starch springs it into the air, it somersaults, and the escaping steam makes the pop. All of that happens in a split second.",
-      "source": "J. R. Soc. Interface (2015) / Scientific American"
-    },
-    {
-      "template": "outro",
-      "bg": "kitchen",
-      "hero": "popcorn",
-      "title": [
-        "LEFT OUT",
-        "A MONTH?"
-      ],
-      "narration": "Here's one for you. If popcorn is all about trapped steam, what do you think happens to kernels left open on the counter for a month? Tell us in the comments."
-    }
+ "title": "Why Only Popcorn Pops",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does Popcorn Pop When Other Corn Doesn't?",
+  "description": "A drop of water, soft starch and a hull tight enough to trap the steam. Then a starch leg launches it, and the escaping steam makes the pop.",
+  "hashtags": [
+   "#science",
+   "#popcorn",
+   "#physics"
   ],
-  "claims": [
-    {
-      "claim": "Popcorn is a special variety of corn, and it is the only one that pops.",
-      "scene": 2,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "The hard outer hull of popcorn, called the pericarp, explains why 1.5 percent of the state's corn pops...",
-      "scene": 5,
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    },
-    {
-      "claim": "Most importantly, its kernel consists of a very hard, mostly non-porous outer shell, called pericarp.",
-      "scene": 7,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "Inside the kernel there is not only the seed for a new corn plant,",
-      "scene": 8,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "Each kernel of popcorn contains a small drop of water stored inside a circle of soft starch.",
-      "scene": 8,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "The ideal popcorn kernel has an optimal moisture content of about 14%",
-      "scene": 11,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "Popcorn must have moisture inside the kernel of about 13 to 14.5 percent of its total weight,",
-      "scene": 11,
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    },
-    {
-      "claim": "Popcorn needs between 13.5-14% moisture to pop.",
-      "scene": 12,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "If the water percentage in the kernel is too low, the kernels won't pop at all",
-      "scene": 13,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "scene": 14,
-      "claim": "The kernel acts as a pressure cooker, building force as the water inside heats and vaporizes.",
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    },
-    {
-      "claim": "Due to the hard and mostly non-porous shell, the steam has nowhere to go",
-      "scene": 16,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "The kernel acts as a pressure cooker, building force as the water inside heats and vaporizes.",
-      "scene": 16,
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    },
-    {
-      "claim": "The pressure inside the grain will reach 135 pounds per square inch",
-      "scene": 17,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "With high temperatures, the starch gelatinizes and then expands with the rapid burst of the kernel.",
-      "scene": 19,
-      "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
-      "source": "Science Buddies"
-    },
-    {
-      "claim": "Popcorn differs from other types of corn in that its hull has just the right thickness",
-      "scene": 20,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "Instead, 96% of popcorn are popped at 180°C (48 out of 50), suggesting a well-defined critical temperature close to 180°C.",
-      "scene": 24,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "that 96 percent of kernels pop at 356 degrees Fahrenheit",
-      "scene": 24,
-      "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
-      "source": "Scientific American"
-    },
-    {
-      "claim": "The soft starch inside the popcorn becomes inflated and spills out",
-      "scene": 25,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "Essentially, the kernel turns inside out, giving popcorn its distinct look.",
-      "scene": 27,
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    },
-    {
-      "claim": "A single kernel can swell to 40-50 times its original size!",
-      "scene": 29,
-      "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
-      "source": "Popcorn Board"
-    },
-    {
-      "claim": "We observe that popcorn jumps with a 'leg' of starch which is compressed on the ground.",
-      "scene": 31,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "it compresses and releases like a spring, vaulting the kernel into the air ... causing it to somersault.",
-      "scene": 32,
-      "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
-      "source": "Scientific American"
-    },
-    {
-      "claim": "Then, the popcorn jumps a few millimetres high to several centimetres high and a characteristic 'pop' sound is emitted.",
-      "scene": 33,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "This is slightly better than the somersault of a running gymnast",
-      "scene": 35,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "Thus, the kernel's splitting is not the source of the sound. ... the pockets of heated water vapor within cause the noise",
-      "scene": 37,
-      "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
-      "source": "Scientific American"
-    },
-    {
-      "claim": "the most part of fractures on the pieces of popcorn are not correlated to any sound",
-      "scene": 38,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "we propose that the familiar 'pop' sound of the popcorn is caused by the release of water vapour.",
-      "scene": 39,
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
-      "source": "J. R. Soc. Interface (2015)"
-    },
-    {
-      "claim": "In Hamaker's research, 4 to 47 percent of kernels, dependent on variety, were unsuccessful in their transformation.",
-      "scene": 41,
-      "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
-      "source": "Purdue University"
-    }
+  "tags": [
+   "popcorn",
+   "why does popcorn pop",
+   "popcorn science",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "popcorn",
+   "title": [
+    "WHY ONLY",
+    "THIS CORN?"
+   ],
+   "narration": "Drop a handful of dry yellow seeds into a hot pan, and a few minutes later they explode into white puffs. Try the same thing with ordinary corn, and nothing happens. Why?"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "SAME HEAT"
+   ],
+   "a": "popcorn",
+   "b": "other corn",
+   "narration": "Here's the test. Two pans, the same heat. On the left, popcorn kernels start to rattle and then burst. On the right, other corn kernels just sit there and slowly brown.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "A SPECIAL",
+    "VARIETY"
+   ],
+   "a": "popcorn",
+   "b": "other corn",
+   "narration": "Science Buddies puts it simply: popcorn is a special variety of corn, and it is the only one that pops. It isn't just dried sweet corn from the cob.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "LOOK",
+    "ALIKE"
+   ],
+   "a": "popcorn",
+   "b": "other corn",
+   "narration": "It's the same pan, the same flame and, to the eye, nearly the same little yellow seed. Whatever makes the difference has to be hiding inside the kernel."
+  },
+  {
+   "template": "po_field",
+   "bg": "outdoors",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "A SMALL",
+    "SLICE"
+   ],
+   "a": "field corn",
+   "b": "popcorn",
+   "narration": "It's also a small slice of the crop. Purdue University notes that only about 1.5 percent of Indiana's corn pops, and it credits that to one feature: the hull.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_field",
+   "bg": "outdoors",
+   "chapter": "THE PUZZLE",
+   "title": [
+    "INSIDE THE",
+    "KERNEL"
+   ],
+   "a": "field corn",
+   "b": "popcorn",
+   "narration": "So the secret isn't the field or the farmer. It's packed inside each tiny kernel, in a space smaller than a pea. Let's cut one open and take a look."
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "INSIDE A KERNEL",
+   "title": [
+    "THE HARD",
+    "HULL"
+   ],
+   "a": "hard hull",
+   "b": "pericarp",
+   "narration": "On the outside is a very hard shell called the pericarp. Science Buddies describes it as mostly non-porous, which means it lets very little through.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "INSIDE A KERNEL",
+   "title": [
+    "STARCH",
+    "AND SEED"
+   ],
+   "a": "hard hull",
+   "b": "soft starch",
+   "narration": "Inside the shell is starch, plus the seed for a new corn plant tucked at the base. The starch is the part that will become the fluffy white snack.",
+   "source": "Science Buddies / Popcorn Board"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "INSIDE A KERNEL",
+   "title": [
+    "A DROP OF",
+    "WATER"
+   ],
+   "a": "hard hull",
+   "b": "drop of water",
+   "narration": "And hidden in that starch is the key ingredient. The Popcorn Board says each kernel holds a small drop of water stored inside a circle of soft starch.",
+   "source": "Popcorn Board",
+   "mode": "water"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "INSIDE A KERNEL",
+   "title": [
+    "THREE",
+    "PARTS"
+   ],
+   "a": "hard hull",
+   "b": "water inside",
+   "narration": "So a kernel is really three things working together: a tough wrapper, a soft filling and a little water. Each one matters, and if any of them fails, there's no pop.",
+   "source": "Science Buddies / Popcorn Board"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE WATER",
+   "title": [
+    "ABOUT 14",
+    "PERCENT"
+   ],
+   "mode": "water",
+   "a": "hard hull",
+   "b": "about 14%",
+   "narration": "How much water? Science Buddies puts the ideal moisture at about 14 percent of the kernel. Purdue gives a range of about 13 to 14.5 percent of its weight.",
+   "source": "Science Buddies / Purdue University"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE WATER",
+   "title": [
+    "JUST",
+    "ENOUGH"
+   ],
+   "mode": "water",
+   "a": "hard hull",
+   "b": "about 14%",
+   "narration": "That small amount is enough. The Popcorn Board puts the range it needs at 13.5 to 14 percent moisture. Fall well below that, and the trouble starts.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE WATER",
+   "title": [
+    "TOO",
+    "DRY"
+   ],
+   "mode": "dry",
+   "a": "water escapes",
+   "b": "no pop",
+   "narration": "If the water percentage in the kernel is too low, Science Buddies says, the kernels won't pop at all. Old, dried-out popcorn has a water problem.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "WATER TO",
+    "STEAM"
+   ],
+   "mode": "boil",
+   "a": "water heats",
+   "b": "water to steam",
+   "narration": "Now turn on the heat. As the kernel warms up, the water drop inside heats too. The water drop inside heats up too, and it starts turning into steam.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "NEEDS",
+    "ROOM"
+   ],
+   "mode": "boil",
+   "a": "steam spreads",
+   "b": "steam spreads",
+   "narration": "Steam takes up far more room than liquid water. Inside a tiny closed kernel, it starts pushing on everything around it, including the starch and the hull.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "NOWHERE",
+    "TO GO"
+   ],
+   "mode": "pressure",
+   "a": "trapped steam",
+   "b": "pressure builds",
+   "narration": "Because the shell is hard and mostly non-porous, the steam has nowhere to go. Purdue describes the kernel building force as the water inside heats and vaporizes.",
+   "source": "Science Buddies / Purdue University"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "135 PSI"
+   ],
+   "mode": "pressure",
+   "a": "trapped steam",
+   "b": "135 psi",
+   "narration": "The squeeze gets serious. The Popcorn Board says the pressure inside the grain will reach 135 pounds per square inch before the hull gives way.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "ONE",
+    "DROP"
+   ],
+   "mode": "boil",
+   "a": "trapped steam",
+   "b": "135 psi",
+   "narration": "That's a lot of push packed into something smaller than a pea, and all of it comes from one small drop of water turning into vapor.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE STEAM",
+   "title": [
+    "SOFT",
+    "STARCH"
+   ],
+   "a": "trapped steam",
+   "b": "starch softens",
+   "narration": "Meanwhile the heat is changing the starch. According to Science Buddies, at high temperatures the starch gelatinizes, softening into a hot, gooey gel.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_hull",
+   "bg": "micro",
+   "chapter": "THE HULL",
+   "title": [
+    "THE RIGHT",
+    "THICKNESS"
+   ],
+   "a": "tight hull",
+   "b": "other corn",
+   "narration": "So why doesn't other corn do this? The Popcorn Board says popcorn differs from other types of corn in that its hull has just the right thickness.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_hull",
+   "bg": "micro",
+   "chapter": "THE HULL",
+   "title": [
+    "THE WRAPPER",
+    "DECIDES"
+   ],
+   "a": "tight hull",
+   "b": "other corn",
+   "narration": "Purdue makes the same point: the hard outer hull, the pericarp, is what explains why popcorn pops. The wrapper decides whether the steam stays in.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE HULL",
+   "title": [
+    "A LEAKY",
+    "BALLOON"
+   ],
+   "a": "tight hull",
+   "b": "steam leaks",
+   "narration": "One way to picture it: if steam can escape before the pressure builds up, it's like a balloon with a pinhole. You can blow all day and it never bursts.",
+   "source": "Science Buddies",
+   "mode": "dry"
+  },
+  {
+   "template": "po_hull",
+   "bg": "micro",
+   "chapter": "THE HULL",
+   "title": [
+    "HOLDS",
+    "TIGHT"
+   ],
+   "a": "tight hull",
+   "b": "pressure climbs",
+   "narration": "Popcorn's hull holds tight, so the steam stays in and the pressure keeps climbing. The tough wrapper is exactly what lets it pop.",
+   "source": "Science Buddies / Popcorn Board"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "THE BREAKING",
+    "POINT"
+   ],
+   "temp": "356\u00b0F",
+   "a": "hull cracks",
+   "b": "180\u00b0C",
+   "narration": "Eventually the hull can't hold. A lab study found that 96 percent of kernels popped at about 180 degrees Celsius, which Scientific American gives as 356 degrees Fahrenheit.",
+   "source": "J. R. Soc. Interface (2015) / Scientific American"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "STARCH",
+    "SPILLS OUT"
+   ],
+   "temp": "356\u00b0F",
+   "a": "hull cracks",
+   "b": "starch foams out",
+   "narration": "When the hull breaks, the hot starch is suddenly free. The Popcorn Board says the soft starch becomes inflated and spills out, then cools into its familiar shape.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "A STARCH",
+    "FOAM"
+   ],
+   "temp": "356\u00b0F",
+   "a": "starch foams out",
+   "b": "sets as it cools",
+   "narration": "Science Buddies describes the gelatinized starch expanding with the rapid burst of the kernel. The steam puffs it up like a foam, and the foam sets as it cools.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "INSIDE",
+    "OUT"
+   ],
+   "a": "inside out",
+   "b": "hull left over",
+   "narration": "Purdue sums it up neatly: essentially, the kernel turns inside out. The white part you eat was on the inside a moment ago, and the hull ends up as a scrap.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "THE OLD",
+    "WRAPPER"
+   ],
+   "temp": "356\u00b0F",
+   "a": "inside out",
+   "b": "hull left over",
+   "narration": "Think of a sock pulled inside out. What was hidden in the middle is now on the outside, and the wrapper that held it all in is left as a torn scrap.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE BURST",
+   "title": [
+    "40 TO 50",
+    "TIMES"
+   ],
+   "temp": "356\u00b0F",
+   "a": "tiny kernel",
+   "b": "40 to 50 times",
+   "narration": "And it grows a lot. According to the Popcorn Board, a single kernel can swell to 40 to 50 times its original size. That's a big change for a tiny seed.",
+   "source": "Popcorn Board"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "popcorn",
+   "title": [
+    "JUMP AND",
+    "POP?"
+   ],
+   "narration": "So steam, trapped by the hull, blows the kernel inside out. Moli has noticed two more things. Why does popcorn jump out of the pan, and what actually makes the pop?"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "A LEG OF",
+    "STARCH"
+   ],
+   "a": "starch leg",
+   "b": "slow motion",
+   "narration": "Researchers filmed popping kernels with high-speed cameras. They saw that popcorn jumps with a leg of starch, which is compressed on the ground.",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "LIKE A",
+    "SPRING"
+   ],
+   "a": "starch leg",
+   "b": "spring launch",
+   "narration": "Scientific American describes the leg compressing and releasing like a spring, vaulting the kernel into the air. It's starch, acting as a launch pad.",
+   "source": "Scientific American"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "A FEW",
+    "CENTIMETERS"
+   ],
+   "a": "starch leg",
+   "b": "a few cm high",
+   "narration": "The jump isn't huge. The study says popcorn jumps from a few millimeters to several centimeters high. That's enough to hop right out of a shallow pan.",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "A",
+    "SOMERSAULT"
+   ],
+   "a": "starch leg",
+   "b": "somersault",
+   "narration": "And it spins on the way up. Scientific American says the push causes the kernel to somersault, so a popping kernel tumbles through the air.",
+   "source": "Scientific American",
+   "mode": "gym"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "BETTER THAN",
+    "A GYMNAST"
+   ],
+   "mode": "gym",
+   "a": "popcorn",
+   "b": "gymnast",
+   "narration": "The researchers even compared it to athletes. They wrote that the jump is slightly better than the somersault of a running gymnast, for something far, far smaller.",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE JUMP",
+   "title": [
+    "CRACK, LEG,",
+    "LAUNCH"
+   ],
+   "a": "starch leg",
+   "b": "a split second",
+   "narration": "In slow motion, the order is clear. First the hull cracks, then the leg pushes out, then the launch. The whole show is over in a fraction of a second.",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_sound",
+   "bg": "kitchen",
+   "chapter": "THE POP",
+   "title": [
+    "NOT THE",
+    "CRACK"
+   ],
+   "a": "crack: silent",
+   "b": "steam: pop!",
+   "narration": "Now the sound. You'd guess the pop is the hull cracking. But according to Scientific American, the kernel's splitting is not the source of the sound.",
+   "source": "Scientific American"
+  },
+  {
+   "template": "po_sound",
+   "bg": "kitchen",
+   "chapter": "THE POP",
+   "title": [
+    "QUIET",
+    "CRACKS"
+   ],
+   "a": "crack: silent",
+   "b": "no sound yet",
+   "narration": "The study found that most of the fractures weren't linked to any sound at all. The crack happens, and on its own it stays quiet.",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_sound",
+   "bg": "kitchen",
+   "chapter": "THE POP",
+   "title": [
+    "IT'S THE",
+    "STEAM"
+   ],
+   "a": "crack: silent",
+   "b": "steam: pop!",
+   "narration": "Instead, the researchers proposed that the familiar pop is caused by the release of water vapor. The trapped steam rushing out is what you hear.",
+   "source": "J. R. Soc. Interface (2015) / Scientific American"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE POP",
+   "title": [
+    "THREE",
+    "JOBS"
+   ],
+   "a": "crack, puff",
+   "b": "and pop",
+   "narration": "So the same steam does three jobs. It cracks the hull, it puffs up the starch and it makes the noise on its way out. One drop of water, three effects.",
+   "source": "Purdue University / Science Buddies / J. R. Soc. Interface (2015)"
+  },
+  {
+   "template": "po_bars",
+   "bg": "kitchen",
+   "chapter": "THE DUDS",
+   "title": [
+    "THE",
+    "DUDS"
+   ],
+   "items": [
+    {
+     "label": "best variety",
+     "val": 4
+    },
+    {
+     "label": "worst variety",
+     "val": 47
+    }
+   ],
+   "a": "% that did not pop",
+   "narration": "Not every kernel makes it. In research by Purdue's Bruce Hamaker, between 4 and 47 percent of kernels didn't pop, depending on the variety.",
+   "source": "Purdue University"
+  },
+  {
+   "template": "po_bars",
+   "bg": "kitchen",
+   "chapter": "THE DUDS",
+   "title": [
+    "SAME",
+    "SUSPECTS"
+   ],
+   "items": [
+    {
+     "label": "best variety",
+     "val": 4
+    },
+    {
+     "label": "worst variety",
+     "val": 47
+    }
+   ],
+   "a": "% that did not pop",
+   "narration": "That's a big spread, and it points back to the same suspects: the water inside and the hull around it. A kernel that's too dry won't pop at all.",
+   "source": "Science Buddies / Purdue University"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE DUDS",
+   "title": [
+    "OUT OF",
+    "STEAM"
+   ],
+   "mode": "dry",
+   "a": "water escapes",
+   "b": "no pop",
+   "narration": "Here's one way a kernel ends up a dud. If its water slipped away, it can't build enough steam to crack a hull that tough.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_pan",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "BACK TO",
+    "THE PANS"
+   ],
+   "a": "traps steam",
+   "b": "leaks steam",
+   "narration": "So back to the two pans. The popcorn bursts because its tight hull traps the steam. The other corn lets its steam drift away and just toasts.",
+   "source": "Popcorn Board / Science Buddies"
+  },
+  {
+   "template": "po_kernel",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE",
+    "RECIPE"
+   ],
+   "mode": "water",
+   "a": "hard hull",
+   "b": "about 14%",
+   "narration": "The recipe is simple. Take a drop of water, about 14 percent of the kernel, wrapped in soft starch and sealed inside a hard, nearly non-porous shell.",
+   "source": "Science Buddies"
+  },
+  {
+   "template": "po_heat",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "HEAT AND",
+    "PRESSURE"
+   ],
+   "mode": "pressure",
+   "a": "trapped steam",
+   "b": "pressure climbs",
+   "narration": "Heat it until the water becomes steam. The steam can't escape, the pressure climbs, and the starch inside turns soft and gooey.",
+   "source": "Popcorn Board / Science Buddies"
+  },
+  {
+   "template": "po_burst",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "STEAM IS",
+    "THE SECRET"
+   ],
+   "temp": "356\u00b0F",
+   "a": "inside out",
+   "b": "up to 50 times",
+   "narration": "At around 356 degrees Fahrenheit the hull gives way, and the kernel turns inside out into a foam up to 50 times bigger. Steam is the secret ingredient.",
+   "source": "Scientific American / Purdue University / Popcorn Board"
+  },
+  {
+   "template": "po_jump",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SPRING",
+    "AND POP"
+   ],
+   "a": "starch leg",
+   "b": "somersault",
+   "narration": "Then a leg of starch springs it into the air, it somersaults, and the escaping steam makes the pop. All of that happens in a split second.",
+   "source": "J. R. Soc. Interface (2015) / Scientific American"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "popcorn",
+   "title": [
+    "LEFT OUT",
+    "A MONTH?"
+   ],
+   "narration": "Here's one for you. If popcorn is all about trapped steam, what do you think happens to kernels left open on the counter for a month? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Popcorn is a special variety of corn, and it is the only one that pops.",
+   "scene": 2,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "The hard outer hull of popcorn, called the pericarp, explains why 1.5 percent of the state's corn pops...",
+   "scene": 5,
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  },
+  {
+   "claim": "Most importantly, its kernel consists of a very hard, mostly non-porous outer shell, called pericarp.",
+   "scene": 7,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Inside the kernel there is not only the seed for a new corn plant,",
+   "scene": 8,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Each kernel of popcorn contains a small drop of water stored inside a circle of soft starch.",
+   "scene": 8,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "The ideal popcorn kernel has an optimal moisture content of about 14%",
+   "scene": 11,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Popcorn must have moisture inside the kernel of about 13 to 14.5 percent of its total weight,",
+   "scene": 11,
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  },
+  {
+   "claim": "Popcorn needs between 13.5-14% moisture to pop.",
+   "scene": 12,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "If the water percentage in the kernel is too low, the kernels won't pop at all",
+   "scene": 13,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "scene": 14,
+   "claim": "The kernel acts as a pressure cooker, building force as the water inside heats and vaporizes.",
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  },
+  {
+   "claim": "Due to the hard and mostly non-porous shell, the steam has nowhere to go",
+   "scene": 16,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "The kernel acts as a pressure cooker, building force as the water inside heats and vaporizes.",
+   "scene": 16,
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  },
+  {
+   "claim": "The pressure inside the grain will reach 135 pounds per square inch",
+   "scene": 17,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "With high temperatures, the starch gelatinizes and then expands with the rapid burst of the kernel.",
+   "scene": 19,
+   "url": "https://www.sciencebuddies.org/stem-activities/explore-the-pop-in-popcorn",
+   "source": "Science Buddies"
+  },
+  {
+   "claim": "Popcorn differs from other types of corn in that its hull has just the right thickness",
+   "scene": 20,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "Instead, 96% of popcorn are popped at 180\u00b0C (48 out of 50), suggesting a well-defined critical temperature close to 180\u00b0C.",
+   "scene": 24,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "that 96 percent of kernels pop at 356 degrees Fahrenheit",
+   "scene": 24,
+   "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "The soft starch inside the popcorn becomes inflated and spills out",
+   "scene": 25,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "Essentially, the kernel turns inside out, giving popcorn its distinct look.",
+   "scene": 27,
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  },
+  {
+   "claim": "A single kernel can swell to 40-50 times its original size!",
+   "scene": 29,
+   "url": "https://www.popcorn.org/All-About-Popcorn/What-Makes-Popcorn-Pop",
+   "source": "Popcorn Board"
+  },
+  {
+   "claim": "We observe that popcorn jumps with a 'leg' of starch which is compressed on the ground.",
+   "scene": 31,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "it compresses and releases like a spring, vaulting the kernel into the air ... causing it to somersault.",
+   "scene": 32,
+   "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "Then, the popcorn jumps a few millimetres high to several centimetres high and a characteristic 'pop' sound is emitted.",
+   "scene": 33,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "This is slightly better than the somersault of a running gymnast",
+   "scene": 35,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "Thus, the kernel's splitting is not the source of the sound. ... the pockets of heated water vapor within cause the noise",
+   "scene": 37,
+   "url": "https://www.scientificamerican.com/article/popcorn-physics-101-how-a-kernel-pops/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "the most part of fractures on the pieces of popcorn are not correlated to any sound",
+   "scene": 38,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "we propose that the familiar 'pop' sound of the popcorn is caused by the release of water vapour.",
+   "scene": 39,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+   "source": "J. R. Soc. Interface (2015)"
+  },
+  {
+   "claim": "In Hamaker's research, 4 to 47 percent of kernels, dependent on variety, were unsuccessful in their transformation.",
+   "scene": 41,
+   "url": "https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+   "source": "Purdue University"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

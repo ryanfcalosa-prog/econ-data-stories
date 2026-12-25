@@ -2,22 +2,141 @@
  "title": "The Speck Inside Your Smoke Alarm",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Is There Radioactive Metal in Your Smoke Alarm? #shorts", "description": "Alpha particles split the air into ions, plates make a current, and smoke breaks it.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#smokealarm"], "tags": ["smoke detector", "how smoke alarms work", "smoke alarm cooking", "molipedia"]},
+ "youtube": {
+  "title": "Why Is There Radioactive Metal in Your Smoke Alarm? #shorts",
+  "description": "Alpha particles split the air into ions, plates make a current, and smoke breaks it.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#smokealarm"
+  ],
+  "tags": [
+   "smoke detector",
+   "how smoke alarms work",
+   "smoke alarm cooking",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "smoke_alarm", "title": ["A SPECK", "INSIDE"], "narration": "Your smoke alarm has a speck of radioactive metal inside it, and that's how it notices smoke. Here's the trick."},
-  {"template": "sd_ion", "bg": "micro", "chapter": "SPLIT THE AIR", "title": ["ALPHA", "PARTICLES"], "mode": "alpha", "a": "americium", "b": "alpha particles", "narration": "Most alarms of this kind use americium-241, which gives off alpha particles. They knock air molecules into charged ions inside a small chamber.", "source": "U.S. NRC / Explain that Stuff"},
-  {"template": "sd_ion", "bg": "micro", "chapter": "A CURRENT", "title": ["STEADY", "CURRENT"], "mode": "current", "a": "plates pull ions", "b": "steady current", "narration": "Two charged plates pull those ions across the gap, which makes a small but steady electric current.", "source": "U.S. NRC"},
-  {"template": "sd_ion", "bg": "micro", "chapter": "SMOKE GETS IN", "title": ["CURRENT", "DROPS"], "mode": "smoke", "a": "ions grabbed", "b": "alarm on", "narration": "Smoke particles drift in, grab the ions and carry them away. The current drops, and the circuit sounds the alarm.", "source": "NIST / U.S. NRC"},
-  {"template": "sd_dose", "bg": "living_room", "chapter": "HOW MUCH?", "title": ["A TINY", "DOSE"], "a": "two alarms, a year", "b": "about 12 hours", "narration": "The amount is tiny. The NRC says two units at home give less than 0.002 millirems a year, about what an East Coast resident gets in 12 hours.", "source": "U.S. NRC"},
-  {"template": "outro", "bg": "living_room", "hero": "smoke_alarm", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli wants the backstory. It involves a failed poison gas sensor and a cigarette. Full video below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "smoke_alarm",
+   "title": [
+    "A SPECK",
+    "INSIDE"
+   ],
+   "narration": "Your smoke alarm has a speck of radioactive metal inside it, and that's how it notices smoke. Here's the trick."
+  },
+  {
+   "template": "sd_ion",
+   "bg": "micro",
+   "chapter": "SPLIT THE AIR",
+   "title": [
+    "ALPHA",
+    "PARTICLES"
+   ],
+   "mode": "alpha",
+   "a": "americium",
+   "b": "alpha particles",
+   "narration": "Most alarms of this kind use americium-241, which gives off alpha particles. They knock air molecules into charged ions inside a small chamber.",
+   "source": "U.S. NRC / Explain that Stuff"
+  },
+  {
+   "template": "sd_ion",
+   "bg": "micro",
+   "chapter": "A CURRENT",
+   "title": [
+    "STEADY",
+    "CURRENT"
+   ],
+   "mode": "current",
+   "a": "plates pull ions",
+   "b": "steady current",
+   "narration": "Two charged plates pull those ions across the gap, which makes a small but steady electric current.",
+   "source": "U.S. NRC"
+  },
+  {
+   "template": "sd_ion",
+   "bg": "micro",
+   "chapter": "SMOKE GETS IN",
+   "title": [
+    "CURRENT",
+    "DROPS"
+   ],
+   "mode": "smoke",
+   "a": "ions grabbed",
+   "b": "alarm on",
+   "narration": "Smoke particles drift in, grab the ions and carry them away. The current drops, and the circuit sounds the alarm.",
+   "source": "NIST / U.S. NRC"
+  },
+  {
+   "template": "sd_dose",
+   "bg": "living_room",
+   "chapter": "HOW MUCH?",
+   "title": [
+    "A TINY",
+    "DOSE"
+   ],
+   "a": "two alarms, a year",
+   "b": "about 12 hours",
+   "narration": "The amount is tiny. The NRC says two units at home give less than 0.002 millirems a year, about what an East Coast resident gets in 12 hours.",
+   "source": "U.S. NRC"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "smoke_alarm",
+   "title": [
+    "A FAILED",
+    "GAS SENSOR?"
+   ],
+   "narration": "And this whole idea started with a failed poison gas sensor. How? The full video tells the story."
+  }
  ],
  "claims": [
-  {"claim": "Most smoke detectors use americium-241 as their source. ... Am-241 and Ra-226 primarily emit alpha particles.", "scene": 2, "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "source": "U.S. NRC"},
-  {"claim": "It constantly spews out tiny radioactive particles (called alpha particles), which leak into the detection chamber.", "scene": 2, "url": "https://www.explainthatstuff.com/smokedetector.html", "source": "Explain that Stuff"},
-  {"claim": "Two electrodes, or charged plates, attract the ions, creating a small but steady current.", "scene": 3, "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "source": "U.S. NRC"},
-  {"claim": "When particles enter the chamber, they attract the ions and carry them away, reducing the current.", "scene": 4, "url": "https://www.nist.gov/node/1876376", "source": "NIST"},
-  {"claim": "Any smoke entering the chamber would interrupt the current and trigger the alarm.", "scene": 4, "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "source": "U.S. NRC"},
-  {"claim": "Most units sold today use one microcurie or less of americium-241.", "scene": 5, "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "source": "U.S. NRC"},
-  {"claim": "people with two of these units in their homes receive less than 0.002 millirems of radiation dose each year. An East Coast resident receives that dose in about 12 hours, a Denver resident in three.", "scene": 5, "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "source": "U.S. NRC"}
- ]
+  {
+   "claim": "Most smoke detectors use americium-241 as their source. ... Am-241 and Ra-226 primarily emit alpha particles.",
+   "scene": 2,
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "source": "U.S. NRC"
+  },
+  {
+   "claim": "It constantly spews out tiny radioactive particles (called alpha particles), which leak into the detection chamber.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/smokedetector.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Two electrodes, or charged plates, attract the ions, creating a small but steady current.",
+   "scene": 3,
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "source": "U.S. NRC"
+  },
+  {
+   "claim": "When particles enter the chamber, they attract the ions and carry them away, reducing the current.",
+   "scene": 4,
+   "url": "https://www.nist.gov/node/1876376",
+   "source": "NIST"
+  },
+  {
+   "claim": "Any smoke entering the chamber would interrupt the current and trigger the alarm.",
+   "scene": 4,
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "source": "U.S. NRC"
+  },
+  {
+   "claim": "Most units sold today use one microcurie or less of americium-241.",
+   "scene": 5,
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "source": "U.S. NRC"
+  },
+  {
+   "claim": "people with two of these units in their homes receive less than 0.002 millirems of radiation dose each year. An East Coast resident receives that dose in about 12 hours, a Denver resident in three.",
+   "scene": 5,
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "source": "U.S. NRC"
+  }
+ ],
+ "music": "pulse"
 }

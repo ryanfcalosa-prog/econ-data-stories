@@ -589,7 +589,11 @@
       let s = `<line x1="200" y1="490" x2="1300" y2="490" stroke="${INK}" stroke-width="7"/>`;
       I.forEach((it, i) => {
         const k = eo(seg(tl, 0.6 + i * 1.2, 2.0 + i * 1.2)), h = Math.max(6, 400 * Number(it.value) / max) * k, x = 300 + i * (I.length > 2 ? 380 : 520);
-        s += `<rect x="${x - 110}" y="${490 - h}" width="220" height="${h}" rx="12" fill="${i ? '#7DCB6B' : '#E0464E'}" stroke="${INK}" stroke-width="6"/>`;
+        const hb = h * (1 + 0.03 * Math.sin(t * 2.4 + i));
+        s += `<rect x="${x - 110}" y="${490 - hb}" width="220" height="${hb}" rx="12" fill="${i ? '#7DCB6B' : '#E0464E'}" stroke="${INK}" stroke-width="6"/>`;
+        // warming shimmer rising off each bar, more for a stronger gas
+        const nw = Math.max(1, Math.round(5 * Number(it.value) / max));
+        for (let j = 0; j < nw; j++) { const q = (t * 0.55 + j / nw + i * 0.3) % 1, wx = x - 70 + j * (140 / Math.max(1, nw - 1 || 1)), wy = 490 - hb - 20 - q * 160; s += `<path d="M${wx},${wy} q12,-14 0,-28 q-12,-14 0,-28" fill="none" stroke="${i ? '#3E7A2F' : '#E0464E'}" stroke-width="6" stroke-linecap="round" opacity="${(1 - q) * k * 0.8}"/>`; }
         s += big(x, Math.min(450, 470 - h) - 10, commas(Number(it.value) * k), 64, i ? '#3E7A2F' : '#E0464E') + small(x, 540, it.label, 34, INK);
       });
       // magnifier on the tiny bar

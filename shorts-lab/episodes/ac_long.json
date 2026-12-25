@@ -260,15 +260,15 @@
    "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
   },
   {
-   "template": "ac_dew",
+   "template": "ac_mirror",
    "bg": "micro",
    "chapter": "CONDENSING",
    "title": [
     "A DROP AGAIN"
    ],
-   "b": "condenses on fins",
    "narration": "And the vapor does exactly what it did on the bathroom mirror. It turns back into water, right on the coil. Our molecule is now part of a drop.",
-   "source": "Penn State EGEE 102, Air Conditioning"
+   "source": "Penn State EGEE 102, Air Conditioning",
+   "mode": "mirror"
   },
   {
    "template": "ac_coil",

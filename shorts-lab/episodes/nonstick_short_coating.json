@@ -37,7 +37,9 @@
    "a": "iron grit",
    "b": "peaks and valleys",
    "narration": "First the aluminum gets blasted with sharp iron grit, on purpose, until its surface is a field of tiny peaks and valleys.",
-   "source": "Explain that Stuff"
+   "source": "Explain that Stuff",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_layers",
@@ -50,7 +52,9 @@
    "a": "primer",
    "b": "rough metal",
    "narration": "Next comes a primer, a base coat made to hold onto both the rough metal and the non-stick layers above it.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_layers",
@@ -63,7 +67,9 @@
    "a": "PTFE coats",
    "b": "primer below",
    "narration": "Then the PTFE coats go on top, sprayed or rolled. How many depends on the pan.",
-   "source": "HowStuffWorks"
+   "source": "HowStuffWorks",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_bake",
@@ -72,10 +78,12 @@
    "title": [
     "BAKE IT"
    ],
-   "temp": "700\u2013800\u00b0F",
+   "temp": "700\u00b0F+",
    "a": "locked on",
    "narration": "Finally it's baked above 700 degrees Fahrenheit for a few minutes, and the coating locks itself to the metal underneath.",
-   "source": "Explain that Stuff / HowStuffWorks"
+   "source": "Explain that Stuff / HowStuffWorks",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "outro",

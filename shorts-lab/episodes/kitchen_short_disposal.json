@@ -39,7 +39,9 @@
    ],
    "mode": "parts",
    "narration": "Inside is a spinning plate with blunt lugs called impellers, and a fixed ring around the edge.",
-   "source": "InSinkErator, How a disposal works"
+   "source": "InSinkErator, How a disposal works",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ka_disposal",
@@ -50,7 +52,9 @@
    ],
    "mode": "fling",
    "narration": "As it spins, centrifugal force throws food outward against the ring, which grinds it into very fine particles.",
-   "source": "InSinkErator, How a disposal works"
+   "source": "InSinkErator, How a disposal works",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ka_disposal",
@@ -61,7 +65,9 @@
    ],
    "mode": "flush",
    "narration": "Running water flushes those particles through the ring and down the pipe.",
-   "source": "InSinkErator, How a disposal works"
+   "source": "InSinkErator, How a disposal works",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ka_disposal",
@@ -72,7 +78,9 @@
    ],
    "mode": "safety",
    "narration": "Blunt still isn't safe. Never put your hand inside. GE says cut power at the breaker first, then use long-handled tongs to pull anything out.",
-   "source": "GE Appliances, Clearing disposer jams"
+   "source": "GE Appliances, Clearing disposer jams",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "outro",
@@ -89,7 +97,7 @@
   {
    "claim": "No blades involved.",
    "scene": 1,
-   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "url": "https://web.archive.org/web/20240921122510/https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
    "source": "InSinkErator, How a disposal works"
   },
   {
@@ -101,19 +109,19 @@
   {
    "claim": "Impellers, or lugs, mounted on a spinning plate; stationary grind ring.",
    "scene": 2,
-   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "url": "https://web.archive.org/web/20240921122510/https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
    "source": "InSinkErator, How a disposal works"
   },
   {
    "claim": "Centrifugal force presses food against the grind ring, breaking it into very fine particles.",
    "scene": 3,
-   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "url": "https://web.archive.org/web/20240921122510/https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
    "source": "InSinkErator, How a disposal works"
   },
   {
    "claim": "Running water flushes the particles through the grind ring.",
    "scene": 4,
-   "url": "https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
+   "url": "https://web.archive.org/web/20240921122510/https://insinkerator.emerson.com/en-us/kitchen-better/how-a-garbage-disposal-works",
    "source": "InSinkErator, How a disposal works"
   },
   {

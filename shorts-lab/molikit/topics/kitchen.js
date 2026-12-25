@@ -7,7 +7,7 @@
   function wide(L, inner) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = MK.PANSCALE || 0.86, view = L.W / s, room = WS.w - view, tl = MK.SCENE_TL || 0;
-    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + Math.min(0.08, 60 / room) * Math.sin(tl * 1.1)) * room : room / 2 + 45 * Math.sin(tl * 1.1))
+    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX) * room + 40 * Math.sin(tl * 1.1) : room / 2 + 45 * Math.sin(tl * 1.1))
       : room * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     const y = 520 + (0.86 - s) * WS.h / 2;
     const zs = MK.PANFIX !== null && MK.PANFIX !== undefined ? s * (1 + 0.03 * Math.sin(tl * 1.4)) : s;
@@ -15,7 +15,7 @@
   }
   const lab = (x, y, text, k = 1, col = INK, size = 34) => {
     if (k <= 0 || !text) return '';
-    const w = 44 + MK.textW(text, size, 800) * 0.92;
+    const w = 56 + MK.textW(text, size, 900) * 1.02;
     return `<g transform="translate(${x} ${y}) scale(${eb(clamp(k))})" filter="url(#soft)"><rect x="${-w / 2}" y="${-size}" width="${w}" height="${size * 2}" rx="${size}" fill="#FFF" stroke="${col}" stroke-width="5"/><text y="${size * 0.36}" text-anchor="middle" font-weight="900" font-size="${size}" fill="${col}" data-k="label">${esc(text)}</text></g>`;
   };
   const lead = (x0, y0, x1, y1, k) => k <= 0 || MK.CLEAN ? '' : `<path d="M${x0},${y0} L${lerp(x0, x1, clamp(k))},${lerp(y0, y1, clamp(k))}" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 11"/><circle cx="${x1}" cy="${y1}" r="${9 * clamp(k * 2 - 1)}" fill="#FFF" stroke="${INK}" stroke-width="4"/>`;
@@ -225,27 +225,29 @@
       const m = p.mode || 'graph';
       let s = '';
       if (m === 'graph' || m === 'climb') {
-        const climb = m === 'climb', k = clamp(tl / d), wl = climb ? 0 : 0.7 - 0.6 * k;
+        const climb = m === 'climb', k = climb ? eo(seg(tl, 0.4, d * 0.6)) : clamp(tl / d), wl = climb ? 0 : 0.7 - 0.6 * k;
         s += `<path d="M260,180 L260,480 Q260,520 300,520 L620,520 Q660,520 660,480 L660,180" fill="#EDEFF2" ${st()}/><rect x="266" y="${520 - 300 * wl}" width="388" height="${300 * wl}" fill="${WAT}" opacity="0.7"/>`;
-        for (let i = 0; i < 40; i++) s += `<ellipse cx="${290 + (i * 37) % 340}" cy="${500 - Math.floor(i / 10) * 26 - (climb ? 0 : 10 * Math.sin(t * 3 + i))}" rx="${12 + 3 * (1 - wl)}" ry="7" fill="#FFFDF5" ${st(INK, 2)}/>`;
-        if (climb) s += `<rect x="266" y="500" width="388" height="20" fill="rgb(255,${Math.round(150 - 80 * k)},60)"/>`; else s += steamW(460, 160, t, 4, 120);
+        for (let i = 0; i < 40; i++) s += `<ellipse cx="${290 + (i * 37) % 340}" cy="${500 - Math.floor(i / 10) * 26 - (climb ? 9 * Math.abs(Math.sin(t * 5 + i * 1.3)) : 10 * Math.sin(t * 3 + i))}" rx="${12 + 3 * (1 - wl)}" ry="7" fill="#FFFDF5" ${st(INK, 2)}/>`;
+        if (climb) { const ph = 0.5 + 0.5 * Math.sin(t * 3.4); s += `<ellipse cx="460" cy="510" rx="${230 + 40 * ph}" ry="${50 + 30 * ph}" fill="#FF6B3D" opacity="${0.12 + 0.38 * ph}"/>`; }
+        if (climb) for (let i = 0; i < 6; i++) { const q = (t * 0.8 + i / 6) % 1; s += `<path d="M${290 + i * 60 + 12 * Math.sin(t * 3 + i)},${480 - q * 320} q20,-24 40,0 t40,0" fill="none" stroke="#FF6B3D" stroke-width="11" stroke-linecap="round" opacity="${0.9 * (1 - q)}"/>`; }
+        if (climb) s += `<rect x="266" y="500" width="388" height="20" fill="rgb(255,${Math.round(150 - 80 * k)},60)"/>`; s += steamW(460, 160, t, climb ? 2 : 4, 120);
         const X0 = 860, Y0 = 500, Yb = 260; let path = `M${X0},${Y0} L${X0 + 120},${Yb}`; const end = climb ? 1 : k;
-        path += ` L${X0 + 120 + 480 * (climb ? 1 : end)},${Yb}`; if (climb) path += ` L${X0 + 600 + 200 * k},${Yb - 200 * k}`;
+        path += ` L${X0 + 120 + 480 * (climb ? 1 : end)},${Yb}`; if (climb) path += ` L${X0 + 600 + 200 * k},${Yb - 220 * k}`;
         s += `<line x1="${X0}" y1="${Y0}" x2="${X0 + 840}" y2="${Y0}" ${st(INK, 4)}/><line x1="${X0}" y1="${Y0}" x2="${X0}" y2="40" ${st(INK, 4)}/><line x1="${X0}" y1="${Yb}" x2="${X0 + 840}" y2="${Yb}" stroke="${INK}" stroke-width="3" stroke-dasharray="14 10"/><path d="${path}" fill="none" ${st(HOT, 10)}/>` + small(X0 + 740, Yb + 40, 'boiling', 28, INK);
-        const hx = climb ? X0 + 600 + 200 * k : X0 + 120 + 480 * end, hy = climb ? Yb - 200 * k : Yb; s += `<circle cx="${hx}" cy="${hy}" r="${12 + 3 * Math.sin(t * 6)}" fill="${HOT}"/>`;
+        const hx = climb ? X0 + 600 + 200 * k : X0 + 120 + 480 * end, hy = climb ? Yb - 200 * k : Yb; s += `<circle cx="${hx}" cy="${hy}" r="${44 + 26 * Math.sin(t * 4)}" fill="${HOT}" opacity="0.45"/><circle cx="${hx}" cy="${hy}" r="${12 + 3 * Math.sin(t * 6)}" fill="${HOT}"/>`;
       } else if (m === 'magnet' || m === 'release') {
         const rel = m === 'release' ? eio(seg(tl, d * 0.45, d * 0.65)) : 0, heat = m === 'release' ? seg(tl, 0.3, d * 0.5) : 0.2 + 0.05 * Math.sin(t * 2);
         s += `<rect x="560" y="60" width="640" height="110" rx="20" fill="#EDEFF2" ${st()}/><rect x="800" y="170" width="160" height="50" rx="8" fill="rgb(${Math.round(140 + 100 * heat)},${Math.round(140 - 60 * heat)},${Math.round(150 - 100 * heat)})" ${st()}/>` + small(1080, 205, 'ferrite', 30, INK);
-        const my = 230 + 120 * rel;
+        const my = 230 + 120 * rel + (rel < 0.5 ? 4 * Math.sin(t * 9) : 0);
         s += `<rect x="820" y="${my}" width="120" height="60" rx="8" fill="#E0464E" ${st()}/><rect x="820" y="${my}" width="60" height="60" fill="#4C9BFF"/>` + small(1060, my + 42, 'magnet', 30, INK);
         let spr = `M880,${my + 60}`; const len = 540 - my - 60; for (let i = 1; i <= 10; i++) spr += ` L${880 + (i % 2 ? 30 : -30)},${my + 60 + len * i / 10}`; s += `<path d="${spr}" fill="none" ${st(GR, 6)}/>`;
         const on = rel < 0.5; s += `<path d="M300,560 L700,560" stroke="${on ? '#FFC23D' : '#9AA3AE'}" stroke-width="12" stroke-dasharray="${on ? `${20} 10` : '0'}" stroke-dashoffset="${-t * 60}"/>` + small(500, 520, on ? 'heater ON' : 'heater OFF', 32, on ? '#E8590C' : '#5B6470');
         if (m === 'release') s += lab(1400, 120, p.a || 'Curie point: lets go', seg(tl, d * 0.45, d * 0.6), '#C62828', 28);
-        for (let i = 0; i < 5; i++) { const q = (t * 0.5 + i / 5) % 1; s += heatDot(700 + i * 90, 160 - q * 90, 6, (1 - q) * (on ? 1 : 0.2)); }
+        for (let i = 0; i < 8; i++) { const q = (t * 0.6 + i / 8) % 1; s += heatDot(620 + i * 75 + 15 * Math.sin(t * 2 + i), 560 - q * 380, 11, (1 - q) * (on ? 0.9 : 0.15)); }
       } else {
         s += `<path d="M560,520 L560,240 Q880,60 1200,240 L1200,520 Z" fill="#F4F7FA" ${st()}/>` + steamW(880, 170, t, 4, 120);
         if (m === 'notimer') { s += `<g transform="translate(1420 250)"><circle r="90" fill="#FFF" ${st()}/><line x1="0" y1="0" x2="${70 * Math.sin(t * 2)}" y2="${-70 * Math.cos(t * 2)}" ${st('#E0464E', 6)}/>${seg(tl, 1, 1.4) > 0 ? slash(0, 0, 120) : ''}</g>` + qmark(880, 330, t, 1.2); }
-        else { const k = seg(tl, 0.6, 1.6); s += `<circle cx="780" cy="420" r="34" fill="${k < 0.5 ? '#FF8A1F' : '#DDD'}" ${st(INK, 4)}/><circle cx="980" cy="420" r="34" fill="${k > 0.5 ? `rgb(255,${Math.round(200 + 40 * Math.sin(t * 3))},80)` : '#DDD'}" ${st(INK, 4)}/>` + small(780, 490, 'COOK', 28, INK) + small(980, 490, 'WARM', 28, INK); }
+        else { const k = seg(tl, 0.6, 1.6); s += `<circle cx="780" cy="420" r="34" fill="${k < 0.5 ? '#FF8A1F' : '#DDD'}" ${st(INK, 4)}/><circle cx="980" cy="420" r="34" fill="${k > 0.5 ? `rgb(255,${Math.round(200 + 40 * Math.sin(t * 3))},80)` : '#DDD'}" ${st(INK, 4)}/>` + small(780, 490, 'COOK', 28, INK) + small(980, 490, 'WARM', 28, INK); if (k > 0.5) { const ph = 0.5 + 0.5 * Math.sin(t * 2.4); s += `<path d="M520,530 L520,230 Q880,30 1240,230 L1240,530" fill="none" stroke="#FFC23D" stroke-width="${10 + 14 * ph}" opacity="${0.2 + 0.3 * ph}"/>`; s += `<circle cx="980" cy="420" r="${60 + 50 * ph}" fill="#FFC23D" opacity="${0.15 + 0.25 * ph}"/>`; for (let i = 0; i < 8; i++) { const q = (t * 0.45 + i / 8) % 1; s += heatDot(640 + i * 70 + 20 * Math.sin(t * 1.5 + i), 360 - q * 300, 9, 1 - q); } } }
       }
       return out(p, s, tl, L, 'kitchen');
     },
@@ -286,15 +288,17 @@
         const k1 = seg(tl, 0.4, 1.4), k2 = seg(tl, 1.6, 2.6), g = seg(tl, 2.6, 3.4);
         s += pan(500, 400, 0, 320) + pan(1150, 400, g * (0.9 + 0.1 * Math.sin(t * 4)), 320);
         const mx = k2 > 0 ? lerp(500, 1150, eio(k2)) : 500, my = k2 > 0 ? (k2 < 1 ? 230 : 290) : lerp(120, 290, eio(k1)) + (k1 >= 1 ? 60 * ((t * 0.8) % 1) : 0);
-        s += `<rect x="${mx - 40}" y="${my - 20}" width="80" height="40" rx="8" fill="#E0464E" ${st(INK, 4)}/>` + small(500, 500, 'magnet slips', 28, INK) + small(1150, 500, 'magnet sticks', 28, INK);
+        s += `<rect x="${mx - 40}" y="${my - 20}" width="80" height="40" rx="8" fill="#E0464E" ${st(INK, 4)}/>` + small(500, 500, 'magnet slips', 28, INK) + small(1150, 500, 'magnet sticks', 28, INK); if (g > 0) for (let i = 0; i < 6; i++) { const q = (t * 0.6 + i / 6) % 1; s += `<path d="M${1020 + i * 50 + 20 * Math.sin(t * 2 + i)},${300 - q * 220} q15,-18 30,0 t30,0" fill="none" stroke="#FF8A50" stroke-width="7" stroke-linecap="round" opacity="${g * (1 - q)}"/>`; } [500, 1150].forEach(cx => { for (let i = 0; i < 3; i++) { const q = ((t * 0.7) + i / 3) % 1; s += `<ellipse cx="${cx}" cy="420" rx="${160 + 200 * q}" ry="${18 + 40 * q}" fill="none" stroke="#7FC8F8" stroke-width="6" opacity="${0.8 * (1 - q)}"/>`; } }); for (let i = 0; i < 3; i++) { const r = 30 + (((t * 0.9) + i / 3) % 1) * 140; s += `<circle cx="500" cy="330" r="${r}" fill="none" stroke="#9AA3AE" stroke-width="4" stroke-dasharray="10 10" opacity="${0.8 * (1 - r / 170)}"/>`; }
       } else if (m === 'lift') {
         const up = Math.max(0, Math.sin(t * 0.9)) * 120, gl = clamp(1 - up / 60);
         s += `<ellipse cx="520" cy="400" rx="200" ry="14" fill="none" stroke="#9AA3AE" stroke-width="4"/>` + pan(520, 400 - up, gl * (0.85 + 0.15 * Math.sin(t * 5)));
         const k = eo(seg(tl, 0.8, 2)); s += `<rect x="1050" y="${380 - 300 * k}" width="120" height="${300 * k}" fill="${COLD}" ${st()}/><rect x="1270" y="${380 - 100 * k}" width="120" height="${100 * k}" fill="#F2A93B" ${st()}/>` + small(1110, 470, 'induction', 28, INK) + small(1330, 470, 'gas', 28, INK) + (k > 0.9 ? big(1220, 60, 'up to 3×', 50, '#1F5FB8') : '');
       } else {
-        const g = m === 'pan' ? seg(tl, 0.6, d * 0.6) * (0.75 + 0.25 * Math.sin(t * 4)) : 0.6 + 0.3 * Math.sin(t * 3);
+        const g = m === 'pan' ? seg(tl, 0.3, d * 0.4) * (0.75 + 0.25 * Math.sin(t * 4)) : 0.6 + 0.3 * Math.sin(t * 3);
         s += `<ellipse cx="880" cy="400" rx="230" ry="16" fill="none" stroke="#9AA3AE" stroke-width="5"/>` + pan(880, 395, g, 420);
         s += steamW(880, 290, t, 6, 180, '#FFC9A8');
+        if (m === 'pan') for (let i = 0; i < 4; i++) { const q = ((t * 0.7) + i / 4) % 1; s += `<ellipse cx="880" cy="420" rx="${200 + 420 * q}" ry="${20 + 50 * q}" fill="none" stroke="#7FC8F8" stroke-width="7" opacity="${0.85 * (1 - q)}"/>`; }
+        if (m === 'pan') for (let i = 0; i < 7; i++) { const q = (t * 0.6 + i / 7) % 1; s += `<path d="M${700 + i * 60 + 25 * Math.sin(t * 2 + i)},${300 - q * 240} q15,-18 30,0 t30,0" fill="none" stroke="#FF8A50" stroke-width="7" stroke-linecap="round" opacity="${0.9 * (1 - q)}"/>`; }
         if (m === 'field') { for (let i = 0; i < 6; i++) { const q = (t * 0.8 + i / 6) % 1; s += `<path d="M${700 + i * 70},${560 - q * 260} q20,-20 0,-40" fill="none" stroke="#7FC8F8" stroke-width="6" opacity="${1 - q}"/>`; } s += `<path d="M640,520 ${[...Array(10)].map((_, i) => `q24,${i % 2 ? 30 : -30} 48,0`).join(' ')}" fill="none" ${st('#C88A3A', 10)}/>`; for (let i = 0; i < 5; i++) s += `<ellipse cx="${720 + i * 80}" cy="350" rx="26" ry="10" fill="none" stroke="#FFE08A" stroke-width="5" stroke-dasharray="20 10" stroke-dashoffset="${-t * 80}"/>`; }
       }
       s += lab(1420, 120, p.a || '', seg(tl, 0.8, 1.2), '#E8590C', 28);
@@ -331,7 +335,7 @@
       } else {
         const ph = (t * 0.4) % 1, up = ph > 0.75 ? Math.sin((ph - 0.75) / 0.25 * Math.PI) * 220 : 0;
         s += slice(880, 260 - up, 0.6, 0.8) + `<rect x="620" y="260" width="520" height="280" rx="60" fill="${lg('#E8EEF3', '#AEB6BF')}" ${st()}/><rect x="380" y="300" width="160" height="${30}" fill="${GR}"/><rect x="380" y="340" width="${160 * Math.min(1, ph / 0.75)}" height="20" fill="#FFC23D"/>`;
-        s += `<rect x="1180" y="${ph < 0.75 ? 440 : 320}" width="40" height="80" rx="8" fill="${INK}"/>` + small(460, 420, 'timer', 28, INK) + small(1380, 420, ph < 0.75 ? 'magnet holds' : 'spring pops', 26, INK);
+        s += `<rect x="1180" y="${ph < 0.75 ? 440 : 320}" width="40" height="80" rx="8" fill="${INK}"/>` + small(460, 420, 'timer', 28, INK) + small(1380, 420, ph < 0.75 ? 'magnet holds' : 'spring pops', 26, INK); for (let i = 0; i < 6; i++) { const q = (t * 0.7 + i / 6) % 1; s += `<path d="M${700 + i * 70 + 18 * Math.sin(t * 2 + i)},${250 - q * 200} q12,-15 24,0 t24,0" fill="none" stroke="#FF8A50" stroke-width="6" stroke-linecap="round" opacity="${(ph < 0.75 ? 0.9 : 0.3) * (1 - q)}"/>`; }
       }
       return out(p, s, tl, L, 'kitchen');
     },

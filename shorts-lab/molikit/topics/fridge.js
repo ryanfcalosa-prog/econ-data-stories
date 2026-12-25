@@ -10,7 +10,7 @@
   function wide(L, inner) {
     if (L.name === 'long') return MK.wideCam ? MK.wideCam(inner) : `<g transform="translate(80 262)">${inner}</g>`;
     const s = MK.PANSCALE || 0.86, view = L.W / s, room = WS.w - view, tl = MK.SCENE_TL || 0;
-    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX + Math.min(0.08, 60 / room) * Math.sin(tl * 1.1)) * room : room / 2 + 45 * Math.sin(tl * 1.1))
+    const pan = MK.PANFIX !== null && MK.PANFIX !== undefined ? (room > 0 ? clamp(MK.PANFIX) * room + 40 * Math.sin(tl * 1.1) : room / 2 + 45 * Math.sin(tl * 1.1))
       : room * eio(clamp((MK.SCENE_K || 0) * 1.25 - 0.1));
     const y = 520 + (0.86 - s) * WS.h / 2;
     const zs = MK.PANFIX !== null && MK.PANFIX !== undefined ? s * (1 + 0.03 * Math.sin(tl * 1.4)) : s;
@@ -18,7 +18,7 @@
   }
   const lab = (x, y, text, k = 1, col = INK, size = 34) => {
     if (k <= 0 || !text) return '';
-    const w = 44 + MK.textW(text, size, 800) * 0.92;
+    const w = 56 + MK.textW(text, size, 900) * 1.02;
     return `<g transform="translate(${x} ${y}) scale(${eb(clamp(k))})" filter="url(#soft)"><rect x="${-w / 2}" y="${-size}" width="${w}" height="${size * 2}" rx="${size}" fill="#FFF" stroke="${col}" stroke-width="5"/><text y="${size * 0.36}" text-anchor="middle" font-weight="900" font-size="${size}" fill="${col}" data-k="label">${esc(text)}</text></g>`;
   };
   const lead = (x0, y0, x1, y1, k) => k <= 0 || MK.CLEAN ? '' : `<path d="M${x0},${y0} L${lerp(x0, x1, clamp(k))},${lerp(y0, y1, clamp(k))}" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 11"/><circle cx="${x1}" cy="${y1}" r="${9 * clamp(k * 2 - 1)}" fill="#FFF" stroke="${INK}" stroke-width="4"/>`;
@@ -600,7 +600,7 @@
       // magnifier on the tiny bar
       const last = Number(I[I.length - 1].value), mk = last / max < 0.05 ? seg(tl, d * 0.6, d * 0.6 + 0.6) : 0;
       if (mk > 0) s += `<g transform="translate(${300 + (I.length - 1) * (I.length > 2 ? 380 : 520) + 170} 330) scale(${eb(mk)})"><circle r="70" fill="#FFF" fill-opacity="0.4" stroke="${INK}" stroke-width="8"/><line x1="50" y1="50" x2="110" y2="110" stroke="${INK}" stroke-width="16" stroke-linecap="round"/></g>`;
-      s += lab(1500, 200, p.label || 'warming power', seg(tl, 0.4, 0.9), INK, 32);
+      s += lab(1340, 200, p.label || 'warming power', seg(tl, 0.4, 0.9), INK, 32);
       return out(p, s, tl, L, 'lab');
     },
   };

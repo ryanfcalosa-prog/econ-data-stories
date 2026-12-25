@@ -39,7 +39,9 @@
    ],
    "mode": "graph",
    "narration": "While there's still water in the pot, the temperature is stuck at boiling. The extra heat just turns water into steam.",
-   "source": "Wikipedia, Rice cooker"
+   "source": "Wikipedia, Rice cooker",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ka_rice",
@@ -50,7 +52,9 @@
    ],
    "mode": "climb",
    "narration": "When the rice soaks up the last of the water, the bottom of the pot starts climbing above boiling.",
-   "source": "Wikipedia, Rice cooker"
+   "source": "Wikipedia, Rice cooker",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ka_rice",
@@ -61,7 +65,9 @@
    ],
    "mode": "magnet",
    "narration": "Under the pot, a magnet is stuck to a piece of ferrite. As long as it holds on, the heat stays on.",
-   "source": "TDK Tech-Mag, Thermal sensors"
+   "source": "TDK Tech-Mag, Thermal sensors",
+   "panscale": 0.85,
+   "pan": 0.5
   },
   {
    "template": "ka_rice",
@@ -72,7 +78,9 @@
    ],
    "mode": "release",
    "narration": "Ferrite stops being magnetic above its Curie temperature. So the magnet lets go, a spring pulls it away, and the cooker clicks off.",
-   "source": "TDK Tech-Mag, Thermal sensors"
+   "source": "TDK Tech-Mag, Thermal sensors",
+   "panscale": 0.85,
+   "pan": 0.5
   },
   {
    "template": "outro",

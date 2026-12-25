@@ -512,7 +512,7 @@
     "STEP 3:",
     "BAKE IT"
    ],
-   "temp": "700\u2013800\u00b0F",
+   "temp": "700\u00b0F+",
    "a": "sintering",
    "b": "a few minutes",
    "narration": "Step three is a very hot bake called sintering. Sources differ on the exact number, but they put it above 700 degrees Fahrenheit, for just a few minutes.",

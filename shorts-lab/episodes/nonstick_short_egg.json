@@ -39,7 +39,9 @@
    "a": "proteins unravel",
    "b": "bonds to the metal",
    "narration": "On steel, heat unravels the egg's proteins. They form chemical bonds with the metal and grab tiny pits in its surface.",
-   "source": "America's Test Kitchen / Washington Post"
+   "source": "America's Test Kitchen / Washington Post",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_chain",
@@ -54,7 +56,9 @@
    "a": "carbon inside",
    "b": "fluorine outside",
    "narration": "A non-stick coating is PTFE, a chain of carbon atoms completely wrapped in fluorine. So the egg only ever touches fluorine.",
-   "source": "Chemguide"
+   "source": "Chemguide",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_bounce",
@@ -66,7 +70,9 @@
    "a": "steel: grabs",
    "b": "PTFE: slides off",
    "narration": "Fluorine has no spare way to bond, and the weak pulls that are left stay tiny. The egg never finds a handle.",
-   "source": "Chemguide"
+   "source": "Chemguide",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "ns_gecko",
@@ -89,7 +95,9 @@
    ],
    "a": "lab pull test (N)",
    "narration": "It's so hard to grip that geckos on dry PTFE held about 1.6 newtons. On dry glass, about 17. Roughly a tenth.",
-   "source": "Stark et al., PNAS 2013"
+   "source": "Stark et al., PNAS 2013",
+   "panscale": 0.8,
+   "pan": 0.5
   },
   {
    "template": "outro",

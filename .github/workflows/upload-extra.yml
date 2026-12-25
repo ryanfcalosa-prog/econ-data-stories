@@ -3,7 +3,7 @@ name: upload-extra
 on:
   push:
     branches: [claude/project-thread-7occhz]
-    paths: ["extra/20261227-ireland/meta.json"]
+    paths: ["extra/20261227-ireland/meta.json", ".github/workflows/upload-extra.yml"]
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python tools/upload_extra.py extra/20261227-ireland
+        run: PYTHONPATH=. python tools/upload_extra.py extra/20261227-ireland
       - name: Record upload
         run: |
           git config user.name "github-actions[bot]"

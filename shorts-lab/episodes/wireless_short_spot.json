@@ -2,23 +2,151 @@
  "title": "Right Spot",
  "format": "short",
  "faces": false,
- "youtube": {"title": "Why Your Phone Has to Sit Just Right #shorts", "description": "Two coils have to line up.\n\nFull video: {LONG_URL}", "hashtags": ["#shorts", "#science", "#tech"], "tags": ["how wireless charging works", "wireless charger", "qi charging", "molipedia"]},
+ "youtube": {
+  "title": "Why Your Phone Has to Sit Just Right #shorts",
+  "description": "Two coils have to line up.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#tech"
+  ],
+  "tags": [
+   "how wireless charging works",
+   "wireless charger",
+   "qi charging",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "living_room", "hero": "mobile_phone", "title": ["THE RIGHT", "SPOT"], "narration": "Your phone only charges on a wireless pad if you set it in the right spot."},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "TWO COILS", "title": ["TWO", "COILS"], "narration": "The pad and phone each hide a coil. The Wireless Power Consortium says you need both.", "source": "Wireless Power Consortium"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "THE FIELD", "title": ["ACROSS THE", "GAP"], "mode": "field", "narration": "Current in the pad's coil makes a magnetic field that induces a voltage in the phone's coil.", "source": "Wireless Power Consortium"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "OFF CENTER", "title": ["SLIGHTLY", "OFF"], "mode": "side", "narration": "Slide the phone sideways, and HowStuffWorks says it might not be charging at all.", "source": "HowStuffWorks"},
-  {"template": "wc_coils", "bg": "living_room", "chapter": "LINED UP", "title": ["OUT OF", "LINE"], "mode": "offset", "narration": "The coils no longer line up. Belkin says they must be connected and aligned.", "source": "Belkin"},
-  {"template": "wc_pad", "bg": "living_room", "chapter": "TOO FAR", "title": ["8 MM", "OR LESS"], "mode": "lift", "a": "8 mm or less", "narration": "Distance matters too. Belkin says its charger needs the phone within 8 millimeters of the coil.", "source": "Belkin"},
-  {"template": "wc_magnet", "bg": "living_room", "chapter": "MAGNETS", "title": ["SNAP", "IN PLACE"], "narration": "So some chargers use magnets. Wikipedia describes a ring of them around the charging coil.", "source": "Wikipedia"},
-  {"template": "outro", "bg": "living_room", "hero": "mobile_phone", "title": ["FULL VIDEO", "BELOW"], "narration": "Moli also wonders what happens if your keys land on the pad. Full video below."}
+  {
+   "template": "hook",
+   "bg": "living_room",
+   "hero": "mobile_phone",
+   "title": [
+    "THE RIGHT",
+    "SPOT"
+   ],
+   "narration": "Your phone only charges on a wireless pad if you set it in the right spot."
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "TWO COILS",
+   "title": [
+    "TWO",
+    "COILS"
+   ],
+   "narration": "The pad and phone each hide a coil. The Wireless Power Consortium says you need both.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "THE FIELD",
+   "title": [
+    "ACROSS THE",
+    "GAP"
+   ],
+   "mode": "field",
+   "narration": "Current in the pad's coil makes a magnetic field that induces a voltage in the phone's coil.",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "OFF CENTER",
+   "title": [
+    "SLIGHTLY",
+    "OFF"
+   ],
+   "mode": "side",
+   "narration": "Slide the phone sideways, and HowStuffWorks says it might not be charging at all.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "wc_coils",
+   "bg": "living_room",
+   "chapter": "LINED UP",
+   "title": [
+    "OUT OF",
+    "LINE"
+   ],
+   "mode": "offset",
+   "narration": "The coils no longer line up. Belkin says they must be connected and aligned.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_pad",
+   "bg": "living_room",
+   "chapter": "TOO FAR",
+   "title": [
+    "8 MM",
+    "OR LESS"
+   ],
+   "mode": "lift",
+   "a": "8 mm or less",
+   "narration": "Distance matters too. Belkin says its charger needs the phone within 8 millimeters of the coil.",
+   "source": "Belkin"
+  },
+  {
+   "template": "wc_magnet",
+   "bg": "living_room",
+   "chapter": "MAGNETS",
+   "title": [
+    "SNAP",
+    "IN PLACE"
+   ],
+   "narration": "So some chargers use magnets. Wikipedia describes a ring of them around the charging coil.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "outro",
+   "bg": "living_room",
+   "hero": "mobile_phone",
+   "title": [
+    "KEYS ON",
+    "THE PAD?"
+   ],
+   "narration": "So the spot matters. But what happens if your keys land on the pad? The full video explains."
+  }
  ],
  "claims": [
-  {"claim": "You need two coils, a transmitter coil and a receiver coil.", "scene": 2, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "An alternating current in the transmitter coil generates a magnetic field which induces a voltage in the receiver coil.", "scene": 3, "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/", "source": "Wireless Power Consortium"},
-  {"claim": "Placing a device a little too far to one side might mean that you aren't actually recharging the battery.", "scene": 4, "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm", "source": "HowStuffWorks"},
-  {"claim": "The charging coils inside the phone and the charger must be connected and aligned.", "scene": 5, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "Charging device must be no more than 8mm from the charging coil", "scene": 6, "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/", "source": "Belkin"},
-  {"claim": "a ring of permanent magnets around the charging coil", "scene": 7, "url": "https://en.wikipedia.org/wiki/Qi_(standard)", "source": "Wikipedia"}
- ]
+  {
+   "claim": "You need two coils, a transmitter coil and a receiver coil.",
+   "scene": 2,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "An alternating current in the transmitter coil generates a magnetic field which induces a voltage in the receiver coil.",
+   "scene": 3,
+   "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+   "source": "Wireless Power Consortium"
+  },
+  {
+   "claim": "Placing a device a little too far to one side might mean that you aren't actually recharging the battery.",
+   "scene": 4,
+   "url": "https://electronics.howstuffworks.com/gadgets/other-gadgets/wireless-mobile-charger.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The charging coils inside the phone and the charger must be connected and aligned.",
+   "scene": 5,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "Charging device must be no more than 8mm from the charging coil",
+   "scene": 6,
+   "url": "https://www.belkin.com/us/resource-center/wireless-charging/how-it-works/",
+   "source": "Belkin"
+  },
+  {
+   "claim": "a ring of permanent magnets around the charging coil",
+   "scene": 7,
+   "url": "https://en.wikipedia.org/wiki/Qi_(standard)",
+   "source": "Wikipedia"
+  }
+ ],
+ "music": "pluck"
 }

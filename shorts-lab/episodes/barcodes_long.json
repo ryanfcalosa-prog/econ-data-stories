@@ -1122,5 +1122,8 @@
    "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
    "source": "GS1 US, Guide to UPCs"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
 }

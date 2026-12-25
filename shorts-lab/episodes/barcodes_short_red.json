@@ -1,37 +1,138 @@
 {
-  "title": "Why a Red Barcode Will Not Scan",
-  "format": "short",
-  "faces": false,
-  "youtube": {
-    "title": "Why a Red Barcode Won't Scan #shorts",
-    "description": "Checkout scanners read with red light, and red ink reflects red light like white paper. To the reader, red bars are blank space.\n\nFull video: {LONG_URL}",
-    "hashtags": ["#shorts", "#barcodes", "#printing"],
-    "tags": ["red barcode", "barcode printing", "barcode scanner", "molipedia"]
-  },
-  "scenes": [
-    {"template": "hook", "bg": "lab", "hero": "label", "mood": "wow", "title": ["INVISIBLE", "BARCODE"],
-     "narration": "Print this barcode in red ink and the checkout scanner sees nothing at all. Here is why that happens."},
-    {"template": "bc_bounce", "bg": "lab", "chapter": "RED LIGHT", "title": ["WHAT BOUNCES", "BACK"], "mode": "contrast", "a": "REFLECTED", "b": "ABSORBED",
-     "narration": "Scanners do not photograph stripes. They shine red light and measure what bounces back: white paper reflects it, black ink absorbs it.",
-     "source": "Explain that Stuff, 2025"},
-    {"template": "bc_bounce", "bg": "lab", "chapter": "RED ON RED", "title": ["RED LOOKS", "WHITE"], "mode": "red", "a": "RED BARS", "b": "LOOKS WHITE",
-     "narration": "But red ink reflects red light much like white paper does. To the scanner, your red bars are just blank space.",
-     "source": "Liberty Labels guide"},
-    {"template": "bc_bounce", "bg": "lab", "chapter": "DARK STOCK", "title": ["NO CONTRAST", "LEFT"], "mode": "dark", "a": "DARK BACKGROUND", "b": "NO CONTRAST",
-     "narration": "Dark backgrounds fail the other way. Deep blue, green or brown soak up red light and look as dark as the bars.",
-     "source": "Liberty Labels guide"},
-    {"template": "bc_quiet", "bg": "kitchen", "chapter": "THE FIX", "title": ["A WHITE", "WINDOW"], "mode": "margin", "a": "QUIET ZONE", "b": "WHITE WINDOW",
-     "narration": "So printers put a white window behind the code, with clear margins at both ends. Contrast is the whole game.",
-     "source": "Liberty Labels guide"},
-    {"template": "outro", "bg": "lab", "hero": "label", "title": ["FULL VIDEO", "BELOW"],
-     "narration": "Black on white is still the safest barcode in the whole store. Full video is linked below."}
+ "title": "Why a Red Barcode Will Not Scan",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why a Red Barcode Won't Scan #shorts",
+  "description": "Checkout scanners read with red light, and red ink reflects red light like white paper. To the reader, red bars are blank space.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#barcodes",
+   "#printing"
   ],
-  "claims": [
-    {"claim": "White areas of the barcode reflect most light; black areas reflect least.", "scene": 2, "url": "https://www.explainthatstuff.com/barcodescanners.html", "source": "Explain that Stuff, 2025"},
-    {"claim": "Color matters because many scanners and verifiers read with red light.", "scene": 2, "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/", "source": "Liberty Labels guide"},
-    {"claim": "Red ink reflects red light much like white paper does, so red bars can disappear entirely.", "scene": 3, "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/", "source": "Liberty Labels guide"},
-    {"claim": "Dark blue, green, or brown backgrounds absorb red light and can look as dark as the bars.", "scene": 4, "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/", "source": "Liberty Labels guide"},
-    {"claim": "The usual fix is a white print window or flood white behind the code, with black or dark blue bars, and a coating or laminate chosen with the barcode area in mind.", "scene": 5, "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/", "source": "Liberty Labels guide"},
-    {"claim": "The quiet zone is the blank margin each symbology defines, and each sets its own, which is why guides seem to disagree.", "scene": 5, "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/", "source": "Liberty Labels guide"}
+  "tags": [
+   "red barcode",
+   "barcode printing",
+   "barcode scanner",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "label",
+   "mood": "wow",
+   "title": [
+    "INVISIBLE",
+    "BARCODE"
+   ],
+   "narration": "Print this barcode in red ink and the checkout scanner sees nothing at all. Here is why that happens."
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "RED LIGHT",
+   "title": [
+    "WHAT BOUNCES",
+    "BACK"
+   ],
+   "mode": "contrast",
+   "a": "REFLECTED",
+   "b": "ABSORBED",
+   "narration": "Scanners do not photograph stripes. They shine red light and measure what bounces back: white paper reflects it, black ink absorbs it.",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "RED ON RED",
+   "title": [
+    "RED LOOKS",
+    "WHITE"
+   ],
+   "mode": "red",
+   "a": "RED BARS",
+   "b": "LOOKS WHITE",
+   "narration": "But red ink reflects red light much like white paper does. To the scanner, your red bars are just blank space.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_bounce",
+   "bg": "lab",
+   "chapter": "DARK STOCK",
+   "title": [
+    "NO CONTRAST",
+    "LEFT"
+   ],
+   "mode": "dark",
+   "a": "DARK BACKGROUND",
+   "b": "NO CONTRAST",
+   "narration": "Dark backgrounds fail the other way. Deep blue, green or brown soak up red light and look as dark as the bars.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "bc_quiet",
+   "bg": "kitchen",
+   "chapter": "THE FIX",
+   "title": [
+    "A WHITE",
+    "WINDOW"
+   ],
+   "mode": "margin",
+   "a": "QUIET ZONE",
+   "b": "WHITE WINDOW",
+   "narration": "So printers put a white window behind the code, with clear margins at both ends. Contrast is the whole game.",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "label",
+   "title": [
+    "WHAT'S IN",
+    "IT, THEN?"
+   ],
+   "narration": "So black on white is safest. But if there's no price inside a barcode, what is in it? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "White areas of the barcode reflect most light; black areas reflect least.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/barcodescanners.html",
+   "source": "Explain that Stuff, 2025"
+  },
+  {
+   "claim": "Color matters because many scanners and verifiers read with red light.",
+   "scene": 2,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Red ink reflects red light much like white paper does, so red bars can disappear entirely.",
+   "scene": 3,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "Dark blue, green, or brown backgrounds absorb red light and can look as dark as the bars.",
+   "scene": 4,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "The usual fix is a white print window or flood white behind the code, with black or dark blue bars, and a coating or laminate chosen with the barcode area in mind.",
+   "scene": 5,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  },
+  {
+   "claim": "The quiet zone is the blank margin each symbology defines, and each sets its own, which is why guides seem to disagree.",
+   "scene": 5,
+   "url": "https://libertylabelsllc.com/resources/why-barcodes-wont-scan/",
+   "source": "Liberty Labels guide"
+  }
+ ],
+ "music": "pulse"
 }

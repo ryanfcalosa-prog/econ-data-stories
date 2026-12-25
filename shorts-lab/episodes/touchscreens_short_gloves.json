@@ -39,7 +39,7 @@
    "mode": "glove",
    "a": "wool glove",
    "b": "no field path",
-   "narration": "A wool glove is an insulator. It blocks your finger’s electric field from reaching the sensor grid under the glass, so nothing changes."
+   "narration": "A wool glove is an insulator. It blocks your finger\u2019s electric field from reaching the sensor grid under the glass, so nothing changes."
   },
   {
    "template": "ts_glove",
@@ -82,10 +82,10 @@
    "bg": "lab",
    "hero": "mobile_phone",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "HOW OFTEN",
+    "DOES IT CHECK?"
    ],
-   "narration": "So gloves and water are the same story: the field needs a path. Full video linked below."
+   "narration": "So the field needs a path. But how often does the screen check where your finger is? The full video explains."
   }
  ],
  "claims": [
@@ -101,5 +101,6 @@
    "url": "https://www.st.com/resource/en/data_brief/ftg2-slp.pdf",
    "source": "STMicroelectronics, FTG2-SLP"
   }
- ]
+ ],
+ "music": "lofi"
 }

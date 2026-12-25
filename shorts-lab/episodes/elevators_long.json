@@ -764,5 +764,8 @@
    "url": "https://www.britannica.com/biography/Elisha-Otis",
    "source": "Britannica"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
 }

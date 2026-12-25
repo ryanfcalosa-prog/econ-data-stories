@@ -670,5 +670,8 @@
    "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
    "source": "Microsoft, Touch support"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "lofi"
 }

@@ -81,10 +81,10 @@
    "bg": "lab",
    "hero": "mobile_phone",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY NOT",
+    "GLOVES?"
    ],
-   "narration": "So the screen is not just sensing. It is reporting fast enough to keep up. Full video linked below."
+   "narration": "So it keeps up with you. But why does a glove stop it cold? The full video explains."
   }
  ],
  "claims": [
@@ -106,5 +106,6 @@
    "url": "https://learn.microsoft.com/en-us/previous-versions/windows/hardware/bringup/dn756587(v=vs.85)",
    "source": "Microsoft, Touch support"
   }
- ]
+ ],
+ "music": "lofi"
 }

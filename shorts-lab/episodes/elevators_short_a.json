@@ -1,20 +1,124 @@
 {
-  "title": "Why an Elevator Can't Just Fall",
-  "format": "short",
-  "faces": false,
-  "youtube": {"title": "Why an Elevator Can't Just Fall #shorts", "description": "One rope can hold the car, the brake clamps shut when power fails, a governor trips the safeties, and a buffer cushions the pit. Full video: {LONG_URL}", "hashtags": ["#shorts", "#engineering", "#elevators"], "tags": ["elevator safety", "elevator brake", "molipedia"]},
-  "scenes": [
-    {"template": "hook", "bg": "city", "title": ["CAN IT", "FALL?"], "hero": "elevator", "mood": "wow", "narration": "Ever wonder what holds this box up? It is not a lone rope and a prayer. There are layers of backups."},
-    {"template": "el_ropes", "bg": "lab", "chapter": "MANY ROPES", "title": ["ONE ROPE", "IS ENOUGH"], "mode": "share", "a": "ONE ROPE", "b": "HOLDS THE CAR", "narration": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own. The rest are backup.", "source": "HowStuffWorks"},
-    {"template": "el_brake", "bg": "lab", "chapter": "THE BRAKE", "title": ["SPRINGS", "CLAMP SHUT"], "mode": "off", "a": "SPRINGS PUSH", "b": "PADS CLAMP", "narration": "With this design, the brakes will automatically clamp shut if the elevator loses power. A blackout stops the car.", "source": "HowStuffWorks"},
-    {"template": "el_governor", "bg": "lab", "chapter": "TOO FAST?", "title": ["A SPEED", "REFEREE"], "mode": "trip", "a": "GOVERNOR", "b": "SAFETIES", "narration": "Safeties are activated by a governor when the elevator moves too quickly. They catch a car that overspeeds.", "source": "HowStuffWorks"},
-    {"template": "el_buffer", "bg": "lab", "chapter": "THE BUFFER", "title": ["SOFT LANDING"], "mode": "compress", "a": "GIANT CUSHION", "b": "SOFT LANDING", "narration": "The shock absorber works like a giant cushion to soften the elevator car's landing. It is the softest backup of all.", "source": "HowStuffWorks"},
-    {"template": "outro", "bg": "city", "title": ["FULL VIDEO", "BELOW"], "hero": "elevator", "narration": "Ropes, brakes, and a cushion, all watching out for you. Moli rides happy. Full story in the video below."}
+ "title": "Why an Elevator Can't Just Fall",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why an Elevator Can't Just Fall #shorts",
+  "description": "One rope can hold the car, the brake clamps shut when power fails, a governor trips the safeties, and a buffer cushions the pit. Full video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#engineering",
+   "#elevators"
   ],
-  "claims": [
-    {"claim": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own.", "scene": 2, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm", "source": "HowStuffWorks"},
-    {"claim": "With this design, the brakes will automatically clamp shut if the elevator loses power.", "scene": 3, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"},
-    {"claim": "Safeties are activated by a governor when the elevator moves too quickly.", "scene": 4, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm", "source": "HowStuffWorks"},
-    {"claim": "The shock absorber works like a giant cushion to soften the elevator car's landing.", "scene": 5, "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm", "source": "HowStuffWorks"}
+  "tags": [
+   "elevator safety",
+   "elevator brake",
+   "molipedia"
   ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "title": [
+    "CAN IT",
+    "FALL?"
+   ],
+   "hero": "elevator",
+   "mood": "wow",
+   "narration": "Ever wonder what holds this box up? It is not a lone rope and a prayer. There are layers of backups."
+  },
+  {
+   "template": "el_ropes",
+   "bg": "lab",
+   "chapter": "MANY ROPES",
+   "title": [
+    "ONE ROPE",
+    "IS ENOUGH"
+   ],
+   "mode": "share",
+   "a": "ONE ROPE",
+   "b": "HOLDS THE CAR",
+   "narration": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own. The rest are backup.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_brake",
+   "bg": "lab",
+   "chapter": "THE BRAKE",
+   "title": [
+    "SPRINGS",
+    "CLAMP SHUT"
+   ],
+   "mode": "off",
+   "a": "SPRINGS PUSH",
+   "b": "PADS CLAMP",
+   "narration": "With this design, the brakes will automatically clamp shut if the elevator loses power. A blackout stops the car.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_governor",
+   "bg": "lab",
+   "chapter": "TOO FAST?",
+   "title": [
+    "A SPEED",
+    "REFEREE"
+   ],
+   "mode": "trip",
+   "a": "GOVERNOR",
+   "b": "SAFETIES",
+   "narration": "Safeties are activated by a governor when the elevator moves too quickly. They catch a car that overspeeds.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "el_buffer",
+   "bg": "lab",
+   "chapter": "THE BUFFER",
+   "title": [
+    "SOFT LANDING"
+   ],
+   "mode": "compress",
+   "a": "GIANT CUSHION",
+   "b": "SOFT LANDING",
+   "narration": "The shock absorber works like a giant cushion to soften the elevator car's landing. It is the softest backup of all.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "title": [
+    "DOES THE MOTOR",
+    "LIFT YOU?"
+   ],
+   "hero": "elevator",
+   "narration": "So the safety is layered. But does the motor really lift your whole weight? The full video has a twist."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "With this sturdy structure, one rope can support the weight of the elevator car and the counterweight on its own.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "With this design, the brakes will automatically clamp shut if the elevator loses power.",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Safeties are activated by a governor when the elevator moves too quickly.",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The shock absorber works like a giant cushion to soften the elevator car's landing.",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator6.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "music": "mystery"
 }

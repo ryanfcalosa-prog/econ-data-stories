@@ -1319,5 +1319,8 @@
    "url": "https://www.explainthatstuff.com/inductionchargers.html",
    "source": "Explain that Stuff"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

@@ -136,8 +136,8 @@
     "FEELS LIKE 96"
    ],
    "mode": "dials",
-   "a": "100°F, 15%, shade",
-   "b": "100°F, 55%, shade",
+   "a": "100\u00b0F, 15%, shade",
+   "b": "100\u00b0F, 55%, shade",
    "va": 96,
    "vb": 0,
    "narration": "The National Weather Service puts numbers on this with the heat index. At 100 degrees in the shade with 15 percent humidity, it feels like 96.",
@@ -151,11 +151,11 @@
     "FEELS LIKE 124"
    ],
    "mode": "dials",
-   "a": "100°F, 15%, shade",
-   "b": "100°F, 55%, shade",
+   "a": "100\u00b0F, 15%, shade",
+   "b": "100\u00b0F, 55%, shade",
    "va": 96,
    "vb": 124,
-   "note": "same 100°F",
+   "note": "same 100\u00b0F",
    "narration": "At the same 100 degrees with 55 percent humidity, it feels like 124. Same thermometer, 28 degrees apart, all because of water you can't see.",
    "source": "National Weather Service, Heat Index"
   },
@@ -253,20 +253,19 @@
    "bg": "micro",
    "chapter": "THE COLD COIL",
    "title": [
-    "BELOW 55°F"
+    "BELOW 55\u00b0F"
    ],
    "mode": "nolatent",
    "narration": "To dry the air, the coil has to stay colder than about 55 degrees. Muggy room air blows across the fins and gets chilled past its dew point.",
    "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
   },
   {
-   "template": "ac_coil",
+   "template": "ac_dew",
    "bg": "micro",
    "chapter": "CONDENSING",
    "title": [
     "A DROP AGAIN"
    ],
-   "mode": "nolatent",
    "b": "condenses on fins",
    "narration": "And the vapor does exactly what it did on the bathroom mirror. It turns back into water, right on the coil. Our molecule is now part of a drop.",
    "source": "Penn State EGEE 102, Air Conditioning"
@@ -315,16 +314,16 @@
    "source": "Penn State EGEE 102, Refrigerators"
   },
   {
-   "template": "ac_outdoor",
+   "template": "ac_heatpump",
    "bg": "outdoors",
    "chapter": "THE HOT BREEZE",
    "title": [
     "SQUEEZED HOT"
    ],
-   "bricks": 0,
    "a": "hotter than outside",
    "narration": "A compressor squeezes the refrigerant until it's hotter than the outdoor air, and the outdoor coil dumps the heat into the breeze.",
-   "source": "Penn State EGEE 102, Refrigerators"
+   "source": "Penn State EGEE 102, Refrigerators",
+   "mode": "summer"
   },
   {
    "template": "ac_outdoor",
@@ -406,7 +405,7 @@
    "title": [
     "5 TO 20 GALLONS"
    ],
-   "value": "5–20",
+   "value": "5\u201320",
    "narration": "Central systems send their water down a drain line instead, and it adds up. A trade group says an AC can drain anywhere from 5 to 20 gallons a day.",
    "source": "ACCA, Guide to HVAC Condensate"
   },
@@ -417,7 +416,7 @@
    "title": [
     "IT DEPENDS"
    ],
-   "value": "5–20",
+   "value": "5\u201320",
    "a": "size, hours, humidity",
    "narration": "That depends on its size, how long it runs and how much moisture is in the air.",
    "source": "ACCA, Guide to HVAC Condensate"
@@ -594,19 +593,19 @@
    "source": "National Weather Service, Heat Index"
   },
   {
-   "claim": "Heat index at 100°F and 15% relative humidity is 96°F, in shade.",
+   "claim": "Heat index at 100\u00b0F and 15% relative humidity is 96\u00b0F, in shade.",
    "scene": 11,
    "url": "https://www.weather.gov/ama/heatindex",
    "source": "National Weather Service, Heat Index"
   },
   {
-   "claim": "Heat index at 100°F and 55% relative humidity is 124°F, in shade; difference 28°F.",
+   "claim": "Heat index at 100\u00b0F and 55% relative humidity is 124\u00b0F, in shade; difference 28\u00b0F.",
    "scene": 12,
    "url": "https://www.weather.gov/ama/heatindex",
    "source": "National Weather Service, Heat Index"
   },
   {
-   "claim": "Dew point 55°F or lower: dry and comfortable; 65°F or higher: very humid and uncomfortable.",
+   "claim": "Dew point 55\u00b0F or lower: dry and comfortable; 65\u00b0F or higher: very humid and uncomfortable.",
    "scene": 13,
    "url": "https://scijinks.gov/what-is-humidity",
    "source": "NOAA SciJinks, What is humidity?"
@@ -654,7 +653,7 @@
    "source": "Penn State EGEE 102, Refrigerators"
   },
   {
-   "claim": "Cooling coils dehumidify only when continuously cold (< 55°F).",
+   "claim": "Cooling coils dehumidify only when continuously cold (< 55\u00b0F).",
    "scene": 21,
    "url": "https://www.lrl.mn.gov/docs/2005/other/050659.pdf",
    "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
@@ -797,5 +796,8 @@
    "url": "https://scijinks.gov/what-is-humidity",
    "source": "NOAA SciJinks, What is humidity?"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
 }

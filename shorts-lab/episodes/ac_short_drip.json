@@ -4,7 +4,7 @@
  "faces": false,
  "youtube": {
   "title": "Why Does Your AC Drip Water? #shorts",
-  "description": "It isn't coolant. It's humidity from inside the house, condensed on a coil colder than about 55°F.\n\nFull video: {LONG_URL}",
+  "description": "It isn't coolant. It's humidity from inside the house, condensed on a coil colder than about 55\u00b0F.\n\nFull video: {LONG_URL}",
   "hashtags": [
    "#shorts",
    "#science",
@@ -56,7 +56,7 @@
    "bg": "micro",
    "chapter": "THE COIL",
    "title": [
-    "BELOW 55°F"
+    "BELOW 55\u00b0F"
    ],
    "mode": "nolatent",
    "narration": "Inside your AC is a coil kept colder than about 55 degrees. Muggy air blows across it, and water condenses right on the fins.",
@@ -69,7 +69,7 @@
    "title": [
     "5 TO 20 GALLONS"
    ],
-   "value": "5–20",
+   "value": "5\u201320",
    "narration": "It runs into a pan and out the back, or down a drain line. An AC can drain 5 to 20 gallons a day, depending on size, run time and humidity.",
    "source": "ACCA, Guide to HVAC Condensate"
   },
@@ -78,10 +78,10 @@
    "bg": "living_room",
    "hero": "droplet",
    "title": [
-    "IT SWEATS",
-    "FOR YOU"
+    "COLD BUT",
+    "CLAMMY?"
    ],
-   "narration": "So the AC sweats so Moli doesn't have to? Pretty much. Now move. Full video linked below."
+   "narration": "So the AC sweats on purpose. But why can a room feel cold and still clammy? The full video has the answer."
   }
  ],
  "claims": [
@@ -98,7 +98,7 @@
    "source": "NOAA SciJinks, What is humidity?"
   },
   {
-   "claim": "Cooling coils dehumidify only when continuously cold (< 55°F).",
+   "claim": "Cooling coils dehumidify only when continuously cold (< 55\u00b0F).",
    "scene": 4,
    "url": "https://www.lrl.mn.gov/docs/2005/other/050659.pdf",
    "source": "Minnesota Dept. of Commerce, Humidity Control (2005)"
@@ -109,5 +109,6 @@
    "url": "https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/",
    "source": "ACCA, Guide to HVAC Condensate"
   }
- ]
+ ],
+ "music": "pulse"
 }

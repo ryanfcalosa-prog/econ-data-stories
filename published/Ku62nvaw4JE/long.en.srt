@@ -1,0 +1,888 @@
+1
+00:00:00,000 --> 00:00:04,001
+People who work abroad often send part of their pay back to
+
+2
+00:00:04,001 --> 00:00:05,019
+family at home.
+
+3
+00:00:05,019 --> 00:00:06,918
+Those transfers have a name:
+
+4
+00:00:06,918 --> 00:00:07,731
+remittances.
+
+5
+00:00:07,731 --> 00:00:08,274
+In 1990,
+
+6
+00:00:08,274 --> 00:00:09,563
+for most countries,
+
+7
+00:00:09,563 --> 00:00:12,140
+they were a tiny share of the economy.
+
+8
+00:00:12,140 --> 00:00:12,682
+By 2025,
+
+9
+00:00:12,682 --> 00:00:14,513
+for a handful of countries,
+
+10
+00:00:14,513 --> 00:00:18,447
+they had grown into one of the largest flows in the entire
+
+11
+00:00:18,447 --> 00:00:18,990
+economy.
+
+12
+00:00:18,990 --> 00:00:22,855
+This video follows that shift across sixty-one countries,
+
+13
+00:00:22,855 --> 00:00:24,890
+using World Bank figures only.
+
+14
+00:00:24,890 --> 00:00:27,331
+We will look at the typical country,
+
+15
+00:00:27,331 --> 00:00:28,213
+the extremes,
+
+16
+00:00:28,213 --> 00:00:29,027
+the regions,
+
+17
+00:00:29,027 --> 00:00:32,554
+and two countries that moved in opposite directions.
+
+18
+00:00:32,554 --> 00:00:34,927
+The numbers will show what changed.
+
+19
+00:00:34,927 --> 00:00:36,691
+They will not tell us why,
+
+20
+00:00:36,691 --> 00:00:39,200
+and we will not pretend that they do.
+
+21
+00:00:39,600 --> 00:00:43,609
+Our yardstick is remittances received as a share of GDP.
+
+22
+00:00:43,609 --> 00:00:48,048
+It sets the money arriving from abroad against the size of the
+
+23
+00:00:48,048 --> 00:00:49,695
+whole national economy.
+
+24
+00:00:49,695 --> 00:00:51,127
+Begin in the middle.
+
+25
+00:00:51,127 --> 00:00:54,492
+Line up all 61 large countries in this dataset,
+
+26
+00:00:54,492 --> 00:00:57,714
+each one home to over five million residents,
+
+27
+00:00:57,714 --> 00:00:59,862
+and pick the one halfway down.
+
+28
+00:00:59,862 --> 00:01:00,435
+In 1990,
+
+29
+00:01:00,435 --> 00:01:05,446
+that median country received remittances worth 0.4 percent of its GDP.
+
+30
+00:01:05,446 --> 00:01:06,019
+By 2025,
+
+31
+00:01:06,019 --> 00:01:08,310
+the figure stood at 1.6 percent,
+
+32
+00:01:08,310 --> 00:01:09,814
+a rise of 1.2 points.
+
+33
+00:01:09,814 --> 00:01:10,601
+On its own,
+
+34
+00:01:10,601 --> 00:01:11,962
+that sounds modest.
+
+35
+00:01:11,962 --> 00:01:16,902
+Less than two percent of an economy is not usually headline material.
+
+36
+00:01:16,902 --> 00:01:19,121
+But keep an eye on this number,
+
+37
+00:01:19,121 --> 00:01:19,981
+1.6 percent,
+
+38
+00:01:19,981 --> 00:01:24,205
+because it is about to look very small next to what happens
+
+39
+00:01:24,205 --> 00:01:26,424
+at the top of the distribution.
+
+40
+00:01:26,424 --> 00:01:29,503
+The median tells us about the typical case.
+
+41
+00:01:29,503 --> 00:01:34,300
+This story is mostly about the cases that are anything but typical.
+
+42
+00:01:34,700 --> 00:01:36,723
+Now the median gets company.
+
+43
+00:01:36,723 --> 00:01:41,998
+The shaded area around it covers the central eighty percent of countries,
+
+44
+00:01:41,998 --> 00:01:46,045
+leaving out only the lowest tenth and the highest tenth.
+
+45
+00:01:46,045 --> 00:01:46,984
+Back in 1990,
+
+46
+00:01:46,984 --> 00:01:51,464
+that shaded area stretched from 0.0 percent up to 5.0 percent.
+
+47
+00:01:51,464 --> 00:01:52,042
+By 2025,
+
+48
+00:01:52,042 --> 00:01:56,306
+it reached from 0.1 percent all the way up to 10.8 percent.
+
+49
+00:01:56,306 --> 00:01:58,690
+Notice which edge did the moving.
+
+50
+00:01:58,690 --> 00:02:01,003
+The floor hardly shifted at all,
+
+51
+00:02:01,003 --> 00:02:02,737
+from 0.0 to 0.1 percent.
+
+52
+00:02:02,737 --> 00:02:03,604
+The ceiling,
+
+53
+00:02:03,604 --> 00:02:04,327
+meanwhile,
+
+54
+00:02:04,327 --> 00:02:06,494
+rose from 5.0 to 10.8 percent.
+
+55
+00:02:06,494 --> 00:02:11,697
+So the typical spread of countries did not simply slide upward together.
+
+56
+00:02:11,697 --> 00:02:13,648
+It pulled apart at the top.
+
+57
+00:02:13,648 --> 00:02:15,238
+For most of the world,
+
+58
+00:02:15,238 --> 00:02:19,718
+money from relatives abroad still makes up a thin slice of the
+
+59
+00:02:19,718 --> 00:02:20,296
+economy.
+
+60
+00:02:20,296 --> 00:02:21,741
+For the upper group,
+
+61
+00:02:21,741 --> 00:02:26,149
+it has become a far weightier part of national income than it
+
+62
+00:02:26,149 --> 00:02:27,667
+was a generation ago.
+
+63
+00:02:28,067 --> 00:02:30,809
+Here every country becomes a single dot,
+
+64
+00:02:30,809 --> 00:02:34,443
+with the 1990 cloud on one side and the 2025 cloud on
+
+65
+00:02:34,443 --> 00:02:35,129
+the other.
+
+66
+00:02:35,129 --> 00:02:35,677
+In 1990,
+
+67
+00:02:35,677 --> 00:02:37,940
+the dots huddle low on the scale,
+
+68
+00:02:37,940 --> 00:02:39,859
+crowded into a narrow strip.
+
+69
+00:02:39,859 --> 00:02:40,408
+By 2025,
+
+70
+00:02:40,408 --> 00:02:43,219
+the crowd near the bottom is still there,
+
+71
+00:02:43,219 --> 00:02:47,058
+but a few dots have broken away and risen high above it.
+
+72
+00:02:47,058 --> 00:02:50,349
+That long upper tail is the heart of this video.
+
+73
+00:02:50,349 --> 00:02:54,257
+It also shows why a single middle value can hide so much.
+
+74
+00:02:54,257 --> 00:02:57,960
+The centre of the distribution crept up by 1.2 points.
+
+75
+00:02:57,960 --> 00:03:00,976
+The upper edge of it travelled much further.
+
+76
+00:03:00,976 --> 00:03:03,307
+If you only ever heard the median,
+
+77
+00:03:03,307 --> 00:03:07,695
+you would miss the small group of countries that has climbed far
+
+78
+00:03:07,695 --> 00:03:09,067
+above everyone else.
+
+79
+00:03:09,467 --> 00:03:10,623
+On the world map,
+
+80
+00:03:10,623 --> 00:03:13,887
+each country takes a colour from its 2025 value.
+
+81
+00:03:13,887 --> 00:03:14,431
+Lighter,
+
+82
+00:03:14,431 --> 00:03:16,811
+brighter shades mark higher shares;
+
+83
+00:03:16,811 --> 00:03:18,851
+darker shades mark lower ones.
+
+84
+00:03:18,851 --> 00:03:20,279
+Before we name names,
+
+85
+00:03:20,279 --> 00:03:22,455
+recall one figure from the band:
+
+86
+00:03:22,455 --> 00:03:23,339
+10.8 percent,
+
+87
+00:03:23,339 --> 00:03:27,828
+the upper edge of the central eighty percent of countries in 2025.
+
+88
+00:03:27,828 --> 00:03:32,044
+The brightest countries on this map sit beyond even that edge.
+
+89
+00:03:32,044 --> 00:03:33,268
+In the next chart,
+
+90
+00:03:33,268 --> 00:03:34,900
+we meet them one by one.
+
+91
+00:03:35,300 --> 00:03:40,024
+These are the largest increases between 1990 and 2025.
+
+92
+00:03:40,024 --> 00:03:42,036
+At the top is Honduras.
+
+93
+00:03:42,036 --> 00:03:46,935
+Remittances there were worth 1.7 percent of GDP in 1990.
+
+94
+00:03:46,935 --> 00:03:47,634
+By 2025,
+
+95
+00:03:47,634 --> 00:03:50,171
+they were worth 30.1 percent,
+
+96
+00:03:50,171 --> 00:03:52,533
+an increase of 28.4 points.
+
+97
+00:03:52,533 --> 00:03:54,720
+El Salvador comes second,
+
+98
+00:03:54,720 --> 00:03:58,219
+moving from 7.6 percent to 27.5 percent,
+
+99
+00:03:58,219 --> 00:03:59,531
+up 19.9 points.
+
+100
+00:03:59,531 --> 00:04:01,194
+Guatemala is third,
+
+101
+00:04:01,194 --> 00:04:04,080
+from 1.6 percent to 20.8 percent,
+
+102
+00:04:04,080 --> 00:04:05,392
+up 19.3 points.
+
+103
+00:04:05,392 --> 00:04:07,317
+Further down the list,
+
+104
+00:04:07,317 --> 00:04:11,254
+Nigeria went from 0.0 percent to 7.8 percent,
+
+105
+00:04:11,254 --> 00:04:14,840
+Zimbabwe from 0.0 percent to 6.9 percent,
+
+106
+00:04:14,840 --> 00:04:19,389
+and the Philippines from 2.9 percent to 8.5 percent.
+
+107
+00:04:19,389 --> 00:04:23,850
+Look at the gap between the top three and the rest.
+
+108
+00:04:23,850 --> 00:04:26,212
+Honduras added 28.4 points,
+
+109
+00:04:26,212 --> 00:04:29,362
+El Salvador 19.9 and Guatemala 19.3,
+
+110
+00:04:29,362 --> 00:04:32,161
+while the next name on the list,
+
+111
+00:04:32,161 --> 00:04:32,861
+Nigeria,
+
+112
+00:04:32,861 --> 00:04:33,735
+added 7.8.
+
+113
+00:04:33,735 --> 00:04:40,209
+Three countries that share a region also share the three highest increases
+
+114
+00:04:40,209 --> 00:04:42,133
+in this whole dataset.
+
+115
+00:04:42,533 --> 00:04:46,245
+Flip the list over and the direction changes.
+
+116
+00:04:46,245 --> 00:04:48,803
+These are the smallest changes,
+
+117
+00:04:48,803 --> 00:04:51,855
+and in fact all of them are declines.
+
+118
+00:04:51,855 --> 00:04:57,299
+Portugal received remittances equal to 5.7 percent of GDP in 1990.
+
+119
+00:04:57,299 --> 00:04:57,959
+By 2025,
+
+120
+00:04:57,959 --> 00:05:00,599
+that had dropped to 0.8 percent,
+
+121
+00:05:00,599 --> 00:05:01,919
+down 4.9 points.
+
+122
+00:05:01,919 --> 00:05:05,631
+Jordan fell from 12.0 percent to 9.0 percent,
+
+123
+00:05:05,631 --> 00:05:06,951
+down 3.0 points.
+
+124
+00:05:06,951 --> 00:05:10,663
+Türkiye went from 2.2 percent to 0.0 percent,
+
+125
+00:05:10,663 --> 00:05:13,880
+Greece from 1.9 percent to 0.2 percent,
+
+126
+00:05:13,880 --> 00:05:17,097
+Israel from 1.3 percent to 0.2 percent,
+
+127
+00:05:17,097 --> 00:05:20,892
+and Australia from 0.8 percent to 0.1 percent.
+
+128
+00:05:20,892 --> 00:05:26,337
+Several of these countries began well above the 1990 median of 0.4
+
+129
+00:05:26,337 --> 00:05:26,997
+percent.
+
+130
+00:05:26,997 --> 00:05:28,646
+Portugal and Jordan,
+
+131
+00:05:28,646 --> 00:05:29,801
+in particular,
+
+132
+00:05:29,801 --> 00:05:34,751
+started higher than where the typical country is even today.
+
+133
+00:05:34,751 --> 00:05:35,988
+For this group,
+
+134
+00:05:35,988 --> 00:05:41,598
+the money arriving from abroad became a smaller part of the economy,
+
+135
+00:05:41,598 --> 00:05:43,000
+not a larger one.
+
+136
+00:05:43,400 --> 00:05:43,789
+Next,
+
+137
+00:05:43,789 --> 00:05:45,577
+the World Bank regions,
+
+138
+00:05:45,577 --> 00:05:48,921
+each represented by its own median country.
+
+139
+00:05:48,921 --> 00:05:52,965
+South Asia shows the largest regional level in 2025.
+
+140
+00:05:52,965 --> 00:05:57,320
+Its median went from 2.5 percent in 1990 to 7.5 percent.
+
+141
+00:05:57,320 --> 00:06:00,042
+In Latin America and the Caribbean,
+
+142
+00:06:00,042 --> 00:06:04,008
+the median climbed from 0.3 percent to 3.1 percent.
+
+143
+00:06:04,008 --> 00:06:07,430
+Sub-Saharan Africa followed a similar shape,
+
+144
+00:06:07,430 --> 00:06:09,918
+from 0.2 percent to 2.7 percent.
+
+145
+00:06:09,918 --> 00:06:13,029
+For the region covering the Middle East,
+
+146
+00:06:13,029 --> 00:06:14,040
+North Africa,
+
+147
+00:06:14,040 --> 00:06:15,984
+Afghanistan and Pakistan,
+
+148
+00:06:15,984 --> 00:06:20,028
+the median edged up from 4.7 percent to 5.4 percent.
+
+149
+00:06:20,028 --> 00:06:23,527
+Europe and Central Asia rose from a low base,
+
+150
+00:06:23,527 --> 00:06:25,627
+0.4 percent to 0.8 percent.
+
+151
+00:06:25,627 --> 00:06:30,448
+And East Asia and the Pacific finished exactly where it began,
+
+152
+00:06:30,448 --> 00:06:32,703
+at 0.8 percent in both years.
+
+153
+00:06:32,703 --> 00:06:33,636
+Six regions,
+
+154
+00:06:33,636 --> 00:06:35,192
+six different paths.
+
+155
+00:06:35,192 --> 00:06:36,125
+Two of them,
+
+156
+00:06:36,125 --> 00:06:39,002
+South Asia and the Middle East group,
+
+157
+00:06:39,002 --> 00:06:42,035
+already stood above the others in 1990,
+
+158
+00:06:42,035 --> 00:06:44,213
+and they still lead in 2025.
+
+159
+00:06:44,213 --> 00:06:47,168
+Latin America started near the bottom,
+
+160
+00:06:47,168 --> 00:06:48,334
+at 0.3 percent,
+
+161
+00:06:48,334 --> 00:06:52,689
+and by 2025 its 3.1 percent was above both East Asia and
+
+162
+00:06:52,689 --> 00:06:53,233
+Europe.
+
+163
+00:06:53,633 --> 00:06:56,862
+Time to zoom in on the most extreme case,
+
+164
+00:06:56,862 --> 00:06:57,571
+Honduras.
+
+165
+00:06:57,571 --> 00:06:58,201
+In 1990,
+
+166
+00:06:58,201 --> 00:07:00,800
+its share was 1.7 percent of GDP,
+
+167
+00:07:00,800 --> 00:07:05,131
+sitting not far above the median country's 0.4 percent.
+
+168
+00:07:05,131 --> 00:07:05,997
+From there,
+
+169
+00:07:05,997 --> 00:07:09,619
+the Honduran line pulls away and keeps rising.
+
+170
+00:07:09,619 --> 00:07:12,139
+By 2025 it reaches 30.1 percent,
+
+171
+00:07:12,139 --> 00:07:15,132
+the highest value of all 61 countries.
+
+172
+00:07:15,132 --> 00:07:15,919
+Meanwhile,
+
+173
+00:07:15,919 --> 00:07:18,676
+the median finishes at 1.6 percent,
+
+174
+00:07:18,676 --> 00:07:22,141
+a line that now looks almost flat beside it.
+
+175
+00:07:22,141 --> 00:07:23,637
+Put in plain terms,
+
+176
+00:07:23,637 --> 00:07:28,440
+the money Hondurans abroad send home is now a very large part
+
+177
+00:07:28,440 --> 00:07:30,330
+of the national economy,
+
+178
+00:07:30,330 --> 00:07:32,142
+at 30.1 percent of GDP.
+
+179
+00:07:32,142 --> 00:07:36,867
+That is the largest increase of any country in this dataset.
+
+180
+00:07:37,267 --> 00:07:39,154
+Now the reverse spotlight,
+
+181
+00:07:39,154 --> 00:07:39,807
+Portugal.
+
+182
+00:07:39,807 --> 00:07:40,388
+In 1990,
+
+183
+00:07:40,388 --> 00:07:44,671
+Portugal received remittances worth 5.7 percent of its GDP,
+
+184
+00:07:44,671 --> 00:07:47,357
+high above the median of 0.4 percent.
+
+185
+00:07:47,357 --> 00:07:49,099
+Thirty-five years later,
+
+186
+00:07:49,099 --> 00:07:51,785
+the Portuguese figure is 0.8 percent,
+
+187
+00:07:51,785 --> 00:07:54,833
+while the median has risen to 1.6 percent.
+
+188
+00:07:54,833 --> 00:07:56,938
+So the two paths swap places.
+
+189
+00:07:56,938 --> 00:08:01,584
+Portugal begins above the typical country and finishes below it,
+
+190
+00:08:01,584 --> 00:08:04,851
+with the lines crossing somewhere in between.
+
+191
+00:08:04,851 --> 00:08:06,738
+The data does not say why.
+
+192
+00:08:06,738 --> 00:08:10,730
+It only shows that this kind of flow can shrink just as
+
+193
+00:08:10,730 --> 00:08:12,400
+clearly as it can grow.
+
+194
+00:08:12,800 --> 00:08:13,392
+Finally,
+
+195
+00:08:13,392 --> 00:08:16,127
+the full scoreboard for 1990 to 2025.
+
+196
+00:08:16,127 --> 00:08:17,606
+Out of 61 countries,
+
+197
+00:08:17,606 --> 00:08:21,451
+48 saw remittances grow as a share of their economy,
+
+198
+00:08:21,451 --> 00:08:23,152
+and 13 saw them shrink.
+
+199
+00:08:23,152 --> 00:08:26,775
+The median moved from 0.4 percent to 1.6 percent.
+
+200
+00:08:26,775 --> 00:08:28,106
+The real headline,
+
+201
+00:08:28,106 --> 00:08:28,623
+though,
+
+202
+00:08:28,623 --> 00:08:30,176
+sits at the very top:
+
+203
+00:08:30,176 --> 00:08:32,025
+Honduras at 30.1 percent,
+
+204
+00:08:32,025 --> 00:08:36,313
+El Salvador at 27.5 percent and Guatemala at 20.8 percent.
+
+205
+00:08:36,313 --> 00:08:37,792
+For these countries,
+
+206
+00:08:37,792 --> 00:08:42,525
+transfers from relatives abroad are no longer a side note to the
+
+207
+00:08:42,525 --> 00:08:43,116
+economy.
+
+208
+00:08:43,116 --> 00:08:45,334
+They are a central part of it.
+
+209
+00:08:45,334 --> 00:08:46,887
+And for a few others,
+
+210
+00:08:46,887 --> 00:08:47,922
+like Portugal,
+
+211
+00:08:47,922 --> 00:08:49,549
+the opposite happened:
+
+212
+00:08:49,549 --> 00:08:53,542
+a flow that once mattered has faded to a fraction of a
+
+213
+00:08:53,542 --> 00:08:54,133
+percent.
+
+214
+00:08:54,533 --> 00:08:57,370
+Money sent home rarely makes the evening news,
+
+215
+00:08:57,370 --> 00:09:00,392
+yet in a few economies it is now a large share of
+
+216
+00:09:00,392 --> 00:09:02,366
+everything the country produces.
+
+217
+00:09:02,366 --> 00:09:05,696
+Have you ever sent money to family in another country,
+
+218
+00:09:05,696 --> 00:09:06,621
+or received it?
+
+219
+00:09:06,621 --> 00:09:10,198
+Tell us in the comments which country it left and where it
+
+220
+00:09:10,198 --> 00:09:10,691
+arrived.
+
+221
+00:09:10,691 --> 00:09:14,330
+If you want more stories built only from public statistics,
+
+222
+00:09:14,330 --> 00:09:15,933
+subscribe to Median World.
+

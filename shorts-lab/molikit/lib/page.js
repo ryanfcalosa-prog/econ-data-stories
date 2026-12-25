@@ -25,7 +25,7 @@
       const nb = shots.length, b = Math.min(nb - 1, Math.floor((d > 0 ? tl / d : 0) * nb)), t0 = b * d / nb;
       MK.SHOT = { cur: shots[b], prev: shots[Math.max(0, b - 1)], k: b ? clamp((tl - t0) / 0.45) : 1, kb: clamp((tl - t0) / (d / nb)), b };
     } else MK.SHOT = null;
-    MK.HIDE_TITLE = !!(spec.lean && MK.SHOT && MK.SHOT.b > 0);
+    MK.HIDE_TITLE = !!(spec.lean && MK.SHOT && (MK.SHOT.b > 0 || (MK.SHOT.cur[2] || 1) > 1.05));
     const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
     const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
     const bgName = p.bg || r.bg || 'kitchen';
@@ -85,7 +85,7 @@
     }
     G.sort((u, v) => v[1] - u[1]);
     const top = G.slice(0, 2).filter(g => g[1] > 0.15 * (G[0] ? G[0][1] : 1)).sort((u, v) => u[0][0] - v[0][0]);
-    const wide = [880, 300, 1.0], close = top.map(g => frameOf([g[0]])).filter(Boolean);
+    const wide = [880, 200, 1.0], close = top.map(g => frameOf([g[0]])).filter(Boolean);
     const all = frameOf(big);
     if (!close.length && all) close.push(all);
     const n = Math.max(1, Math.min(3, Math.round(d / 4)));

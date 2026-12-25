@@ -83,10 +83,10 @@
    "bg": "kitchen",
    "hero": "fridge",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "ICE BY",
+    "SHIP?"
    ],
-   "narration": "Want the whole story of how a fridge moves heat? The full video is linked below."
+   "narration": "So before fridges, how did people get ice in the middle of summer? One man shipped it by sea to the tropics. That story is in the full video."
   }
  ],
  "claims": [
@@ -108,5 +108,6 @@
    "url": "https://van.physics.illinois.edu/ask/listing/1790",
    "source": "Univ. of Illinois Physics Van"
   }
- ]
+ ],
+ "music": "pluck"
 }

@@ -109,10 +109,10 @@
    "bg": "micro",
    "hero": "soap",
    "title": [
-    "PLAIN",
-    "WINS"
+    "WHY",
+    "SCRUB?"
    ],
-   "narration": "So the cheap one is the good one, Moli asks? The cheap one was always the good one. Full video linked below."
+   "narration": "Plain soap wins. But why do you have to scrub, and not just rinse? The full video explains what friction does."
   }
  ],
  "claims": [
@@ -158,5 +158,6 @@
    "url": "https://www.cdc.gov/clean-hands/faq",
    "source": "CDC, Hand Hygiene FAQ"
   }
- ]
+ ],
+ "music": "lofi"
 }

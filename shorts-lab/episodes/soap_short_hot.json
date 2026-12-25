@@ -39,13 +39,13 @@
    ],
    "temps": [
     {
-     "label": "60°F"
+     "label": "60\u00b0F"
     },
     {
-     "label": "79°F"
+     "label": "79\u00b0F"
     },
     {
-     "label": "100°F"
+     "label": "100\u00b0F"
     }
    ],
    "note": "no real difference",
@@ -61,13 +61,13 @@
    ],
    "temps": [
     {
-     "label": "60°F"
+     "label": "60\u00b0F"
     },
     {
-     "label": "79°F"
+     "label": "79\u00b0F"
     },
     {
-     "label": "100°F"
+     "label": "100\u00b0F"
     }
    ],
    "narration": "The CDC says the same thing: warm and cold water remove the same number of germs.",
@@ -81,7 +81,7 @@
    "title": [
     "TOO HOT"
    ],
-   "value": "104–131°F",
+   "value": "104\u2013131\u00b0F",
    "label": "typical hot tap",
    "narration": "Hot tap water for handwashing usually runs about 104 to 131 degrees. To kill germs with heat, it would have to stay on your skin long enough to scald it.",
    "source": "National Geographic, Hot water handwashing"
@@ -101,10 +101,10 @@
    "bg": "micro",
    "hero": "soap",
    "title": [
-    "COLD IS",
-    "FINE"
+    "WHAT ABOUT",
+    "VIRUSES?"
    ],
-   "narration": "So cold water is fine, Moli asks? Totally fine. You're still not getting a bath. Full video linked below."
+   "narration": "Cold water is fine. But what does soap actually do to a virus's fatty coat? The full video shows the break-in."
   }
  ],
  "claims": [
@@ -115,7 +115,7 @@
    "source": "National Geographic, Hot water handwashing"
   },
   {
-   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100°F.",
+   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100\u00b0F.",
    "scene": 2,
    "url": "https://time.com/4800412/wash-hands-cold-water/",
    "source": "TIME, Cold water works as well as hot"
@@ -127,7 +127,7 @@
    "source": "CDC, Hand Hygiene FAQ"
   },
   {
-   "claim": "Hot water for handwashing is generally 104°F to 131°F; sustained contact needed to kill pathogens would scald the skin.",
+   "claim": "Hot water for handwashing is generally 104\u00b0F to 131\u00b0F; sustained contact needed to kill pathogens would scald the skin.",
    "scene": 4,
    "url": "https://www.nationalgeographic.com/science/article/131213-washing-hands-hot-water-wastes-energy-health",
    "source": "National Geographic, Hot water handwashing"
@@ -138,5 +138,6 @@
    "url": "https://www.cdc.gov/clean-hands/faq",
    "source": "CDC, Hand Hygiene FAQ"
   }
- ]
+ ],
+ "music": "lofi"
 }

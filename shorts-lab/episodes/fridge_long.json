@@ -603,10 +603,10 @@
    "bg": "kitchen",
    "chapter": "CHECK YOURS",
    "title": [
-    "40°F AND 0°F"
+    "40\u00b0F AND 0\u00b0F"
    ],
-   "fridge": "fridge: 40°F or below",
-   "freezer": "freezer: 0°F",
+   "fridge": "fridge: 40\u00b0F or below",
+   "freezer": "freezer: 0\u00b0F",
    "narration": "So check yours. The FDA says to keep the fridge at 40 degrees Fahrenheit or below, and the freezer at 0. A cheap thermometer will tell you.",
    "source": "US FDA, Refrigerator Thermometers"
   },
@@ -808,5 +808,8 @@
    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
    "source": "US FDA, Refrigerator Thermometers"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

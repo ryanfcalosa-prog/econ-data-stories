@@ -70,7 +70,7 @@
    "title": [
     "TWO ENDS"
    ],
-   "a": "− oxygen, + hydrogen",
+   "a": "\u2212 oxygen, + hydrogen",
    "narration": "File one: the two sides. A water molecule is bent. The oxygen end is slightly negative, and the hydrogen end is slightly positive.",
    "source": "USGS Water Science School, Adhesion and Cohesion"
   },
@@ -91,7 +91,7 @@
    "title": [
     "CLINGY"
    ],
-   "a": "+ grabs −",
+   "a": "+ grabs \u2212",
    "narration": "It's the clingiest thing in your kitchen that isn't a cat. Each molecule keeps grabbing the next one, swapping partners like a crowded party.",
    "source": "USGS Water Science School, Adhesion and Cohesion"
   },
@@ -267,7 +267,6 @@
    "title": [
     "ALONG FOR A RIDE"
    ],
-   "mode": "drift",
    "a": "dirt and germs inside",
    "narration": "The grease is still in there, like a prisoner in the back of an unmarked van. And whatever was stuck in it, dirt or bacteria, rides along.",
    "source": "CDC, Handwashing facts and stats"
@@ -363,14 +362,14 @@
    "source": "Yale School of Medicine, Why Soap Works"
   },
   {
-   "template": "sp_ridges",
+   "template": "sp_water",
    "bg": "micro",
    "chapter": "FILE SIX",
    "title": [
     "A QUICK SQUIRT?"
    ],
-   "secs": 3,
-   "narration": "So if soap is this good, why can't you just wave your hands under the tap with a quick squirt and call it done?"
+   "narration": "So if soap is this good, why can't you just wave your hands under the tap with a quick squirt and call it done?",
+   "mode": "tap"
   },
   {
    "template": "sp_ridges",
@@ -439,7 +438,7 @@
    "title": [
     "FEWER COLDS"
    ],
-   "value": "16–21%",
+   "value": "16\u201321%",
    "pct": 18,
    "a": "fewer colds",
    "narration": "And it pays off. In the general population, teaching handwashing cuts colds and other respiratory illnesses by 16 to 21 percent.",
@@ -483,13 +482,13 @@
    ],
    "temps": [
     {
-     "label": "60°F"
+     "label": "60\u00b0F"
     },
     {
-     "label": "79°F"
+     "label": "79\u00b0F"
     },
     {
-     "label": "100°F"
+     "label": "100\u00b0F"
     }
    ],
    "narration": "In a Rutgers study, volunteers washed in cool, room-temperature and warm water. No significant difference. Heat that kills germs would scald you first.",
@@ -504,13 +503,13 @@
    ],
    "temps": [
     {
-     "label": "60°F"
+     "label": "60\u00b0F"
     },
     {
-     "label": "79°F"
+     "label": "79\u00b0F"
     },
     {
-     "label": "100°F"
+     "label": "100\u00b0F"
     }
    ],
    "note": "same germs removed",
@@ -576,33 +575,15 @@
    "source": "US FDA, Antibacterial Soap? You Can Skip It"
   },
   {
-   "template": "sp_board",
+   "template": "sp_virus",
    "bg": "micro",
    "chapter": "RUMOR THREE",
    "title": [
     "GREASE IS SOAP'S"
    ],
-   "items": [
-    {
-     "label": "Hot water",
-     "verdict": "FALSE"
-    },
-    {
-     "label": "Antibacterial",
-     "verdict": "FALSE"
-    },
-    {
-     "label": "Gel on grease",
-     "verdict": "FALSE"
-    },
-    {
-     "label": "Hard water",
-     "verdict": "TRUE"
-    }
-   ],
-   "show": 2,
    "narration": "Third, sanitizer on greasy hands. The CDC's advice is sanitizer for hands that aren't visibly dirty. Grease is soap's job.",
-   "source": "CDC, Hand Hygiene FAQ"
+   "source": "CDC, Hand Hygiene FAQ",
+   "mode": "compare"
   },
   {
    "template": "sp_board",
@@ -881,7 +862,7 @@
    "source": "CDC, Handwashing facts and stats"
   },
   {
-   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100°F.",
+   "claim": "Rutgers study, 21 volunteers: no significant difference between water at 60, 79 and 100\u00b0F.",
    "scene": 40,
    "url": "https://time.com/4800412/wash-hands-cold-water/",
    "source": "TIME, Cold water works as well as hot"
@@ -952,5 +933,8 @@
    "url": "https://www.cdc.gov/clean-hands/faq",
    "source": "CDC, Hand Hygiene FAQ"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "lofi"
 }

@@ -93,10 +93,10 @@
    "bg": "kitchen",
    "hero": "fridge",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHERE DOES",
+    "HEAT GO?"
    ],
-   "narration": "Follow the whole loop, step by step, in the full video linked below."
+   "narration": "Once it boils, the refrigerant has to turn back into a liquid. So where does all that heat go? The full video follows the loop."
   }
  ],
  "claims": [
@@ -130,5 +130,6 @@
    "url": "https://hyperphysics.gsu.edu/hbase/thermo/sweat.html",
    "source": "HyperPhysics, Perspiration Cooling"
   }
- ]
+ ],
+ "music": "pluck"
 }

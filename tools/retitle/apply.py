@@ -45,6 +45,9 @@ def main(spec_path):
         sn = dict(cur["snippet"])
         sn["title"] = it["title"]
         locs = cur.get("localizations") or {}
+        dl = sn.get("defaultLanguage", "en")
+        if dl in locs:  # the default-language localization must carry the new title too
+            locs[dl] = {**locs[dl], "title": it["title"]}
         for lang, t in (it.get("loc_titles") or {}).items():
             if lang in locs:
                 locs[lang] = {**locs[lang], "title": t}

@@ -1,0 +1,158 @@
+{
+ "title": "Secret Stripes",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Your Fridge Magnet Is Secretly Striped #shorts",
+  "description": "North, south, north, south.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#physics"
+  ],
+  "tags": [
+   "how magnets work",
+   "magnets",
+   "magnetism",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "SECRET",
+    "STRIPES"
+   ],
+   "narration": "Your flat fridge magnet is hiding a pattern of stripes that you can't see."
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE",
+   "title": [
+    "ON THE",
+    "DOOR"
+   ],
+   "narration": "Explain that Stuff notes many of us hold notes to the fridge door with colorful magnets.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "STRIPES",
+   "title": [
+    "NORTH,",
+    "SOUTH"
+   ],
+   "mode": "stripes",
+   "narration": "K&J Magnetics says flexible magnets are magnetized in alternating patterns, where the polarity changes.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "MADE THAT WAY",
+   "title": [
+    "MADE IN",
+    "STRIPES"
+   ],
+   "mode": "make",
+   "narration": "Illinois physicists say the sheet sits in a strong field that alternates along its length.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "LINING UP",
+   "title": [
+    "POWDER",
+    "LINES UP"
+   ],
+   "mode": "align",
+   "narration": "The magnetic powder inside turns its north and south poles to line up with that field.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "THE GRIP",
+   "title": [
+    "THROUGH",
+    "THE STEEL"
+   ],
+   "mode": "stripes",
+   "narration": "Field lines pass through the steel door, from north stripes to south stripes, holding it on.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "GENTLE",
+   "title": [
+    "A WEAK",
+    "PULL"
+   ],
+   "mode": "neo",
+   "narration": "It's a gentle grip. K&J says the pull is much weaker than a neodymium magnet.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "CUT IT",
+    "IN HALF?"
+   ],
+   "narration": "But what happens if you cut a magnet in half? The full video shows it."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "You probably have little notes stuck to the door of your refrigerator with brightly colored magnets",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Flexible magnets are magnetized in alternating patterns, where the polarity changes",
+   "scene": 3,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  },
+  {
+   "claim": "The sheet mold is then put in a strong magnetic field which alternates in direction along the length of the magnet.",
+   "scene": 4,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "The north and south poles of the magnetized powder bits all turn to line up with the magnetic field",
+   "scene": 5,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "the magnetic field lines pass through the door metal from the north poles of the sheet magnet to the south poles",
+   "scene": 6,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "making the magnet stick to the refrigerator door.",
+   "scene": 6,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "The pull force is much, much weaker than a neodymium magnet.",
+   "scene": 7,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  }
+ ],
+ "music": "pulse"
+}

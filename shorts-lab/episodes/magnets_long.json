@@ -1,0 +1,1315 @@
+{
+ "title": "Magnets",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Why Does a Magnet Grab Iron but Ignore Aluminum?",
+  "description": "Poles, spinning electrons, tiny domains, why heat kills a magnet, the hidden stripes on a fridge magnet, and the giant magnet under your feet.",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#howitworks"
+  ],
+  "tags": [
+   "how magnets work",
+   "magnets",
+   "magnetism",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "NO",
+    "TOUCHING?"
+   ],
+   "narration": "A magnet can tug a paper clip toward it without touching it. How does it do that?"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "A HIDDEN",
+    "GRIP"
+   ],
+   "mode": "clips",
+   "narration": "Wave a magnet over a pile of paper clips, and they leap up to meet it.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "THE",
+    "FIELD"
+   ],
+   "narration": "Explain that Stuff says a magnet makes an invisible area of magnetism around it: a magnetic field.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "SOME",
+    "METALS"
+   ],
+   "narration": "HowStuffWorks says magnets produce magnetic fields and attract metals like iron, nickel, and cobalt.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "ON YOUR",
+    "FRIDGE"
+   ],
+   "narration": "Explain that Stuff points out you probably have notes held to your fridge door with colorful magnets.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "ALWAYS",
+    "THERE"
+   ],
+   "narration": "Some magnets keep that field all the time. HowStuffWorks calls these permanent, or hard, magnets.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "NOT",
+    "EVERYTHING"
+   ],
+   "mode": "others",
+   "narration": "Yet a soda can, a gold ring, and a copper pipe don't budge. Why the difference?",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "AN INVISIBLE PULL",
+   "title": [
+    "INSIDE",
+    "ATOMS"
+   ],
+   "narration": "The answer hides inside atoms, in the way their electrons spin, and it starts with poles.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TWO POLES",
+   "title": [
+    "TWO",
+    "ENDS"
+   ],
+   "narration": "Explain that Stuff says a magnet has two ends called poles: a north and a south.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TWO POLES",
+   "title": [
+    "OPPOSITES",
+    "ATTRACT"
+   ],
+   "mode": "attract",
+   "narration": "Put opposite poles together, and HowStuffWorks says they attract. North and south snap shut.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TWO POLES",
+   "title": [
+    "LIKES",
+    "REPEL"
+   ],
+   "mode": "repel",
+   "narration": "Put two north poles together, and they push apart. HowStuffWorks says like poles repel each other.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TWO POLES",
+   "title": [
+    "NORTH TO",
+    "SOUTH"
+   ],
+   "narration": "HowStuffWorks says the field's lines of force leave the magnet's north pole and enter its south pole.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TWO POLES",
+   "title": [
+    "THE OLD",
+    "SAYING"
+   ],
+   "mode": "attract",
+   "narration": "Explain that Stuff sums it up in an old saying: like poles repel, unlike poles attract.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "TWO POLES",
+   "title": [
+    "ALWAYS",
+    "TWO"
+   ],
+   "narration": "And every magnet has both poles. Even the smallest piece you could break off still has two.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "MOVING",
+    "ELECTRONS"
+   ],
+   "mode": "lone",
+   "narration": "So where does the pull come from? Explain that Stuff ties it to moving electrons.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "TINY",
+    "SPINNERS"
+   ],
+   "narration": "It calls electrons, in a sense, tiny particles of electricity. And each one spins.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "A TINY",
+    "MAGNET"
+   ],
+   "narration": "A spinning electron acts like a very tiny magnet with its own north and south.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "IN",
+    "PAIRS"
+   ],
+   "narration": "But Explain that Stuff says most electrons in an atom pair up and spin in opposite directions.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "UP AND",
+    "DOWN"
+   ],
+   "mode": "lone",
+   "narration": "HowStuffWorks puts it simply: if one electron in a pair spins up, the other spins down.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "CANCELLED",
+    "OUT"
+   ],
+   "narration": "In most materials, it says, those opposite spins cancel out the atom's magnetic properties.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "NOTHING",
+    "LEFT"
+   ],
+   "mode": "others",
+   "narration": "That's why most materials around you don't act like magnets, even though their electrons all spin.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "SPINS",
+    "ADD UP"
+   ],
+   "mode": "lone",
+   "narration": "In a few metals, though, some spins don't cancel, and their tiny pulls add up instead.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "SPINNING ELECTRONS",
+   "title": [
+    "THE MAGNETIC",
+    "THREE"
+   ],
+   "narration": "Iron, cobalt, and nickel are the classic examples, which HowStuffWorks calls ferromagnetic materials.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "TINY",
+    "POCKETS"
+   ],
+   "narration": "Explain that Stuff says an iron bar contains lots of tiny pockets called domains.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "TEAMWORK"
+   ],
+   "mode": "lone",
+   "narration": "Domains are groups of atoms where spinning electrons team up to make an overall magnetic field.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "MINI",
+    "MAGNETS"
+   ],
+   "narration": "HowStuffWorks says each domain is basically a tiny, self-contained magnet with a north and south pole.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "WHY NOT",
+    "ALWAYS?"
+   ],
+   "mode": "clips",
+   "narration": "So why isn't every iron nail already a magnet that grabs your keys?",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "RANDOM",
+    "ARROWS"
+   ],
+   "narration": "HowStuffWorks says in unmagnetized iron, each domain's north pole points in a random direction.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "A TUG",
+    "OF WAR"
+   ],
+   "narration": "All those tiny magnets pointing every which way cancel each other out, like the electron pairs.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TINY DOMAINS",
+   "title": [
+    "LINED",
+    "UP"
+   ],
+   "mode": "align",
+   "narration": "Line the domains up, and their pulls add together. The iron starts acting like one big magnet.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "WHY IRON?",
+   "title": [
+    "THE",
+    "KING"
+   ],
+   "narration": "Explain that Stuff calls iron the king of magnetic materials, the metal we picture with magnets.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "WHY IRON?",
+   "title": [
+    "BUILT",
+    "IN"
+   ],
+   "narration": "HowStuffWorks says domains are part of the structure of ferromagnetic materials, like iron, cobalt, and nickel.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "WHY IRON?",
+   "title": [
+    "THE",
+    "OTHERS"
+   ],
+   "mode": "others",
+   "narration": "Explain that Stuff says other common metals, like copper, gold, silver, and aluminum, seem nonmagnetic.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "WHY IRON?",
+   "title": [
+    "ALL",
+    "PAIRED"
+   ],
+   "narration": "In those metals, the electron spins pair off and cancel, leaving no domains to line up.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "WHY IRON?",
+   "title": [
+    "PICKY",
+    "PULL"
+   ],
+   "mode": "clips",
+   "narration": "That's why a magnet picks out the steel paper clips and leaves the aluminum foil alone.",
+   "source": "HowStuffWorks / Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "question",
+   "bg": "lab",
+   "object": "magnet",
+   "title": [
+    "MAKE A",
+    "MAGNET?"
+   ],
+   "narration": "So if a nail's domains point every which way, how do you turn it into a magnet?"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "FOLLOW THE",
+    "FIELD"
+   ],
+   "mode": "align",
+   "narration": "HowStuffWorks says putting iron in a magnetic field encourages its domains to align.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "A BORROWED",
+    "PULL"
+   ],
+   "mode": "soft",
+   "narration": "Touch a nail to a strong magnet, and it starts picking up clips of its own.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "A FEW",
+    "TAPS"
+   ],
+   "mode": "hammer",
+   "narration": "Another trick: hold the iron north to south and hit it with a hammer, again and again.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "NUDGED",
+    "INTO LINE"
+   ],
+   "narration": "Each tap jostles the domains, and Earth's own field nudges them toward the same direction.",
+   "source": "HowStuffWorks / Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "ALL",
+    "TOGETHER"
+   ],
+   "mode": "align",
+   "narration": "Once enough domains point the same way, their tiny pulls add up into one big field.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "ALWAYS",
+    "ON"
+   ],
+   "narration": "HowStuffWorks says permanent, or hard, magnets create their own magnetic field all the time.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "MAKING A MAGNET",
+   "title": [
+    "ONLY",
+    "NEARBY"
+   ],
+   "mode": "soft",
+   "narration": "Temporary, or soft, magnets only produce a field while they sit in another magnetic field.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "SNAP IT",
+    "IN TWO"
+   ],
+   "narration": "Explain that Stuff says cutting a bar magnet in half gives you two brand new magnets.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "NO LONE",
+    "NORTH"
+   ],
+   "mode": "attract",
+   "narration": "Each half gets its own north and south pole. You never get a lone north.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "FOUR",
+    "MAGNETS"
+   ],
+   "mode": "again",
+   "narration": "Cut them again, and you get four magnets, every one with two poles.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "DOMAINS",
+    "AGAIN"
+   ],
+   "narration": "HowStuffWorks says domains explain this: every domain is already a tiny magnet with both poles.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "SHORTER",
+    "LINEUPS"
+   ],
+   "narration": "A cut just splits the lineup of domains into two shorter lineups, both pointing the same way.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "CUT IT IN HALF",
+   "title": [
+    "SNAP",
+    "BACK"
+   ],
+   "mode": "attract",
+   "narration": "That's also why the two halves still snap back together: north meets south at the cut.",
+   "source": "HowStuffWorks / Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "HEAT",
+    "SCRAMBLES"
+   ],
+   "mode": "heat",
+   "narration": "Heat is a magnet's enemy. HowStuffWorks says heat excites the particles and knocks domains out of alignment.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "ALL",
+    "JUMBLED"
+   ],
+   "narration": "Explain that Stuff says heating a magnet agitates it internally and jumbles everything up.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_heat",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "A SPECIAL",
+    "TEMPERATURE"
+   ],
+   "narration": "HowStuffWorks mentions a special temperature, the point at which an object's magnetic properties change.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_heat",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "RED",
+    "HOT"
+   ],
+   "mode": "cool",
+   "a": "770 \u00b0C",
+   "narration": "The University of Michigan says that for iron, this temperature is 770 degrees Celsius.",
+   "source": "Univ. of Michigan MSE",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "SPINS",
+    "SHAKEN"
+   ],
+   "narration": "Above it, Michigan says, heat makes the atoms vibrate so hard that the electron spins get randomized.",
+   "source": "Univ. of Michigan MSE",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_heat",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "LET",
+    "GO"
+   ],
+   "narration": "Their classroom demo heats an iron wire with electricity, and the magnet hanging nearby falls away.",
+   "source": "Univ. of Michigan MSE",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_heat",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "STUCK",
+    "AGAIN"
+   ],
+   "mode": "cool",
+   "narration": "Then the power goes off and the wire cools. Touch the magnet again, and it sticks.",
+   "source": "Univ. of Michigan MSE",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "BACK IN",
+    "LINE"
+   ],
+   "mode": "align",
+   "narration": "As the iron cools, its electron spins can line up again, so the magnet's pull returns.",
+   "source": "Univ. of Michigan MSE",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "TURN UP THE HEAT",
+   "title": [
+    "KEEP IT",
+    "COOL"
+   ],
+   "narration": "So keep a magnet away from strong heat if you want it to keep its pull.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "A HIDDEN",
+    "PATTERN"
+   ],
+   "narration": "Now back to your fridge. Those flat, bendy magnets hide a pattern you can't see.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "STRIPES"
+   ],
+   "mode": "stripes",
+   "narration": "K&J Magnetics says flexible magnets are magnetized in alternating patterns, where the polarity keeps changing.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "NORTH,",
+    "SOUTH, NORTH"
+   ],
+   "narration": "Shrink down with a tiny compass, it says, and you'd find north and south poles alternating.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "MADE IN",
+    "STRIPES"
+   ],
+   "mode": "make",
+   "narration": "Illinois physicists say the sheet is made in a strong field that alternates along its length.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "POWDER",
+    "LINES UP"
+   ],
+   "mode": "align",
+   "narration": "The magnetic powder in the sheet turns its poles to line up with that field.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "THROUGH",
+    "THE DOOR"
+   ],
+   "mode": "stripes",
+   "narration": "Field lines then pass through the door's metal, from the north stripes to the south stripes.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "HOLDING",
+    "ON"
+   ],
+   "narration": "That short loop through the steel is what makes the magnet stick to the refrigerator door.",
+   "source": "Univ. of Illinois Physics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "GENTLE",
+    "GRIP"
+   ],
+   "mode": "neo",
+   "narration": "It isn't a strong grip. K&J says the pull is much, much weaker than a neodymium magnet.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "A STACK",
+    "OF MAGNETS"
+   ],
+   "mode": "make",
+   "narration": "K&J magnetizes sheets with a stack of magnets that makes the field in exactly that alternating pattern.",
+   "source": "K&J Magnetics",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_fridge",
+   "chapter": "FRIDGE MAGNETS",
+   "title": [
+    "THE",
+    "DOOR SEAL"
+   ],
+   "narration": "There's even more magnetism nearby. Explain that Stuff says magnets in the fridge hold the door closed.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "A GIANT",
+    "MAGNET"
+   ],
+   "narration": "Explain that Stuff says Earth itself contains magnetic materials and behaves like a gigantic magnet.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "A TINY",
+    "NEEDLE"
+   ],
+   "narration": "That's why a compass works: its needle is a little magnet lining up with Earth's field.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "A CHURNING",
+    "CORE"
+   ],
+   "mode": "core",
+   "narration": "The USGS says Earth's outer core is in a state of turbulent convection, churning all the time.",
+   "source": "USGS",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "MOVING",
+    "IRON"
+   ],
+   "narration": "That moving iron conducts electricity, the USGS says, and its motion keeps generating electric currents.",
+   "source": "USGS",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "SELF",
+    "SUSTAINING"
+   ],
+   "mode": "core",
+   "narration": "The process keeps itself going, as long as there's enough energy to keep the core churning.",
+   "source": "USGS",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "FIND YOUR",
+    "WAY"
+   ],
+   "narration": "Explain that Stuff says we can navigate with compasses because Earth itself is a giant magnet.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_earth",
+   "chapter": "A MAGNETIC PLANET",
+   "title": [
+    "NOT QUITE",
+    "NORTH"
+   ],
+   "narration": "One surprise: the USGS says at most places, a compass doesn't point exactly toward geographic north.",
+   "source": "USGS",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "FLIP A",
+    "SWITCH"
+   ],
+   "mode": "electro",
+   "narration": "There's one more kind. HowStuffWorks says electromagnets make a field only when electricity flows through their coils.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "ALWAYS",
+    "ON"
+   ],
+   "narration": "Permanent magnets stay on all the time, the way the magnets on your fridge do.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "SWITCHED",
+    "OFF"
+   ],
+   "mode": "electro",
+   "narration": "Switch the current off, and the electromagnet lets go of everything it was holding.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "RARE",
+    "EARTH"
+   ],
+   "mode": "neo",
+   "narration": "Neodymium magnets, HowStuffWorks says, contain iron, boron, and the rare-earth element neodymium itself.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_kinds",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "BORROWED",
+    "POWER"
+   ],
+   "mode": "soft",
+   "narration": "And soft iron, like a nail, only acts like a magnet while another magnet is nearby.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "KINDS OF MAGNETS",
+   "title": [
+    "THEN",
+    "RELAX"
+   ],
+   "narration": "Inside a soft magnet, the domains line up only while the outside field is there, then relax.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_atom",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TINY",
+    "PULLS"
+   ],
+   "mode": "lone",
+   "narration": "So here's the answer. In iron, some electron spins don't cancel, giving each atom a pull.",
+   "source": "HowStuffWorks / Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "THE ANSWER",
+   "title": [
+    "LINED",
+    "UP"
+   ],
+   "mode": "align",
+   "narration": "Those atoms team up into domains, and when the domains line up, their pulls add together.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "THE ANSWER",
+   "title": [
+    "AN INVISIBLE",
+    "TUG"
+   ],
+   "narration": "The result is a field that reaches out invisibly and tugs on other iron nearby.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_metal",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NOTHING",
+    "TO ALIGN"
+   ],
+   "mode": "others",
+   "narration": "Metals whose spins all cancel, like aluminum and copper, simply have nothing to line up.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "YOUR",
+    "TURN"
+   ],
+   "narration": "Here's one for you. What's the strangest thing you've ever stuck to a magnet? Tell us below."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Magnets are objects that produce magnetic fields and attract metals like iron, nickel and cobalt.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A magnet creates an invisible area of magnetism all around it called a magnetic field.",
+   "scene": 3,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "You probably have little notes stuck to the door of your refrigerator with brightly colored magnets",
+   "scene": 5,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Permanent or hard magnets create their own magnetic field all the time.",
+   "scene": 6,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Most other common metals (such as copper, gold, silver, and aluminum) are, at first sight, nonmagnetic",
+   "scene": 7,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Domains are actually groups of atoms in which spinning electrons produce an overall magnetic field",
+   "scene": 8,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "A magnet has two ends called poles",
+   "scene": 9,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Opposite poles attract each other while like poles repel each other.",
+   "scene": 10,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The magnetic field's lines of force exit the magnet from its north pole and enter its south pole.",
+   "scene": 12,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "like poles repel, unlike poles attract.",
+   "scene": 13,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "If you cut a bar magnet in half, you get two brand new, smaller magnets, each with its own north and south pole.",
+   "scene": 14,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "a force created by electric currents (themselves caused by moving electrons).",
+   "scene": 15,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Electrons are, in a sense, tiny particles of electricity.",
+   "scene": 16,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Most of the electrons in an atom exist in pairs that spin in opposite directions,",
+   "scene": 18,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "If one of the electrons in a pair spins upward, the other spins downward.",
+   "scene": 19,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In most materials, however, the way electrons spin in opposite directions cancels out an atom's magnetic properties.",
+   "scene": 20,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "part of the physical structure of ferromagnetic materials, like iron, cobalt and nickel.",
+   "scene": 23,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "something like an iron bar contains lots of tiny pockets called domains.",
+   "scene": 24,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Each domain is essentially a tiny, self-contained magnet with a north and south pole.",
+   "scene": 26,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In an unmagnetized ferromagnetic material, each domain's north pole points in a random direction.",
+   "scene": 28,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the exposure to the magnetic field encourages the domains to align.",
+   "scene": 30,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Iron is the king of magnetic materials",
+   "scene": 31,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Temporary or soft magnets produce magnetic fields while in the presence of a magnetic field",
+   "scene": 38,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Holding it in a north-south direction and repeatedly striking it with a hammer",
+   "scene": 39,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Earth itself contains magnetic materials and behaves like a gigantic magnet.",
+   "scene": 40,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This explains why breaking a magnet in half creates two smaller magnets with north and south poles.",
+   "scene": 46,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The heat distorts the material and excites the magnetic particles, causing the domains to fall out of alignment.",
+   "scene": 50,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Heating a magnet agitates it internally and jumbles up the boxes in much the same way.",
+   "scene": 51,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "or the temperature at which an object's magnetic properties change.",
+   "scene": 52,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "For iron, this temperature is 770 C",
+   "scene": 53,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "the high-temperature thermal vibrations of the atoms in the FCC Fe act to randomize the spins of the electrons",
+   "scene": 54,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "Plug the power source in and let the magnet fall away.",
+   "scene": 55,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "Turn off power, and let the wire cool.",
+   "scene": 56,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "Touch the magnet to the wire again, and it will stick.",
+   "scene": 56,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "FCC iron is paramagnetic, meaning it has no net magnetic moment until an external field is applied",
+   "scene": 57,
+   "url": "https://mse.engin.umich.edu/internal/demos/curie-point-of-iron",
+   "source": "Univ. of Michigan MSE"
+  },
+  {
+   "claim": "Flexible magnets are magnetized in alternating patterns, where the polarity changes",
+   "scene": 59,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  },
+  {
+   "claim": "you would see alternating north and south poles.",
+   "scene": 61,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  },
+  {
+   "claim": "The sheet mold is then put in a strong magnetic field which alternates in direction along the length of the magnet.",
+   "scene": 62,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "The north and south poles of the magnetized powder bits all turn to line up with the magnetic field",
+   "scene": 63,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "the magnetic field lines pass through the door metal from the north poles of the sheet magnet to the south poles",
+   "scene": 64,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "making the magnet stick to the refrigerator door.",
+   "scene": 65,
+   "url": "https://van.physics.illinois.edu/ask/listing/363",
+   "source": "Univ. of Illinois Physics"
+  },
+  {
+   "claim": "The pull force is much, much weaker than a neodymium magnet.",
+   "scene": 66,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  },
+  {
+   "claim": "This makes a strong magnetic field along the edge of the stack, shaped in exactly that alternating pattern we want.",
+   "scene": 67,
+   "url": "https://www.kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets",
+   "source": "K&J Magnetics"
+  },
+  {
+   "claim": "There are magnets in your refrigerator holding the door closed.",
+   "scene": 68,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "We can use magnetic compasses like this to navigate because Earth is itself a giant magnet.",
+   "scene": 70,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The Earth's outer core is in a state of turbulent convection",
+   "scene": 71,
+   "url": "https://www.usgs.gov/faqs/how-does-earths-core-generate-magnetic-field",
+   "source": "USGS"
+  },
+  {
+   "claim": "the motion of the electrically conducting iron in the presence of the Earth's magnetic field induces electric currents.",
+   "scene": 72,
+   "url": "https://www.usgs.gov/faqs/how-does-earths-core-generate-magnetic-field",
+   "source": "USGS"
+  },
+  {
+   "claim": "the process is self-sustaining so long as there is an energy source sufficient to maintain convection.",
+   "scene": 73,
+   "url": "https://www.usgs.gov/faqs/how-does-earths-core-generate-magnetic-field",
+   "source": "USGS"
+  },
+  {
+   "claim": "At most places on the Earth's surface, the compass doesn't point exactly toward geographic north.",
+   "scene": 75,
+   "url": "https://www.usgs.gov/faqs/how-does-earths-core-generate-magnetic-field",
+   "source": "USGS"
+  },
+  {
+   "claim": "Electromagnets produce magnetic fields only when electricity travels through their wire coils.",
+   "scene": 76,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "These contain iron, boron and the rare-earth element neodymium,",
+   "scene": 79,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
+}

@@ -1,0 +1,144 @@
+{
+ "title": "Cut in Half",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Cut a Magnet in Half and This Happens #shorts",
+  "description": "Two poles, every time.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#physics"
+  ],
+  "tags": [
+   "how magnets work",
+   "magnets",
+   "magnetism",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "CUT IT",
+    "IN HALF"
+   ],
+   "narration": "Cut a magnet in half, and you don't get a north piece and a south piece."
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "TWO MAGNETS",
+   "title": [
+    "TWO NEW",
+    "MAGNETS"
+   ],
+   "narration": "Explain that Stuff says you get two brand new magnets, each with its own north and south.",
+   "source": "Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "FOUR",
+   "title": [
+    "FOUR",
+    "MAGNETS"
+   ],
+   "mode": "again",
+   "narration": "Cut again, and you get four. Every piece, however small, keeps both poles.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "DOMAINS",
+   "title": [
+    "TINY",
+    "MAGNETS"
+   ],
+   "narration": "HowStuffWorks says the reason is domains, tiny regions inside the iron that act like magnets.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_domain",
+   "chapter": "LINED UP",
+   "title": [
+    "ALL IN",
+    "LINE"
+   ],
+   "mode": "align",
+   "narration": "In a magnet the domains are lined up, so their small pulls add into a big one.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_cut",
+   "chapter": "THE CUT",
+   "title": [
+    "SPLIT",
+    "LINEUP"
+   ],
+   "narration": "Cutting just splits that lineup in two. Each half still points the same way, end to end.",
+   "source": "HowStuffWorks",
+   "bg": "lab"
+  },
+  {
+   "template": "mg_bar",
+   "chapter": "SNAP",
+   "title": [
+    "STILL",
+    "ATTRACT"
+   ],
+   "mode": "attract",
+   "narration": "So each half has a north and a south, and the halves still snap back together.",
+   "source": "HowStuffWorks / Explain that Stuff",
+   "bg": "lab"
+  },
+  {
+   "template": "outro",
+   "bg": "lab",
+   "hero": "magnet",
+   "title": [
+    "WHY",
+    "STRIPED?"
+   ],
+   "narration": "So every piece keeps two poles. But why is your fridge magnet secretly striped? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "If you cut a bar magnet in half, you get two brand new, smaller magnets, each with its own north and south pole.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/magnetism.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This explains why breaking a magnet in half creates two smaller magnets with north and south poles.",
+   "scene": 3,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Each domain is essentially a tiny, self-contained magnet with a north and south pole.",
+   "scene": 4,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the exposure to the magnetic field encourages the domains to align.",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Opposite poles attract each other while like poles repel each other.",
+   "scene": 7,
+   "url": "https://science.howstuffworks.com/magnet.htm",
+   "source": "HowStuffWorks"
+  }
+ ],
+ "music": "pulse"
+}

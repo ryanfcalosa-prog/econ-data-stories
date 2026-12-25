@@ -1,0 +1,150 @@
+{
+ "title": "Leave It In",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why You Have to Leave Your Card In #shorts",
+  "description": "The chip is busy.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#tech"
+  ],
+  "tags": [
+   "how chip cards work",
+   "emv chip",
+   "credit card chip",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "LEAVE IT",
+    "IN"
+   ],
+   "narration": "Your credit card has to stay in the reader for a few seconds, and there's a reason."
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WAIT",
+   "title": [
+    "DON'T PULL",
+    "IT YET"
+   ],
+   "mode": "wait",
+   "narration": "The CFPB says to wait for the terminal's instructions before you remove your card.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "WAKING UP",
+   "title": [
+    "NO",
+    "BATTERY"
+   ],
+   "mode": "power",
+   "narration": "HowStuffWorks says the chip has no power source. It wakes up when it touches the terminal.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "THE CHAT",
+   "title": [
+    "A QUICK",
+    "CHAT"
+   ],
+   "narration": "Worldpay says the chip and the reader then communicate to authenticate the transaction.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "THE CODE",
+   "title": [
+    "A ONE-TIME",
+    "CODE"
+   ],
+   "narration": "Stripe says the chip sends an encrypted, one-time code with the card information.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "APPROVAL",
+   "title": [
+    "APPROVED",
+    "?"
+   ],
+   "narration": "Then, the CFPB says, the merchant uses that information to authorize the purchase.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "YOUR TURN",
+   "title": [
+    "PIN OR",
+    "SIGNATURE"
+   ],
+   "mode": "pin",
+   "narration": "Stripe says you may also need to give a PIN or a signature before it goes through.",
+   "source": "Stripe"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "A NEW CODE",
+    "EVERY TIME?"
+   ],
+   "narration": "But why does the card make a brand new code every time? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "wait for the terminal\u2019s instructions before you remove your card.",
+   "scene": 2,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "The chip itself has no power source, but it leaps into action when it comes in contact with a checkout terminal.",
+   "scene": 3,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The chip and the card reader communicate to authenticate the transaction.",
+   "scene": 4,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "Once inserted, the EMV chip transmits to the card reader an encrypted, one-time code containing the card information.",
+   "scene": 5,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "The merchant uses that information to authorize the transaction.",
+   "scene": 6,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "To allow the purchase to proceed, the customer must provide either their PIN or their signature",
+   "scene": 7,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  }
+ ],
+ "music": "mystery"
+}

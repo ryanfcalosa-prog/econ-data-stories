@@ -1,0 +1,1390 @@
+{
+ "title": "Chip Cards",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "That Gold Square on Your Card Is a Computer. What Is It Doing?",
+  "description": "The tiny computer in your card, why it needs the reader for power, the conversation at checkout, the one-time code, and how tap to pay fits in.",
+  "hashtags": [
+   "#science",
+   "#tech",
+   "#howitworks"
+  ],
+  "tags": [
+   "how chip cards work",
+   "emv chip",
+   "credit card chip",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "A TINY",
+    "COMPUTER?"
+   ],
+   "narration": "That little gold square on your credit card is actually a tiny computer, working at checkout."
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "THE GOLD",
+    "SQUARE"
+   ],
+   "narration": "Look at the front of almost any credit or debit card, and you'll see a gold chip.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "A COMPUTER",
+    "CHIP"
+   ],
+   "mode": "zoom",
+   "narration": "Stripe says these EMV chip cards are credit and debit cards embedded with a small computer chip.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "DIP, NOT",
+    "SWIPE"
+   ],
+   "narration": "At the register, you push the card into the reader instead of swiping it, and wait.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "THE OLD",
+    "WAY"
+   ],
+   "narration": "That's a change from the black stripe on the back, which stores its data very differently.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "A NEW",
+    "CODE"
+   ],
+   "narration": "Stripe says chip cards create a unique code for every purchase and send it to the reader.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "TINY BUT",
+    "POWERFUL"
+   ],
+   "a": "built into the card",
+   "narration": "Stripe calls it a tiny, powerful chip, embedded right into the plastic of the card.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "THE GOLD SQUARE",
+   "title": [
+    "WHAT HAPPENS",
+    "INSIDE?"
+   ],
+   "narration": "So what's going on inside that square during the few seconds it sits in the slot?"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "A SMALL",
+    "COMPUTER"
+   ],
+   "mode": "zoom",
+   "narration": "HowStuffWorks says the chip inside a chip and PIN card works like a small computer.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "STORE AND",
+    "PROCESS"
+   ],
+   "narration": "It can store data, HowStuffWorks says, and it's also a data processor that works things out.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "JUST",
+    "MEMORY"
+   ],
+   "mode": "memory",
+   "narration": "The Secure Technology Alliance compares a simple memory chip to a small floppy disk with optional security.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "IT CAN",
+    "EDIT"
+   ],
+   "mode": "edit",
+   "narration": "Payment chips use a microcontroller instead, which can add, delete, and change information in its memory.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "LEANING ON",
+    "THE READER"
+   ],
+   "mode": "memory",
+   "narration": "Memory-only cards, the alliance adds, depend on the card reader for their security instead.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "ITS OWN",
+    "JOBS"
+   ],
+   "narration": "A microcontroller lets the card carry out its own jobs, like encryption, right on the card itself.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "LOTS OF",
+    "DATA"
+   ],
+   "mode": "edit",
+   "narration": "With a microcontroller, the alliance says, a smart card can also store large amounts of data.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "NO",
+    "BATTERY"
+   ],
+   "mode": "power",
+   "narration": "But the chip has no battery. HowStuffWorks says it has no power source of its own.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "A TINY COMPUTER",
+   "title": [
+    "WAKE",
+    "UP"
+   ],
+   "narration": "It leaps into action when it touches a checkout terminal, which wakes it up for the purchase.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "THE",
+    "STRIPE"
+   ],
+   "mode": "back",
+   "a": "since the 1980s",
+   "narration": "Before chips came the magnetic stripe, which Worldpay says came into widespread use in the 1980s.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "PLAIN",
+    "TEXT"
+   ],
+   "narration": "Worldpay says the stripe held sensitive card data in plain text, even though you couldn't see it.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "ITS ONE",
+    "JOB"
+   ],
+   "narration": "The CFPB says the stripe passes card details that the merchant then uses to authorize the sale.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "THE NUMBER",
+    "ITSELF"
+   ],
+   "mode": "same",
+   "narration": "Stripe adds that the card number itself sits right there on the stripe.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "EASY TO",
+    "STEAL"
+   ],
+   "narration": "HowStuffWorks says data stored in old-school magnetic stripes is relatively easy to steal.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "EASIER TO",
+    "FAKE"
+   ],
+   "mode": "fake",
+   "narration": "It also says magnetic stripe cards are much easier to counterfeit than chip and PIN cards.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "SAME",
+    "EVERY TIME"
+   ],
+   "mode": "same",
+   "narration": "Every swipe sends the same data, but Worldpay says a chip makes a new code each time.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE OLD STRIPE",
+   "title": [
+    "WHY THE",
+    "CHIP?"
+   ],
+   "a": "less fraud",
+   "narration": "The CFPB says chip technology is designed to help cut down on credit and debit card fraud.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "CHIP END",
+    "FIRST"
+   ],
+   "mode": "insert",
+   "narration": "The CFPB says to insert the end with the chip into the slot on the terminal.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "A",
+    "DIP"
+   ],
+   "narration": "Wikipedia describes these as cards that must be physically inserted, or dipped, into a reader.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "IN THE",
+    "READER"
+   ],
+   "mode": "insert",
+   "narration": "The Secure Technology Alliance agrees: a contact card has to go into the reader to work.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "CHIP SIDE",
+    "UP"
+   ],
+   "mode": "zoom",
+   "narration": "Stripe says the card goes in chip side up, chip end first, to meet the reader's contacts.",
+   "source": "Stripe / Secure Technology Alliance"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "GOLD",
+    "CONTACTS"
+   ],
+   "mode": "power",
+   "narration": "The alliance says commands, data, and card status travel over those physical contact points.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "THEN",
+    "WAIT"
+   ],
+   "mode": "wait",
+   "narration": "Then you wait. The CFPB says to wait for the terminal's instructions before you remove your card.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "DIP AND WAIT",
+   "title": [
+    "A QUICK",
+    "CHAT"
+   ],
+   "narration": "That pause matters, because the chip and the reader are busy having a conversation.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "question",
+   "bg": "city",
+   "object": "credit_card",
+   "title": [
+    "WHAT'S THE",
+    "CHAT?"
+   ],
+   "narration": "So what are the chip and the reader actually saying to each other in those few seconds?"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "CHECKING",
+    "EACH OTHER"
+   ],
+   "narration": "Worldpay says the chip and the card reader communicate to authenticate the transaction.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "DATA",
+    "MOVES"
+   ],
+   "a": "chip to reader",
+   "narration": "Stripe says the chip transmits data to the card reader during a transaction.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "A ONE-TIME",
+    "CODE"
+   ],
+   "narration": "Once inserted, Stripe says, the chip sends the reader an encrypted, one-time code with the card information.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "APPROVED",
+    "?"
+   ],
+   "narration": "The store passes that along. The CFPB says the merchant uses that information to authorize the purchase.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "NO STRIPE",
+    "NEEDED"
+   ],
+   "mode": "insert",
+   "narration": "Stripe notes the chip handles all of this without any help from the card's magnetic stripe.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "THE CONVERSATION",
+   "title": [
+    "STILL",
+    "WORKING"
+   ],
+   "mode": "wait",
+   "narration": "It all happens with the card in the slot. That's why the terminal asks you to wait.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "ONE CODE,",
+    "ONE USE"
+   ],
+   "narration": "Here's the heart of it. Worldpay says the chip generates a one-time code for each transaction.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "THE SAME",
+    "DETAILS"
+   ],
+   "mode": "same",
+   "narration": "A magnetic stripe card doesn't. It hands over the same details every single time it's swiped.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "NEVER",
+    "TWICE"
+   ],
+   "mode": "used",
+   "narration": "Worldpay says chip codes are dynamic: they change and are never used twice.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "HARD TO",
+    "FAKE"
+   ],
+   "narration": "Stripe says the codes can't be replicated, used more than once, or easily faked.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "USE IT",
+    "ONCE"
+   ],
+   "narration": "So a code from one purchase is no good at all for the next purchase.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "A TORN",
+    "TICKET"
+   ],
+   "mode": "used",
+   "narration": "Think of it like a ticket that gets torn the moment it's used at the door.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "A NEW CODE",
+   "title": [
+    "EXTRA",
+    "PROTECTION"
+   ],
+   "narration": "Worldpay says chip cards offer protections that plain magnetic stripe cards simply lack, starting with that code.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "SECRET",
+    "MATH"
+   ],
+   "mode": "lock",
+   "narration": "HowStuffWorks says the chip uses cryptography to protect data when it talks to a card reader.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "ON THE",
+    "CARD"
+   ],
+   "narration": "The Secure Technology Alliance says chips can run encryption and mutual authentication right on the card.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "ALWAYS",
+    "SCRAMBLED"
+   ],
+   "mode": "lock",
+   "narration": "Stripe says that whether you insert or tap, the chip makes sure the card data is encrypted.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "THE NUMBER",
+    "STAYS HOME"
+   ],
+   "narration": "Stripe says the real card number is never transmitted, so it stays protected in a breach.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "A LOCAL",
+    "CHECK"
+   ],
+   "mode": "offline",
+   "narration": "Wikipedia says terminals can also run an offline cryptographic check to confirm the card is genuine.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "HARDER",
+    "TO FAKE"
+   ],
+   "mode": "fake",
+   "narration": "The CFPB says it's harder to make a fake chip card than a fake stripe card.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "LOCKED MESSAGES",
+   "title": [
+    "MORE",
+    "SECURE"
+   ],
+   "mode": "zoom",
+   "narration": "Stripe sums it up: EMV chips are significantly more secure than the magnetic stripes on cards.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "WHO ARE",
+    "YOU?"
+   ],
+   "mode": "pin",
+   "narration": "The chip checks the card. A second step checks the person holding it.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "THE REAL",
+    "OWNER?"
+   ],
+   "a": "who is holding it?",
+   "narration": "Wikipedia says cardholder verification decides whether the person presenting the card is the real cardholder.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "PIN OR",
+    "SIGNATURE"
+   ],
+   "mode": "pin",
+   "narration": "Stripe says you then give either a PIN or a signature to let the purchase go ahead.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "SIGN",
+    "HERE"
+   ],
+   "mode": "sign",
+   "narration": "HowStuffWorks says depending on the terminal, you either enter a four-digit PIN or sign a receipt.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "PIN",
+    "CARDS"
+   ],
+   "mode": "pin",
+   "narration": "Stripe calls PIN cards the more secure option, because cardholders create their own PIN.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "SIGNATURE",
+    "CARDS"
+   ],
+   "mode": "sign",
+   "narration": "Signature cards work differently. Stripe says they ask for a signature on each transaction to verify identity.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "IT",
+    "DEPENDS"
+   ],
+   "mode": "zoom",
+   "narration": "Wikipedia says whether a PIN gets checked depends on the terminal and the card's programming.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "WHO ARE YOU?",
+   "title": [
+    "FOUR",
+    "DIGITS"
+   ],
+   "mode": "pin",
+   "narration": "HowStuffWorks says chip and PIN cards in particular require a four-digit PIN for authorization.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "ASKING THE BANK",
+   "title": [
+    "ASK THE",
+    "BANK"
+   ],
+   "narration": "Wikipedia says many purchases go online to the bank, where a cryptographic check confirms the card.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "ASKING THE BANK",
+   "title": [
+    "A STRONG",
+    "CHECK"
+   ],
+   "narration": "Wikipedia calls that step a strong cryptographic check that the card is really genuine.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "ASKING THE BANK",
+   "title": [
+    "NO LINE?",
+    "NO PROBLEM"
+   ],
+   "mode": "offline",
+   "narration": "But HowStuffWorks notes the reader doesn't have to be connected to a phone or internet line.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "ASKING THE BANK",
+   "title": [
+    "ON THEIR",
+    "OWN"
+   ],
+   "narration": "In those cases, the chip and terminal can finish the job between themselves.",
+   "source": "HowStuffWorks / Wikipedia"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "ASKING THE BANK",
+   "title": [
+    "ALL",
+    "DONE"
+   ],
+   "mode": "wait",
+   "narration": "Either way, the answer comes back to the terminal, and its screen tells you when it's done.",
+   "source": "CFPB"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "JUST",
+    "TAP"
+   ],
+   "narration": "Many chip cards also let you tap. Stripe says you can tap to pay instead of dipping.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "A HIDDEN",
+    "ANTENNA"
+   ],
+   "mode": "antenna",
+   "narration": "The Secure Technology Alliance says the reader and card both have antennas and talk by radio.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "CLOSE",
+    "ENOUGH"
+   ],
+   "narration": "A contactless card, it says, only needs to be close to the reader.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "POWER FROM",
+    "THE AIR"
+   ],
+   "mode": "power",
+   "narration": "Most contactless cards even draw power for their chip from the reader's signal, the alliance says.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "TAP OR",
+    "WAVE"
+   ],
+   "narration": "Worldpay says an enabled card can be tapped, waved, or held near the payment terminal.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "A SHORT",
+    "DISTANCE"
+   ],
+   "mode": "antenna",
+   "narration": "Wikipedia says contactless cards can be read over a short distance using near-field communication.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "SAME",
+    "JOB"
+   ],
+   "narration": "Tap or dip, the chip still does the same job: it sends a fresh, encrypted code.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_tap",
+   "bg": "city",
+   "chapter": "TAP INSTEAD",
+   "title": [
+    "EVERYDAY",
+    "CHIPS"
+   ],
+   "narration": "The alliance lists contactless credit and debit cards next to transit cards as everyday chip uses.",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "template": "cc_history",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "EARLY",
+    "TESTS"
+   ],
+   "a": "1984",
+   "narration": "Chip cards aren't new. HowStuffWorks says French banks began testing chip-based cards in 1984.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "WHAT EMV",
+    "MEANS"
+   ],
+   "narration": "EMV is named for the companies behind it. Stripe says it stands for Europay, Visa, and Mastercard.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_history",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "THE BIG",
+    "SWITCH"
+   ],
+   "mode": "switch",
+   "a": "2015",
+   "narration": "Worldpay says a key liability shift in the United States came on October 1, 2015.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_bank",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "WHO",
+    "PAYS?"
+   ],
+   "narration": "After that date, Worldpay says, liability fell to whichever party hadn't adopted chip technology.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "LATE TO",
+    "SWITCH"
+   ],
+   "narration": "Worldpay adds that the US was among the last major economies to make the switch.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_history",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "DECADES",
+    "LATER"
+   ],
+   "narration": "From those early French tests, it took decades for chip cards to become normal in American wallets.",
+   "source": "HowStuffWorks / Worldpay"
+  },
+  {
+   "template": "cc_card",
+   "bg": "city",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "MOST",
+    "WALLETS"
+   ],
+   "a": "70% by 2016",
+   "narration": "By April 2016, Wikipedia says, about 70 percent of US consumers had EMV cards.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A TINY",
+    "COMPUTER"
+   ],
+   "narration": "So here's the answer: the gold square is a tiny computer that wakes when you insert it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_talk",
+   "bg": "city",
+   "chapter": "THE ANSWER",
+   "title": [
+    "PROTECTED",
+    "TALK"
+   ],
+   "mode": "lock",
+   "narration": "It talks with the reader in protected messages and checks that the card is the real one.",
+   "source": "Worldpay / HowStuffWorks"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A NEW CODE",
+    "EACH TIME"
+   ],
+   "narration": "And instead of the same old data, it sends a brand new code for every single purchase.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_term",
+   "bg": "city",
+   "chapter": "THE ANSWER",
+   "title": [
+    "PROVE",
+    "IT'S YOU"
+   ],
+   "mode": "pin",
+   "narration": "It also asks you to prove who you are, with a PIN or a signature.",
+   "source": "Stripe"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "DIP OR",
+    "TAP?"
+   ],
+   "narration": "Here's one for you. Do you dip, tap, or still swipe? Tell us in the comments."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "EMV chip cards are credit and debit cards embedded with a small computer chip.",
+   "scene": 2,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "instead of swiping the card, they insert it into the card reader",
+   "scene": 4,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "magnetic stripe held sensitive credit card data in plain text on the card.",
+   "scene": 5,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "Instead, they generate a unique code for every purchase and send that code to the business\u2019s card reader.",
+   "scene": 6,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "EMV is a payment technology that uses a tiny, powerful chip embedded in credit and debit cards",
+   "scene": 7,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "The computer chip inside a chip and PIN card functions like a small computer.",
+   "scene": 9,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Not only can the chip store data, but it's also a data processor.",
+   "scene": 10,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A memory chip is like a small floppy disk with optional security.",
+   "scene": 11,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "A microcontroller chip can add, delete, and otherwise manipulate information in its memory.",
+   "scene": 12,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "Cards that use memory chips depend on the security of the card reader for processing",
+   "scene": 13,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "carry out their own on-card functions (e.g., encryption and mutual authentication)",
+   "scene": 14,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "smart cards have the unique ability to store large amounts of data,",
+   "scene": 15,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "The chip itself has no power source, but it leaps into action when it comes in contact with a checkout terminal.",
+   "scene": 16,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Magstripe came into widespread use in the 1980s",
+   "scene": 18,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "This is what that magnetic stripe, also known as a \u201cmag stripe,\u201d on the back of your card currently does.",
+   "scene": 20,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "The merchant uses that information to authorize the transaction.",
+   "scene": 20,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "the card number itself is present on the stripe",
+   "scene": 21,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "data encoded in old-school magnetic-stripe technology is relatively easy to steal.",
+   "scene": 22,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Magnetic-stripe credit cards are also much easier to counterfeit than chip and PIN varieties.",
+   "scene": 23,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the chip card generates a one-time code for each transaction while a traditional magnetic stripe card does not.",
+   "scene": 24,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "Chip technology is designed to help cut down on credit and debit card fraud.",
+   "scene": 25,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "you insert the end with the chip into the slot at the front of that terminal.",
+   "scene": 26,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "cards that must be physically inserted or \"dipped\" into a reader, as well as contactless cards that can be read over a short distance using near-field communication technology.",
+   "scene": 27,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "A contact smart card must be inserted into a smart card reader",
+   "scene": 28,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "The card must be inserted chip side up, chip end first.",
+   "scene": 29,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Transmission of commands, data, and card status takes place over these physical contact points.",
+   "scene": 29,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "wait for the terminal\u2019s instructions before you remove your card.",
+   "scene": 31,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "The chip and the card reader communicate to authenticate the transaction.",
+   "scene": 32,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "This chip transmits data to the card reader during a transaction",
+   "scene": 35,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Once inserted, the EMV chip transmits to the card reader an encrypted, one-time code containing the card information.",
+   "scene": 36,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "the EMV chip conducts transactions without the help of the card\u2019s magstripe",
+   "scene": 38,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "The stored transaction codes are dynamic, meaning they change and are never used twice",
+   "scene": 42,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "The codes generated by EMV cards can\u2019t be replicated, used more than once, or easily faked",
+   "scene": 43,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "chip cards offer significant protections that standard magnetic stripe cards lack.",
+   "scene": 46,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "the chip uses cryptography to protect secure data when communicating with a card reader.",
+   "scene": 47,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In both types of EMV payments, the chip ensures the card data being transmitted is encrypted.",
+   "scene": 49,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "the real card number is never transmitted, and therefore remains protected in the event of a security breach",
+   "scene": 50,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Offline data authentication is a cryptographic check to validate the card using public-key cryptography.",
+   "scene": 51,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "it's more difficult for a fraudster to make a fake chip card than to make a fake mag stripe card.",
+   "scene": 52,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  },
+  {
+   "claim": "EMV chips are significantly more secure than the magnetic stripes on cards",
+   "scene": 53,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Cardholder verification is used to evaluate whether the person presenting the card is the legitimate cardholder.",
+   "scene": 54,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "To allow the purchase to proceed, the customer must provide either their PIN or their signature",
+   "scene": 56,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Depending on the type of terminal, you will then either enter a four-digit PIN or sign a printed receipt.",
+   "scene": 57,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "These cards, considered the more secure option, require cardholders to create a PIN number",
+   "scene": 58,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "These cards require cardholders to provide a signature for each transaction, to verify their identity.",
+   "scene": 59,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Whether or not PIN authentication takes place depends upon the capabilities of the terminal and programming of the card.",
+   "scene": 60,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "they require a four-digit PIN for authorization",
+   "scene": 61,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Transactions go online when an ARQC has been requested.",
+   "scene": 62,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This provides a strong cryptographic check that the card is genuine.",
+   "scene": 62,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The card reader does not have to be connected to a phone or Internet line to process the charge.",
+   "scene": 64,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This gives cardholders the option to \u201ctap to pay\u201d instead of dipping their card",
+   "scene": 67,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "Both the reader and the card have antennae, and the two communicate using radio frequencies (RF)",
+   "scene": 68,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "A contactless card requires only close proximity to a reader.",
+   "scene": 69,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "Most contactless cards also derive power for the internal chip from this electromagnetic signal.",
+   "scene": 70,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "the enabled card may be tapped, waved or held in close proximity to a payment terminal",
+   "scene": 71,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "contact and contactless credit/debit cards, transit payment cards",
+   "scene": 74,
+   "url": "https://www.securetechalliance.org/smart-cards-intro-primer/",
+   "source": "Secure Technology Alliance"
+  },
+  {
+   "claim": "Chip and PIN technology has been around since 1984, when French banks began testing chip-based cards.",
+   "scene": 75,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "EMV stands for Europay, Visa, and Mastercard",
+   "scene": 76,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "On October 1, 2015, a key shift in liability ushered in an important phase.",
+   "scene": 77,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "After this shift, liability fell to whatever party hadn't adopted chip card technology.",
+   "scene": 78,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "The US was among the last major global economies to make the transition.",
+   "scene": 79,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "As of April 2016, 70% of U.S. consumers had EMV cards",
+   "scene": 81,
+   "url": "https://en.wikipedia.org/wiki/EMV",
+   "source": "Wikipedia"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
+}

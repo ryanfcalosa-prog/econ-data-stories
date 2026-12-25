@@ -795,6 +795,126 @@
    },
    "custom": true
   },
+  "cc_card": {
+   "desc": "Chip card: a big blue payment card. mode front (default): the card tilts gently, its gold chip glinting. mode zoom: a huge close-up of the gold chip with its contact pads, a shine sweeping across. mode back: the card flips to show the black magnetic stripe on the back. mode insert: the card slides chip-first into a slot at the bottom of a terminal and stays there.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_chip": {
+   "desc": "Chip card: inside the chip, drawn as a big circuit board. mode cpu (default): a processor block in the middle wired to memory blocks, bright bits racing along the wires. mode memory: a simpler chip shown as a small storage box with a few slots, a little lock beside it, nothing computing. mode edit: rows of data tiles in memory, one tile sliding in, another sliding out.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_stripe": {
+   "desc": "Chip card: the old magnetic stripe. mode plain (default): the back of a card with the black stripe; the stripe turns see-through and shows the card number as a row of bold blocks written out in plain view. mode same: the card swipes through a reader three times and the exact same row of blocks comes out every time.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_term": {
+   "desc": "Chip card: a checkout terminal with the card in its slot. mode dip (default): the card sits in the slot while a progress ring spins on the screen. mode wait: the card stays in while a big hourglass on the screen flips; a hand hovers but does not pull the card. mode pin: the keypad lights up key by key and four dots fill in on the screen. mode sign: a signature line on the screen with a squiggle drawing itself.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_talk": {
+   "desc": "Chip card: the chip and the reader talking. mode chat (default): a giant chip on the left and a reader on the right trade speech bubbles back and forth. mode lock: the same bubbles, each wrapped with a small padlock as it travels. mode power: lightning bolts run from the reader into the chip through its gold contacts and the chip lights up from dark.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_code": {
+   "desc": "Chip card: the one-time code, drawn as a row of colored symbol tiles (not real numbers). mode new (default): three purchases in a row, each one shows a brand new row of tiles coming out of the chip. mode used: an old row of tiles is sent again and bounces off a big red stop ring.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_bank": {
+   "desc": "Chip card: the terminal and the bank. mode online (default): a signal travels along a long line from the terminal to a bank building, and a green check comes back. mode offline: the line to the bank is cut, but the terminal and card finish on their own and a green check appears anyway.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_tap": {
+   "desc": "Chip card: tapping to pay. mode tap (default): the card swings toward the top of a terminal and back, purple radio waves pulsing between them. mode antenna: an x-ray view of the card showing a thin wire loop antenna running around its edge, joined to the chip, with waves arriving from the side.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_shield": {
+   "desc": "Chip card: what stays protected. mode hidden (default): the real card number, drawn as gray blocks, stays locked inside the chip behind a shield while only a colored one-time tile row flies out to the store. mode fake: a plain card with no working chip is pushed into a terminal and bounces back with a red X.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "cc_history": {
+   "desc": "Chip card: history. mode test (default): an old-fashioned bank counter with a prototype chip card glowing on it and a big year from field a. mode switch: a long row of checkout terminals lighting up green one after another, with a big year from field a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "el_shaft": {
    "desc": "Elevator: building cutaway, car and counterweight trade height over a sheave; modes ride/top/rails.",
    "fields": {
@@ -2159,6 +2279,114 @@
   },
   "lk_wood": {
    "desc": "Locks: a big wooden lock in a doorway: a wooden bolt with holes, wooden pins dropping into the holes to hold it, and a large wooden key with pegs that slides in under the pins, lifts them and lets the bolt slide; a big year from field a floats beside it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_bar": {
+   "desc": "Magnets: a big red-and-blue bar magnet with N and S on its halves. mode field (default): purple dashed field loops flow out of the N end and back into the S end. mode attract: two bars slide together N to S and snap. mode repel: two bars pushed N to N spring apart. mode clips: a bar magnet sweeps over a pile of paper clips, which jump up and cling to it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_atom": {
+   "desc": "Magnets: electrons drawn as big spinning balls with arrows. mode pair (default): two electrons side by side, one spinning with its arrow up and one with its arrow down; their arrows cancel and a faint zero ring pulses. mode lone: an atom whose spare electrons all spin the same way, their arrows adding into one big glowing arrow.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_domain": {
+   "desc": "Magnets: a big slab of iron cut into a grid of domains, each a box with an arrow. mode random (default): arrows point every which way and wobble. mode align: a magnet glides past and the arrows swing one by one to point the same way. mode hammer: the slab lies north to south while a hammer taps it and the arrows jolt into line. mode heat: flames under the slab and the lined-up arrows start spinning and scramble.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_metal": {
+   "desc": "Magnets: a magnet held over everyday metal things. mode iron (default): an iron nail, a steel bolt and a washer jump up and stick to the magnet. mode others: a copper pipe, a gold ring, a silver spoon and an aluminum can sit still while the magnet passes over them.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_cut": {
+   "desc": "Magnets: cutting a bar magnet. mode cut (default): a long bar magnet splits down the middle and the two halves slide apart, each one showing its own N and S. mode again: the two halves split again into four short magnets, every one with an N and an S.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_heat": {
+   "desc": "Magnets: the iron wire demo. mode hot (default): an iron wire stretched between two posts glows red hot and a magnet hanging next to it swings away and drops. mode cool: the wire fades back to gray and the magnet swings back and sticks to it again. A big temperature from field a can show beside it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_fridge": {
+   "desc": "Magnets: fridge magnets. mode door (default): a fridge door with colorful notes held up by flat magnets that wiggle slightly. mode stripes: a cutaway of a flat fridge magnet against the steel door, showing narrow alternating red N and blue S stripes, with short field loops dipping into the door from each N stripe to the next S stripe. mode make: a long flexible sheet slides over a row of magnets set in alternating directions, and stripes appear on it as it passes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_earth": {
+   "desc": "Magnets: the Earth. mode compass (default): a big compass whose needle wobbles and settles, beside the Earth with faint purple field loops around it. mode core: a cutaway Earth showing the hot outer core with swirling orange loops of moving iron.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "mg_kinds": {
+   "desc": "Magnets: kinds of magnets. mode hard (default): a permanent bar magnet holding a paper clip with field loops on all the time. mode soft: an iron nail picks up clips only while a magnet touches it; when the magnet lifts away the clips fall. mode electro: a coil around a nail wired to a battery with a switch; when the switch closes the clips jump up, when it opens they drop. mode neo: a small shiny disc magnet beside three element tiles drawn as plain colored squares labelled by color only, pulsing.",
    "fields": {
     "bg": "bg",
     "chapter": "text",

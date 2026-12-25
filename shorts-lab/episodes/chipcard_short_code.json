@@ -1,0 +1,156 @@
+{
+ "title": "A New Code",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Your Card Makes Up a New Code Every Time #shorts",
+  "description": "Never the same twice.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#tech"
+  ],
+  "tags": [
+   "how chip cards work",
+   "emv chip",
+   "credit card chip",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "A NEW",
+    "CODE?"
+   ],
+   "narration": "Every time you pay with a chip card, it makes up a brand new code."
+  },
+  {
+   "template": "cc_stripe",
+   "bg": "city",
+   "chapter": "THE STRIPE",
+   "title": [
+    "SAME",
+    "EVERY TIME"
+   ],
+   "mode": "same",
+   "narration": "Old magnetic stripes don't. Worldpay says they held card data in plain text, the same every swipe.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_chip",
+   "bg": "city",
+   "chapter": "THE CHIP",
+   "title": [
+    "A TINY",
+    "COMPUTER"
+   ],
+   "narration": "HowStuffWorks says the chip works like a small computer that stores and processes data.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "NEW CODE",
+   "title": [
+    "ONE CODE,",
+    "ONE USE"
+   ],
+   "narration": "Worldpay says it generates a one-time code for each transaction, which a stripe card doesn't.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_code",
+   "bg": "city",
+   "chapter": "NEVER TWICE",
+   "title": [
+    "NEVER",
+    "TWICE"
+   ],
+   "mode": "used",
+   "narration": "Those codes are dynamic, Worldpay says: they change and are never used twice.",
+   "source": "Worldpay"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "PROTECTED",
+   "title": [
+    "STAYS",
+    "HOME"
+   ],
+   "narration": "Stripe says the real card number is never transmitted, so it stays protected in a breach.",
+   "source": "Stripe"
+  },
+  {
+   "template": "cc_shield",
+   "bg": "city",
+   "chapter": "HARDER",
+   "title": [
+    "HARDER",
+    "TO FAKE"
+   ],
+   "mode": "fake",
+   "narration": "And the CFPB says a fake chip card is harder to make than a fake stripe card.",
+   "source": "CFPB"
+  },
+  {
+   "template": "outro",
+   "bg": "city",
+   "hero": "credit_card",
+   "title": [
+    "WHY LEAVE",
+    "IT IN?"
+   ],
+   "narration": "So every code is new. But why do you have to leave the card in the reader? The full video explains."
+  }
+ ],
+ "claims": [
+  {
+   "claim": "magnetic stripe held sensitive credit card data in plain text on the card.",
+   "scene": 2,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "the chip card generates a one-time code for each transaction while a traditional magnetic stripe card does not.",
+   "scene": 2,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "The computer chip inside a chip and PIN card functions like a small computer.",
+   "scene": 3,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Not only can the chip store data, but it's also a data processor.",
+   "scene": 3,
+   "url": "https://money.howstuffworks.com/personal-finance/debt-management/chip-and-pin-credit-cards.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The stored transaction codes are dynamic, meaning they change and are never used twice",
+   "scene": 5,
+   "url": "https://worldpay.com/en/insights/articles/how-does-a-chip-card-work",
+   "source": "Worldpay"
+  },
+  {
+   "claim": "the real card number is never transmitted, and therefore remains protected in the event of a security breach",
+   "scene": 6,
+   "url": "https://stripe.com/resources/more/what-are-emv-chip-cards",
+   "source": "Stripe"
+  },
+  {
+   "claim": "it's more difficult for a fraudster to make a fake chip card than to make a fake mag stripe card.",
+   "scene": 7,
+   "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
+   "source": "CFPB"
+  }
+ ],
+ "music": "mystery"
+}

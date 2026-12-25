@@ -488,7 +488,7 @@
     "NOT A",
     "SECRET DOOR"
    ],
-   "mode": "bright",
+   "mode": "even",
    "a": "lighting",
    "b": "no magic",
    "narration": "Change the lighting and the effect changes. A two-way mirror is just a balance of reflected light and transmitted light."
@@ -832,5 +832,8 @@
    "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
    "source": "OpenStax University Physics"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
 }

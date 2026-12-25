@@ -98,10 +98,10 @@
    "bg": "living_room",
    "hero": "mirror",
    "title": [
-    "WHAT DO YOU",
-    "SEE?"
+    "WHY UPSIDE",
+    "DOWN?"
    ],
-   "narration": "So the mirror is not flipping left and right. It is showing you the other side of the light. What do you see?"
+   "narration": "So a mirror flips front and back. But why does a spoon turn you upside down? The full video explains."
   }
  ],
  "claims": [
@@ -117,5 +117,6 @@
    "url": "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors",
    "source": "OpenStax University Physics"
   }
- ]
+ ],
+ "music": "mystery"
 }

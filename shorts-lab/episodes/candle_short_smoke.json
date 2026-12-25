@@ -77,10 +77,10 @@
    "bg": "kitchen",
    "hero": "candle",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY A",
+    "TEARDROP?"
    ],
-   "narration": "Moli wants to know why a candle flame is shaped like a teardrop. Full video below."
+   "narration": "So the vapor is the fuel. But why is a candle flame shaped like a teardrop? The full video shows why."
   }
  ],
  "claims": [
@@ -108,5 +108,6 @@
    "url": "https://home.howstuffworks.com/question267.htm",
    "source": "HowStuffWorks"
   }
- ]
+ ],
+ "music": "pluck"
 }

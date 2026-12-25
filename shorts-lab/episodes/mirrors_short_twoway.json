@@ -97,10 +97,10 @@
    "bg": "living_room",
    "hero": "mirror",
    "title": [
-    "WHAT WOULD",
-    "YOU CHECK?"
+    "A GHOST",
+    "IMAGE?"
    ],
-   "narration": "It is not a secret door. It is a balance of reflected and transmitted light. What would you check?"
+   "narration": "So it's all about light. But why do ordinary mirrors show a faint ghost image? The full video shows why."
   }
  ],
  "claims": [
@@ -116,5 +116,6 @@
    "url": "https://science.howstuffworks.com/innovation/everyday-innovations/mirror3.htm",
    "source": "HowStuffWorks, Types of Mirrors"
   }
- ]
+ ],
+ "music": "mystery"
 }

@@ -81,10 +81,10 @@
    "bg": "kitchen",
    "hero": "pen",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "HOW DOES INK",
+    "STAY WET?"
    ],
-   "narration": "Moli also wants to know how one tiny ball keeps your ink from drying out. Full video below."
+   "narration": "So gravity feeds the ink. But how does one tiny ball keep that ink from drying out? The full video shows it."
   }
  ],
  "claims": [
@@ -112,5 +112,6 @@
    "url": "https://home.howstuffworks.com/pen.htm/printable",
    "source": "HowStuffWorks"
   }
- ]
+ ],
+ "music": "mallet"
 }

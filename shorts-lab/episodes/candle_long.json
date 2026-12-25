@@ -2,128 +2,1055 @@
  "title": "How Candles Work",
  "format": "long",
  "faces": false,
- "youtube": {"title": "What's Actually Burning in a Candle?", "description": "The wick isn't the fuel. Melted wax climbs the wick, turns into vapor and burns, and the flame's shape and colors tell you what's happening inside.", "hashtags": ["#science", "#candles", "#howitworks"], "tags": ["how candles work", "candle flame", "candle science", "molipedia"]},
+ "youtube": {
+  "title": "What's Actually Burning in a Candle?",
+  "description": "The wick isn't the fuel. Melted wax climbs the wick, turns into vapor and burns, and the flame's shape and colors tell you what's happening inside.",
+  "hashtags": [
+   "#science",
+   "#candles",
+   "#howitworks"
+  ],
+  "tags": [
+   "how candles work",
+   "candle flame",
+   "candle science",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "kitchen", "hero": "candle", "title": ["WHAT'S", "BURNING?"], "narration": "Light a candle and it seems simple: the wick burns. Except it mostly doesn't. The thing actually on fire is something you can't even see, and it isn't the wick."},
-  {"template": "cd_react", "bg": "kitchen", "chapter": "THE FUEL", "title": ["HYDROGEN", "AND CARBON"], "a": "wax", "b": "hydrogen + carbon", "narration": "Start with the wax. The National Candle Association says all waxes are essentially hydrocarbons, made largely of hydrogen and carbon atoms.", "source": "National Candle Association"},
-  {"template": "cd_old", "bg": "kitchen", "chapter": "THE FUEL", "title": ["PARAFFIN", "WAX"], "a": "paraffin", "narration": "Wikipedia says most candles today are made from paraffin wax, a byproduct of petroleum refining. Older candles used other fuels, and we'll get to those near the end.", "source": "Wikipedia"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE FUEL", "title": ["VAPOR", "BURNS"], "narration": "But solid wax won't simply catch fire on its own. HowStuffWorks says the heat of the flame vaporizes the wax, and it is the wax vapor that burns.", "source": "HowStuffWorks"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE FUEL", "title": ["A TINY", "MACHINE"], "narration": "So a candle is really a tiny machine for turning solid wax into gas, one small sip at a time. Let's follow a bit of wax on that whole trip.", "source": "HowStuffWorks / National Candle Association"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["STEP ONE:", "MELT"], "mode": "melt", "narration": "Step one is melting. The National Candle Association says that when you light a candle, the heat of the flame melts the wax near the wick.", "source": "National Candle Association"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["A SHINY", "POOL"], "mode": "melt", "narration": "HowStuffWorks puts it the same way: lighting the candle melts the wax in and near the wick. That's the shiny little pool you see at the top.", "source": "HowStuffWorks"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["STEP TWO:", "CLIMB"], "narration": "Step two is climbing. The National Candle Association says the liquid wax is drawn up the wick by capillary action.", "source": "National Candle Association"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["LIKE A", "TOWEL"], "mode": "towel", "narration": "Capillary action is how liquid creeps into tiny gaps. HowStuffWorks says a wick needs to be naturally absorbent, like a towel.", "source": "HowStuffWorks"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["PULLED", "UPWARD"], "mode": "towel", "narration": "Dip a corner of a towel in water and the wet patch climbs upward. HowStuffWorks says the wick does the same, absorbing liquid wax and pulling it up.", "source": "HowStuffWorks"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "MELT AND CLIMB", "title": ["UP THE", "FIBERS"], "narration": "Inside the wick, liquid wax seeps through the gaps between the twisted fibers, rising toward the hot tip where the flame is waiting.", "source": "National Candle Association / HowStuffWorks"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "GAS AND FIRE", "title": ["STEP THREE:", "GAS"], "narration": "Step three is the big change. The National Candle Association says the flame's heat vaporizes the liquid wax, turning it into a hot gas.", "source": "National Candle Association"},
-  {"template": "cd_react", "bg": "kitchen", "chapter": "GAS AND FIRE", "title": ["BROKEN", "DOWN"], "narration": "It adds that the heat starts to break the hydrocarbons down into hydrogen and carbon. Those pieces are what the flame actually feeds on.", "source": "National Candle Association"},
-  {"template": "cd_react", "bg": "kitchen", "chapter": "GAS AND FIRE", "title": ["MEETING", "OXYGEN"], "narration": "Those vaporized molecules are drawn up into the flame, where they react with oxygen from the air. That reaction is the burning.", "source": "National Candle Association"},
-  {"template": "cd_react", "bg": "kitchen", "chapter": "GAS AND FIRE", "title": ["HEAT AND", "LIGHT"], "b": "water + carbon dioxide", "narration": "The National Candle Association says the reaction creates heat, light, water vapor and carbon dioxide. A candle quietly breathes out water and carbon dioxide.", "source": "National Candle Association"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE LOOP", "title": ["IT FEEDS", "ITSELF"], "mode": "heat", "narration": "Then the loop closes. The National Candle Association says enough heat radiates back to melt more wax and keep the whole process going.", "source": "National Candle Association"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE LOOP", "title": ["SELF-", "SUSTAINING"], "mode": "heat", "narration": "It keeps running until the fuel is used up or the heat is taken away. Wikipedia calls this burning self-sustaining.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE LOOP", "title": ["ROUND AND", "ROUND"], "mode": "heat", "narration": "Melt, climb, vaporize, burn, and melt again. The flame keeps making its own fuel supply from the solid block of wax sitting right below it.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE LOOP", "title": ["GIVE IT A", "MINUTE"], "mode": "start", "narration": "That's why a fresh candle needs a moment. The National Candle Association says it takes a few minutes for the process to stabilize after you light it.", "source": "National Candle Association"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE LOOP", "title": ["STEADY", "BURN"], "narration": "Once it settles, it says the flame burns cleanly and steadily in a quiet teardrop shape. It calls that flame a very efficient combustion machine.", "source": "National Candle Association"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "THE WICK SURVIVES", "title": ["A COOL", "WICK"], "mode": "cup", "narration": "So why doesn't the wick itself burn away? HowStuffWorks says the vaporizing wax cools the exposed wick and protects it.", "source": "HowStuffWorks"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "THE WICK SURVIVES", "title": ["THE PAPER", "CUP"], "mode": "cup", "narration": "It compares this to the camping trick of boiling water in a paper cup. The cup doesn't burn, because the water inside keeps it cool.", "source": "HowStuffWorks"},
-  {"template": "cd_wick", "bg": "kitchen", "chapter": "THE WICK SURVIVES", "title": ["SAME", "TRICK"], "mode": "cup", "narration": "HowStuffWorks says the liquid wax does the same thing for the wick. As long as wax keeps flowing, the wick stays protected.", "source": "HowStuffWorks"},
-  {"template": "cd_trim", "bg": "kitchen", "chapter": "THE WICK SURVIVES", "title": ["SELF-", "TRIMMING"], "narration": "The very tip still wears away, though. Wikipedia says modern wicks are built to curve over as they burn, so the end trims itself in the fire.", "source": "Wikipedia"},
-  {"template": "cd_trim", "bg": "kitchen", "chapter": "THE WICK SURVIVES", "title": ["SCISSORS", "NEEDED"], "mode": "old", "narration": "Older candles needed help. Wikipedia says wicks before the 1800s needed regular trimming with scissors to keep them burning steadily and stop them smoking.", "source": "Wikipedia"},
-  {"template": "question", "bg": "kitchen", "object": "candle", "title": ["WHY THAT", "SHAPE?"], "narration": "So the candle burns wax vapor, fed by a wick that never quite burns. Moli has more questions. Why is the flame shaped like that, and why those colors?"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE SHAPE", "title": ["WARM AIR", "RISES"], "narration": "The shape comes from moving air. The National Candle Association says the flame heats the nearby air, and that warm air starts to rise.", "source": "National Candle Association"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE SHAPE", "title": ["COOL AIR", "RUSHES IN"], "narration": "As the warm air moves up, cooler air and fresh oxygen rush in at the bottom of the flame to take its place.", "source": "National Candle Association"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE SHAPE", "title": ["A TEAR-", "DROP"], "narration": "It says this sets up a continual loop of rising air, a convection current, which stretches the flame into its long teardrop shape.", "source": "National Candle Association"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE SHAPE", "title": ["NO", "UP"], "mode": "space", "narration": "Take gravity away and things change. The National Candle Association says that without gravity, warm air has no up direction to rise in.", "source": "National Candle Association"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE SHAPE", "title": ["A ROUND", "FLAME"], "mode": "space", "narration": "So in microgravity, it says, a candle flame is round instead of long. On Earth rising air pulls it tall; up there, nothing pulls it anywhere.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["A BLUE", "BASE"], "a": "blue", "narration": "Now the colors. The National Candle Association says that if you look closely, you'll see a blue area at the base of the flame.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["BREAKING", "APART"], "a": "blue", "b": "1,470 °F", "narration": "It says this oxygen-rich blue zone is where the hydrocarbon molecules vaporize and start to break apart. Wikipedia puts it at around 1,470 °F.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["WATER", "FIRST"], "a": "blue", "narration": "Here the hydrogen separates first and reacts with oxygen to form water vapor. Some of the carbon burns here too, forming carbon dioxide.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["THE DARK", "ZONE"], "a": "dark", "narration": "Above that is a small, dark orange-brown section. The National Candle Association says this region has relatively little oxygen.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["TINY", "PARTICLES"], "a": "dark", "b": "1,830 °F", "narration": "Here the carbon keeps breaking down, and tiny hardened carbon particles start to form. Wikipedia puts this zone at around 1,830 °F.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_soot", "bg": "kitchen", "chapter": "THE COLORS", "title": ["GLOWING", "SOOT"], "narration": "Those particles are soot. As they rise, the National Candle Association says they keep heating until they glow and give off the full spectrum of visible light.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["WHY", "YELLOW?"], "a": "yellow", "b": "2,190 °F", "narration": "Yellow is the strongest part of that glow, so our eyes see the flame as yellowish. Wikipedia puts this bright zone at around 2,190 °F.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_soot", "bg": "kitchen", "chapter": "THE COLORS", "title": ["BURNED", "AWAY"], "narration": "So the yellow light of a candle comes from glowing specks of soot, which normally burn away before they ever leave the flame.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["THE", "VEIL"], "a": "veil", "narration": "There's a fourth zone too. The National Candle Association calls it the veil: the faint blue edge around the outside of the flame.", "source": "National Candle Association"},
-  {"template": "cd_flame", "bg": "micro", "chapter": "THE COLORS", "title": ["THE", "HOTTEST"], "a": "veil", "b": "2,550 °F", "narration": "It's blue because it meets the oxygen in the air directly. Wikipedia says this is the hottest part, at around 2,550 °F.", "source": "National Candle Association / Wikipedia"},
-  {"template": "cd_soot", "bg": "kitchen", "chapter": "WHEN IT SMOKES", "title": ["OFF", "BALANCE"], "mode": "smoke", "narration": "When a candle does smoke, the flame's balance is off. It says too little or too much air or fuel can make the flame flicker or flare.", "source": "National Candle Association"},
-  {"template": "cd_soot", "bg": "kitchen", "chapter": "WHEN IT SMOKES", "title": ["ESCAPED", "SOOT"], "mode": "smoke", "narration": "Then unburned soot escapes before it can burn. The National Candle Association says that wisp of smoke from a flickering candle is made of those particles.", "source": "National Candle Association"},
-  {"template": "cd_soot", "bg": "kitchen", "chapter": "WHEN IT SMOKES", "title": ["A DRAFTY", "ROOM"], "mode": "smoke", "narration": "You've probably seen this in a drafty room. The flame dances and flares, and a thin dark thread of smoke drifts off its tip.", "source": "National Candle Association"},
-  {"template": "cd_puff", "bg": "kitchen", "chapter": "BLOWN OUT", "title": ["WHITE", "SMOKE"], "narration": "Now blow the candle out. HowStuffWorks says you'll notice a stream of white smoke leaving the wick.", "source": "HowStuffWorks"},
-  {"template": "cd_puff", "bg": "kitchen", "chapter": "BLOWN OUT", "title": ["STILL", "FUEL"], "narration": "It says that stream is paraffin vapor that has condensed into a visible form. It keeps coming as long as the wick is hot enough to vaporize wax.", "source": "HowStuffWorks"},
-  {"template": "cd_puff", "bg": "kitchen", "chapter": "BLOWN OUT", "title": ["FIRE", "RUNS DOWN"], "mode": "relight", "narration": "Since it's still fuel, HowStuffWorks says a lit match touched to the stream sends a flame running down it to relight the wick.", "source": "HowStuffWorks"},
-  {"template": "cd_puff", "bg": "kitchen", "chapter": "BLOWN OUT", "title": ["THE REAL", "FUEL"], "mode": "relight", "narration": "It's a neat proof that the wax vapor, not the wick, is the real fuel. Even after the flame is gone, the vapor is still ready to burn.", "source": "HowStuffWorks"},
-  {"template": "cd_old", "bg": "kitchen", "chapter": "OLD LIGHT", "title": ["HAZY", "BEGINNINGS"], "narration": "Candles are old, but their beginnings are hazy. Wikipedia says it's unclear when and where candles were first used.", "source": "Wikipedia"},
-  {"template": "cd_old", "bg": "kitchen", "chapter": "OLD LIGHT", "title": ["TALLOW", "AND WAX"], "a": "tallow", "narration": "For most of recorded history, it says, candles were made from tallow, which is animal fat, or from beeswax.", "source": "Wikipedia"},
-  {"template": "cd_old", "bg": "kitchen", "chapter": "OLD LIGHT", "title": ["A LUXURY", "LIGHT"], "a": "beeswax", "narration": "Beeswax candles were expensive. Wikipedia says relatively few people could afford to burn them in their homes.", "source": "Wikipedia"},
-  {"template": "cd_old", "bg": "kitchen", "chapter": "OLD LIGHT", "title": ["CANDLE", "CLOCKS"], "mode": "clock", "narration": "Candles even kept time. Wikipedia says their fairly steady burning made them useful for telling the time, with hours marked along the wax.", "source": "Wikipedia"},
-  {"template": "cd_burn", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["MELT, CLIMB,", "VAPORIZE"], "narration": "So here's the answer. The flame melts the wax, the wick soaks it up, and the heat turns it into vapor at the tip.", "source": "National Candle Association"},
-  {"template": "cd_react", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["VAPOR", "BURNS"], "narration": "That vapor is what burns, reacting with oxygen to make heat, light, water vapor and carbon dioxide.", "source": "HowStuffWorks / National Candle Association"},
-  {"template": "cd_air", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["SHAPE AND", "COLOR"], "narration": "And the flame's look tells the rest. Rising air stretches it into a teardrop, and glowing specks of soot give it that warm yellow light.", "source": "National Candle Association"},
-  {"template": "outro", "bg": "kitchen", "hero": "candle", "title": ["WHY DOES", "BLOWING WORK?"], "narration": "Here's one for you. Wikipedia says putting a snuffer over the flame cuts off its oxygen. So why do you think blowing on a candle puts it out? Tell us in the comments."}
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "WHAT'S",
+    "BURNING?"
+   ],
+   "narration": "Light a candle and it seems simple: the wick burns. Except it mostly doesn't. The thing actually on fire is something you can't even see, and it isn't the wick."
+  },
+  {
+   "template": "cd_react",
+   "bg": "kitchen",
+   "chapter": "THE FUEL",
+   "title": [
+    "HYDROGEN",
+    "AND CARBON"
+   ],
+   "a": "wax",
+   "b": "hydrogen + carbon",
+   "narration": "Start with the wax. The National Candle Association says all waxes are essentially hydrocarbons, made largely of hydrogen and carbon atoms.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_old",
+   "bg": "kitchen",
+   "chapter": "THE FUEL",
+   "title": [
+    "PARAFFIN",
+    "WAX"
+   ],
+   "a": "paraffin",
+   "narration": "Wikipedia says most candles today are made from paraffin wax, a byproduct of petroleum refining. Older candles used other fuels, and we'll get to those near the end.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE FUEL",
+   "title": [
+    "VAPOR",
+    "BURNS"
+   ],
+   "narration": "But solid wax won't simply catch fire on its own. HowStuffWorks says the heat of the flame vaporizes the wax, and it is the wax vapor that burns.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE FUEL",
+   "title": [
+    "A TINY",
+    "MACHINE"
+   ],
+   "narration": "So a candle is really a tiny machine for turning solid wax into gas, one small sip at a time. Let's follow a bit of wax on that whole trip.",
+   "source": "HowStuffWorks / National Candle Association"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "STEP ONE:",
+    "MELT"
+   ],
+   "mode": "melt",
+   "narration": "Step one is melting. The National Candle Association says that when you light a candle, the heat of the flame melts the wax near the wick.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "A SHINY",
+    "POOL"
+   ],
+   "mode": "melt",
+   "narration": "HowStuffWorks puts it the same way: lighting the candle melts the wax in and near the wick. That's the shiny little pool you see at the top.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "STEP TWO:",
+    "CLIMB"
+   ],
+   "narration": "Step two is climbing. The National Candle Association says the liquid wax is drawn up the wick by capillary action.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "LIKE A",
+    "TOWEL"
+   ],
+   "mode": "towel",
+   "narration": "Capillary action is how liquid creeps into tiny gaps. HowStuffWorks says a wick needs to be naturally absorbent, like a towel.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "PULLED",
+    "UPWARD"
+   ],
+   "mode": "towel",
+   "narration": "Dip a corner of a towel in water and the wet patch climbs upward. HowStuffWorks says the wick does the same, absorbing liquid wax and pulling it up.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "MELT AND CLIMB",
+   "title": [
+    "UP THE",
+    "FIBERS"
+   ],
+   "narration": "Inside the wick, liquid wax seeps through the gaps between the twisted fibers, rising toward the hot tip where the flame is waiting.",
+   "source": "National Candle Association / HowStuffWorks"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "GAS AND FIRE",
+   "title": [
+    "STEP THREE:",
+    "GAS"
+   ],
+   "narration": "Step three is the big change. The National Candle Association says the flame's heat vaporizes the liquid wax, turning it into a hot gas.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_react",
+   "bg": "kitchen",
+   "chapter": "GAS AND FIRE",
+   "title": [
+    "BROKEN",
+    "DOWN"
+   ],
+   "narration": "It adds that the heat starts to break the hydrocarbons down into hydrogen and carbon. Those pieces are what the flame actually feeds on.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_react",
+   "bg": "kitchen",
+   "chapter": "GAS AND FIRE",
+   "title": [
+    "MEETING",
+    "OXYGEN"
+   ],
+   "narration": "Those vaporized molecules are drawn up into the flame, where they react with oxygen from the air. That reaction is the burning.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_react",
+   "bg": "kitchen",
+   "chapter": "GAS AND FIRE",
+   "title": [
+    "HEAT AND",
+    "LIGHT"
+   ],
+   "b": "water + carbon dioxide",
+   "narration": "The National Candle Association says the reaction creates heat, light, water vapor and carbon dioxide. A candle quietly breathes out water and carbon dioxide.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "IT FEEDS",
+    "ITSELF"
+   ],
+   "mode": "heat",
+   "narration": "Then the loop closes. The National Candle Association says enough heat radiates back to melt more wax and keep the whole process going.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "SELF-",
+    "SUSTAINING"
+   ],
+   "mode": "heat",
+   "narration": "It keeps running until the fuel is used up or the heat is taken away. Wikipedia calls this burning self-sustaining.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "ROUND AND",
+    "ROUND"
+   ],
+   "mode": "heat",
+   "narration": "Melt, climb, vaporize, burn, and melt again. The flame keeps making its own fuel supply from the solid block of wax sitting right below it.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "GIVE IT A",
+    "MINUTE"
+   ],
+   "mode": "start",
+   "narration": "That's why a fresh candle needs a moment. The National Candle Association says it takes a few minutes for the process to stabilize after you light it.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE LOOP",
+   "title": [
+    "STEADY",
+    "BURN"
+   ],
+   "narration": "Once it settles, it says the flame burns cleanly and steadily in a quiet teardrop shape. It calls that flame a very efficient combustion machine.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "THE WICK SURVIVES",
+   "title": [
+    "A COOL",
+    "WICK"
+   ],
+   "mode": "cup",
+   "narration": "So why doesn't the wick itself burn away? HowStuffWorks says the vaporizing wax cools the exposed wick and protects it.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "THE WICK SURVIVES",
+   "title": [
+    "THE PAPER",
+    "CUP"
+   ],
+   "mode": "cup",
+   "narration": "It compares this to the camping trick of boiling water in a paper cup. The cup doesn't burn, because the water inside keeps it cool.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_wick",
+   "bg": "kitchen",
+   "chapter": "THE WICK SURVIVES",
+   "title": [
+    "SAME",
+    "TRICK"
+   ],
+   "mode": "cup",
+   "narration": "HowStuffWorks says the liquid wax does the same thing for the wick. As long as wax keeps flowing, the wick stays protected.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_trim",
+   "bg": "kitchen",
+   "chapter": "THE WICK SURVIVES",
+   "title": [
+    "SELF-",
+    "TRIMMING"
+   ],
+   "narration": "The very tip still wears away, though. Wikipedia says modern wicks are built to curve over as they burn, so the end trims itself in the fire.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_trim",
+   "bg": "kitchen",
+   "chapter": "THE WICK SURVIVES",
+   "title": [
+    "SCISSORS",
+    "NEEDED"
+   ],
+   "mode": "old",
+   "narration": "Older candles needed help. Wikipedia says wicks before the 1800s needed regular trimming with scissors to keep them burning steadily and stop them smoking.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "candle",
+   "title": [
+    "WHY THAT",
+    "SHAPE?"
+   ],
+   "narration": "So the candle burns wax vapor, fed by a wick that never quite burns. Moli has more questions. Why is the flame shaped like that, and why those colors?"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE SHAPE",
+   "title": [
+    "WARM AIR",
+    "RISES"
+   ],
+   "narration": "The shape comes from moving air. The National Candle Association says the flame heats the nearby air, and that warm air starts to rise.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE SHAPE",
+   "title": [
+    "COOL AIR",
+    "RUSHES IN"
+   ],
+   "narration": "As the warm air moves up, cooler air and fresh oxygen rush in at the bottom of the flame to take its place.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE SHAPE",
+   "title": [
+    "A TEAR-",
+    "DROP"
+   ],
+   "narration": "It says this sets up a continual loop of rising air, a convection current, which stretches the flame into its long teardrop shape.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE SHAPE",
+   "title": [
+    "NO",
+    "UP"
+   ],
+   "mode": "space",
+   "narration": "Take gravity away and things change. The National Candle Association says that without gravity, warm air has no up direction to rise in.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE SHAPE",
+   "title": [
+    "A ROUND",
+    "FLAME"
+   ],
+   "mode": "space",
+   "narration": "So in microgravity, it says, a candle flame is round instead of long. On Earth rising air pulls it tall; up there, nothing pulls it anywhere.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "A BLUE",
+    "BASE"
+   ],
+   "a": "blue",
+   "narration": "Now the colors. The National Candle Association says that if you look closely, you'll see a blue area at the base of the flame.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_react",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "BREAKING",
+    "APART"
+   ],
+   "a": "blue",
+   "b": "1,470 \u00b0F",
+   "narration": "It says this oxygen-rich blue zone is where the hydrocarbon molecules vaporize and start to break apart. Wikipedia puts it at around 1,470 \u00b0F.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "WATER",
+    "FIRST"
+   ],
+   "a": "blue",
+   "narration": "Here the hydrogen separates first and reacts with oxygen to form water vapor. Some of the carbon burns here too, forming carbon dioxide.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "THE DARK",
+    "ZONE"
+   ],
+   "a": "dark",
+   "narration": "Above that is a small, dark orange-brown section. The National Candle Association says this region has relatively little oxygen.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "TINY",
+    "PARTICLES"
+   ],
+   "a": "dark",
+   "b": "1,830 \u00b0F",
+   "narration": "Here the carbon keeps breaking down, and tiny hardened carbon particles start to form. Wikipedia puts this zone at around 1,830 \u00b0F.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "kitchen",
+   "chapter": "THE COLORS",
+   "title": [
+    "GLOWING",
+    "SOOT"
+   ],
+   "narration": "Those particles are soot. As they rise, the National Candle Association says they keep heating until they glow and give off the full spectrum of visible light.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "WHY",
+    "YELLOW?"
+   ],
+   "a": "yellow",
+   "b": "2,190 \u00b0F",
+   "narration": "Yellow is the strongest part of that glow, so our eyes see the flame as yellowish. Wikipedia puts this bright zone at around 2,190 \u00b0F.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "kitchen",
+   "chapter": "THE COLORS",
+   "title": [
+    "BURNED",
+    "AWAY"
+   ],
+   "narration": "So the yellow light of a candle comes from glowing specks of soot, which normally burn away before they ever leave the flame.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "THE",
+    "VEIL"
+   ],
+   "a": "veil",
+   "narration": "There's a fourth zone too. The National Candle Association calls it the veil: the faint blue edge around the outside of the flame.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_flame",
+   "bg": "micro",
+   "chapter": "THE COLORS",
+   "title": [
+    "THE",
+    "HOTTEST"
+   ],
+   "a": "veil",
+   "b": "2,550 \u00b0F",
+   "narration": "It's blue because it meets the oxygen in the air directly. Wikipedia says this is the hottest part, at around 2,550 \u00b0F.",
+   "source": "National Candle Association / Wikipedia"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "kitchen",
+   "chapter": "WHEN IT SMOKES",
+   "title": [
+    "OFF",
+    "BALANCE"
+   ],
+   "mode": "smoke",
+   "narration": "When a candle does smoke, the flame's balance is off. It says too little or too much air or fuel can make the flame flicker or flare.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "kitchen",
+   "chapter": "WHEN IT SMOKES",
+   "title": [
+    "ESCAPED",
+    "SOOT"
+   ],
+   "mode": "smoke",
+   "narration": "Then unburned soot escapes before it can burn. The National Candle Association says that wisp of smoke from a flickering candle is made of those particles.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_soot",
+   "bg": "kitchen",
+   "chapter": "WHEN IT SMOKES",
+   "title": [
+    "A DRAFTY",
+    "ROOM"
+   ],
+   "mode": "smoke",
+   "narration": "You've probably seen this in a drafty room. The flame dances and flares, and a thin dark thread of smoke drifts off its tip.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "BLOWN OUT",
+   "title": [
+    "WHITE",
+    "SMOKE"
+   ],
+   "narration": "Now blow the candle out. HowStuffWorks says you'll notice a stream of white smoke leaving the wick.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "BLOWN OUT",
+   "title": [
+    "STILL",
+    "FUEL"
+   ],
+   "narration": "It says that stream is paraffin vapor that has condensed into a visible form. It keeps coming as long as the wick is hot enough to vaporize wax.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "BLOWN OUT",
+   "title": [
+    "FIRE",
+    "RUNS DOWN"
+   ],
+   "mode": "relight",
+   "narration": "Since it's still fuel, HowStuffWorks says a lit match touched to the stream sends a flame running down it to relight the wick.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_puff",
+   "bg": "kitchen",
+   "chapter": "BLOWN OUT",
+   "title": [
+    "THE REAL",
+    "FUEL"
+   ],
+   "mode": "relight",
+   "narration": "It's a neat proof that the wax vapor, not the wick, is the real fuel. Even after the flame is gone, the vapor is still ready to burn.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "cd_old",
+   "bg": "kitchen",
+   "chapter": "OLD LIGHT",
+   "title": [
+    "HAZY",
+    "BEGINNINGS"
+   ],
+   "narration": "Candles are old, but their beginnings are hazy. Wikipedia says it's unclear when and where candles were first used.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_old",
+   "bg": "kitchen",
+   "chapter": "OLD LIGHT",
+   "title": [
+    "TALLOW",
+    "AND WAX"
+   ],
+   "a": "tallow",
+   "narration": "For most of recorded history, it says, candles were made from tallow, which is animal fat, or from beeswax.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_old",
+   "bg": "kitchen",
+   "chapter": "OLD LIGHT",
+   "title": [
+    "A LUXURY",
+    "LIGHT"
+   ],
+   "a": "beeswax",
+   "narration": "Beeswax candles were expensive. Wikipedia says relatively few people could afford to burn them in their homes.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_old",
+   "bg": "kitchen",
+   "chapter": "OLD LIGHT",
+   "title": [
+    "CANDLE",
+    "CLOCKS"
+   ],
+   "mode": "clock",
+   "narration": "Candles even kept time. Wikipedia says their fairly steady burning made them useful for telling the time, with hours marked along the wax.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "cd_burn",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "MELT, CLIMB,",
+    "VAPORIZE"
+   ],
+   "narration": "So here's the answer. The flame melts the wax, the wick soaks it up, and the heat turns it into vapor at the tip.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "cd_react",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "VAPOR",
+    "BURNS"
+   ],
+   "narration": "That vapor is what burns, reacting with oxygen to make heat, light, water vapor and carbon dioxide.",
+   "source": "HowStuffWorks / National Candle Association"
+  },
+  {
+   "template": "cd_air",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SHAPE AND",
+    "COLOR"
+   ],
+   "narration": "And the flame's look tells the rest. Rising air stretches it into a teardrop, and glowing specks of soot give it that warm yellow light.",
+   "source": "National Candle Association"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "candle",
+   "title": [
+    "WHY DOES",
+    "BLOWING WORK?"
+   ],
+   "narration": "Here's one for you. Wikipedia says putting a snuffer over the flame cuts off its oxygen. So why do you think blowing on a candle puts it out? Tell us in the comments."
+  }
  ],
  "claims": [
-  {"claim": "All waxes are essentially hydrocarbons, which means they are largely composed of hydrogen (H) and carbon (C) atoms.", "scene": 2, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Today, most candles are made from paraffin wax, a byproduct of petroleum refining.", "scene": 3, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "The heat of the flame vaporizes the wax, and it is the wax vapor that burns.", "scene": 4, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "The heat of the flame vaporizes the liquid wax (turns it into a hot gas),", "scene": 5, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "When you light a candle, the heat of the flame melts the wax near the wick.", "scene": 6, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "When you light a candle, you melt the wax in and near the wick.", "scene": 7, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "This liquid wax is then drawn up the wick by capillary action.", "scene": 8, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The wick needs to be naturally absorbent, like a towel,", "scene": 9, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "The wick absorbs the liquid wax and pulls it upward.", "scene": 10, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "and starts to break down the hydrocarbons into molecules of hydrogen and carbon.", "scene": 13, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "These vaporized molecules are drawn up into the flame, where they react with oxygen from the air", "scene": 14, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "to create heat, light, water vapor (H2O) and carbon dioxide (CO2).", "scene": 15, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Enough heat is created to radiate back and melt more wax to keep the combustion process going", "scene": 16, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "until the fuel is used up or the heat is eliminated.", "scene": 17, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The combustion of the candle proceeds in a self-sustaining manner.", "scene": 17, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "It takes a few minutes when you first light a candle for this combustion process to stabilize.", "scene": 19, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "the flame will burn cleanly and steadily in a quiet teardrop shape, giving off carbon dioxide and water vapor.", "scene": 20, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "A quietly burning candle flame is a very efficient combustion machine.", "scene": 20, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The reason the wick does not burn is because the vaporizing wax cools the exposed wick and protects it.", "scene": 21, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "You may have seen the camping trick of boiling water in a paper cup.", "scene": 22, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "The cup does not burn because the water inside cools it.", "scene": 22, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "The liquid wax does the same thing for the wick.", "scene": 23, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "In modern candles, the wick is constructed so that it curves over as it burns,", "scene": 24, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "and the end of the wick gets trimmed by itself through incineration by fire.", "scene": 24, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "Wicks of pre-19th century candles required regular trimming with scissors", "scene": 25, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "to promote steady burning and prevent smoking.", "scene": 25, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "When a candle burns, the flame heats the nearby air and starts to rise.", "scene": 27, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "As this warm air moves up, cooler air and oxygen rush in at the bottom of the flame to replace it.", "scene": 28, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "This creates a continual cycle of upward moving air around the flame (a convection current),", "scene": 29, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "which gives the flame its elongated or teardrop shape.", "scene": 29, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Without gravity, there's no \"up\" direction for warm air to rise and create a convection current.", "scene": 30, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "a candle flame in the microgravity is spherical instead of its elongated shape on Earth.", "scene": 31, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "If you look closely at a candle flame, you'll see a blue area at the base of the flame.", "scene": 32, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The oxygen-rich blue zone is where the hydrocarbon molecules vaporize and start to break apart", "scene": 33, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Temperatures are around 800 °C (1,470 °F).", "scene": 33, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "The hydrogen is the first to separate here and reacts with the oxygen to form water vapor.", "scene": 34, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Some of the carbon burns here to form carbon dioxide.", "scene": 34, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Above that is a small dark orange-brown section, and above that is the large yellow region", "scene": 35, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The dark or orange/brown region has relatively little oxygen.", "scene": 35, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "This is where the various forms of carbon continue to break down and small, hardened carbon particles start to form.", "scene": 36, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Temperature is around 1,000 °C (1,830 °F).", "scene": 36, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "As they rise, they continue to heat until they ignite to incandescence and emit the full spectrum of visible light.", "scene": 37, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Because the yellow portion of the spectrum is the most dominant when the carbon ignites,", "scene": 38, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "the human eye perceives the flame as yellowish.", "scene": 38, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Temperature is around 1,200 °C (2,190 °F).", "scene": 38, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "The fourth zone of the candle (sometimes call the veil) is the faint outside blue edge", "scene": 40, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "It is blue because it directly meets with the oxygen of the air,", "scene": 41, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "Here, the flame is at its hottest, at around 1,400 °C (2,550 °F), and complete combustion occurs.", "scene": 41, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "But if the flame gets too little or too much air or fuel, it can flicker or flare", "scene": 42, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "and unburned carbon particles (soot) will escape from the flame before they can fully combust.", "scene": 43, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "The wisp of smoke you sometimes see when a candle flickers is actually caused by unburned soot particles", "scene": 43, "url": "https://candles.org/candle-science/", "source": "National Candle Association"},
-  {"claim": "When you blow out a candle, you notice a stream of white smoke leaving the wick.", "scene": 45, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "This stream is paraffin vapor that has condensed into a visible form.", "scene": 46, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "It continues to form as long as the wick is hot enough to vaporize paraffin.", "scene": 46, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "If you touch a lit match to the stream, a flame will run down it and re-light the wick.", "scene": 47, "url": "https://home.howstuffworks.com/question267.htm", "source": "HowStuffWorks"},
-  {"claim": "it is unclear when and where candles were first used.", "scene": 49, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "For most of recorded history candles were made from tallow", "scene": 50, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "(rendered from beef or mutton-fat) or beeswax.", "scene": 50, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "Beeswax candles were expensive, and relatively few people could afford to burn them in their homes", "scene": 51, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "With the fairly consistent and measurable burning of a candle", "scene": 52, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "a common use for them was to tell the time.", "scene": 52, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "The candle designed for this purpose might have time measurements, usually in hours, marked along the wax.", "scene": 52, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"},
-  {"claim": "Placing the snuffer over the flame cuts off the oxygen supply.", "scene": 56, "url": "https://en.wikipedia.org/wiki/Candle", "source": "Wikipedia"}
- ]
+  {
+   "claim": "All waxes are essentially hydrocarbons, which means they are largely composed of hydrogen (H) and carbon (C) atoms.",
+   "scene": 2,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Today, most candles are made from paraffin wax, a byproduct of petroleum refining.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The heat of the flame vaporizes the wax, and it is the wax vapor that burns.",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The heat of the flame vaporizes the liquid wax (turns it into a hot gas),",
+   "scene": 5,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "When you light a candle, the heat of the flame melts the wax near the wick.",
+   "scene": 6,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "When you light a candle, you melt the wax in and near the wick.",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This liquid wax is then drawn up the wick by capillary action.",
+   "scene": 8,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The wick needs to be naturally absorbent, like a towel,",
+   "scene": 9,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The wick absorbs the liquid wax and pulls it upward.",
+   "scene": 10,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "and starts to break down the hydrocarbons into molecules of hydrogen and carbon.",
+   "scene": 13,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "These vaporized molecules are drawn up into the flame, where they react with oxygen from the air",
+   "scene": 14,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "to create heat, light, water vapor (H2O) and carbon dioxide (CO2).",
+   "scene": 15,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Enough heat is created to radiate back and melt more wax to keep the combustion process going",
+   "scene": 16,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "until the fuel is used up or the heat is eliminated.",
+   "scene": 17,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The combustion of the candle proceeds in a self-sustaining manner.",
+   "scene": 17,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "It takes a few minutes when you first light a candle for this combustion process to stabilize.",
+   "scene": 19,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "the flame will burn cleanly and steadily in a quiet teardrop shape, giving off carbon dioxide and water vapor.",
+   "scene": 20,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "A quietly burning candle flame is a very efficient combustion machine.",
+   "scene": 20,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The reason the wick does not burn is because the vaporizing wax cools the exposed wick and protects it.",
+   "scene": 21,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "You may have seen the camping trick of boiling water in a paper cup.",
+   "scene": 22,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The cup does not burn because the water inside cools it.",
+   "scene": 22,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The liquid wax does the same thing for the wick.",
+   "scene": 23,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In modern candles, the wick is constructed so that it curves over as it burns,",
+   "scene": 24,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "and the end of the wick gets trimmed by itself through incineration by fire.",
+   "scene": 24,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Wicks of pre-19th century candles required regular trimming with scissors",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "to promote steady burning and prevent smoking.",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "When a candle burns, the flame heats the nearby air and starts to rise.",
+   "scene": 27,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "As this warm air moves up, cooler air and oxygen rush in at the bottom of the flame to replace it.",
+   "scene": 28,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "This creates a continual cycle of upward moving air around the flame (a convection current),",
+   "scene": 29,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "which gives the flame its elongated or teardrop shape.",
+   "scene": 29,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Without gravity, there's no \"up\" direction for warm air to rise and create a convection current.",
+   "scene": 30,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "a candle flame in the microgravity is spherical instead of its elongated shape on Earth.",
+   "scene": 31,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "If you look closely at a candle flame, you'll see a blue area at the base of the flame.",
+   "scene": 32,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The oxygen-rich blue zone is where the hydrocarbon molecules vaporize and start to break apart",
+   "scene": 33,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Temperatures are around 800 \u00b0C (1,470 \u00b0F).",
+   "scene": 33,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The hydrogen is the first to separate here and reacts with the oxygen to form water vapor.",
+   "scene": 34,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Some of the carbon burns here to form carbon dioxide.",
+   "scene": 34,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Above that is a small dark orange-brown section, and above that is the large yellow region",
+   "scene": 35,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The dark or orange/brown region has relatively little oxygen.",
+   "scene": 35,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "This is where the various forms of carbon continue to break down and small, hardened carbon particles start to form.",
+   "scene": 36,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Temperature is around 1,000 \u00b0C (1,830 \u00b0F).",
+   "scene": 36,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "As they rise, they continue to heat until they ignite to incandescence and emit the full spectrum of visible light.",
+   "scene": 37,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Because the yellow portion of the spectrum is the most dominant when the carbon ignites,",
+   "scene": 38,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "the human eye perceives the flame as yellowish.",
+   "scene": 38,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Temperature is around 1,200 \u00b0C (2,190 \u00b0F).",
+   "scene": 38,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The fourth zone of the candle (sometimes call the veil) is the faint outside blue edge",
+   "scene": 40,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "It is blue because it directly meets with the oxygen of the air,",
+   "scene": 41,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "Here, the flame is at its hottest, at around 1,400 \u00b0C (2,550 \u00b0F), and complete combustion occurs.",
+   "scene": 41,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "But if the flame gets too little or too much air or fuel, it can flicker or flare",
+   "scene": 42,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "and unburned carbon particles (soot) will escape from the flame before they can fully combust.",
+   "scene": 43,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "The wisp of smoke you sometimes see when a candle flickers is actually caused by unburned soot particles",
+   "scene": 43,
+   "url": "https://candles.org/candle-science/",
+   "source": "National Candle Association"
+  },
+  {
+   "claim": "When you blow out a candle, you notice a stream of white smoke leaving the wick.",
+   "scene": 45,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This stream is paraffin vapor that has condensed into a visible form.",
+   "scene": 46,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It continues to form as long as the wick is hot enough to vaporize paraffin.",
+   "scene": 46,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "If you touch a lit match to the stream, a flame will run down it and re-light the wick.",
+   "scene": 47,
+   "url": "https://home.howstuffworks.com/question267.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "it is unclear when and where candles were first used.",
+   "scene": 49,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "For most of recorded history candles were made from tallow",
+   "scene": 50,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "(rendered from beef or mutton-fat) or beeswax.",
+   "scene": 50,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Beeswax candles were expensive, and relatively few people could afford to burn them in their homes",
+   "scene": 51,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "With the fairly consistent and measurable burning of a candle",
+   "scene": 52,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "a common use for them was to tell the time.",
+   "scene": 52,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The candle designed for this purpose might have time measurements, usually in hours, marked along the wax.",
+   "scene": 52,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Placing the snuffer over the flame cuts off the oxygen supply.",
+   "scene": 56,
+   "url": "https://en.wikipedia.org/wiki/Candle",
+   "source": "Wikipedia"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
 }

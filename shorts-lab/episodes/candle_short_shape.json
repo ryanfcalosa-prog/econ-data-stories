@@ -76,10 +76,10 @@
    "bg": "kitchen",
    "hero": "candle",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WICK OR",
+    "WAX?"
    ],
-   "narration": "Moli wants to know what's really burning in a candle. Full video below."
+   "narration": "So gravity shapes the flame. But what's really burning, the wick or the wax? The full video explains."
   }
  ],
  "claims": [
@@ -119,5 +119,6 @@
    "url": "https://candles.org/candle-science/",
    "source": "National Candle Association"
   }
- ]
+ ],
+ "music": "pluck"
 }

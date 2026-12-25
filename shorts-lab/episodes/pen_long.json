@@ -2,108 +2,904 @@
  "title": "How Ballpoint Pens Work",
  "format": "long",
  "faces": false,
- "youtube": {"title": "How Does a Tiny Ball Put Ink on Paper?", "description": "A ball in a socket rolls ink onto the page and seals the tip at the same time. Plus why pens fail upside down and what sets the width of a line.", "hashtags": ["#science", "#pens", "#howitworks"], "tags": ["how ballpoint pens work", "ballpoint pen", "pen science", "molipedia"]},
+ "youtube": {
+  "title": "How Does a Tiny Ball Put Ink on Paper?",
+  "description": "A ball in a socket rolls ink onto the page and seals the tip at the same time. Plus why pens fail upside down and what sets the width of a line.",
+  "hashtags": [
+   "#science",
+   "#pens",
+   "#howitworks"
+  ],
+  "tags": [
+   "how ballpoint pens work",
+   "ballpoint pen",
+   "pen science",
+   "molipedia"
+  ]
+ },
  "scenes": [
-  {"template": "hook", "bg": "kitchen", "hero": "pen", "title": ["THE BALL", "AT THE TIP"], "narration": "Click a pen, scribble a note, and never think about it. But at the tip there's a ball smaller than a grain of rice doing three jobs at once."},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE BALL", "title": ["THE KEY", "PART"], "b": "steel, brass, carbide", "narration": "HowStuffWorks puts it simply: the key is the ball. A ballpoint uses a small rotating ball made of brass, steel or tungsten carbide.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE BALL", "title": ["HARD", "METAL"], "narration": "Wikipedia lists the same three materials: steel, brass and tungsten carbide. Whatever it's made of, the ball has to roll smoothly for years of writing.", "source": "Wikipedia"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE BALL", "title": ["IN A", "SOCKET"], "narration": "The ball doesn't float free. HowStuffWorks says it's kept in place by a socket, sitting right between the ink reservoir and the paper.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE BALL", "title": ["JUST", "ENOUGH ROOM"], "narration": "It says the ball fits into the socket with just enough space to move freely. Tight enough to stay put, loose enough to spin.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE BALL", "title": ["FRONT AND", "BACK"], "narration": "And the back of the ball is left exposed, so it can pick up ink from the reservoir behind it. The front is the part that touches paper.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "ROLLING INK", "title": ["IT", "ROLLS"], "narration": "Here's the trick. HowStuffWorks says the ball rotates freely and rolls out the ink as it's continuously fed from the reservoir.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "ROLLING INK", "title": ["ROUND AND", "ONTO PAPER"], "narration": "As the pen moves across the paper, the ball turns. Ink coats the back of the ball, rides around to the front, and is pressed onto the page.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "ROLLING INK", "title": ["LIKE A", "ROLLER"], "narration": "Think of a paint roller. The ball picks up a thin layer of ink on one side and leaves it behind on the other, again and again.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "ROLLING INK", "title": ["OVER AND", "OVER"], "narration": "Each turn is tiny, but it never stops while you write. Every letter you form is the ball rolling, dipping into ink and pressing it down, over and over.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "ROLLING INK", "title": ["TWO", "JOBS"], "narration": "HowStuffWorks says the ball does two jobs at once: it's a mechanism for getting the ink onto the paper, and a continuous cap that keeps the ink from drying.", "source": "HowStuffWorks"},
-  {"template": "bp_rollon", "bg": "kitchen", "chapter": "A BIG MODEL", "title": ["A GIANT", "BALLPOINT"], "narration": "The tip is so tiny it's hard to picture. HowStuffWorks suggests looking at a bottle of roll-on antiperspirant, which uses the same idea at a bigger size.", "source": "HowStuffWorks"},
-  {"template": "bp_rollon", "bg": "kitchen", "chapter": "A BIG MODEL", "title": ["DIP AND", "ROLL"], "narration": "A big ball sits in the bottle's neck. Its back dips into the liquid, its front rolls along your skin, and it spreads a wet stripe as it turns.", "source": "HowStuffWorks"},
-  {"template": "bp_rollon", "bg": "kitchen", "chapter": "A BIG MODEL", "title": ["SPINNING", "IN PLACE"], "narration": "Watch a roll-on closely and you'll see the ball never leaves its neck. It just spins in place, the same way a pen's ball spins inside its socket.", "source": "HowStuffWorks"},
-  {"template": "bp_rollon", "bg": "kitchen", "chapter": "A BIG MODEL", "title": ["SAME", "IDEA"], "narration": "HowStuffWorks says a ballpoint pen works exactly the same way. Just shrink that ball down to the size of a pen tip.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "A ROLLING CAP", "title": ["SEALED", "IN"], "mode": "seal", "narration": "Now the ball's second job. HowStuffWorks says the rolling mechanism lets ink flow onto the ball while sealing it from the air so it doesn't dry in the reservoir.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "A ROLLING CAP", "title": ["FAST-DRYING", "INK"], "mode": "seal", "narration": "That matters because ballpoint ink is made to dry fast. HowStuffWorks says the goal was a pen that could distribute a fast-drying, thick ink.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "A ROLLING CAP", "title": ["A ROLLING", "CAP"], "mode": "seal", "narration": "The ball plugs the only opening at the tip. Air can't get in there, so the ink waiting inside stays wet, even when you leave the pen lying around.", "source": "HowStuffWorks"},
-  {"template": "bp_ink", "bg": "kitchen", "chapter": "THE INK", "title": ["THICK", "BUT NOT TOO"], "narration": "The ink itself is special. HowStuffWorks says it's thick, so it doesn't spill out of the reservoir, but thin enough that it responds to gravity.", "source": "HowStuffWorks"},
-  {"template": "bp_ink", "bg": "kitchen", "chapter": "THE INK", "title": ["TOO", "THIN"], "narration": "Wikipedia warns what happens if that balance slips: if the socket were too loose or the ink too thin, the pen would leak or the ink would smear.", "source": "Wikipedia"},
-  {"template": "bp_ink", "bg": "micro", "chapter": "THE INK", "title": ["A COLORED", "PASTE"], "mode": "dye", "narration": "Wikipedia says ballpoint ink is usually a paste of about 25 to 40 percent dye, suspended in a mix of solvents and fatty acids.", "source": "Wikipedia"},
-  {"template": "bp_ink", "bg": "kitchen", "chapter": "THE INK", "title": ["THICKER,", "FASTER"], "narration": "Wikipedia notes that the more viscous an ink is, the faster it will dry. That helps explain why ballpoint ink is a thick paste rather than a runny liquid.", "source": "Wikipedia"},
-  {"template": "bp_ink", "bg": "kitchen", "chapter": "THE INK", "title": ["ROLLER-", "BALLS"], "narration": "Rollerballs work the same way with a different ink. Wikipedia says they use the same ballpoint mechanics, but with water-based inks instead of oil-based ones.", "source": "Wikipedia"},
-  {"template": "question", "bg": "kitchen", "object": "pen", "title": ["UPSIDE", "DOWN?"], "narration": "So the ball rolls ink out and keeps air out. Moli has more questions. Why can't you write upside down, and what sets how thick your line is?"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "GRAVITY", "title": ["A PULL", "DOWNWARD"], "mode": "gravity", "narration": "The ink needs a push to reach the ball. HowStuffWorks says that as the pen moves, gravity forces the ink down the reservoir and onto the ball.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "GRAVITY", "title": ["TIP", "DOWN"], "mode": "gravity", "narration": "That's also why you hold a pen tip-down without thinking. Pointing down, gravity keeps the ink resting right against the back of the ball.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "GRAVITY", "title": ["A TINY", "HOLE"], "narration": "But the ink can't leave a sealed tube without something taking its place. HowStuffWorks says ordinary ballpoints have an opening in the top of the ink cartridge.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "GRAVITY", "title": ["AIR", "COMES IN"], "narration": "That opening lets air replace the ink as it's used. As the ink level drops, air slips in behind it, so the ink keeps flowing toward the tip.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "UPSIDE DOWN", "title": ["ON THE", "CEILING"], "mode": "upside", "narration": "So try writing on the ceiling. HowStuffWorks says a normal ballpoint can't write upside down, because it needs gravity to pull the ink onto the ball.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "UPSIDE DOWN", "title": ["IT", "FADES"], "mode": "upside", "narration": "Wikipedia agrees: most ballpoints on Earth don't work upside down, because gravity pulls the ink back away from the ball. The line fades and stops.", "source": "Wikipedia"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "UPSIDE DOWN", "title": ["A PUSH", "FROM BEHIND"], "mode": "space", "narration": "Some pens fix this with pressure. HowStuffWorks says a space pen's ink reservoir is pressurized to about 40 pounds per square inch.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "UPSIDE DOWN", "title": ["ANY", "DIRECTION"], "mode": "space", "narration": "Wikipedia says these pens combine a more viscous ink with that pressurized reservoir. The pressure pushes the ink to the ball, whichever way the pen points.", "source": "Wikipedia"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "UPSIDE DOWN", "title": ["NO", "HOLE"], "mode": "space", "narration": "HowStuffWorks adds that there's no hole in a space pen. Without an opening at the top, ink can't evaporate or be wasted.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "UPSIDE DOWN", "title": ["ROLL TO", "FLOW"], "narration": "It says the ball must turn for that thick ink to turn runny. So the ink stays put until the ball starts rolling across the page.", "source": "HowStuffWorks"},
-  {"template": "bp_width", "bg": "kitchen", "chapter": "LINE WIDTH", "title": ["BALL", "SIZE"], "a": "0.5", "narration": "Now line width. HowStuffWorks says the size of a ballpoint's line is set by the width of its ball.", "source": "HowStuffWorks"},
-  {"template": "bp_width", "bg": "kitchen", "chapter": "LINE WIDTH", "title": ["BIG BALL,", "BIG LINE"], "a": "1.0", "narration": "A bigger ball lays down a wider stripe of ink. A smaller ball leaves a finer one. The ball is basically a tiny paint roller of a set width.", "source": "HowStuffWorks"},
-  {"template": "bp_width", "bg": "kitchen", "chapter": "LINE WIDTH", "title": ["FINE OR", "MEDIUM"], "a": "1.0", "narration": "Wikipedia's list of common ball sizes includes 0.5 millimeters and runs up to 1.0 millimeters, which it calls medium. Finer balls go much smaller than that.", "source": "Wikipedia"},
-  {"template": "bp_width", "bg": "kitchen", "chapter": "LINE WIDTH", "title": ["ULTRA", "FINE"], "a": "0.1", "narration": "HowStuffWorks says ballpoints come as tiny as a tenth of a millimeter, which it calls ultra fine. That's a ball far smaller than a pinhead.", "source": "HowStuffWorks"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "BEFORE THE BALL", "title": ["MESSY", "INK"], "narration": "Before ballpoints, pens were messier. HowStuffWorks lists the problems with the older, watery inks: the ink could flow unevenly, and it was slow to dry.", "source": "HowStuffWorks"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "BEFORE THE BALL", "title": ["A SLOW", "DRY"], "narration": "That ink was exposed to air while it flowed through the pen, so it couldn't dry quickly, or it would clog the pen.", "source": "HowStuffWorks"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "BEFORE THE BALL", "title": ["GUMMED", "UP"], "narration": "And when it did dry inside the pen, HowStuffWorks says, it gummed the whole thing up and needed careful cleaning.", "source": "HowStuffWorks"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "BEFORE THE BALL", "title": ["FLIPPED", "AROUND"], "narration": "The ballpoint flipped that around: a fast-drying, thick ink, kept wet inside the pen by a ball that's always sealing the tip.", "source": "HowStuffWorks"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "A SLOW START", "title": ["AN EARLY", "PATENT"], "mode": "first", "a": "1888", "narration": "The idea is older than you might think. Wikipedia says the first ballpoint patent was issued in 1888 to John J. Loud.", "source": "Wikipedia"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "A SLOW START", "title": ["BALL AND", "SOCKET"], "mode": "first", "narration": "Wikipedia says Loud's pen already had a small rotating steel ball held in place by a socket. The basic layout was there from the start.", "source": "Wikipedia"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "A SLOW START", "title": ["TOO", "COARSE"], "mode": "first", "narration": "It could mark rough surfaces such as leather, but Wikipedia says it proved too coarse for letter writing. The ball idea worked; the ink wasn't right yet.", "source": "Wikipedia"},
-  {"template": "bp_old", "bg": "kitchen", "chapter": "A SLOW START", "title": ["NEWSPAPER", "INK"], "narration": "The fix came from printing. Wikipedia says László Bíró, tired of cleaning up smudged pages from fountain pens, noticed that newspaper inks dried quickly and left paper smudge-free.", "source": "Wikipedia"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "A SLOW START", "title": ["THE RIGHT", "INK"], "narration": "Wikipedia says Bíró then coupled a viscous ink with a ball-and-socket mechanism. Thick ink plus a sealing ball is the combination pens still use.", "source": "Wikipedia"},
-  {"template": "bp_count", "bg": "kitchen", "chapter": "EVERYWHERE", "title": ["EVERY", "SECOND"], "a": "57", "narration": "Now they're everywhere. Wikipedia says roughly 57 of one popular disposable model are sold every second, and millions of ballpoints are made and sold daily.", "source": "Wikipedia"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE ANSWER", "title": ["A BALL IN", "A SOCKET"], "narration": "So here's the answer. A tiny ball sits in a socket, its back dipping into ink and its front rolling on the paper.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE ANSWER", "title": ["ROLL AND", "SEAL"], "mode": "seal", "narration": "As it rolls, it carries ink around to the page, while also plugging the tip so the fast-drying ink inside stays wet.", "source": "HowStuffWorks"},
-  {"template": "bp_pen", "bg": "kitchen", "chapter": "THE ANSWER", "title": ["GRAVITY", "AND AIR"], "narration": "Gravity feeds the ink down, air slips in behind it, and the size of the ball sets the width of every line you write.", "source": "HowStuffWorks"},
-  {"template": "bp_tip", "bg": "micro", "chapter": "THE ANSWER", "title": ["ROLLER", "AND CAP"], "narration": "So the next time you click a pen, think of that little ball. It's a roller and a cap at the same time, working with every letter you write.", "source": "HowStuffWorks"},
-  {"template": "outro", "bg": "kitchen", "hero": "pen", "title": ["WRITING", "IN SPACE?"], "narration": "Here's one for you. If a ballpoint needs gravity, how do you think astronauts on the space station write their notes? Tell us in the comments."}
+  {
+   "template": "hook",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "THE BALL",
+    "AT THE TIP"
+   ],
+   "narration": "Click a pen, scribble a note, and never think about it. But at the tip there's a ball smaller than a grain of rice doing three jobs at once."
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "THE KEY",
+    "PART"
+   ],
+   "b": "steel, brass, carbide",
+   "narration": "HowStuffWorks puts it simply: the key is the ball. A ballpoint uses a small rotating ball made of brass, steel or tungsten carbide.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "HARD",
+    "METAL"
+   ],
+   "narration": "Wikipedia lists the same three materials: steel, brass and tungsten carbide. Whatever it's made of, the ball has to roll smoothly for years of writing.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "IN A",
+    "SOCKET"
+   ],
+   "narration": "The ball doesn't float free. HowStuffWorks says it's kept in place by a socket, sitting right between the ink reservoir and the paper.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "JUST",
+    "ENOUGH ROOM"
+   ],
+   "narration": "It says the ball fits into the socket with just enough space to move freely. Tight enough to stay put, loose enough to spin.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "micro",
+   "chapter": "THE BALL",
+   "title": [
+    "FRONT AND",
+    "BACK"
+   ],
+   "narration": "And the back of the ball is left exposed, so it can pick up ink from the reservoir behind it. The front is the part that touches paper.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "ROLLING INK",
+   "title": [
+    "IT",
+    "ROLLS"
+   ],
+   "narration": "Here's the trick. HowStuffWorks says the ball rotates freely and rolls out the ink as it's continuously fed from the reservoir.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "ROLLING INK",
+   "title": [
+    "ROUND AND",
+    "ONTO PAPER"
+   ],
+   "narration": "As the pen moves across the paper, the ball turns. Ink coats the back of the ball, rides around to the front, and is pressed onto the page.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_rollon",
+   "bg": "micro",
+   "chapter": "ROLLING INK",
+   "title": [
+    "LIKE A",
+    "ROLLER"
+   ],
+   "narration": "Think of a paint roller. The ball picks up a thin layer of ink on one side and leaves it behind on the other, again and again.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "ROLLING INK",
+   "title": [
+    "OVER AND",
+    "OVER"
+   ],
+   "narration": "Each turn is tiny, but it never stops while you write. Every letter you form is the ball rolling, dipping into ink and pressing it down, over and over.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "micro",
+   "chapter": "ROLLING INK",
+   "title": [
+    "TWO",
+    "JOBS"
+   ],
+   "narration": "HowStuffWorks says the ball does two jobs at once: it's a mechanism for getting the ink onto the paper, and a continuous cap that keeps the ink from drying.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_rollon",
+   "bg": "kitchen",
+   "chapter": "A BIG MODEL",
+   "title": [
+    "A GIANT",
+    "BALLPOINT"
+   ],
+   "narration": "The tip is so tiny it's hard to picture. HowStuffWorks suggests looking at a bottle of roll-on antiperspirant, which uses the same idea at a bigger size.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_rollon",
+   "bg": "kitchen",
+   "chapter": "A BIG MODEL",
+   "title": [
+    "DIP AND",
+    "ROLL"
+   ],
+   "narration": "A big ball sits in the bottle's neck. Its back dips into the liquid, its front rolls along your skin, and it spreads a wet stripe as it turns.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_rollon",
+   "bg": "kitchen",
+   "chapter": "A BIG MODEL",
+   "title": [
+    "SPINNING",
+    "IN PLACE"
+   ],
+   "narration": "Watch a roll-on closely and you'll see the ball never leaves its neck. It just spins in place, the same way a pen's ball spins inside its socket.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "kitchen",
+   "chapter": "A BIG MODEL",
+   "title": [
+    "SAME",
+    "IDEA"
+   ],
+   "narration": "HowStuffWorks says a ballpoint pen works exactly the same way. Just shrink that ball down to the size of a pen tip.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "A ROLLING CAP",
+   "title": [
+    "SEALED",
+    "IN"
+   ],
+   "mode": "seal",
+   "narration": "Now the ball's second job. HowStuffWorks says the rolling mechanism lets ink flow onto the ball while sealing it from the air so it doesn't dry in the reservoir.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "A ROLLING CAP",
+   "title": [
+    "FAST-DRYING",
+    "INK"
+   ],
+   "mode": "seal",
+   "narration": "That matters because ballpoint ink is made to dry fast. HowStuffWorks says the goal was a pen that could distribute a fast-drying, thick ink.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "A ROLLING CAP",
+   "title": [
+    "A ROLLING",
+    "CAP"
+   ],
+   "mode": "seal",
+   "narration": "The ball plugs the only opening at the tip. Air can't get in there, so the ink waiting inside stays wet, even when you leave the pen lying around.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "kitchen",
+   "chapter": "THE INK",
+   "title": [
+    "THICK",
+    "BUT NOT TOO"
+   ],
+   "narration": "The ink itself is special. HowStuffWorks says it's thick, so it doesn't spill out of the reservoir, but thin enough that it responds to gravity.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "kitchen",
+   "chapter": "THE INK",
+   "title": [
+    "TOO",
+    "THIN"
+   ],
+   "narration": "Wikipedia warns what happens if that balance slips: if the socket were too loose or the ink too thin, the pen would leak or the ink would smear.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "micro",
+   "chapter": "THE INK",
+   "title": [
+    "A COLORED",
+    "PASTE"
+   ],
+   "mode": "dye",
+   "narration": "Wikipedia says ballpoint ink is usually a paste of about 25 to 40 percent dye, suspended in a mix of solvents and fatty acids.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "kitchen",
+   "chapter": "THE INK",
+   "title": [
+    "THICKER,",
+    "FASTER"
+   ],
+   "narration": "Wikipedia notes that the more viscous an ink is, the faster it will dry. That helps explain why ballpoint ink is a thick paste rather than a runny liquid.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "kitchen",
+   "chapter": "THE INK",
+   "title": [
+    "ROLLER-",
+    "BALLS"
+   ],
+   "narration": "Rollerballs work the same way with a different ink. Wikipedia says they use the same ballpoint mechanics, but with water-based inks instead of oil-based ones.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "question",
+   "bg": "kitchen",
+   "object": "pen",
+   "title": [
+    "UPSIDE",
+    "DOWN?"
+   ],
+   "narration": "So the ball rolls ink out and keeps air out. Moli has more questions. Why can't you write upside down, and what sets how thick your line is?"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "GRAVITY",
+   "title": [
+    "A PULL",
+    "DOWNWARD"
+   ],
+   "mode": "gravity",
+   "narration": "The ink needs a push to reach the ball. HowStuffWorks says that as the pen moves, gravity forces the ink down the reservoir and onto the ball.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "GRAVITY",
+   "title": [
+    "TIP",
+    "DOWN"
+   ],
+   "mode": "gravity",
+   "narration": "That's also why you hold a pen tip-down without thinking. Pointing down, gravity keeps the ink resting right against the back of the ball.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "GRAVITY",
+   "title": [
+    "A TINY",
+    "HOLE"
+   ],
+   "narration": "But the ink can't leave a sealed tube without something taking its place. HowStuffWorks says ordinary ballpoints have an opening in the top of the ink cartridge.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "GRAVITY",
+   "title": [
+    "AIR",
+    "COMES IN"
+   ],
+   "narration": "That opening lets air replace the ink as it's used. As the ink level drops, air slips in behind it, so the ink keeps flowing toward the tip.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "ON THE",
+    "CEILING"
+   ],
+   "mode": "upside",
+   "narration": "So try writing on the ceiling. HowStuffWorks says a normal ballpoint can't write upside down, because it needs gravity to pull the ink onto the ball.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "IT",
+    "FADES"
+   ],
+   "mode": "upside",
+   "narration": "Wikipedia agrees: most ballpoints on Earth don't work upside down, because gravity pulls the ink back away from the ball. The line fades and stops.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "A PUSH",
+    "FROM BEHIND"
+   ],
+   "mode": "space",
+   "narration": "Some pens fix this with pressure. HowStuffWorks says a space pen's ink reservoir is pressurized to about 40 pounds per square inch.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "ANY",
+    "DIRECTION"
+   ],
+   "mode": "space",
+   "narration": "Wikipedia says these pens combine a more viscous ink with that pressurized reservoir. The pressure pushes the ink to the ball, whichever way the pen points.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "NO",
+    "HOLE"
+   ],
+   "mode": "space",
+   "narration": "HowStuffWorks adds that there's no hole in a space pen. Without an opening at the top, ink can't evaporate or be wasted.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "UPSIDE DOWN",
+   "title": [
+    "ROLL TO",
+    "FLOW"
+   ],
+   "narration": "It says the ball must turn for that thick ink to turn runny. So the ink stays put until the ball starts rolling across the page.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_width",
+   "bg": "kitchen",
+   "chapter": "LINE WIDTH",
+   "title": [
+    "BALL",
+    "SIZE"
+   ],
+   "a": "0.5",
+   "narration": "Now line width. HowStuffWorks says the size of a ballpoint's line is set by the width of its ball.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_width",
+   "bg": "kitchen",
+   "chapter": "LINE WIDTH",
+   "title": [
+    "BIG BALL,",
+    "BIG LINE"
+   ],
+   "a": "1.0",
+   "narration": "A bigger ball lays down a wider stripe of ink. A smaller ball leaves a finer one. The ball is basically a tiny paint roller of a set width.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_width",
+   "bg": "kitchen",
+   "chapter": "LINE WIDTH",
+   "title": [
+    "FINE OR",
+    "MEDIUM"
+   ],
+   "a": "1.0",
+   "narration": "Wikipedia's list of common ball sizes includes 0.5 millimeters and runs up to 1.0 millimeters, which it calls medium. Finer balls go much smaller than that.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "kitchen",
+   "chapter": "LINE WIDTH",
+   "title": [
+    "ULTRA",
+    "FINE"
+   ],
+   "a": "0.1",
+   "narration": "HowStuffWorks says ballpoints come as tiny as a tenth of a millimeter, which it calls ultra fine. That's a ball far smaller than a pinhead.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "BEFORE THE BALL",
+   "title": [
+    "MESSY",
+    "INK"
+   ],
+   "narration": "Before ballpoints, pens were messier. HowStuffWorks lists the problems with the older, watery inks: the ink could flow unevenly, and it was slow to dry.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "BEFORE THE BALL",
+   "title": [
+    "A SLOW",
+    "DRY"
+   ],
+   "narration": "That ink was exposed to air while it flowed through the pen, so it couldn't dry quickly, or it would clog the pen.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "BEFORE THE BALL",
+   "title": [
+    "GUMMED",
+    "UP"
+   ],
+   "narration": "And when it did dry inside the pen, HowStuffWorks says, it gummed the whole thing up and needed careful cleaning.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_ink",
+   "bg": "kitchen",
+   "chapter": "BEFORE THE BALL",
+   "title": [
+    "FLIPPED",
+    "AROUND"
+   ],
+   "narration": "The ballpoint flipped that around: a fast-drying, thick ink, kept wet inside the pen by a ball that's always sealing the tip.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "A SLOW START",
+   "title": [
+    "AN EARLY",
+    "PATENT"
+   ],
+   "mode": "first",
+   "a": "1888",
+   "narration": "The idea is older than you might think. Wikipedia says the first ballpoint patent was issued in 1888 to John J. Loud.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "A SLOW START",
+   "title": [
+    "BALL AND",
+    "SOCKET"
+   ],
+   "mode": "first",
+   "narration": "Wikipedia says Loud's pen already had a small rotating steel ball held in place by a socket. The basic layout was there from the start.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "A SLOW START",
+   "title": [
+    "TOO",
+    "COARSE"
+   ],
+   "mode": "first",
+   "narration": "It could mark rough surfaces such as leather, but Wikipedia says it proved too coarse for letter writing. The ball idea worked; the ink wasn't right yet.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_old",
+   "bg": "kitchen",
+   "chapter": "A SLOW START",
+   "title": [
+    "NEWSPAPER",
+    "INK"
+   ],
+   "narration": "The fix came from printing. Wikipedia says L\u00e1szl\u00f3 B\u00edr\u00f3, tired of cleaning up smudged pages from fountain pens, noticed that newspaper inks dried quickly and left paper smudge-free.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "A SLOW START",
+   "title": [
+    "THE RIGHT",
+    "INK"
+   ],
+   "narration": "Wikipedia says B\u00edr\u00f3 then coupled a viscous ink with a ball-and-socket mechanism. Thick ink plus a sealing ball is the combination pens still use.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_count",
+   "bg": "kitchen",
+   "chapter": "EVERYWHERE",
+   "title": [
+    "EVERY",
+    "SECOND"
+   ],
+   "a": "57",
+   "narration": "Now they're everywhere. Wikipedia says roughly 57 of one popular disposable model are sold every second, and millions of ballpoints are made and sold daily.",
+   "source": "Wikipedia"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A BALL IN",
+    "A SOCKET"
+   ],
+   "narration": "So here's the answer. A tiny ball sits in a socket, its back dipping into ink and its front rolling on the paper.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ROLL AND",
+    "SEAL"
+   ],
+   "mode": "seal",
+   "narration": "As it rolls, it carries ink around to the page, while also plugging the tip so the fast-drying ink inside stays wet.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_pen",
+   "bg": "kitchen",
+   "chapter": "THE ANSWER",
+   "title": [
+    "GRAVITY",
+    "AND AIR"
+   ],
+   "narration": "Gravity feeds the ink down, air slips in behind it, and the size of the ball sets the width of every line you write.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "bp_tip",
+   "bg": "micro",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ROLLER",
+    "AND CAP"
+   ],
+   "narration": "So the next time you click a pen, think of that little ball. It's a roller and a cap at the same time, working with every letter you write.",
+   "source": "HowStuffWorks"
+  },
+  {
+   "template": "outro",
+   "bg": "kitchen",
+   "hero": "pen",
+   "title": [
+    "WRITING",
+    "IN SPACE?"
+   ],
+   "narration": "Here's one for you. If a ballpoint needs gravity, how do you think astronauts on the space station write their notes? Tell us in the comments."
+  }
  ],
  "claims": [
-  {"claim": "The key is the ball.", "scene": 2, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "A ballpoint pen is a pen that uses a small rotating ball made of brass, steel or tungsten carbide", "scene": 2, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The materials commonly used are steel, brass, or tungsten carbide.", "scene": 3, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "The ball is kept in place -- between the ink reservoir and the paper -- by a socket", "scene": 4, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The ball fits into the socket with just enough space to move freely.", "scene": 5, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "The tiny ball is held in a socket, and the back of the ball is exposed so it can pick up ink from the reservoir.", "scene": 6, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "The ball rotates freely and rolls out the ink as it is continuously fed from the ink reservoir", "scene": 7, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "As the pen moves across the paper, the ball turns and gravity forces the ink down the reservoir", "scene": 8, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "and onto the ball, where it is transferred onto the paper.", "scene": 8, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "It's this rolling mechanism that allows the ink to flow onto the top of the ball", "scene": 9, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "A mechanism for getting the ink onto the paper", "scene": 11, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "A continuous cap that keeps the ink from drying", "scene": 11, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "One way to understand it clearly is to look at a bottle of roll-on anti-perspirant, which", "scene": 12, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "A ballpoint pen works exactly the same way.", "scene": 15, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "while at the same time sealing the ink from the air so it does not dry in the reservoir.", "scene": 16, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The goal of a ball point pen is to create a device that can distribute a fast-drying thick ink,", "scene": 17, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "It is thick so that it doesn't spill out of the reservoir, but thin enough that it responds to gravity.", "scene": 19, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "If the socket were too loose or the ink too thin, the pen would leak, or the ink would smear.", "scene": 20, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "Ballpoint pen ink is normally a paste containing around 25 to 40 percent dye.", "scene": 21, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "The dyes are suspended in a mixture of solvents and fatty acids.", "scene": 21, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "the more viscous the ink, the faster it will dry.", "scene": 22, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "Rollerball pens employ the same ballpoint mechanics, but with the use of water-based inks instead of oil-based inks.", "scene": 23, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "That is why a normal ballpoint pen cannot write upside-down -- it needs gravity to pull the ink onto the ball.", "scene": 26, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "Ordinary ballpoint pens rely on gravity to feed the ink and have an opening in the top of the ink cartridge", "scene": 27, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "to allow air to replace the ink as it is used.", "scene": 28, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "most ballpoint pens on the Earth do not work when writing upside-down because the Earth's gravity pulls the ink", "scene": 30, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "A space pen's ink reservoir is pressurized (~40 lb/sq. in.), and the ink is a special viscoelastic ink", "scene": 31, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "Space Pens combine a more viscous ink with a pressurized ink reservoir", "scene": 32, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "There is no hole in space pens, eliminating evaporated or wasted ink", "scene": 33, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The ballpoint must rotate in order for the thick ink to liquefy", "scene": 34, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The size of a ballpoint pen's line is determined by the width of the ballpoint.", "scene": 35, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "Some standard ball diameters are: 0.3 mm, 0.38 mm, 0.4 mm, 0.5 mm, 0.7 mm (fine), 0.8 mm, 1.0 mm (medium)", "scene": 37, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "Ballpoints come as tiny as \"point one millimeter\" wide (\"ultra fine\").", "scene": 38, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "The ink can flow unevenly.", "scene": 39, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "The ink is slow to dry.", "scene": 39, "url": "https://science.howstuffworks.com/question683.htm", "source": "HowStuffWorks"},
-  {"claim": "The ink is exposed to the air while it is flowing through the pen, so it cannot dry quickly or it would clog the pen.", "scene": 40, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "When it does accidentally dry in the pen, the ink gums the whole thing up and requires meticulous cleaning.", "scene": 41, "url": "https://home.howstuffworks.com/pen.htm/printable", "source": "HowStuffWorks"},
-  {"claim": "was issued on 30 October 1888 to John J. Loud.", "scene": 43, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "Loud's pen had a small rotating steel ball held in place by a socket.", "scene": 44, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "could be used to mark rough surfaces such as leather", "scene": 45, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "proved too coarse for letter-writing", "scene": 45, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "frustrated by the amount of time that he wasted filling up fountain pens and cleaning up smudged pages", "scene": 46, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "noticed that inks used in newspaper printing dried quickly, leaving the paper dry and smudge-free.", "scene": 46, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "coupled viscous ink with a ball-and-socket mechanism", "scene": 47, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "The Bic Cristal was launched in December 1950 and roughly 57 are sold per second.", "scene": 48, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"},
-  {"claim": "millions are manufactured and sold daily.", "scene": 48, "url": "https://en.wikipedia.org/wiki/Ballpoint_pen", "source": "Wikipedia"}
- ]
+  {
+   "claim": "The key is the ball.",
+   "scene": 2,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A ballpoint pen is a pen that uses a small rotating ball made of brass, steel or tungsten carbide",
+   "scene": 2,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The materials commonly used are steel, brass, or tungsten carbide.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The ball is kept in place -- between the ink reservoir and the paper -- by a socket",
+   "scene": 4,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ball fits into the socket with just enough space to move freely.",
+   "scene": 5,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The tiny ball is held in a socket, and the back of the ball is exposed so it can pick up ink from the reservoir.",
+   "scene": 6,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ball rotates freely and rolls out the ink as it is continuously fed from the ink reservoir",
+   "scene": 7,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "As the pen moves across the paper, the ball turns and gravity forces the ink down the reservoir",
+   "scene": 8,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "and onto the ball, where it is transferred onto the paper.",
+   "scene": 8,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It's this rolling mechanism that allows the ink to flow onto the top of the ball",
+   "scene": 9,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A mechanism for getting the ink onto the paper",
+   "scene": 11,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A continuous cap that keeps the ink from drying",
+   "scene": 11,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "One way to understand it clearly is to look at a bottle of roll-on anti-perspirant, which",
+   "scene": 12,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "A ballpoint pen works exactly the same way.",
+   "scene": 15,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "while at the same time sealing the ink from the air so it does not dry in the reservoir.",
+   "scene": 16,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The goal of a ball point pen is to create a device that can distribute a fast-drying thick ink,",
+   "scene": 17,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "It is thick so that it doesn't spill out of the reservoir, but thin enough that it responds to gravity.",
+   "scene": 19,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "If the socket were too loose or the ink too thin, the pen would leak, or the ink would smear.",
+   "scene": 20,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Ballpoint pen ink is normally a paste containing around 25 to 40 percent dye.",
+   "scene": 21,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The dyes are suspended in a mixture of solvents and fatty acids.",
+   "scene": 21,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the more viscous the ink, the faster it will dry.",
+   "scene": 22,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Rollerball pens employ the same ballpoint mechanics, but with the use of water-based inks instead of oil-based inks.",
+   "scene": 23,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "That is why a normal ballpoint pen cannot write upside-down -- it needs gravity to pull the ink onto the ball.",
+   "scene": 26,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Ordinary ballpoint pens rely on gravity to feed the ink and have an opening in the top of the ink cartridge",
+   "scene": 27,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "to allow air to replace the ink as it is used.",
+   "scene": 28,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "most ballpoint pens on the Earth do not work when writing upside-down because the Earth's gravity pulls the ink",
+   "scene": 30,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "A space pen's ink reservoir is pressurized (~40 lb/sq. in.), and the ink is a special viscoelastic ink",
+   "scene": 31,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Space Pens combine a more viscous ink with a pressurized ink reservoir",
+   "scene": 32,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "There is no hole in space pens, eliminating evaporated or wasted ink",
+   "scene": 33,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ballpoint must rotate in order for the thick ink to liquefy",
+   "scene": 34,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The size of a ballpoint pen's line is determined by the width of the ballpoint.",
+   "scene": 35,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "Some standard ball diameters are: 0.3 mm, 0.38 mm, 0.4 mm, 0.5 mm, 0.7 mm (fine), 0.8 mm, 1.0 mm (medium)",
+   "scene": 37,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Ballpoints come as tiny as \"point one millimeter\" wide (\"ultra fine\").",
+   "scene": 38,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ink can flow unevenly.",
+   "scene": 39,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ink is slow to dry.",
+   "scene": 39,
+   "url": "https://science.howstuffworks.com/question683.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The ink is exposed to the air while it is flowing through the pen, so it cannot dry quickly or it would clog the pen.",
+   "scene": 40,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "When it does accidentally dry in the pen, the ink gums the whole thing up and requires meticulous cleaning.",
+   "scene": 41,
+   "url": "https://home.howstuffworks.com/pen.htm/printable",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "was issued on 30 October 1888 to John J. Loud.",
+   "scene": 43,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Loud's pen had a small rotating steel ball held in place by a socket.",
+   "scene": 44,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "could be used to mark rough surfaces such as leather",
+   "scene": 45,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "proved too coarse for letter-writing",
+   "scene": 45,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "frustrated by the amount of time that he wasted filling up fountain pens and cleaning up smudged pages",
+   "scene": 46,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "noticed that inks used in newspaper printing dried quickly, leaving the paper dry and smudge-free.",
+   "scene": 46,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "coupled viscous ink with a ball-and-socket mechanism",
+   "scene": 47,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The Bic Cristal was launched in December 1950 and roughly 57 are sold per second.",
+   "scene": 48,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "millions are manufactured and sold daily.",
+   "scene": 48,
+   "url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+   "source": "Wikipedia"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
 }

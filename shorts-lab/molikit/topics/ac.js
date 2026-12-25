@@ -156,7 +156,7 @@
         s += `<path d="M${x - 340},560 Q${x},380 ${x + 340},560 Z" fill="${lg('#F6C9A8', '#D99C78')}" stroke="#8C5A3C" stroke-width="6"/>`;
         for (let i = 0; i < 7; i++) {
           const bx = x - 210 + i * 70, by = 500 - 60 * Math.sin((i + 0.5) / 7 * Math.PI);
-          if (humid) { const sw = 1 + 0.15 * Math.sin(t * 2 + i), run = ((t * 0.25 + i * 0.2) % 1) * 30; s += dropP(bx, by + run, 0.9 * sw); for (let j = 0; j < 3; j++) s += vdot(bx + 30 * Math.sin(t + i + j), 120 + j * 70 + 10 * Math.cos(t * 2 + i), 8, 0.85); }
+          if (humid) { const sw = 1 + 0.15 * Math.sin(t * 2 + i), run = ((t * 0.25 + i * 0.2) % 1) * 30; s += dropP(bx, by + run, 0.9 * sw); for (let j = 0; j < 3; j++) s += vdot(bx + 55 * Math.sin(t * 1.6 + i + j), 120 + j * 70 + 28 * Math.cos(t * 2.2 + i + j), 9, 0.85); s += `<path d="M${bx - 22},${by - 50 - 14 * Math.sin(t * 2.5 + i)} q11,-16 22,0 t22,0" fill="none" stroke="#E0464E" stroke-width="6" stroke-linecap="round" opacity="${0.45 + 0.4 * Math.sin(t * 2.5 + i)}"/>`; }
           else { const q = (t * 0.6 + i / 7) % 1; s += dropP(bx, by, 0.9 * (1 - q * 0.6)) + `<path d="M${bx},${by - 30 - q * 200} q12,-20 0,-40" fill="none" stroke="#9FD3FF" stroke-width="4" opacity="${1 - q}"/>` + aflame(bx + 10, by - 40 - q * 220, 0.8, 1 - q); }
         }
         s += small(x, 60, humid ? (p.b || 'humid: sweat sits') : (p.a || 'dry: sweat evaporates'), 30, humid ? '#E0464E' : '#2F6FD9');

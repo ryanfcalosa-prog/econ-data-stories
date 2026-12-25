@@ -174,6 +174,14 @@ def emblem(d, kind, c, s):
         code = kind[5:]
         d.rounded_rectangle((x - w, y - h, x + w, y + h), 18, fill=WHITE, outline=EDGE, width=4)
         if code == "jp": d.ellipse((x - h * .6, y - h * .6, x + h * .6, y + h * .6), fill=(188, 0, 45))
+        elif code == "sg":
+            d.rounded_rectangle((x - w, y - h, x + w, y), 18, fill=(237, 41, 57)); d.rectangle((x - w, y - h * .5, x + w, y), fill=(237, 41, 57))
+            cx, cy, R = x - w * .55, y - h * .5, h * .32
+            d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=WHITE)
+            d.ellipse((cx - R * .55, cy - R * .9, cx + R * 1.25, cy + R * .9), fill=(237, 41, 57))
+            for k in range(5):
+                a = -math.pi / 2 + k * 2 * math.pi / 5; sx, sy = x - w * .25 + math.cos(a) * h * .2, cy + math.sin(a) * h * .2
+                d.ellipse((sx - h * .05, sy - h * .05, sx + h * .05, sy + h * .05), fill=WHITE)
         elif code == "us":
             for k in range(7): d.rectangle((x - w, y - h + k * 2 * h / 6.5, x + w, y - h + k * 2 * h / 6.5 + h / 6.5), fill=(178, 34, 52))
             d.rectangle((x - w, y - h, x, y), fill=(60, 59, 110))
@@ -303,7 +311,7 @@ def t_big_number(img, d, c, t):
             emblem(d, s["emblem"], (cx, cy + math.sin(t * 1.8) * 8), int(170 * clamp(k, 0, 1.15)))
     col = COLORS.get(s.get("color", "red"), RED)
     spaced(d, (100, 300), s.get("kicker", ""), F("Inter-Bold", 34), mixc(BG, NAVY, eo((t - 0.2) / 0.5)), track=6)
-    t0 = c.cue(s.get("value_cue"), 0.3)
+    t0 = min(c.cue(s.get("value_cue"), 0.3), 2.0)
     v = s["value"] * eo((t - t0) / 1.8)
     txt = f"{s.get('prefix', '')}{v:,.{s.get('decimals', 0)}f}{s.get('suffix', '')}"
     size = 270
@@ -320,7 +328,8 @@ def t_big_number(img, d, c, t):
 
 def t_before_after(img, d, c, t):
     s = c.s; dec = s.get("decimals", 1); suf = s.get("suffix", "")
-    t1 = c.cue(s.get("before_cue"), 0.2); t2 = c.cue(s.get("strike_cue"), 2); t3 = c.cue(s.get("after_cue"), 3)
+    # the first element never waits more than ~1 s: an empty screen reads as a glitch
+    t1 = min(c.cue(s.get("before_cue"), 0.2), 1.0); t2 = c.cue(s.get("strike_cue"), 2); t3 = c.cue(s.get("after_cue"), 3)
     a = eo((t - t1 + 0.2) / 0.5); y = 300 + (1 - a) * 60
     if a > 0:
         rrect(d, (160, y, 820, y + 420), 28, fill=mixc(BG, WHITE, a), outline=mixc(BG, EDGE, a), width=3)
@@ -357,7 +366,7 @@ def t_bars(img, d, c, t):
     x0 = 100 + lw + 40; span = 1560 - x0
     gap = min(190, 620 / max(n, 1)); top = 330 + gap / 2 + (620 - gap * n) / 2
     for i, r in enumerate(rows):
-        y = top + i * gap; ts = c.cue(r.get("cue"), 0.05 + i * 0.25); a = eo((t - ts) / 0.9)
+        y = top + i * gap; ts = c.cue(r.get("cue"), 0.05 + i * 0.25); ts = min(ts, 1.2) if i == 0 else ts; a = eo((t - ts) / 0.9)
         if a <= 0: continue
         col = COLORS.get(r.get("color", "navy"), NAVY)
         d.text((x0 - 40, y), r["label"], font=lf, fill=mixc(BG, NAVY, eo((t - ts) / 0.3)), anchor="rm")
@@ -379,7 +388,7 @@ def t_statement(img, d, c, t):
     if s.get("icon") and k > 0:
         bob = math.sin(t * 2.2) * 6
         icon(d, s["icon"], (960, 270 + bob), int(80 * clamp(k, 0, 1.2)), NAVY)
-    t0 = c.cue(s.get("text_cue"), 0.2); txt = s["text"]
+    t0 = min(c.cue(s.get("text_cue"), 0.2), 1.2); txt = s["text"]
     n = int(len(txt) * clamp((t - t0 + 0.3) / max(0.5, len(txt) * 0.045)))
     f = F("serif", 150)
     while d.textlength(txt, font=f) > 1700: f = F("serif", f.size - 10)
@@ -408,7 +417,8 @@ def t_cards(img, d, c, t):
     fade_text(d, (960, 230), s.get("title", ""), F("serif", 80), NAVY, "mm", eo(t / 0.5))
     cw, gap = 480, 60; x0 = 960 - (n * cw + (n - 1) * gap) / 2
     for i, it in enumerate(items):
-        a = eo((t - c.cue(it.get("cue"), 0.4 + i * 0.6)) / 0.55)
+        ti = c.cue(it.get("cue"), 0.4 + i * 0.6); ti = min(ti, 1.2) if i == 0 else ti
+        a = eo((t - ti) / 0.55)
         if a <= 0: continue
         x = x0 + i * (cw + gap); y = 360 + (1 - a) * 80
         rrect(d, (x, y, x + cw, y + 480), 28, fill=mixc(BG, WHITE, a), outline=mixc(BG, EDGE, a), width=3)
@@ -515,7 +525,8 @@ def t_timeline(img, d, c, t):
     d.line((x0, y, x0 + (x1 - x0) * u, y), fill=NAVY, width=6)
     for i, e in enumerate(ev):
         x = x0 + (x1 - x0) * (i + 0.5) / n
-        a = back((t - c.cue(e.get("cue"), 0.5 + i * 0.6)) / 0.5)
+        te = c.cue(e.get("cue"), 0.5 + i * 0.6); te = min(te, 1.2) if i == 0 else te
+        a = back((t - te) / 0.5)
         if a <= 0: continue
         col = RED if e.get("hot") else NAVY
         r = 22 * clamp(a, 0, 1.3)
@@ -589,7 +600,7 @@ def t_multiline(img, d, c, t):
     for yr in yrs[:: max(1, len(yrs) // 6)]:
         d.text((X(yr), y0 + 34), str(yr), font=F("Inter-Regular", 30), fill=GREY, anchor="mm")
     for ln, ser in zip(L, sers):
-        st = c.cue(ln.get("cue"), 0.2)
+        st = min(c.cue(ln.get("cue"), 0.2), 1.0)
         u = eio((t - st) / s.get("draw_secs", 3.5))
         if u <= 0: continue
         ys = sorted(ser); last = ys[0] + u * (ys[-1] - ys[0])

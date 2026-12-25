@@ -1,0 +1,448 @@
+{
+ "meta": {
+  "title": "How Iceland's Banks Grew to 11 Times Its Economy, Then Fell in 3 Days",
+  "description": "By 2008, three banks in a country of about 320,000 people had assets of more than 11 times Iceland's economy. Between 7 and 9 October 2008, all three failed. Privatisation, Icesave, a crashing króna, the IMF, capital controls, bankers in court, and a tourism comeback.",
+  "tags": [
+   "iceland",
+   "iceland financial crisis",
+   "2008 financial crisis",
+   "icesave",
+   "kaupthing",
+   "landsbanki",
+   "bank collapse",
+   "economic history",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Iceland let its banks fail instead of rescuing them. Rescue or let them fail: what would you do? And which country should we explain next?"
+ },
+ "sources": [
+  "Wikipedia, '2008–2011 Icelandic financial crisis' https://en.wikipedia.org/wiki/2008%E2%80%932011_Icelandic_financial_crisis",
+  "Wikipedia, 'Landsbanki' https://en.wikipedia.org/wiki/Landsbanki",
+  "NPR, 'Iceland Wins Big Case Over Failed Bank' (28 Jan 2013) https://www.npr.org/sections/thetwo-way/2013/01/28/170462656/iceland-wins-big-case-over-failed-bank",
+  "IMF Blog, 'Chart of the Week: Iceland's Tourism Eruption' (Aug 2017) https://www.imf.org/en/blogs/articles/2017/08/14/chart-of-the-week-icelands-tourism-eruption",
+  "RTÉ News, 'Iceland's Supreme Court upholds banker convictions' (Feb 2015) https://www.rte.ie/news/2015/0212/679792-icelands-supreme-court-upholds-banker-convictions",
+  "Wikipedia, 'Big Mac Index' https://en.wikipedia.org/wiki/Big_Mac_Index",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "series": {
+  "IS_PC": {
+   "2000": 32.5,
+   "2001": 29.2,
+   "2002": 32.7,
+   "2003": 39.9,
+   "2004": 47.8,
+   "2005": 57.8,
+   "2006": 58.2,
+   "2007": 70.5,
+   "2008": 57.5,
+   "2009": 41.5,
+   "2010": 43.8,
+   "2011": 48.3,
+   "2012": 46.6,
+   "2013": 50.2,
+   "2014": 55.1,
+   "2015": 53.5,
+   "2016": 62.9,
+   "2017": 73.0,
+   "2018": 75.6,
+   "2019": 69.3,
+   "2020": 60.1,
+   "2021": 70.4,
+   "2022": 76.4,
+   "2023": 82.1,
+   "2024": 85.8
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "A tiny country, giant banks",
+   "bg": "dark",
+   "emblem": "bank",
+   "narration": "By 2008, three banks in a country of about 320,000 people had assets of more than eleven times the size of its whole economy.",
+   "kicker": "ICELAND'S THREE BIG BANKS · 2008",
+   "value": 11,
+   "suffix": "x GDP",
+   "decimals": 0,
+   "caption": "total assets vs the whole economy",
+   "pill": "ALL THREE FAILED IN 3 DAYS",
+   "pill_cue": "assets of",
+   "color": "red",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "statement",
+   "chapter": "A tiny country, giant banks",
+   "narration": "Then, in one week of October 2008, all three collapsed. How did a small fishing nation end up with some of the biggest banks in Europe, relative to its size?",
+   "text": "Iceland, October 2008",
+   "text_cue": "Then, in one",
+   "sub": "three banks, three days",
+   "sub_cue": "all three",
+   "icon": "magnifier"
+  },
+  {
+   "type": "big_number",
+   "chapter": "A tiny country, giant banks",
+   "emblem": "people",
+   "narration": "Iceland had about 317,000 people in 2008, according to the World Bank. That is smaller than many single cities. Its economy was built on fish, aluminium and energy.",
+   "kicker": "ICELAND · POPULATION, 2008",
+   "value": 317000,
+   "prefix": "~",
+   "decimals": 0,
+   "value_cue": "about 317,000",
+   "caption": "people (World Bank)",
+   "color": "navy",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The boom",
+   "narration": "In the early 2000s, Iceland sold its state banks to private owners. Landsbanki's privatisation was completed in 2003. The new owners wanted to grow, fast, and they borrowed heavily abroad to do it.",
+   "events": [
+    {
+     "year": "2003",
+     "label": "banks fully private",
+     "cue": "In the early",
+     "hot": true
+    },
+    {
+     "year": "2006",
+     "label": "Icesave launched",
+     "cue": "The new owners"
+    },
+    {
+     "year": "2008",
+     "label": "the crash",
+     "cue": "borrowed heavily"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Landsbanki'"
+  },
+  {
+   "type": "cards",
+   "chapter": "The boom",
+   "narration": "The banks bought companies across Europe, lent to their own owners' businesses, and funded themselves on international markets. Icelandic interest rates were high, so foreign money poured in to earn them.",
+   "title": "How the banks grew",
+   "items": [
+    {
+     "icon": "plane",
+     "title": "Buy abroad",
+     "sub": "companies across Europe",
+     "cue": "The banks bought"
+    },
+    {
+     "icon": "people",
+     "title": "Lend to owners",
+     "sub": "and their businesses",
+     "cue": "lent to"
+    },
+    {
+     "icon": "dollar",
+     "title": "Borrow abroad",
+     "sub": "high rates drew money in",
+     "cue": "and funded"
+    }
+   ],
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The boom",
+   "emblem": "bank",
+   "narration": "One bank, Landsbanki, even took deposits from ordinary savers in Britain through an online account called Icesave, launched in 2006. Within months, it had more than 80,000 accounts and 2.8 billion pounds in deposits.",
+   "kicker": "ICESAVE · MARCH 2007",
+   "value": 2.8,
+   "prefix": "£",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "2.8 billion",
+   "caption": "in UK deposits, 80,000+ accounts",
+   "color": "navy",
+   "source": "Source: Wikipedia, 'Landsbanki'"
+  },
+  {
+   "type": "line",
+   "chapter": "The boom",
+   "lines": [
+    {
+     "key": "IS_PC",
+     "label": "Iceland",
+     "color": "red",
+     "cue": "On paper"
+    }
+   ],
+   "narration": "On paper, Icelanders got very rich. Measured in dollars, GDP per person rose from about 33,000 dollars in 2002 to about 70,000 in 2007.",
+   "title": "Iceland: GDP per person",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 2007,
+     "label": "2007: $70k",
+     "cue": "to about 70,000"
+    }
+   ],
+   "draw_secs": 2.5,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "statement",
+   "chapter": "The crash",
+   "bg": "dark",
+   "narration": "The problem was simple. The banks were far too big for the country to rescue. When global credit froze in the autumn of 2008, nobody would lend them more money, and Iceland's central bank could not print euros or pounds to save them.",
+   "text": "Too big to save",
+   "text_cue": "The banks were",
+   "sub": "a central bank cannot print euros",
+   "sub_cue": "and Iceland's",
+   "icon": "bank",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The crash",
+   "narration": "On the seventh of October 2008, Landsbanki and Glitnir were placed in receivership. On the eighth, Britain used a law against terrorism to freeze Landsbanki's assets in the UK. On the ninth, Kaupthing fell too.",
+   "events": [
+    {
+     "year": "7 Oct",
+     "label": "Landsbanki, Glitnir fail",
+     "cue": "On the seventh",
+     "hot": true
+    },
+    {
+     "year": "8 Oct",
+     "label": "UK freezes assets",
+     "cue": "On the eighth"
+    },
+    {
+     "year": "9 Oct",
+     "label": "Kaupthing fails",
+     "cue": "On the ninth",
+     "hot": true
+    }
+   ],
+   "source": "Sources: Wikipedia, '2008–2011 Icelandic financial crisis'; Wikipedia, 'Landsbanki'"
+  },
+  {
+   "type": "before_after",
+   "chapter": "The crash",
+   "narration": "The currency crashed. On the eighth of October, the central bank gave up trying to hold the króna at about 131 to the euro. By the next day, in offshore trading, a euro cost about 340.",
+   "before_cue": "The currency",
+   "strike_cue": "By the next",
+   "after_cue": "a euro cost about 340",
+   "strike": true,
+   "before_label": "8 OCT 2008",
+   "before_value": 131,
+   "after_label": "9 OCT 2008",
+   "after_value": 340,
+   "decimals": 0,
+   "caption": "krónur per euro",
+   "after_note": "offshore trading",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The crash",
+   "emblem": "house",
+   "narration": "Prices of imported goods jumped. Inflation hit 18.6 percent in January 2009. Many families had borrowed in foreign currencies, and those debts jumped in krónur.",
+   "kicker": "ICELAND · INFLATION, JAN 2009",
+   "value": 18.6,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "18.6 percent",
+   "caption": "a record 12-month rate",
+   "color": "red",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The crash",
+   "emblem": "dollar",
+   "narration": "In November 2008, Iceland turned to the International Monetary Fund. The IMF lent 2.1 billion dollars, as part of a 4.6 billion dollar package.",
+   "kicker": "IMF PROGRAMME · NOVEMBER 2008",
+   "value": 2.1,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "2.1 billion",
+   "caption": "from the IMF ($4.6 bn package in total)",
+   "color": "navy",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "statement",
+   "chapter": "The crash",
+   "narration": "There was even a sign at the burger counter. In November 2009, all three McDonald's restaurants in Iceland closed, because imported ingredients had become too expensive.",
+   "text": "Goodbye, McDonald's",
+   "text_cue": "In November",
+   "sub": "all three closed, November 2009",
+   "sub_cue": "all three",
+   "icon": "burger",
+   "source": "Source: Wikipedia, 'Big Mac Index'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Iceland's choice",
+   "bg": "dark",
+   "narration": "Here is where Iceland broke the usual rules. Most countries rescued their big banks with taxpayer money. Iceland could not afford to, so it let the banks fail and protected domestic depositors instead.",
+   "text": "Let them fail",
+   "text_cue": "Iceland could not",
+   "sub": "protect local depositors, not creditors",
+   "sub_cue": "and protected",
+   "icon": "scale",
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "cards",
+   "chapter": "Iceland's choice",
+   "narration": "The foreign losses were huge. About 340,000 British and Dutch Icesave savers lost access to their deposits. Their governments repaid them, about 5 billion dollars, and asked Iceland to pay it back. Icelandic voters rejected repayment deals in referendums.",
+   "title": "The Icesave fight",
+   "items": [
+    {
+     "icon": "people",
+     "title": "340,000 savers",
+     "sub": "in Britain and the Netherlands",
+     "cue": "About 340,000"
+    },
+    {
+     "icon": "dollar",
+     "title": "~$5 bn repaid",
+     "sub": "by their governments",
+     "cue": "Their governments"
+    },
+    {
+     "icon": "doc",
+     "title": "Voters said no",
+     "sub": "in referendums",
+     "cue": "Icelandic voters"
+    }
+   ],
+   "source": "Source: NPR, 'Iceland Wins Big Case Over Failed Bank' (28 Jan 2013)"
+  },
+  {
+   "type": "statement",
+   "chapter": "Iceland's choice",
+   "narration": "In January 2013, the EFTA court, which rules on Europe's single-market law for Iceland, found that Iceland had not broken the law by refusing to cover those foreign deposits.",
+   "text": "Iceland wins in court",
+   "text_cue": "In January",
+   "sub": "EFTA court, January 2013",
+   "sub_cue": "found that",
+   "icon": "scale",
+   "source": "Source: NPR, 'Iceland Wins Big Case Over Failed Bank' (28 Jan 2013)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Iceland's choice",
+   "narration": "Iceland also locked its doors. In November 2008, it introduced capital controls, which stopped money from leaving the country. They lasted more than eight years, until March 2017.",
+   "events": [
+    {
+     "year": "2008",
+     "label": "capital controls start",
+     "cue": "In November",
+     "hot": true
+    },
+    {
+     "year": "2013",
+     "label": "EFTA court ruling",
+     "cue": "which stopped"
+    },
+    {
+     "year": "2017",
+     "label": "controls lifted",
+     "cue": "until March 2017",
+     "hot": true
+    }
+   ],
+   "source": "Source: Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Iceland's choice",
+   "narration": "And it prosecuted people. The former prime minister was put on trial and found guilty on one charge, without punishment. Several top bankers, including former Kaupthing executives, went to prison.",
+   "text": "Bankers in prison",
+   "text_cue": "Several top",
+   "sub": "Kaupthing convictions upheld in 2015",
+   "sub_cue": "including",
+   "icon": "doc",
+   "source": "Sources: RTÉ News, 'Iceland's Supreme Court upholds banker convictions' (Feb 2015); Wikipedia, '2008–2011 Icelandic financial crisis'"
+  },
+  {
+   "type": "line",
+   "chapter": "The comeback",
+   "lines": [
+    {
+     "key": "IS_PC",
+     "label": "Iceland",
+     "color": "green",
+     "cue": "The recovery"
+    }
+   ],
+   "narration": "The recovery came faster than many expected. Growth returned in 2011. Measured in dollars, GDP per person fell to about 41,000 in 2009, and by 2024 it had climbed to about 86,000.",
+   "title": "Iceland: GDP per person",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 2009,
+     "label": "2009: $41k",
+     "cue": "fell to about"
+    },
+    {
+     "year": 2024,
+     "label": "2024: $86k",
+     "cue": "by 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The comeback",
+   "emblem": "plane",
+   "narration": "A cheap currency and a famous volcano helped. In 2010, the Eyjafjallajökull eruption closed much of Europe's airspace and put Iceland on every news channel. By 2016, foreign visitors had reached 1.8 million a year, and tourism earned about a quarter of export income.",
+   "kicker": "ICELAND · FOREIGN VISITORS, 2016",
+   "value": 1.8,
+   "suffix": " million",
+   "decimals": 1,
+   "value_cue": "1.8 million",
+   "caption": "more than 5x the population",
+   "pill": "≈25% OF EXPORT INCOME",
+   "pill_cue": "and tourism",
+   "color": "green",
+   "source": "Source: IMF Blog, 'Chart of the Week: Iceland's Tourism Eruption' (Aug 2017)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Iceland's banks grow to eleven times its economy, and then fall in a week? They borrowed abroad to grow fast. They became too big for their tiny country to rescue. And when credit froze, there was nobody to save them.",
+   "title": "Why Iceland's banks fell",
+   "items": [
+    {
+     "icon": "dollar",
+     "title": "Borrowed abroad",
+     "sub": "to grow very fast",
+     "cue": "They borrowed"
+    },
+    {
+     "icon": "bank",
+     "title": "Too big",
+     "sub": "11x the economy",
+     "cue": "They became"
+    },
+    {
+     "icon": "scale",
+     "title": "No rescuer",
+     "sub": "when credit froze",
+     "cue": "And when"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Now a question for you. When a big bank fails, should taxpayers rescue it, or should it be allowed to fail, like in Iceland? Tell us in the comments, and follow Median World for more.",
+   "line": "Rescue the banks, or let them fail?",
+   "ask": "Rescue or let fail? Tell us in the comments.",
+   "ask_cue": "When a big",
+   "button_cue": "and follow"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+1
+00:00:00,150 --> 00:00:06,234
+On the last trading day of 1989, Japan's stock market closed at 38,915.
+
+2
+00:00:06,284 --> 00:00:11,160
+It would take thirty-four years to see that number again.
+
+3
+00:00:11,810 --> 00:00:17,817
+At the time, many people thought Japan was about to become the world's leading economy.
+
+4
+00:00:17,867 --> 00:00:24,292
+In 1979, Harvard scholar Ezra Vogel had even written a bestseller called Japan as Number One.
+
+5
+00:00:24,942 --> 00:00:27,647
+And the numbers seemed to agree.
+
+6
+00:00:27,697 --> 00:00:33,932
+In dollars, Japan's income per person passed America's in the late 1980s.
+
+7
+00:00:33,982 --> 00:00:40,304
+By 1995, it was about 45,000 dollars, against 29,000 in the United States.
+
+8
+00:00:40,954 --> 00:00:51,495
+Japan's economy, measured in dollars, was about three-quarters the size of America's in 1995, and it made up 18 percent of the whole world economy.
+
+9
+00:00:51,545 --> 00:00:54,161
+Today, that share is under 4 percent.
+
+10
+00:00:54,811 --> 00:00:58,845
+So what happened to the country that was supposed to overtake America?
+
+11
+00:00:58,895 --> 00:01:01,704
+The story starts with a deal in a New York hotel.
+
+12
+00:01:02,353 --> 00:01:10,819
+In September 1985, at New York's Plaza Hotel, the big economies agreed to push the US dollar down.
+
+13
+00:01:10,869 --> 00:01:16,380
+America was running large trade deficits, especially with Japan.
+
+14
+00:01:16,430 --> 00:01:17,684
+The yen soared.
+
+15
+00:01:17,734 --> 00:01:24,201
+A dollar bought about 238 yen in 1985, and only about 128 by December 1987.
+
+16
+00:01:24,851 --> 00:01:31,845
+A strong yen hurt Japan's exporters, so the Bank of Japan cut interest rates to cushion the blow.
+
+17
+00:01:31,895 --> 00:01:39,253
+By February 1987, its discount rate was just 2.5 percent, and it stayed there for more than two years.
+
+18
+00:01:39,903 --> 00:01:43,305
+Cheap money flowed into land and shares.
+
+19
+00:01:43,355 --> 00:01:52,108
+Between 1985 and 1991, commercial land prices in Japan's six biggest cities rose by about 300 percent.
+
+20
+00:01:52,758 --> 00:02:01,314
+A famous estimate from the time claimed that the grounds of the Imperial Palace in Tokyo were worth more than all the real estate in California.
+
+21
+00:02:01,964 --> 00:02:04,631
+Japanese companies went shopping abroad.
+
+22
+00:02:04,681 --> 00:02:12,919
+In 1989, Sony bought Columbia Pictures, and Mitsubishi Estate bought a controlling stake in New York's Rockefeller Center.
+
+23
+00:02:12,969 --> 00:02:17,198
+Japanese banks were among the most valuable companies on Earth.
+
+24
+00:02:17,848 --> 00:02:20,818
+Then the Bank of Japan changed course.
+
+25
+00:02:20,868 --> 00:02:27,175
+From May 1989, it raised rates in five steps, reaching 6 percent in August 1990.
+
+26
+00:02:27,225 --> 00:02:33,850
+Stocks peaked that December, and in 1990 alone the Nikkei lost more than 40 percent.
+
+27
+00:02:34,500 --> 00:02:38,637
+By August 1992, the index was down to about 14,300.
+
+28
+00:02:38,687 --> 00:02:43,399
+Land prices began to fall too, and kept falling for years.
+
+29
+00:02:43,449 --> 00:02:49,393
+Banks were left holding loans backed by land that was now worth far less.
+
+30
+00:02:50,043 --> 00:02:52,178
+Here is why that was so dangerous.
+
+31
+00:02:52,228 --> 00:02:54,171
+A company borrows against land.
+
+32
+00:02:54,221 --> 00:02:58,478
+The land loses value, so the loan is now bigger than what backs it.
+
+33
+00:02:58,528 --> 00:03:01,821
+If the borrower cannot pay, the bank takes the loss.
+
+34
+00:03:02,471 --> 00:03:04,736
+Many banks did not admit their losses.
+
+35
+00:03:04,786 --> 00:03:09,122
+They kept lending to struggling firms rather than writing the loans off.
+
+36
+00:03:09,172 --> 00:03:12,350
+Economists later called these companies zombie firms.
+
+37
+00:03:13,000 --> 00:03:15,076
+The reckoning came late.
+
+38
+00:03:15,126 --> 00:03:21,809
+In 1997, Yamaichi Securities, one of Japan's big four brokerages, collapsed.
+
+39
+00:03:21,859 --> 00:03:28,895
+In 1998 and 1999, the government injected 9.3 trillion yen into the major banks.
+
+40
+00:03:29,545 --> 00:03:32,140
+After 2000, Japan slid into deflation.
+
+41
+00:03:32,190 --> 00:03:40,769
+When prices fall year after year, people delay spending and companies delay investing, because waiting makes things cheaper.
+
+42
+00:03:41,419 --> 00:03:44,934
+The Bank of Japan tried almost everything.
+
+43
+00:03:44,984 --> 00:03:47,310
+Zero interest rates in 1999.
+
+44
+00:03:47,360 --> 00:03:51,894
+Buying bonds to pump money into the economy from 2001.
+
+45
+00:03:51,944 --> 00:03:56,392
+A big push under Prime Minister Shinzo Abe from 2013.
+
+46
+00:03:56,442 --> 00:03:59,533
+And in 2016, negative interest rates.
+
+47
+00:04:00,183 --> 00:04:02,289
+Growth stayed weak anyway.
+
+48
+00:04:02,339 --> 00:04:13,902
+Measured in yen at current prices, Japan's economy in 2017 was only about 2.6 percent bigger than it had been twenty years earlier, in 1997.
+
+49
+00:04:14,552 --> 00:04:22,094
+In March 2009, after the global financial crisis, the Nikkei hit its post-bubble low:
+
+50
+00:04:22,144 --> 00:04:23,166
+about 7,055.
+
+51
+00:04:23,216 --> 00:04:27,632
+That was more than 80 percent below the 1989 peak.
+
+52
+00:04:28,281 --> 00:04:32,305
+Japan's share of the world economy kept shrinking.
+
+53
+00:04:32,355 --> 00:04:36,542
+In 2010, China's economy became larger than Japan's.
+
+54
+00:04:36,592 --> 00:04:41,105
+In 2023, Germany's did too, helped by a much weaker yen.
+
+55
+00:04:41,755 --> 00:04:44,305
+There is also a quieter force:
+
+56
+00:04:44,355 --> 00:04:44,912
+people.
+
+57
+00:04:44,962 --> 00:04:57,565
+According to World Bank data, Japan's population peaked around 2010 at about 128 million and has been falling since, to about 124 million in 2024.
+
+58
+00:04:58,215 --> 00:05:02,614
+Back in dollars per person, the gap flipped completely.
+
+59
+00:05:02,664 --> 00:05:07,225
+In 2024, Japan's GDP per person was about 34,000 dollars.
+
+60
+00:05:07,275 --> 00:05:09,409
+America's was about 86,000.
+
+61
+00:05:09,459 --> 00:05:15,475
+Part of that gap is the weak yen, but part is three decades of slow growth.
+
+62
+00:05:16,125 --> 00:05:18,061
+And then, a surprise.
+
+63
+00:05:18,111 --> 00:05:26,477
+On the 22nd of February 2024, the Nikkei finally closed above its 1989 record, at 39,099.
+
+64
+00:05:26,527 --> 00:05:30,826
+It had taken thirty-four years and two months.
+
+65
+00:05:31,476 --> 00:05:42,145
+For comparison, over the same years America's Dow Jones index rose roughly fourteen-fold, from about 2,700 to above 39,000.
+
+66
+00:05:42,795 --> 00:05:51,070
+In March 2024, the Bank of Japan raised interest rates for the first time in seventeen years, ending its negative rates.
+
+67
+00:05:51,120 --> 00:05:57,453
+For the first time in a generation, Japan is worrying about prices going up instead of down.
+
+68
+00:05:58,103 --> 00:06:00,562
+So, why didn't Japan overtake America?
+
+69
+00:06:00,612 --> 00:06:03,138
+A bubble built on cheap money and land.
+
+70
+00:06:03,188 --> 00:06:05,647
+Banks that hid their losses for years.
+
+71
+00:06:05,697 --> 00:06:08,025
+And an ageing, shrinking population.
+
+72
+00:06:08,675 --> 00:06:12,062
+Japan is still one of the world's biggest economies.
+
+73
+00:06:12,112 --> 00:06:13,582
+So, a question for you:
+
+74
+00:06:13,632 --> 00:06:20,587
+if you had bought Japanese stocks at the 1989 peak, would you have held on for thirty-four years, or sold?
+
+75
+00:06:20,637 --> 00:06:24,421
+Tell us in the comments, and follow Median World for more.

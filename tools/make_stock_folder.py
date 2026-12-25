@@ -37,8 +37,8 @@ def main():
     chap = chapters(story, Path(work), settings()["voice"])
     desc = m["description"].strip()
     if chap: desc += "\n\nChapters\n" + "\n".join(chap)
-    desc += "\n\nSources\n" + "\n".join("• " + s for s in story.get("sources", []))
     desc += "\n\n" + disclaimer
+    desc += "\n\nSources\n" + "\n".join("• " + s for s in story.get("sources", []))
     meta = {"title": m["title"], "description": desc[:4900], "tags": m.get("tags", []),
             "publish_at": f"{date}T{hhmm}:00Z", "comment": m.get("comment", ""), "format": "motion",
             "countries": isos.split(","), "indicators": []}

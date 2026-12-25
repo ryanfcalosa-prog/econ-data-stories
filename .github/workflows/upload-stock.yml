@@ -4,7 +4,7 @@ name: upload-stock
 on:
   push:
     branches: [claude/project-thread-7occhz]
-    paths: ["stock/upload/**/meta.json", ".github/workflows/upload-stock.yml"]
+    paths: ["stock/upload/**/meta.json", "stock/upload/**/uploaded.json", ".github/workflows/upload-stock.yml"]
 
 permissions:
   contents: write

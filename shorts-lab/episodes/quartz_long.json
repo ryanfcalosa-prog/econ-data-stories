@@ -1,0 +1,1372 @@
+{
+ "title": "Quartz Clocks",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "There Is a Shaking Crystal Inside Your Watch. Here Is What It Does",
+  "description": "Quartz, the piezoelectric effect, the tuning-fork crystal, why 32,768, counting down to one pulse, the stepping motor, accuracy, and history.",
+  "hashtags": [
+   "#science",
+   "#watches",
+   "#howitworks"
+  ],
+  "tags": [
+   "how quartz watches work",
+   "quartz clock",
+   "piezoelectric",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "watch",
+   "title": [
+    "A SHAKING",
+    "CRYSTAL?"
+   ],
+   "narration": "Inside a cheap watch sits a sliver of crystal that shakes thousands of times every second.",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "ONE TICK",
+    "A SECOND"
+   ],
+   "narration": "Look at a quartz watch and the second hand jumps forward exactly once a second.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "WHAT'S",
+    "INSIDE"
+   ],
+   "mode": "open",
+   "narration": "Open it up and you'll find a battery, a tiny circuit, and a small piece of quartz.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "TOO FAST",
+    "TO SEE"
+   ],
+   "mode": "shake",
+   "narration": "Every tick you see starts with that crystal shaking, far too fast and too small to notice.",
+   "source": "Explain that Stuff / Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "THE",
+    "HEARTBEAT"
+   ],
+   "mode": "fork",
+   "narration": "That quartz is the heartbeat. A Moment of Science says steady vibrations let a watch keep time.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "SAME",
+    "INSIDE"
+   ],
+   "mode": "wall",
+   "narration": "Wall clocks, kitchen timers, and plenty of other clocks work the same way inside.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "QUARTZ IS",
+    "EVERYWHERE"
+   ],
+   "mode": "digital",
+   "narration": "Wikipedia says quartz timing is used in most clocks and watches, plus computers and other appliances.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TICKING ROCK",
+   "title": [
+    "ROCK",
+    "AS A CLOCK"
+   ],
+   "narration": "So how does a bit of rock become one of the best timekeepers most of us own?",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "SILICON",
+    "DIOXIDE"
+   ],
+   "narration": "Explain that Stuff says quartz is made from a chemical compound called silicon dioxide.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "MADE,",
+    "NOT MINED"
+   ],
+   "mode": "grow",
+   "narration": "The quartz in watches usually isn't dug up. A Moment of Science says it's actually synthetic.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "STEADIER",
+    "BEAT"
+   ],
+   "mode": "fork",
+   "narration": "Synthetic quartz is used, it says, because it vibrates more steadily than natural quartz.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "SUPER",
+    "CLEAN"
+   ],
+   "mode": "grow",
+   "narration": "And Wikipedia says the quartz crystals used in clocks are manufactured in an ultra-clean environment.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "PAPER",
+    "THIN"
+   ],
+   "mode": "open",
+   "narration": "The piece inside is tiny. It calls it a small, paper-thin piece that acts as the oscillator.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "WHAT QUARTZ IS",
+   "title": [
+    "BACK AND",
+    "FORTH"
+   ],
+   "mode": "shake",
+   "narration": "An oscillator is just something that swings back and forth at a steady rate, over and over.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "PIEZO-",
+    "ELECTRIC"
+   ],
+   "narration": "Explain that Stuff says the most interesting thing about quartz is that it's piezoelectric.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "SQUEEZE",
+    "FOR VOLTAGE"
+   ],
+   "mode": "squeeze",
+   "narration": "That means if you squeeze a quartz crystal, it generates a tiny electric voltage.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "AND THE",
+    "REVERSE"
+   ],
+   "mode": "shake",
+   "narration": "The opposite works too. Apply a voltage, and the quartz vibrates at a precise frequency.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "A TINY",
+    "BEND"
+   ],
+   "narration": "HowStuffWorks says that with a voltage applied, quartz will bend or change its shape very slightly.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "A COMMON",
+    "EFFECT"
+   ],
+   "mode": "squeeze",
+   "narration": "HowStuffWorks calls this a fairly common phenomenon, and gives it a name: the piezoelectric effect.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "CHARGE",
+    "MEANS BEND"
+   ],
+   "mode": "shake",
+   "narration": "Wikipedia adds that if charges are placed across the crystal plane, quartz crystals will bend.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "SQUEEZE AND SPARK",
+   "title": [
+    "A HANDY",
+    "LOOP"
+   ],
+   "mode": "open",
+   "narration": "So electricity can make quartz move, and the movement can make electricity. That loop is the key.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "question",
+   "object": "watch",
+   "title": [
+    "HOW DOES",
+    "IT KEEP TIME?"
+   ],
+   "narration": "But a bending rock isn't a clock yet. How do you get a steady beat from it?",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TINY TUNING FORK",
+   "title": [
+    "A TUNING",
+    "FORK"
+   ],
+   "mode": "fork",
+   "narration": "The crystal is precisely cut and shaped like a tuning fork, Explain that Stuff says.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TINY TUNING FORK",
+   "title": [
+    "CUT JUST",
+    "SO"
+   ],
+   "narration": "Wikipedia says it's cut in a small tuning fork shape on a particular crystal plane.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TINY TUNING FORK",
+   "title": [
+    "A BAR",
+    "OR A FORK"
+   ],
+   "mode": "fork",
+   "narration": "HowStuffWorks says modern quartz watches now use a low-frequency bar or a tuning-fork-shaped crystal.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A TINY TUNING FORK",
+   "title": [
+    "A TINY",
+    "PACKAGE"
+   ],
+   "mode": "open",
+   "narration": "Wikipedia says the crystal sits in a tiny package, about 0.16 to 0.24 inches long.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A TINY TUNING FORK",
+   "title": [
+    "ONE",
+    "STEADY RATE"
+   ],
+   "mode": "fork",
+   "narration": "Like a musical tuning fork, its two prongs swing back and forth at one steady rate.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "FROM",
+    "NOISE"
+   ],
+   "mode": "shake",
+   "narration": "To start it vibrating, HowStuffWorks says, the watch electronics first amplify noise at the crystal frequency.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "RINGING",
+    "CRYSTAL"
+   ],
+   "mode": "fork",
+   "narration": "That noise builds into a steady oscillation. In HowStuffWorks' words, it starts the crystal ringing.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "BATTERY",
+    "TO CRYSTAL"
+   ],
+   "mode": "open",
+   "narration": "Explain that Stuff says the battery sends electricity to the crystal through an electronic circuit.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "SIGNALS",
+    "BACK"
+   ],
+   "mode": "squeeze",
+   "narration": "Each swing of the crystal squeezes it a little, sending a tiny voltage back to the circuit.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "KEEP IT",
+    "RINGING"
+   ],
+   "mode": "shake",
+   "narration": "The circuit keeps nudging the crystal in time, so it keeps ringing at its own precise frequency.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "ONE",
+    "FREQUENCY"
+   ],
+   "mode": "fork",
+   "narration": "Wikipedia says the crystal acts as a filter, eliminating all but the single frequency of interest.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "GETTING IT RINGING",
+   "title": [
+    "A LOOP",
+    "THAT LASTS"
+   ],
+   "mode": "open",
+   "narration": "Its output feeds back into the amplifier, so the crystal and circuit keep each other going.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "THAT'S",
+    "FAST"
+   ],
+   "mode": "number",
+   "a": "32,768",
+   "narration": "And that frequency is fast. Explain that Stuff says exactly 32,768 times each second.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "EVERY",
+    "SECOND"
+   ],
+   "mode": "fork",
+   "narration": "That's how often the prongs swing back and forth, every second, as long as the battery lasts.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "TOO HIGH",
+    "TO HEAR"
+   ],
+   "mode": "ear",
+   "narration": "Why such an odd number? Wikipedia says it's just high enough to exceed the human hearing range.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "A POWER",
+    "OF TWO"
+   ],
+   "mode": "number",
+   "a": "32,768",
+   "narration": "It's also a power of two. Wikipedia writes it as two multiplied by itself 15 times.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "HALVE IT",
+    "AGAIN"
+   ],
+   "narration": "That makes the math easy. Halve 32,768 again and again, and you get down to one.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "A STRANGE NUMBER",
+   "title": [
+    "SILENT",
+    "AND NEAT"
+   ],
+   "mode": "ear",
+   "narration": "So the watch hums at a pitch you can't hear, in a number that's simple to divide.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "ONE PULSE",
+    "A SECOND"
+   ],
+   "narration": "Explain that Stuff says the circuit counts the vibrations and makes regular pulses, one per second.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "MAKING",
+    "PULSES"
+   ],
+   "mode": "open",
+   "narration": "HowStuffWorks says the oscillator's output is converted to pulses suitable for the digital circuits.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "DIVIDE",
+    "IT DOWN"
+   ],
+   "narration": "Those circuits divide the crystal's frequency down, HowStuffWorks says, one step at a time.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "A CHAIN",
+    "OF HALVES"
+   ],
+   "mode": "number",
+   "a": "15",
+   "narration": "Wikipedia describes a chain of 15 flip-flops, each one halving the beat from the one before.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "DOWN",
+    "TO ONE"
+   ],
+   "narration": "Halve the beat 15 times and 32,768 swings turn into exactly one pulse each second.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "COUNTING DOWN",
+   "title": [
+    "SHAKE",
+    "AND COUNT"
+   ],
+   "mode": "fork",
+   "narration": "So the crystal does the fast, steady shaking, and the chip does the patient counting.",
+   "source": "Explain that Stuff / Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "A STEPPING",
+    "MOTOR"
+   ],
+   "mode": "open",
+   "narration": "In a watch with hands, Wikipedia says the pulses nearly always go to a Lavet-type stepping motor.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "ONE",
+    "STEP"
+   ],
+   "narration": "Each pulse kicks a tiny magnet half a turn, so the motor moves in one clean step.",
+   "source": "Wikipedia / Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "MOTOR",
+    "TURNS GEARS"
+   ],
+   "mode": "gears",
+   "narration": "Explain that Stuff puts it simply: an electric stepping motor turns the gears of the watch.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "THE",
+    "TICK"
+   ],
+   "narration": "The gears move the second hand, which is why a quartz watch ticks in neat little jumps.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "MINUTES",
+    "AND HOURS"
+   ],
+   "mode": "gears",
+   "narration": "Further along the gear train, the same steps slowly push the minute and hour hands around.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "WALL CLOCKS",
+    "TOO"
+   ],
+   "mode": "wall",
+   "narration": "A quartz wall clock ticks the same way, one motor step for every pulse.",
+   "source": "Wikipedia / Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "FEW",
+    "MOVING PARTS"
+   ],
+   "mode": "gears",
+   "narration": "Explain that Stuff says quartz is really cheap, and these clocks need hardly any moving parts.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "TICK BY TICK",
+   "title": [
+    "YEARS ON",
+    "A BATTERY"
+   ],
+   "mode": "open",
+   "narration": "It adds that the battery can often last several years before you need to replace it.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "DIGITAL WATCHES",
+   "title": [
+    "NO HANDS",
+    "AT ALL"
+   ],
+   "mode": "digital",
+   "narration": "Digital watches skip the motor. Explain that Stuff says the pulses can power an LCD display instead.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "DIGITAL WATCHES",
+   "title": [
+    "READY FOR",
+    "THE SCREEN"
+   ],
+   "mode": "open",
+   "narration": "HowStuffWorks says the circuits translate the divided frequency into the proper format for the display.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "DIGITAL WATCHES",
+   "title": [
+    "ADDING",
+    "IT UP"
+   ],
+   "narration": "A Moment of Science says the quartz's electrical impulses add up to minutes, hours, and days.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "DIGITAL WATCHES",
+   "title": [
+    "A RUNNING",
+    "COUNT"
+   ],
+   "mode": "digital",
+   "narration": "So the numbers on the screen are really just a running count of crystal swings.",
+   "source": "Indiana Public Media, A Moment of Science / Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "15 SECONDS",
+    "A MONTH"
+   ],
+   "narration": "How good? Wikipedia says a typical quartz watch gains or loses 15 seconds per 30 days.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "UP TO",
+    "A SECOND"
+   ],
+   "mode": "wall",
+   "narration": "Explain that Stuff says typical quartz clocks can be off by up to a second a day.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "A FEW",
+    "SECONDS"
+   ],
+   "narration": "But it adds that overall accuracy may be as good as a few seconds a month.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "HEAT",
+    "AND COLD"
+   ],
+   "mode": "temp",
+   "narration": "What throws it off? Wikipedia says temperature changes are the major cause of frequency variation.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "A TINY",
+    "SHIFT"
+   ],
+   "mode": "fork",
+   "narration": "Warm or cool the crystal, and its swing rate shifts a tiny bit away from perfect.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "WRIST VS",
+    "DRAWER"
+   ],
+   "mode": "temp",
+   "narration": "That's why a watch on your warm wrist and one in a cold drawer can drift differently.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "TEMPERATURE",
+    "AND PRESSURE"
+   ],
+   "mode": "shake",
+   "narration": "Explain that Stuff adds that quartz vibrates at slightly different frequencies at different temperatures and pressures.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "GEARS",
+    "MATTER TOO"
+   ],
+   "mode": "gears",
+   "narration": "Tiny imperfections in the gearing, plus friction, can also add minute errors, Explain that Stuff says.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "STILL",
+    "GREAT"
+   ],
+   "narration": "Even so, a few seconds a month is far better than most older clocks could manage.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "HOW ACCURATE?",
+   "title": [
+    "SETTLING",
+    "IN"
+   ],
+   "mode": "fork",
+   "narration": "Wikipedia notes most of a crystal's aging happens within its first year of service.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "THE OLD",
+    "WAY"
+   ],
+   "narration": "Before quartz, clocks leaned on pendulums and springs. Explain that Stuff says quartz beats pendulum clocks.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "GRAVITY",
+    "VARIES"
+   ],
+   "mode": "pendulum",
+   "narration": "Pendulum clocks, it says, depend on gravity, which varies very slightly from place to place.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "LONGER",
+    "WHEN WARM"
+   ],
+   "mode": "temp",
+   "narration": "Pendulums also change length as the temperature changes, Explain that Stuff says, which shifts their timing.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "WIND",
+    "IT UP"
+   ],
+   "mode": "wall",
+   "narration": "And with pendulum clocks and ordinary watches, you have to keep remembering to wind them.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "JUST A",
+    "BATTERY"
+   ],
+   "narration": "A quartz watch just needs its battery, and the crystal keeps the same beat wherever you go.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "BEFORE QUARTZ",
+   "title": [
+    "NO",
+    "GRAVITY"
+   ],
+   "mode": "fork",
+   "narration": "In a quartz clock, Explain that Stuff says, gravity doesn't figure in the workings at all.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "THE FIRST",
+    "QUARTZ CLOCK"
+   ],
+   "a": "1927",
+   "narration": "The idea is older than you'd think. Wikipedia says the first quartz clock was built in 1927.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "A LAB",
+    "INVENTION"
+   ],
+   "mode": "fork",
+   "narration": "The Smithsonian says an engineer at Bell Telephone Laboratories developed a clock using a quartz crystal's vibrations.",
+   "source": "Smithsonian National Museum of American History",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_accuracy",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "ONE SECOND",
+    "IN THREE YEARS"
+   ],
+   "narration": "Those clocks beat any mechanical timekeeper, gaining or losing only a second in three years.",
+   "source": "Smithsonian National Museum of American History",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "ON THE",
+    "WRIST"
+   ],
+   "mode": "wrist",
+   "a": "1969",
+   "narration": "Wikipedia says Seiko made the world's first commercial quartz wristwatch in December 1969.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "A LUXURY",
+    "ITEM"
+   ],
+   "narration": "Those first quartz watches were quite expensive, Wikipedia says, and marketed as luxury watches.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "IN THE",
+    "STORES"
+   ],
+   "mode": "digital",
+   "narration": "The Smithsonian says battery-powered quartz watches hit the American market in the early 1970s.",
+   "source": "Smithsonian National Museum of American History",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_history",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "QUARTZ",
+    "TAKES OVER"
+   ],
+   "mode": "market",
+   "b": "since the 1980s",
+   "narration": "Wikipedia says quartz timepieces have dominated the watch and clock market since the 1980s.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "A LITTLE HISTORY",
+   "title": [
+    "CHEAP AND",
+    "EVERYWHERE"
+   ],
+   "narration": "Since then, the Smithsonian says, prices have fallen and quartz watches outsell mechanical ones hugely.",
+   "source": "Smithsonian National Museum of American History",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "THE ANSWER",
+   "title": [
+    "KEEP IT",
+    "RINGING"
+   ],
+   "mode": "shake",
+   "narration": "So here's the answer. A battery and circuit keep a tiny quartz crystal ringing.",
+   "source": "Explain that Stuff / HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "THE ANSWER",
+   "title": [
+    "32,768",
+    "SWINGS"
+   ],
+   "mode": "fork",
+   "narration": "Cut like a tuning fork, it swings back and forth exactly 32,768 times a second.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ONE PULSE",
+    "A SECOND"
+   ],
+   "narration": "A chip halves that beat 15 times, leaving one steady pulse every second.",
+   "source": "Wikipedia / Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "THE ANSWER",
+   "title": [
+    "AND",
+    "TICK"
+   ],
+   "mode": "gears",
+   "narration": "Each pulse steps a tiny motor, the gears turn, and the second hand ticks.",
+   "source": "Wikipedia / Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "watch",
+   "title": [
+    "WHAT'S ON",
+    "YOUR WRIST?"
+   ],
+   "narration": "One for you: do you wear a quartz watch, a mechanical one, or none? Tell us below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The circuit counts the number of vibrations and uses them to generate regular electric pulses, one per second.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Inside a quartz clock or watch, the battery sends electricity to the quartz crystal through an electronic circuit.",
+   "scene": 3,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The quartz crystal oscillates (vibrates back and forth) at a precise frequency: exactly 32768 times each second.",
+   "scene": 4,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the resonator is in a small cylindrical or flat package, about 4 to 6 mm (0.16 to 0.24 in) long",
+   "scene": 4,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The steady vibrations are what allow a watch to keep time.",
+   "scene": 5,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  },
+  {
+   "claim": "used in most clocks and watches as well as computers and other appliances that keep time",
+   "scene": 7,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "They are also much more accurate than pendulum clocks.",
+   "scene": 8,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "It's made from a chemical compound called silicon dioxide",
+   "scene": 9,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The quartz used in watches is actually synthetic, because it vibrates more steadily than natural quartz.",
+   "scene": 10,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  },
+  {
+   "claim": "Clock quartz crystals are manufactured in an ultra-clean environment",
+   "scene": 12,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "A small, paper-thin piece of synthetic quartz acts as the watch's oscillator.",
+   "scene": 13,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  },
+  {
+   "claim": "Perhaps the most interesting thing about quartz is that it's piezoelectric.",
+   "scene": 15,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "That means if you squeeze a quartz crystal, it generates a tiny electric voltage.",
+   "scene": 16,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "if you apply a voltage to a piece of quartz, it vibrates at a precise frequency",
+   "scene": 17,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "if a voltage is applied, quartz will bend or change its shape very slightly.",
+   "scene": 18,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This is a fairly common phenomenon called the Piezoelectric effect.",
+   "scene": 19,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "In a reverse effect, if charges are placed across the crystal plane, quartz crystals will bend.",
+   "scene": 20,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "precisely cut and shaped like a tuning fork",
+   "scene": 23,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the crystal is cut in a small tuning fork shape on a particular crystal plane",
+   "scene": 24,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Modern quartz watches now use a low-frequency bar or tuning-fork-shaped crystal.",
+   "scene": 25,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The electronics of the watch initially amplifies noise at the crystal frequency.",
+   "scene": 28,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "This builds or regenerates into oscillation -- it starts the crystal ringing.",
+   "scene": 29,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "The resonator acts as an electronic filter, eliminating all but the single frequency of interest.",
+   "scene": 33,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The output of the resonator feeds back to the input of the amplifier",
+   "scene": 34,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "This frequency is a power of two (32768 = 215), just high enough to exceed the human hearing range",
+   "scene": 37,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "through a chain of 15 flip-flops",
+   "scene": 38,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "converted to pulses suitable for the digital circuits",
+   "scene": 42,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "These divide the crystal's frequency down and then translate it into the proper format for the display.",
+   "scene": 43,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "the electric pulse-per-second output is nearly always transferred to a Lavet-type stepping motor",
+   "scene": 47,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Electric stepping motor turns gears.",
+   "scene": 48,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Quartz is really cheap and the clocks that use it need hardly any moving parts.",
+   "scene": 53,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the battery can often last several years before you need to replace it.",
+   "scene": 54,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "These pulses can either power an LCD display",
+   "scene": 55,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "If the watch is digital, the quartz's electrical impulses add up to minutes, hours, and days.",
+   "scene": 57,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  },
+  {
+   "claim": "a typical quartz clock or wristwatch will gain or lose 15 seconds per 30 days",
+   "scene": 59,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "an inaccuracy of up to a second a day in typical quartz clocks and watches.",
+   "scene": 60,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "the overall accuracy may be as good as a few seconds a month.",
+   "scene": 61,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "temperature changes are the major cause of frequency variation in crystal oscillators",
+   "scene": 62,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the quartz vibrates at a slightly different frequency at different temperatures and pressures.",
+   "scene": 65,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "tiny imperfections in the gearing, friction, and so on can also introduce minute errors in timekeeping.",
+   "scene": 66,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Most of the aging will occur within the first year of the crystal's service life.",
+   "scene": 68,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "depend on the force of gravity, which varies very slightly from place to place",
+   "scene": 70,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Pendulums also change length as the temperature changes.",
+   "scene": 71,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The trouble with pendulum clocks and ordinary watches is that you have to keep remembering to wind them.",
+   "scene": 72,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Gravity doesn't figure in the workings at all.",
+   "scene": 74,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "In October 1927 the first quartz clock was described and built by Joseph W. Horton and",
+   "scene": 75,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Bell Telephone Laboratories",
+   "scene": 76,
+   "url": "https://americanhistory.si.edu/ontime/expanding/seconds.html",
+   "source": "Smithsonian National Museum of American History"
+  },
+  {
+   "claim": "developed a clock that kept time using the vibrations of a quartz crystal.",
+   "scene": 76,
+   "url": "https://americanhistory.si.edu/ontime/expanding/seconds.html",
+   "source": "Smithsonian National Museum of American History"
+  },
+  {
+   "claim": "Quartz clocks were more accurate than any mechanical timekeeper, gaining or losing only a second in three years.",
+   "scene": 77,
+   "url": "https://americanhistory.si.edu/ontime/expanding/seconds.html",
+   "source": "Smithsonian National Museum of American History"
+  },
+  {
+   "claim": "In December 1969, Seiko produced the world's first commercial quartz wristwatch",
+   "scene": 78,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "These first quartz watches were quite expensive and marketed as luxury watches.",
+   "scene": 79,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The first battery-powered quartz watches hit the American marketplace in the early 1970s.",
+   "scene": 80,
+   "url": "https://americanhistory.si.edu/ontime/expanding/seconds.html",
+   "source": "Smithsonian National Museum of American History"
+  },
+  {
+   "claim": "Quartz timepieces have dominated the wristwatch and domestic clock market since the 1980s.",
+   "scene": 81,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Since then, styles have diversified, prices have fallen, and quartz watches outsell mechanical ones by a huge margin.",
+   "scene": 82,
+   "url": "https://americanhistory.si.edu/ontime/expanding/seconds.html",
+   "source": "Smithsonian National Museum of American History"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
+}

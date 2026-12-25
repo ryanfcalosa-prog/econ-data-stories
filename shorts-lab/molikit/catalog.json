@@ -580,6 +580,102 @@
    },
    "custom": true
   },
+  "bk_bike": {
+   "desc": "Bicycle: a bike seen from behind, rolling down a road. mode ride (default): the bike stays upright with tiny side-to-side wobbles as the road stripes rush past. mode still: a parked bike with no one holding it slowly tips over and lands on its side. mode wobble: a close-up of the handlebars making small quick left-right corrections while the bike sways a little. mode slow: the road crawls by and the bike sways much more, the bars swinging wide to keep it up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_steer": {
+   "desc": "Bicycle: a bike seen from directly above. mode under (default): a red dot for the rider drifts to one side, the front wheel turns that way and the bike curves until its wheels are back under the dot. mode counter: to turn left, the front wheel flicks right for a moment, the bike leans left, then the bars swing left and the bike carves a left curve. mode line: a narrow straight painted line, with the bike tire track wiggling back and forth across it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_broom": {
+   "desc": "Bicycle: a tall broomstick balanced upright on the palm of a big hand; the stick starts to tip and the hand slides under it to catch it, back and forth.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_gyro": {
+   "desc": "Bicycle: the spinning front wheel. mode spin (default): a big front wheel spins fast with curved arrows; as the bike leans, the wheel swings to point into the lean. mode cancel: a small wheel spins one way while a matching disk beside it spins the other way, the two arrows cancelling. mode slow: the front wheel turning lazily, its arrows thin and faint.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_trail": {
+   "desc": "Bicycle: the front fork seen from the side. mode trail (default): a dashed line runs down the tilted steering axis and meets the ground ahead of where the tire touches; the gap between the two points glows. mode forward: a bike whose front wheel sticks out far ahead on a long fork rolls along, wobbles and crashes onto its side. mode hands: a bike rolls along with nobody holding the bars, which gently correct themselves.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_riderless": {
+   "desc": "Bicycle: a bike with no rider. mode coast (default): an empty bike coasts along the road on its own, upright. mode push: seen from behind, the empty bike gets a shove from the side, leans, its front wheel turns into the lean, and it straightens back upright. mode mass: the test bike with two small wheels; a blue dot marks the low weight of the front end and an orange dot the higher weight of the rear frame; the front dips first and swings into the fall. mode range: a speed gauge with a green band in the middle; the needle sweeps from slow to fast, and the bike wobbles outside the band and holds steady inside it, with the band figures from field a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_reverse": {
+   "desc": "Bicycle: the backwards-steering bike. mode gears (default): a close-up of the handlebars joined to the front fork by two crossed gears, so turning the bars left turns the wheel right, with arrows showing the opposite motions. mode learn: a bike seen from behind wobbling wildly while calendar pages flip past above it, month after month.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bk_history": {
+   "desc": "Bicycle: history. mode old (default): an old-fashioned bicycle from the late 1800s, drawn in sepia, rolling slowly past, with a big year from field a when given. mode paper: an open science journal with a bicycle diagram, pages fluttering, and equation squiggles appearing line by line.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "cd_burn": {
    "desc": "Candles: a candle cut open down the middle with its flame. A shallow pool of melted wax sits on top; yellow drops of liquid wax climb up the wick, turn into pale vapor at the top of the wick and stream into the flame. mode melt: the pool starts empty and spreads as the flame heats the top. mode heat: orange arcs of heat spread out from the flame and back down onto the wax, which keeps melting. mode start: a just-lit candle whose small flame flickers and gives off a little smoke before it settles.",
    "fields": {
@@ -3352,6 +3448,78 @@
     "chapter": "text",
     "title": "lines",
     "year": "text",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_watch": {
+   "desc": "Quartz: a watch. mode face (default): a big wristwatch with its red second hand jumping once a second. mode open: the back of the watch opened up, showing a round battery, a small chip, a tiny silver can holding the crystal, a coil motor and a row of gears, with a pulse of light running from battery to chip to motor. mode digital: a digital watch whose dark number segments change each second. mode wall: a round wall clock with its second hand ticking.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_crystal": {
+   "desc": "Quartz: the crystal itself. mode rock (default): a big clear six-sided quartz crystal glinting above a pile of sand grains. mode squeeze: two clamps squeeze a quartz crystal and a meter needle jumps while small yellow sparks of voltage appear on its faces. mode shake: wires carry a pulse of electricity to a crystal, which shivers back and forth in a blur. mode fork: a crystal cut into the shape of a tiny tuning fork, its two prongs vibrating so fast they blur. mode grow: a tank where a clear man-made crystal slowly grows bigger on a seed.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_count": {
+   "desc": "Quartz: counting the vibrations. mode chain (default): a row of small boxes left to right; a dense stream of dots pours into the first box, and each box lets out only every other dot, so the stream thins box by box until single dots leave the last one, one per second. mode number: a big number from field a pulses while tiny dots flicker past behind it. mode ear: a big ear beside a sound-wave strip; slow waves light up inside a green hearing band while a very fast wave runs above the band, out of reach.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_motor": {
+   "desc": "Quartz: turning pulses into motion. mode step (default): a coil of wire flashes with each pulse and a round magnet beside it snaps half a turn, once a second. mode gears: a train of gears, big and small, turns in small jumps, ending at a second hand that ticks forward.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_accuracy": {
+   "desc": "Quartz: how accurate. mode drift (default): two clocks side by side while calendar pages flip; one stays on time and the other slowly creeps ahead. mode temp: a thermometer rising and falling next to a wave that stretches when warm and squeezes when cool. mode pendulum: an old pendulum clock swinging, with a winding key turning and a gravity arrow that grows and shrinks slightly.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "qz_history": {
+   "desc": "Quartz: history. mode lab (default): a tall laboratory cabinet full of glowing tubes and dials, with a big year from field a. mode wrist: an early quartz wristwatch on a velvet stand under a spotlight, with a big year from field a. mode market: two stacks of watches growing side by side, the quartz stack shooting far above the mechanical one.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
     "mode": "text",
     "a": "text",
     "b": "text"

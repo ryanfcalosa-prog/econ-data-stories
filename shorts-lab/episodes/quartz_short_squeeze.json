@@ -1,0 +1,151 @@
+{
+ "title": "Squeeze Crystal",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Squeeze This Crystal and It Makes Electricity #shorts",
+  "description": "Your watch depends on it.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#watches"
+  ],
+  "tags": [
+   "how quartz watches work",
+   "quartz clock",
+   "piezoelectric",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "gem_stone",
+   "title": [
+    "SQUEEZE",
+    "A CRYSTAL"
+   ],
+   "narration": "Squeeze a quartz crystal, and it makes a tiny bit of electricity. Your watch depends on it.",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SQUEEZE",
+   "title": [
+    "A TINY",
+    "VOLTAGE"
+   ],
+   "mode": "squeeze",
+   "narration": "Explain that Stuff says squeezing a quartz crystal generates a tiny electric voltage.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "PIEZO",
+   "title": [
+    "PIEZO-",
+    "ELECTRIC"
+   ],
+   "narration": "HowStuffWorks calls it a fairly common phenomenon, and gives it a name: the piezoelectric effect.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "REVERSE",
+   "title": [
+    "VOLTAGE",
+    "MEANS BEND"
+   ],
+   "mode": "shake",
+   "narration": "It works backwards too. Apply a voltage, and HowStuffWorks says quartz will bend very slightly.",
+   "source": "HowStuffWorks",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "THE BEAT",
+   "title": [
+    "A PRECISE",
+    "BEAT"
+   ],
+   "mode": "fork",
+   "narration": "Explain that Stuff says that voltage makes the quartz vibrate at a precise frequency.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "SYNTHETIC",
+   "title": [
+    "GROWN",
+    "IN A LAB"
+   ],
+   "mode": "grow",
+   "narration": "Watches use synthetic quartz, A Moment of Science says, because it vibrates more steadily than natural quartz.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "TIMEKEEPING",
+   "title": [
+    "STEADY",
+    "TIME"
+   ],
+   "narration": "A Moment of Science says those steady vibrations are what allow a watch to keep time.",
+   "source": "Indiana Public Media, A Moment of Science",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "watch",
+   "title": [
+    "WHY THAT",
+    "NUMBER?"
+   ],
+   "narration": "So the crystal keeps the beat. But why does your watch count to such a strange number? The full video explains.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "That means if you squeeze a quartz crystal, it generates a tiny electric voltage.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This is a fairly common phenomenon called the Piezoelectric effect.",
+   "scene": 3,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "if a voltage is applied, quartz will bend or change its shape very slightly.",
+   "scene": 4,
+   "url": "https://electronics.howstuffworks.com/gadgets/clocks-watches/quartz-watch.htm",
+   "source": "HowStuffWorks"
+  },
+  {
+   "claim": "if you apply a voltage to a piece of quartz, it vibrates at a precise frequency",
+   "scene": 5,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "The quartz used in watches is actually synthetic, because it vibrates more steadily than natural quartz.",
+   "scene": 6,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  },
+  {
+   "claim": "The steady vibrations are what allow a watch to keep time.",
+   "scene": 7,
+   "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/keeping-time-with-quartz",
+   "source": "Indiana Public Media, A Moment of Science"
+  }
+ ],
+ "music": "mystery"
+}

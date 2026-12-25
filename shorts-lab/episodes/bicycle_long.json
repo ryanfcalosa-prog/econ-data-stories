@@ -1,0 +1,1312 @@
+{
+ "title": "Bicycles",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "A Bicycle Can't Stand Up. So Why Doesn't It Fall When It Moves?",
+  "description": "Always falling, steering into it, why speed helps, countersteering, the riderless bike, gyroscopes, trail, and the backwards bike.",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#howitworks"
+  ],
+  "tags": [
+   "why bikes stay up",
+   "bicycle",
+   "physics",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "bicycle",
+   "title": [
+    "WHY DOESN'T",
+    "IT FALL?"
+   ],
+   "narration": "A bicycle can't stand up on its own. Yet once it's rolling, it stays up.",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "PARKED",
+    "AND FALLING"
+   ],
+   "mode": "still",
+   "narration": "Let go of a parked bike and it tips. Scientific American says stability is missing when stationary.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "ROLLING",
+    "AND UPRIGHT"
+   ],
+   "narration": "Give it some speed, though, and the same two thin wheels somehow keep it upright.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_history",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "AN OLD",
+    "PUZZLE"
+   ],
+   "narration": "People have puzzled over this a long time. Cornell says scientists have tried since the 19th century.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "THE USUAL",
+    "STORY"
+   ],
+   "narration": "You may have heard it's all about the spinning wheels acting like a gyroscope.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "THE FORK",
+    "ANGLE"
+   ],
+   "narration": "Or that it's the angle of the front fork. Both help, but neither is the whole answer.",
+   "source": "Scientific American / Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STILL VS MOVING",
+   "title": [
+    "IT'S ABOUT",
+    "STEERING"
+   ],
+   "narration": "The real story is mostly about steering, and it starts with a strange idea.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "ALWAYS",
+    "FALLING"
+   ],
+   "mode": "wobble",
+   "narration": "MIT puts it bluntly: a moving bike is always falling, and steering prevents or delays the impact.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "NEVER",
+    "PERFECT"
+   ],
+   "narration": "That sounds alarming, but it's true. A bike is never perfectly balanced, even on a smooth road.",
+   "source": "MIT School of Engineering / University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_broom",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "A BROOM",
+    "IN YOUR HAND"
+   ],
+   "narration": "MIT suggests a picture to explain it: imagine a broomstick balanced in the palm of your hand.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "IT TIPS",
+    "OVER"
+   ],
+   "mode": "still",
+   "narration": "On its own, the broom tips over, just like a parked bike does.",
+   "source": "MIT School of Engineering / Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_broom",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "HAND",
+    "UNDER IT"
+   ],
+   "narration": "But whichever way the broom starts to fall, your hand stays under it and keeps it up.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "STEER",
+    "UNDER IT"
+   ],
+   "narration": "A bike works the same way. MIT's David Gordon Wilson says you can steer under the fall.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "ALWAYS FALLING",
+   "title": [
+    "WHEELS",
+    "AS HANDS"
+   ],
+   "mode": "wobble",
+   "narration": "Your wheels play the part of the hand, moving under the bike whenever it starts to tip.",
+   "source": "MIT School of Engineering / University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "MASS OVER",
+    "WHEELS"
+   ],
+   "narration": "A bike stays upright, Wikipedia says, when steered to keep its center of mass over its wheels.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "YOUR",
+    "BALANCE POINT"
+   ],
+   "narration": "Think of center of mass as your balance point. Keep wheels under it and you stay up.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "FALL RIGHT,",
+    "STEER RIGHT"
+   ],
+   "narration": "Cambridge's writer explains: if you're falling right, you subconsciously steer right, so your wheels move underneath you.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "AND STEER",
+    "BACK"
+   ],
+   "mode": "wobble",
+   "narration": "Then, without thinking, Cambridge says, you steer back again to stay on your path.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "TINY",
+    "CORRECTIONS"
+   ],
+   "mode": "line",
+   "narration": "Those tiny moves never stop. Cambridge says you're always making tiny corrections while riding.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "TURN INTO",
+    "THE FALL"
+   ],
+   "narration": "MIT agrees: if the bike starts to slope, you turn toward the fall and stay vertical.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "NO STRAIGHT",
+    "LINES"
+   ],
+   "mode": "line",
+   "narration": "That's why Cambridge says it's virtually impossible to ride along a narrow straight line.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_broom",
+   "chapter": "STEER INTO IT",
+   "title": [
+    "THE BROOM",
+    "AGAIN"
+   ],
+   "narration": "It's the broom trick again. Your steering keeps sliding the bike's base back under its weight.",
+   "source": "MIT School of Engineering / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "question",
+   "object": "bicycle",
+   "title": [
+    "WHY DOES",
+    "SPEED HELP?"
+   ],
+   "narration": "So why does speed make all the difference between wobbling around and gliding along smoothly?",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "FASTER",
+    "IS EASIER"
+   ],
+   "narration": "Wikipedia notes that it's usually easier to keep your balance at high speeds.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "BIGGER",
+    "SWINGS"
+   ],
+   "mode": "slow",
+   "narration": "At low speeds, it says, larger steering angles are needed for the same result.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "SMALL",
+    "TURNS"
+   ],
+   "narration": "When the bike moves fast, a small turn of the bars shifts the wheels sideways quickly.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "WIDE",
+    "TURNS"
+   ],
+   "mode": "slow",
+   "narration": "Crawl along slowly and you have to swing the handlebars much wider to catch the same lean.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "A FULL",
+    "STOP"
+   ],
+   "mode": "still",
+   "narration": "At a full stop, steering can't move the wheels under you, so nothing catches the fall.",
+   "source": "Scientific American / MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_broom",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "HAND",
+    "GLUED"
+   ],
+   "narration": "It's like trying to balance that broom while your hand is glued in place.",
+   "source": "MIT School of Engineering / Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "SPEED HELPS",
+   "title": [
+    "NOT",
+    "MAGIC"
+   ],
+   "narration": "So speed doesn't hold a bike up by magic. It makes small steering fixes enough.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "A STRANGE",
+    "TWIST"
+   ],
+   "narration": "Steering for balance has a strange side effect when you want to turn.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "THE WRONG",
+    "WAY FIRST"
+   ],
+   "mode": "counter",
+   "narration": "To start a turn, Wikipedia says, a bike must momentarily steer in the opposite direction.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "COUNTER",
+    "STEERING"
+   ],
+   "mode": "wobble",
+   "narration": "That brief flick lets the bike lean into the turn. It's often called countersteering.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "RIGHT TO",
+    "GO LEFT"
+   ],
+   "narration": "So to curve left, you flick the bars a little right first, and the bike leans left.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "WITHOUT",
+    "NOTICING"
+   ],
+   "narration": "Most riders do this without ever noticing. It's part of the steering you learned as a kid.",
+   "source": "Wikipedia / University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "TURNING LEFT",
+   "title": [
+    "A QUICK",
+    "FLICK"
+   ],
+   "mode": "counter",
+   "narration": "Watch from above and you'd see the front wheel flick one way, then carve the other.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "NOBODY",
+    "ON BOARD"
+   ],
+   "narration": "Here's the surprising part. A bike with nobody on it can balance itself, for a while.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_history",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "THE MATH",
+    "SAID SO"
+   ],
+   "mode": "paper",
+   "narration": "Wikipedia says that by the end of the 19th century, rigid-body math had shown this.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "THE RIGHT",
+    "SPEED"
+   ],
+   "narration": "Some safety bicycles, it says, could balance themselves if moving at the right speed.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "A SPEED",
+    "WINDOW"
+   ],
+   "mode": "range",
+   "a": "12-18 mph",
+   "narration": "For one example bike Wikipedia analyzes, that self-stable range is 12 to 18 mph.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "A LIMITED",
+    "RANGE"
+   ],
+   "narration": "Scientific American says bikes have a limited range of self-stable speeds where they can regain balance.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "TURNS INTO",
+    "THE FALL"
+   ],
+   "mode": "push",
+   "narration": "Shove one sideways inside that range, and Scientific American says its front wheel turns into the fall.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "STEERING",
+    "ITSELF"
+   ],
+   "narration": "That's exactly what a rider does. The bike is steering itself under its own weight.",
+   "source": "Scientific American / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "TOO",
+    "SLOW"
+   ],
+   "mode": "range",
+   "narration": "Too slow, and the bike can't steer itself back in time. It just falls.",
+   "source": "Scientific American / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NOBODY RIDING",
+   "title": [
+    "NO RIDER,",
+    "NO BRAIN"
+   ],
+   "narration": "So how does a bike with no brain know which way to steer? Enter the old theories.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "THE",
+    "GYROSCOPE"
+   ],
+   "narration": "For years, Cornell says, the common explanation was the gyroscopic effect of the spinning front wheel.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_history",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "A SPINNING",
+    "WHEEL"
+   ],
+   "narration": "Scientific American says two early scientists argued the wheel's angular momentum keeps a bike stable.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "STEER INTO",
+    "THE LEAN"
+   ],
+   "narration": "When a bike leans, Cornell says, the gyroscopic effect tends to steer the handlebars toward the lean.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "HELPING",
+    "STEER"
+   ],
+   "mode": "push",
+   "narration": "Wikipedia says its main role is to help steer the front wheel into a lean.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "NO",
+    "RESISTANCE"
+   ],
+   "mode": "still",
+   "narration": "But it doesn't hold the bike up by itself. Wikipedia says gyroscopic forces don't resist tipping.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "TOO",
+    "SLOW"
+   ],
+   "mode": "slow",
+   "narration": "Cambridge's writer says at a leisurely speed, the wheels don't spin quickly enough to matter much.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "CANCELLED",
+    "OUT"
+   ],
+   "mode": "cancel",
+   "narration": "Add a wheel spinning backward, Cambridge says, and it cancels out the front wheel's gyroscopic effect.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE SPINNING WHEEL",
+   "title": [
+    "STILL",
+    "DEBATED"
+   ],
+   "narration": "MIT notes the debate goes on: many claim gyroscopic action explains bike steering, and others dispute it.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "THE TRAIL",
+   "title": [
+    "MEET",
+    "THE TRAIL"
+   ],
+   "mode": "hands",
+   "narration": "The other classic explanation is called trail. It's hiding in the shape of the front fork.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "THE TRAIL",
+   "title": [
+    "BEHIND",
+    "THE AXIS"
+   ],
+   "narration": "It's how far the tire's ground contact trails behind where the steering axis meets the ground.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "THE TRAIL",
+   "title": [
+    "IT STEERS",
+    "ITSELF"
+   ],
+   "mode": "hands",
+   "narration": "On a regular bike, MIT says, a one- or two-inch trail is substantial, so it steers itself.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "THE TRAIL",
+   "title": [
+    "A LEVER",
+    "ARM"
+   ],
+   "narration": "Cornell explains that trail gives the ground's push on the front wheel a lever arm.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "THE TRAIL",
+   "title": [
+    "LIKE A",
+    "CASTER"
+   ],
+   "narration": "When the bike leans, that lever helps swing the front wheel toward the lean, like a caster.",
+   "source": "Cornell Chronicle / Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "THE TRAIL",
+   "title": [
+    "LOOK,",
+    "NO HANDS"
+   ],
+   "mode": "hands",
+   "narration": "MIT says that's one reason you don't always have to hold the handlebars.",
+   "source": "MIT School of Engineering",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "THE TRAIL",
+   "title": [
+    "LEAN",
+    "MEANS STEER"
+   ],
+   "narration": "Scientific American says both the gyroscope and trail couple the bike's steering to its leaning.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_history",
+   "chapter": "A TEST CRASH",
+   "title": [
+    "BUILDING",
+    "ODD BIKES"
+   ],
+   "a": "1970",
+   "narration": "In 1970, Wikipedia says, a researcher named David Jones tested these ideas by building strange bikes.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "A TEST CRASH",
+   "title": [
+    "NOT",
+    "NECESSARY"
+   ],
+   "mode": "cancel",
+   "narration": "He published in Physics Today that gyroscopic effects aren't necessary for a person to balance a bike.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "A TEST CRASH",
+   "title": [
+    "WHEEL",
+    "MOVED FORWARD"
+   ],
+   "mode": "forward",
+   "narration": "To show trail matters, he built a bike with its front wheel extended forward by four inches.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "A TEST CRASH",
+   "title": [
+    "CRASH!",
+    ""
+   ],
+   "mode": "still",
+   "narration": "Released at speed, Scientific American says, that bike crashed gratifyingly to the ground.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "A TEST CRASH",
+   "title": [
+    "NO TRAIL,",
+    "NO LUCK"
+   ],
+   "narration": "Moving the wheel forward wiped out the trail, and with it, the bike's self-steering.",
+   "source": "Scientific American / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_history",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "A NEW",
+    "STUDY"
+   ],
+   "mode": "paper",
+   "narration": "Then researchers published a new study in the journal Science, the Cornell Chronicle reports.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "TWO SMALL",
+    "WHEELS"
+   ],
+   "mode": "mass",
+   "narration": "They built a bike with two small wheels, each matched with a disk spinning the other way.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_gyro",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "NO GYRO",
+    "NO TRAIL"
+   ],
+   "mode": "cancel",
+   "narration": "Those counter-rotating disks cancel the gyro effect. The bike was also built with no trail.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "IT STILL",
+    "BALANCES"
+   ],
+   "narration": "Yet Cornell says it still coasts and balances successfully, as long as it's going fast enough.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "BACK",
+    "UPRIGHT"
+   ],
+   "mode": "push",
+   "narration": "Knock it to one side, Cornell says, and it straightens itself back upright on its own.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "BARS INTO",
+    "THE FALL"
+   ],
+   "narration": "Cornell says the riderless bike turns its handlebars in the direction of a fall.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "WHERE THE",
+    "WEIGHT IS"
+   ],
+   "mode": "mass",
+   "narration": "The cause: the front steering assembly's center of mass sits lower than the rear frame's.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "FRONT",
+    "FALLS FIRST"
+   ],
+   "mode": "push",
+   "narration": "So the front tends to fall faster, Cornell says, and that turns it toward the fall.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "WEIGHT UP",
+    "FRONT"
+   ],
+   "mode": "mass",
+   "narration": "Scientific American adds that the test bike's front mass sits forward of its steering axis.",
+   "source": "Scientific American",
+   "bg": "city"
+  },
+  {
+   "template": "bk_trail",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "NEITHER",
+    "NEEDED"
+   ],
+   "narration": "The lesson, Cornell says: neither gyro nor trail effects are needed for a bike to stabilize itself.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO TRICKS NEEDED",
+   "title": [
+    "IT ALL",
+    "ADDS UP"
+   ],
+   "narration": "That doesn't mean gyroscopes and trail do nothing. They help, but the weight layout matters too.",
+   "source": "Scientific American / Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "A BACKWARDS",
+    "BIKE"
+   ],
+   "mode": "wobble",
+   "narration": "Want proof that riding is mostly steering? Try a bike that steers backwards.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_reverse",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "REVERSE",
+    "GEARS"
+   ],
+   "narration": "Cambridge's writer says clowns and street performers ride bikes that have reverse-geared steering.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "INSTINCTS",
+    "BACKFIRE"
+   ],
+   "mode": "slow",
+   "narration": "Turn the bars left and the wheel goes right, so steering into a fall backfires.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_reverse",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "MONTHS OF",
+    "PRACTICE"
+   ],
+   "mode": "learn",
+   "narration": "It takes months of practice to learn to ride a bike like this, Cambridge says.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "LEARNED,",
+    "NOT BORN"
+   ],
+   "mode": "wobble",
+   "narration": "That's because, as Cambridge puts it, you learn to ride just as you learn to walk.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "BACKWARDS BIKES",
+   "title": [
+    "NO THINKING",
+    "NEEDED"
+   ],
+   "mode": "line",
+   "narration": "Ride a normal bike and those tiny steering moves happen without you ever thinking about them.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ALWAYS",
+    "CATCHING"
+   ],
+   "narration": "So here's the answer. A moving bike is always starting to fall, and steering keeps catching it.",
+   "source": "MIT School of Engineering / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "THE ANSWER",
+   "title": [
+    "WHEELS",
+    "UNDER YOU"
+   ],
+   "mode": "wobble",
+   "narration": "You steer into each fall to put the wheels back under your weight, mostly without thinking.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SPEED",
+    "HELPS"
+   ],
+   "narration": "Speed makes those corrections small and quick. That's why rolling is easier than crawling.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE BIKE",
+    "HELPS TOO"
+   ],
+   "mode": "push",
+   "narration": "Even an empty bike can steer itself into a fall, thanks to how its weight is arranged.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "bicycle",
+   "title": [
+    "NO HANDS?",
+    ""
+   ],
+   "narration": "Here's one for you. Can you ride with no hands? Tell us in the comments.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Of course, that stability is missing when the bicycle is stationary.",
+   "scene": 2,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "it is usually easier to maintain balance at high speeds.",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Scientists and engineers have been trying to explain bicycle self-stability ever since the 19th century.",
+   "scene": 4,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "Bicycles are stable because of the gyroscopic effect of the spinning front wheel",
+   "scene": 5,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "Both features act to couple the bicycle's steering to its leaning.",
+   "scene": 6,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "neither gyro nor trail effects are needed for self-stability.",
+   "scene": 6,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "a bike stays upright when it is steered to keep its center of mass over its wheels",
+   "scene": 7,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "A moving bike is always falling, steering prevents (or delays) impact",
+   "scene": 8,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "When riding, you\u2019re always making tiny corrections.",
+   "scene": 9,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "Imagine a broomstick balanced in your palm, he suggests.",
+   "scene": 10,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "Whichever way the broomstick starts to fall, your hand stays under the fall and keeps it upright.",
+   "scene": 11,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "steer under the fall",
+   "scene": 13,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "If you are falling to the right, then you subconsciously steer a bit to the right so that your wheels move underneath you.",
+   "scene": 14,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "Then, without thinking, you steer back again to stay on the path.",
+   "scene": 18,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "if it begins to slope, you automatically turn in the direction of the fall and your bike stays vertical.",
+   "scene": 20,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "It\u2019s virtually impossible to ride along a narrow straight line",
+   "scene": 21,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "larger steering angles are required to achieve the same results in the same amount of time.",
+   "scene": 25,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "momentarily steer in the opposite direction",
+   "scene": 31,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "often referred to as countersteering",
+   "scene": 33,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The simple truth is that you have to learn how to ride, just as you must learn how to walk.",
+   "scene": 35,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "had shown with rigid-body dynamics that some safety bicycles could actually balance themselves if moving at the right speed.",
+   "scene": 37,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "the self-stable range is 5.3\u20138.0 m/s (12\u201318 mph).",
+   "scene": 40,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "have a limited range of self-stable velocities within which they are able to regain their balance.",
+   "scene": 41,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "If a bicycle starts to tip over, its front wheel turns into the fall.",
+   "scene": 42,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "Klein and Sommerfeld advanced the theory that angular momentum from the gyroscopic front wheel keeps the bicycle stable.",
+   "scene": 47,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "the gyroscopic effect tends to steer the handlebars in the direction of the lean.",
+   "scene": 48,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "The role of the gyroscopic effect in most bike designs is to help steer the front wheel into the direction of a lean.",
+   "scene": 49,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "Hence gyroscopic forces do not provide any resistance to tipping.",
+   "scene": 50,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "at a leisurely riding speed they don\u2019t spin quickly enough.",
+   "scene": 51,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "Essentially, the backward spinning wheel cancels out the gyroscopic effect of the front wheel",
+   "scene": 52,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "Many mechanicians claim gyroscopic action best explains bicycle steering dynamics; others dispute that premise.",
+   "scene": 53,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "This \"trail\" gives the force of the ground on the front wheel a lever arm.",
+   "scene": 54,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "the distance by which the front wheel ground contact point trails behind the steering axis ground contact point",
+   "scene": 55,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The one- or two-inch trail on a regular bike is quite substantial, so it steers itself,",
+   "scene": 56,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "that's one reason you don't always have to hold the handlebars.",
+   "scene": 59,
+   "url": "https://engineering.mit.edu/ask-an-engineer/why-is-a-bicycle-easier-to-control-when-its-moving",
+   "source": "MIT School of Engineering"
+  },
+  {
+   "claim": "In 1970, David E. H. Jones published an article in Physics Today showing that gyroscopic effects are not necessary",
+   "scene": 61,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "with its front wheel extended forward by four inches to demonstrate his finding.",
+   "scene": 63,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "crashed gratifyingly to the ground when released at speed.",
+   "scene": 64,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "published in the April 15 issue of the journal Science",
+   "scene": 66,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "two small wheels, each matched with a counter-rotating disk to eliminate the gyro effects",
+   "scene": 67,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "the experimental bike still coasts and balances successfully if it is going fast enough.",
+   "scene": 69,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "it straightens itself back upright",
+   "scene": 70,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "the riderless bike turns the handlebars in the direction of a fall.",
+   "scene": 71,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "The cause is that the center of mass of the front steering assembly of the test bike is lower than that of the rear frame.",
+   "scene": 72,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "tends to fall faster, and this causes it to turn in the direction of the fall.",
+   "scene": 73,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "The bicycle's front mass is concentrated forward of its steering axis.",
+   "scene": 74,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "Clowns and street performers ride bikes with reverse-geared steering.",
+   "scene": 77,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "It takes months of practice to learn how to ride a bike like this",
+   "scene": 80,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
+}

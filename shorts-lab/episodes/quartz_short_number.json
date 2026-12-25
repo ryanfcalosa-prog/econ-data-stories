@@ -1,0 +1,145 @@
+{
+ "title": "Why 32768",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Your Watch Counts to 32,768 Every Second #shorts",
+  "description": "It is a power of two.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#watches"
+  ],
+  "tags": [
+   "how quartz watches work",
+   "quartz clock",
+   "piezoelectric",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "watch",
+   "title": [
+    "WHY",
+    "32,768?"
+   ],
+   "narration": "Your watch is quietly counting to 32,768 every single second, and there's a clever reason why.",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_crystal",
+   "chapter": "THE BEAT",
+   "title": [
+    "32,768",
+    "A SECOND"
+   ],
+   "mode": "fork",
+   "narration": "Explain that Stuff says a watch's quartz crystal vibrates exactly 32,768 times each second.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "SILENT",
+   "title": [
+    "TOO HIGH",
+    "TO HEAR"
+   ],
+   "mode": "ear",
+   "narration": "Wikipedia says that rate is just high enough to exceed the human hearing range, so it's silent.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "POWER OF TWO",
+   "title": [
+    "EASY",
+    "TO DIVIDE"
+   ],
+   "mode": "number",
+   "a": "32,768",
+   "narration": "It's also a power of two, which makes it easy for a chip to divide.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_count",
+   "chapter": "HALVING",
+   "title": [
+    "HALVE IT",
+    "15 TIMES"
+   ],
+   "narration": "Wikipedia describes a chain of 15 flip-flops, each one halving the beat before it.",
+   "source": "Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_motor",
+   "chapter": "ONE PULSE",
+   "title": [
+    "ONE",
+    "PER SECOND"
+   ],
+   "narration": "After 15 halvings, Explain that Stuff says, you get regular electric pulses, one per second.",
+   "source": "Explain that Stuff / Wikipedia",
+   "bg": "living_room"
+  },
+  {
+   "template": "qz_watch",
+   "chapter": "THE TICK",
+   "title": [
+    "ONE",
+    "TICK"
+   ],
+   "narration": "Each pulse moves the second hand one tick. That's the whole trick behind the number.",
+   "source": "Explain that Stuff",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "watch",
+   "title": [
+    "WHY DOES",
+    "SQUEEZING WORK?"
+   ],
+   "narration": "So the count keeps time. But why does squeezing a crystal make electricity at all? The full video explains.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The quartz crystal oscillates (vibrates back and forth) at a precise frequency: exactly 32768 times each second.",
+   "scene": 2,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "This frequency is a power of two (32768 = 215), just high enough to exceed the human hearing range",
+   "scene": 3,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "through a chain of 15 flip-flops",
+   "scene": 5,
+   "url": "https://en.wikipedia.org/wiki/Quartz_clock",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "The circuit counts the number of vibrations and uses them to generate regular electric pulses, one per second.",
+   "scene": 6,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  },
+  {
+   "claim": "Electric stepping motor turns gears.",
+   "scene": 7,
+   "url": "https://www.explainthatstuff.com/quartzclockwatch.html",
+   "source": "Explain that Stuff"
+  }
+ ],
+ "music": "mystery"
+}

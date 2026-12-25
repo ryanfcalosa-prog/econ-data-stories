@@ -1,0 +1,145 @@
+{
+ "title": "Backwards Bike",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why Almost Nobody Can Ride This Bike #shorts",
+  "description": "It steers backwards.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#physics"
+  ],
+  "tags": [
+   "why bikes stay up",
+   "bicycle",
+   "physics",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "bicycle",
+   "title": [
+    "THE BACKWARDS",
+    "BIKE"
+   ],
+   "narration": "Clowns and street performers ride bikes that steer backwards, and almost nobody else can.",
+   "bg": "city"
+  },
+  {
+   "template": "bk_reverse",
+   "chapter": "REVERSED",
+   "title": [
+    "BARS AND",
+    "WHEEL SWAPPED"
+   ],
+   "narration": "Cambridge's writer says these bikes have reverse-geared steering: turn the bars left, the wheel goes right.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "THE INSTINCT",
+   "title": [
+    "FALL RIGHT,",
+    "STEER RIGHT"
+   ],
+   "narration": "Normally, if you're falling right, you subconsciously steer right to get your wheels underneath you.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "BACKFIRE",
+   "title": [
+    "WRONG",
+    "WAY"
+   ],
+   "mode": "slow",
+   "narration": "On the backwards bike, that same instinct steers the wheels the wrong way, making it worse.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "TINY MOVES",
+   "title": [
+    "NONSTOP",
+    "FIXES"
+   ],
+   "mode": "wobble",
+   "narration": "And Cambridge says you're always making tiny corrections, so the mistakes pile up fast.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_reverse",
+   "chapter": "PRACTICE",
+   "title": [
+    "MONTHS OF",
+    "PRACTICE"
+   ],
+   "mode": "learn",
+   "narration": "It takes months of practice to learn to ride a bike like this, Cambridge says.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "LEARNED",
+   "title": [
+    "A LEARNED",
+    "SKILL"
+   ],
+   "mode": "line",
+   "narration": "Because riding is a skill you learn, just like walking, not something the bike does for you.",
+   "source": "University of Cambridge",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "bicycle",
+   "title": [
+    "NOBODY",
+    "ON IT?"
+   ],
+   "narration": "So your brain fights the backwards bike. But how can a bike with nobody on it balance itself? The full video explains.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Clowns and street performers ride bikes with reverse-geared steering.",
+   "scene": 2,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "If you are falling to the right, then you subconsciously steer a bit to the right so that your wheels move underneath you.",
+   "scene": 3,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "When riding, you\u2019re always making tiny corrections.",
+   "scene": 5,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "It takes months of practice to learn how to ride a bike like this",
+   "scene": 6,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  },
+  {
+   "claim": "The simple truth is that you have to learn how to ride, just as you must learn how to walk.",
+   "scene": 7,
+   "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
+   "source": "University of Cambridge"
+  }
+ ],
+ "music": "mallet"
+}

@@ -1,0 +1,164 @@
+{
+ "title": "No Rider",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "This Bike Balances With Nobody On It #shorts",
+  "description": "It steers itself into the fall.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#physics"
+  ],
+  "tags": [
+   "why bikes stay up",
+   "bicycle",
+   "physics",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "bicycle",
+   "title": [
+    "NO RIDER",
+    "NEEDED"
+   ],
+   "narration": "A bicycle with nobody on it can balance itself, if it's moving fast enough.",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "NO RIDER",
+   "title": [
+    "IT JUST",
+    "COASTS"
+   ],
+   "narration": "Cornell says a riderless test bike coasts and balances successfully if it's going fast enough.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "A SHOVE",
+   "title": [
+    "BACK",
+    "UPRIGHT"
+   ],
+   "mode": "push",
+   "narration": "Knock it to one side, and Cornell says it straightens itself back upright.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_steer",
+   "chapter": "STEERING",
+   "title": [
+    "INTO THE",
+    "FALL"
+   ],
+   "narration": "The trick is steering. The riderless bike turns its handlebars in the direction of a fall.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "THE WEIGHT",
+   "title": [
+    "FRONT",
+    "FALLS FIRST"
+   ],
+   "mode": "mass",
+   "narration": "Its front end's center of mass sits lower than the rear frame's, so the front falls faster.",
+   "source": "Cornell Chronicle",
+   "bg": "city"
+  },
+  {
+   "template": "bk_riderless",
+   "chapter": "THE SPEED",
+   "title": [
+    "A SPEED",
+    "WINDOW"
+   ],
+   "mode": "range",
+   "a": "12-18 mph",
+   "narration": "It only works in a speed window. For one example bike, Wikipedia gives 12 to 18 mph.",
+   "source": "Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "bk_bike",
+   "chapter": "TOO SLOW",
+   "title": [
+    "IT",
+    "TIPS"
+   ],
+   "mode": "still",
+   "narration": "Below that, the bike can't steer itself back in time, and it simply tips over.",
+   "source": "Scientific American / Wikipedia",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "bicycle",
+   "title": [
+    "WHY NOT",
+    "STRAIGHT?"
+   ],
+   "narration": "So a moving bike steers itself. But why can't you ride along a perfectly straight line? The full video explains.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "the experimental bike still coasts and balances successfully if it is going fast enough.",
+   "scene": 2,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "it straightens itself back upright",
+   "scene": 3,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "the riderless bike turns the handlebars in the direction of a fall.",
+   "scene": 4,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "The cause is that the center of mass of the front steering assembly of the test bike is lower than that of the rear frame.",
+   "scene": 5,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "tends to fall faster, and this causes it to turn in the direction of the fall.",
+   "scene": 5,
+   "url": "https://news.cornell.edu/node/270218",
+   "source": "Cornell Chronicle"
+  },
+  {
+   "claim": "the self-stable range is 5.3\u20138.0 m/s (12\u201318 mph).",
+   "scene": 6,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  },
+  {
+   "claim": "have a limited range of self-stable velocities within which they are able to regain their balance.",
+   "scene": 7,
+   "url": "https://www.scientificamerican.com/article/self-stable-bike/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "larger steering angles are required to achieve the same results in the same amount of time.",
+   "scene": 7,
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+   "source": "Wikipedia"
+  }
+ ],
+ "music": "mallet"
+}

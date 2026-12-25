@@ -1,0 +1,52 @@
+{
+ "kind": "youtube#video",
+ "etag": "YHAY1xdQaJhaJ0_Tckq_Wdjc4vk",
+ "id": "mhXb-U9DpEg",
+ "snippet": {
+  "publishedAt": "2026-12-22T08:20:15Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Biggest CO2 Cuts While the Economy Grew #Shorts",
+  "description": "Full video: https://youtu.be/vIoHM8FH6oM\n\nData: Global Carbon Budget and Maddison Project Database 2023, via Our World in Data.\nNarration is AI-generated; every figure comes from the public sources above.\n\n#Shorts #co2 #climate #economics #data",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/mhXb-U9DpEg/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/mhXb-U9DpEg/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/mhXb-U9DpEg/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/mhXb-U9DpEg/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/mhXb-U9DpEg/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Biggest CO2 Cuts While the Economy Grew #Shorts",
+   "description": "Full video: https://youtu.be/vIoHM8FH6oM\n\nData: Global Carbon Budget and Maddison Project Database 2023, via Our World in Data.\nNarration is AI-generated; every figure comes from the public sources above.\n\n#Shorts #co2 #climate #economics #data"
+  }
+ },
+ "localizations": {
+  "en": {
+   "title": "Biggest CO2 Cuts While the Economy Grew #Shorts",
+   "description": "Full video: https://youtu.be/vIoHM8FH6oM\n\nData: Global Carbon Budget and Maddison Project Database 2023, via Our World in Data.\nNarration is AI-generated; every figure comes from the public sources above.\n\n#Shorts #co2 #climate #economics #data"
+  }
+ }
+}

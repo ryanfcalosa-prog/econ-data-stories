@@ -1,0 +1,65 @@
+{
+ "kind": "youtube#video",
+ "etag": "9B4nXsnaG4G-ZbJo1peQJNnZKrM",
+ "id": "oZpdr4lRkgs",
+ "snippet": {
+  "publishedAt": "2026-12-25T08:31:19Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "The biggest remittance increases #Shorts",
+  "description": "The biggest remittance increases\nFull video: https://youtu.be/Ku62nvaw4JE\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i9.ytimg.com/vi/oZpdr4lRkgs/default.jpg?sqp=CMC1udkG&rs=AOn4CLAqcG5L8HpGIFqkEkV0Z2j3bfJLKA",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i9.ytimg.com/vi/oZpdr4lRkgs/mqdefault.jpg?sqp=CMC1udkG&rs=AOn4CLBuNW621n-hZBfmRnlNe94D2jszTw",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i9.ytimg.com/vi/oZpdr4lRkgs/hqdefault.jpg?sqp=CMC1udkG&rs=AOn4CLAyd3iis1ZAHEdkQt2iOZP6XMC0iA",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i9.ytimg.com/vi/oZpdr4lRkgs/sddefault.jpg?sqp=CMC1udkG&rs=AOn4CLBXZLYIHVHWB8IUwZobjrUC6mxNaA",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i9.ytimg.com/vi/oZpdr4lRkgs/maxresdefault.jpg?sqp=CMC1udkG&rs=AOn4CLBaeZG2eSA3bJzQYqH8qzcdOtKA0g",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "data story",
+   "economics explained",
+   "el salvador",
+   "guatemala",
+   "honduras",
+   "migrant workers",
+   "money sent home",
+   "remittances",
+   "then vs now",
+   "world bank data"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "The biggest remittance increases #Shorts",
+   "description": "The biggest remittance increases\nFull video: https://youtu.be/Ku62nvaw4JE\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "The biggest remittance increases #Shorts",
+   "description": "The biggest remittance increases\nFull video: https://youtu.be/Ku62nvaw4JE\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

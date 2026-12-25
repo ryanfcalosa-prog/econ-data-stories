@@ -1,0 +1,65 @@
+{
+ "kind": "youtube#video",
+ "etag": "uLtDRRYyr67edwZst-NEgMiUiXg",
+ "id": "Yo_7CLLcB9k",
+ "snippet": {
+  "publishedAt": "2026-12-24T19:42:05Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "US exports vs the typical country #Shorts",
+  "description": "US exports vs the typical country\nFull video: https://youtu.be/Vyr8maLxyHY\n\nData: Our World in Data · World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/Yo_7CLLcB9k/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/Yo_7CLLcB9k/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/Yo_7CLLcB9k/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/Yo_7CLLcB9k/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/Yo_7CLLcB9k/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "america in data",
+   "data story",
+   "economics explained",
+   "gdp per person",
+   "manufacturing",
+   "median country",
+   "united states",
+   "us vs world",
+   "usa economy",
+   "world bank data"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "US exports vs the typical country #Shorts",
+   "description": "US exports vs the typical country\nFull video: https://youtu.be/Vyr8maLxyHY\n\nData: Our World in Data · World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "US exports vs the typical country #Shorts",
+   "description": "US exports vs the typical country\nFull video: https://youtu.be/Vyr8maLxyHY\n\nData: Our World in Data · World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

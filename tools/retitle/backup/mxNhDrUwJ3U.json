@@ -1,0 +1,65 @@
+{
+ "kind": "youtube#video",
+ "etag": "MK7nAZuuPGZtbf8pvjXUOGOWYA8",
+ "id": "mxNhDrUwJ3U",
+ "snippet": {
+  "publishedAt": "2026-12-24T09:16:13Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "How the rankings split #Shorts",
+  "description": "How the rankings split\nFull video: https://youtu.be/-kn8JYii_40\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i9.ytimg.com/vi/mxNhDrUwJ3U/default.jpg?sqp=CMC1udkG&rs=AOn4CLC18vm5HOgKHOlm6sVN0Qxqbb2aMA",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i9.ytimg.com/vi/mxNhDrUwJ3U/mqdefault.jpg?sqp=CMC1udkG&rs=AOn4CLCSztKGE8t8PDeqteNhvYuN20-BHw",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i9.ytimg.com/vi/mxNhDrUwJ3U/hqdefault.jpg?sqp=CMC1udkG&rs=AOn4CLCIJXyT1lOW-VBKPrvaNGO_0pIItA",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i9.ytimg.com/vi/mxNhDrUwJ3U/sddefault.jpg?sqp=CMC1udkG&rs=AOn4CLD_MkewHuUoG6uMRBI53liFJLBOvg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i9.ytimg.com/vi/mxNhDrUwJ3U/maxresdefault.jpg?sqp=CMC1udkG&rs=AOn4CLB9GO8hsrGGvjQrBLG-ule4puYERg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "birth rate",
+   "china",
+   "data story",
+   "demographics",
+   "economics explained",
+   "fertility rate",
+   "kazakhstan",
+   "population",
+   "same start different paths",
+   "world bank data"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "How the rankings split #Shorts",
+   "description": "How the rankings split\nFull video: https://youtu.be/-kn8JYii_40\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "How the rankings split #Shorts",
+   "description": "How the rankings split\nFull video: https://youtu.be/-kn8JYii_40\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

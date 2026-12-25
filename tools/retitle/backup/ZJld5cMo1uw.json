@@ -1,0 +1,64 @@
+{
+ "kind": "youtube#video",
+ "etag": "3pVmeGwQnY_wc-9rmMKv9jCqFd0",
+ "id": "ZJld5cMo1uw",
+ "snippet": {
+  "publishedAt": "2026-12-19T04:36:29Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Shift in Population Aged 65+ #Shorts",
+  "description": "Shift in Population Aged 65+\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/ZJld5cMo1uw/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/ZJld5cMo1uw/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/ZJld5cMo1uw/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/ZJld5cMo1uw/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/ZJld5cMo1uw/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "data visualization",
+   "demographics",
+   "economic statistics",
+   "economics",
+   "gdp per capita",
+   "global economy",
+   "turkmenistan",
+   "venezuela",
+   "world bank data"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Shift in Population Aged 65+ #Shorts",
+   "description": "Shift in Population Aged 65+\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "Shift in Population Aged 65+ #Shorts",
+   "description": "Shift in Population Aged 65+\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

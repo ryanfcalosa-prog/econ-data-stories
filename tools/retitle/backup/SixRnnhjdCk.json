@@ -1,0 +1,52 @@
+{
+ "kind": "youtube#video",
+ "etag": "1M1RfUEmvqJzj5im9Qd-TQlNrk0",
+ "id": "SixRnnhjdCk",
+ "snippet": {
+  "publishedAt": "2026-12-22T05:44:15Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "The Richest Countries in 2022 #Shorts",
+  "description": "Rank by GDP per person (2011 international dollars), countries with 5M+ people.\nFull video: https://youtu.be/fi9AeENXZl8\n\nData: Maddison Project Database 2023 (Bolt & van Zanden), via Our World in Data.\nNarration is AI-generated; every figure comes from the public source listed.\n\n#economics #data #shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/SixRnnhjdCk/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/SixRnnhjdCk/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/SixRnnhjdCk/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/SixRnnhjdCk/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/SixRnnhjdCk/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "The Richest Countries in 2022 #Shorts",
+   "description": "Rank by GDP per person (2011 international dollars), countries with 5M+ people.\nFull video: https://youtu.be/fi9AeENXZl8\n\nData: Maddison Project Database 2023 (Bolt & van Zanden), via Our World in Data.\nNarration is AI-generated; every figure comes from the public source listed.\n\n#economics #data #shorts"
+  }
+ },
+ "localizations": {
+  "en": {
+   "title": "The Richest Countries in 2022 #Shorts",
+   "description": "Rank by GDP per person (2011 international dollars), countries with 5M+ people.\nFull video: https://youtu.be/fi9AeENXZl8\n\nData: Maddison Project Database 2023 (Bolt & van Zanden), via Our World in Data.\nNarration is AI-generated; every figure comes from the public source listed.\n\n#economics #data #shorts"
+  }
+ }
+}

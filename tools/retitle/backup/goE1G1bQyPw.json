@@ -1,0 +1,60 @@
+{
+ "kind": "youtube#video",
+ "etag": "RJI-tHpF3C4T5brCIk6BK0SCThw",
+ "id": "goE1G1bQyPw",
+ "snippet": {
+  "publishedAt": "2026-12-18T17:03:18Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Internet use 1990 → 2024: where it grew the least #Shorts",
+  "description": "Internet users as a share of population: the countries with the smallest changes from 1990 to 2024.\nFull video: https://youtu.be/Uc0_L1tZspk\n\nSource: World Bank, World Development Indicators (IT.NET.USER.ZS) · CC BY 4.0\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed above.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/goE1G1bQyPw/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/goE1G1bQyPw/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/goE1G1bQyPw/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/goE1G1bQyPw/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/goE1G1bQyPw/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "internet users",
+   "global statistics",
+   "data visualization",
+   "world bank",
+   "internet adoption",
+   "shorts"
+  ],
+  "categoryId": "20",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Internet use 1990 → 2024: where it grew the least #Shorts",
+   "description": "Internet users as a share of population: the countries with the smallest changes from 1990 to 2024.\nFull video: https://youtu.be/Uc0_L1tZspk\n\nSource: World Bank, World Development Indicators (IT.NET.USER.ZS) · CC BY 4.0\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed above.\n#Shorts"
+  }
+ },
+ "localizations": {
+  "en": {
+   "title": "Internet use 1990 → 2024: where it grew the least #Shorts",
+   "description": "Internet users as a share of population: the countries with the smallest changes from 1990 to 2024.\nFull video: https://youtu.be/Uc0_L1tZspk\n\nSource: World Bank, World Development Indicators (IT.NET.USER.ZS) · CC BY 4.0\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed above.\n#Shorts"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "kind": "youtube#video",
+ "etag": "wLmZj7OeLWj4aop7Fk-ftK0rRoA",
+ "id": "Dr8aQgQPwNU",
+ "snippet": {
+  "publishedAt": "2026-12-19T04:35:37Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Opposite Trends After 2007 #Shorts",
+  "description": "Opposite Trends After 2007\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/Dr8aQgQPwNU/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/Dr8aQgQPwNU/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/Dr8aQgQPwNU/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/Dr8aQgQPwNU/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/Dr8aQgQPwNU/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "data visualization",
+   "demographics",
+   "economic statistics",
+   "economics",
+   "gdp per capita",
+   "global economy",
+   "turkmenistan",
+   "venezuela",
+   "world bank data"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Opposite Trends After 2007 #Shorts",
+   "description": "Opposite Trends After 2007\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "Opposite Trends After 2007 #Shorts",
+   "description": "Opposite Trends After 2007\nFull video: https://youtu.be/XYy3R32xeuY\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

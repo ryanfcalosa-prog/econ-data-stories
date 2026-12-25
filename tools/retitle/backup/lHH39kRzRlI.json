@@ -1,0 +1,64 @@
+{
+ "kind": "youtube#video",
+ "etag": "PBAEoUwtH03qNophxu-UucVfFQA",
+ "id": "lHH39kRzRlI",
+ "snippet": {
+  "publishedAt": "2026-12-19T18:46:03Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Central African Republic Electricity Access: 1995 to 2024 #Shorts",
+  "description": "Central African Republic Electricity Access: 1995 to 2024\nFull video: https://youtu.be/IOjGTLI4n7A\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/lHH39kRzRlI/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/lHH39kRzRlI/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/lHH39kRzRlI/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/lHH39kRzRlI/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/lHH39kRzRlI/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "data visualization",
+   "electricity access",
+   "global statistics",
+   "public data",
+   "south sudan",
+   "sri lanka",
+   "tajikistan",
+   "urbanization",
+   "world bank"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Central African Republic Electricity Access: 1995 to 2024 #Shorts",
+   "description": "Central African Republic Electricity Access: 1995 to 2024\nFull video: https://youtu.be/IOjGTLI4n7A\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "Central African Republic Electricity Access: 1995 to 2024 #Shorts",
+   "description": "Central African Republic Electricity Access: 1995 to 2024\nFull video: https://youtu.be/IOjGTLI4n7A\n\nData: World Bank, World Development Indicators\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.\n#Shorts"
+  }
+ }
+}

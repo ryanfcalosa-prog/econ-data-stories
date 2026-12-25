@@ -1,0 +1,590 @@
+{
+ "meta": {
+  "title": "Botswana Found Diamonds in 1967. Why Didn't It Go Wrong?",
+  "description": "In 1966 Botswana had about 12 km of paved road and 22 university graduates. A year later it found diamonds. Why it avoided the resource curse, grew 7.7% a year for three decades, and now faces lab-grown diamonds.",
+  "tags": [
+   "botswana",
+   "botswana economy",
+   "diamonds",
+   "resource curse",
+   "de beers",
+   "debswana",
+   "africa economy",
+   "lab grown diamonds",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Botswana had 12 km of paved road in 1966 and found diamonds a year later. Have diamonds been a blessing or a curse? And which country should we explain next?"
+ },
+ "sources": [
+  "Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026) https://www.aljazeera.com/opinions/2026/10/1/botswana-at-60-challenges-the-story-of-postcolonial-african-failure",
+  "Acemoglu, Johnson & Robinson, 'An African Success Story: Botswana' (2001), summary via GSDRC https://gsdrc.org/document-library/an-african-success-story-botswana/",
+  "Fortune, 'Lab-grown diamonds and Botswana's economy' (29 Nov 2025) https://fortune.com/2025/11/29/lab-grown-diamonds-african-economy-botswan-synthetic-vs-natural-stones",
+  "Wikipedia, 'Economy of Botswana' https://en.wikipedia.org/wiki/Economy_of_Botswana",
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "series": {
+  "BW_PC": {
+   "1966": 0.089,
+   "1967": 0.101,
+   "1968": 0.113,
+   "1969": 0.132,
+   "1970": 0.163,
+   "1971": 0.212,
+   "1972": 0.264,
+   "1973": 0.374,
+   "1974": 0.446,
+   "1975": 0.493,
+   "1976": 0.49,
+   "1977": 0.565,
+   "1978": 0.695,
+   "1979": 0.909,
+   "1980": 1.132,
+   "1981": 1.107,
+   "1982": 1.006,
+   "1983": 1.121,
+   "1984": 1.145,
+   "1985": 0.994,
+   "1986": 1.2,
+   "1987": 1.639,
+   "1988": 2.141,
+   "1989": 2.428,
+   "1990": 2.903,
+   "1991": 2.939,
+   "1992": 3.005,
+   "1993": 2.929,
+   "1994": 2.917,
+   "1995": 3.156,
+   "1996": 3.156,
+   "1997": 3.194,
+   "1998": 2.981,
+   "1999": 3.34,
+   "2000": 3.451,
+   "2001": 3.206,
+   "2002": 3.117,
+   "2003": 4.23,
+   "2004": 4.957,
+   "2005": 5.391,
+   "2006": 5.235,
+   "2007": 5.529,
+   "2008": 5.503,
+   "2009": 5.083,
+   "2010": 6.216,
+   "2011": 7.287,
+   "2012": 6.596,
+   "2013": 6.667,
+   "2014": 7.122,
+   "2015": 6.141,
+   "2016": 6.749,
+   "2017": 7.105,
+   "2018": 7.408,
+   "2019": 7.172,
+   "2020": 6.323,
+   "2021": 7.808,
+   "2022": 8.329,
+   "2023": 7.827,
+   "2024": 7.65
+  },
+  "ZM_PC": {
+   "1966": 0.325,
+   "1967": 0.341,
+   "1968": 0.387,
+   "1969": 0.459,
+   "1970": 0.414,
+   "1971": 0.372,
+   "1972": 0.41,
+   "1973": 0.518,
+   "1974": 0.601,
+   "1975": 0.49,
+   "1976": 0.533,
+   "1977": 0.474,
+   "1978": 0.514,
+   "1979": 0.595,
+   "1980": 0.669,
+   "1981": 0.67,
+   "1982": 0.627,
+   "1983": 0.52,
+   "1984": 0.413,
+   "1985": 0.332,
+   "1986": 0.238,
+   "1987": 0.315,
+   "1988": 0.504,
+   "1989": 0.526,
+   "1990": 0.422,
+   "1991": 0.423,
+   "1992": 0.389,
+   "1993": 0.391,
+   "1994": 0.426,
+   "1995": 0.433,
+   "1996": 0.4,
+   "1997": 0.466,
+   "1998": 0.373,
+   "1999": 0.35,
+   "2000": 0.359,
+   "2001": 0.397,
+   "2002": 0.394,
+   "2003": 0.446,
+   "2004": 0.549,
+   "2005": 0.711,
+   "2006": 1.052,
+   "2007": 1.119,
+   "2008": 1.376,
+   "2009": 1.136,
+   "2010": 1.451,
+   "2011": 1.625,
+   "2012": 1.71,
+   "2013": 1.821,
+   "2014": 1.707,
+   "2015": 1.296,
+   "2016": 1.239,
+   "2017": 1.483,
+   "2018": 1.464,
+   "2019": 1.259,
+   "2020": 0.952,
+   "2021": 1.127,
+   "2022": 1.447,
+   "2023": 1.331,
+   "2024": 1.187
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "12 kilometres",
+   "bg": "dark",
+   "emblem": "route",
+   "narration": "When Botswana became independent in 1966, it had about 12 kilometres of paved road, and only 22 university graduates. A year later, it found diamonds.",
+   "kicker": "BOTSWANA · PAVED ROAD, 1966",
+   "value": 12,
+   "suffix": " km",
+   "decimals": 0,
+   "value_cue": "12 kilometres",
+   "caption": "in a country bigger than France",
+   "pill": "22 UNIVERSITY GRADUATES",
+   "pill_cue": "and only 22",
+   "color": "red",
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "statement",
+   "chapter": "12 kilometres",
+   "narration": "In Africa, diamonds and oil have often brought war, corruption and coups. Economists call it the resource curse. So why didn't it happen in Botswana?",
+   "text": "Why no curse?",
+   "text_cue": "So why",
+   "sub": "diamonds without disaster",
+   "sub_cue": "Economists call",
+   "icon": "magnifier"
+  },
+  {
+   "type": "big_number",
+   "chapter": "12 kilometres",
+   "emblem": "people",
+   "narration": "At independence, Botswana was one of the poorest places on Earth. World Bank data put its income at 89 dollars per person in 1966, less than half the average for sub-Saharan Africa.",
+   "kicker": "BOTSWANA · GDP PER PERSON, 1966",
+   "value": 89,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "89 dollars",
+   "caption": "sub-Saharan Africa average: $193",
+   "color": "navy",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The diamond find",
+   "narration": "Diamonds were found in 1967 at Orapa, in the Kalahari Desert. The Orapa mine started producing in the early 1970s. In 1982, the Jwaneng mine opened. It is often called the richest diamond mine in the world.",
+   "events": [
+    {
+     "year": "1966",
+     "label": "independence",
+     "cue": "Diamonds were found"
+    },
+    {
+     "year": "1967",
+     "label": "diamonds at Orapa",
+     "cue": "in 1967",
+     "hot": true
+    },
+    {
+     "year": "1982",
+     "label": "Jwaneng opens",
+     "cue": "In 1982",
+     "hot": true
+    }
+   ],
+   "source": "Sources: Fortune, 'Lab-grown diamonds and Botswana's economy' (29 Nov 2025); Wikipedia, 'Economy of Botswana'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The diamond find",
+   "emblem": "bank",
+   "narration": "Botswana did not hand the mines to a foreign company and walk away. It formed Debswana, a 50-50 partnership with De Beers. Half the company belongs to the state.",
+   "kicker": "DEBSWANA · STATE OWNERSHIP",
+   "value": 50,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "a 50-50",
+   "caption": "a joint venture with De Beers",
+   "color": "navy",
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Why no curse",
+   "narration": "Economists Daron Acemoglu, Simon Johnson and James Robinson studied why Botswana worked. They pointed to three things: old tribal traditions that limited chiefs' power, secure property rights, and sensible early leaders, Seretse Khama and Quett Masire.",
+   "title": "Why Botswana worked",
+   "items": [
+    {
+     "icon": "people",
+     "title": "Limited power",
+     "sub": "old traditions checked chiefs",
+     "cue": "old tribal"
+    },
+    {
+     "icon": "house",
+     "title": "Property rights",
+     "sub": "secure and enforced",
+     "cue": "secure property"
+    },
+    {
+     "icon": "scale",
+     "title": "Sensible leaders",
+     "sub": "Khama and Masire",
+     "cue": "and sensible"
+    }
+   ],
+   "source": "Source: Acemoglu, Johnson & Robinson, 'An African Success Story: Botswana' (2001), summary via GSDRC"
+  },
+  {
+   "type": "statement",
+   "chapter": "Why no curse",
+   "bg": "dark",
+   "narration": "Botswana also had something rare. Many of the most powerful people at independence owned cattle, so they had their own reasons to protect property and keep the state stable.",
+   "text": "Cattle and stability",
+   "text_cue": "owned cattle",
+   "sub": "the powerful wanted rules",
+   "sub_cue": "so they had",
+   "icon": "people",
+   "source": "Source: Acemoglu, Johnson & Robinson, 'An African Success Story: Botswana' (2001), summary via GSDRC"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The fastest growth",
+   "emblem": "chart_up",
+   "narration": "The result was extraordinary. Between 1965 and 1998, Botswana grew by an average of 7.7 percent a year, one of the fastest growth rates of any country in the world.",
+   "kicker": "BOTSWANA · GROWTH PER YEAR, 1965–1998",
+   "value": 7.7,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "7.7 percent",
+   "caption": "among the fastest in the world",
+   "color": "red",
+   "source": "Source: Acemoglu, Johnson & Robinson, 'An African Success Story: Botswana' (2001), summary via GSDRC"
+  },
+  {
+   "type": "line",
+   "chapter": "Botswana vs Zambia",
+   "lines": [
+    {
+     "key": "BW_PC",
+     "label": "Botswana",
+     "color": "red",
+     "cue": "Compare"
+    },
+    {
+     "key": "ZM_PC",
+     "label": "Zambia",
+     "color": "navy",
+     "cue": "Compare"
+    }
+   ],
+   "narration": "Compare it with Zambia, which got rich on copper. In 1966, Zambia's income per person was more than three times Botswana's. By 2024, Botswana's was about 7,650 dollars. Zambia's was about 1,200.",
+   "title": "GDP per person: Botswana vs Zambia",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 1966,
+     "label": "1966: $89 vs $325",
+     "cue": "In 1966"
+    },
+    {
+     "year": 2024,
+     "label": "2024: $7.7k vs $1.2k",
+     "cue": "By 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "cards",
+   "chapter": "Spending it well",
+   "narration": "Diamond money went into the basics. Roads, schools and clinics. In 2002, Botswana became the first country in Africa to offer free HIV treatment nationwide. Today, 98 percent of pregnant women with HIV get treatment, and life expectancy is about 69 years.",
+   "title": "Where the money went",
+   "items": [
+    {
+     "icon": "route",
+     "title": "Roads",
+     "sub": "from 12 km of tar",
+     "cue": "Roads"
+    },
+    {
+     "icon": "doc",
+     "title": "Schools",
+     "sub": "from 22 graduates",
+     "cue": "schools"
+    },
+    {
+     "icon": "people",
+     "title": "Free HIV treatment",
+     "sub": "first in Africa, 2002",
+     "cue": "In 2002"
+    }
+   ],
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "bars",
+   "chapter": "Spending it well",
+   "narration": "By 2024, Botswana was richer per person than its giant neighbour South Africa, and almost five times richer than the average for sub-Saharan Africa.",
+   "title": "GDP per person, 2024",
+   "subtitle": "US dollars (current)",
+   "max": 8500,
+   "rows": [
+    {
+     "label": "Botswana",
+     "value": 7650,
+     "color": "red",
+     "fmt": "${:,.0f}",
+     "cue": "By 2024"
+    },
+    {
+     "label": "South Africa",
+     "value": 6567,
+     "color": "navy",
+     "fmt": "${:,.0f}",
+     "cue": "South Africa"
+    },
+    {
+     "label": "Sub-Saharan avg",
+     "value": 1584,
+     "color": "grey",
+     "fmt": "${:,.0f}",
+     "cue": "almost five"
+    }
+   ],
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The catch",
+   "bg": "dark",
+   "emblem": "box",
+   "narration": "But there is a catch. Botswana never stopped depending on diamonds. Over the past decade, they made up almost 90 percent of its goods exports, and about a third of government revenue.",
+   "kicker": "DIAMONDS · SHARE OF GOODS EXPORTS",
+   "value": 90,
+   "prefix": "≈",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "almost 90",
+   "caption": "over the past decade",
+   "pill": "≈⅓ OF STATE REVENUE",
+   "pill_cue": "and about a third",
+   "color": "red",
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The catch",
+   "emblem": "chart_up",
+   "narration": "Now a new threat has arrived: diamonds made in laboratories. They sell for up to 80 percent less, and their share of global sales jumped from about 1 percent in 2015 to nearly 20 percent. Natural diamond prices are down about 30 percent since 2022.",
+   "kicker": "LAB-GROWN DIAMONDS · SHARE OF SALES",
+   "value": 20,
+   "prefix": "≈",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "nearly 20",
+   "caption": "up from about 1% in 2015",
+   "pill": "NATURAL PRICES −30% SINCE 2022",
+   "pill_cue": "Natural diamond",
+   "color": "navy",
+   "source": "Source: Fortune, 'Lab-grown diamonds and Botswana's economy' (29 Nov 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The catch",
+   "emblem": "box",
+   "narration": "The hit has been hard. In the second quarter of 2025, Botswana's diamond output fell 43 percent, the steepest drop in its modern mining history. Debswana's revenues roughly halved in a year.",
+   "kicker": "BOTSWANA · DIAMOND OUTPUT, Q2 2025",
+   "value": -43,
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "fell 43",
+   "caption": "the steepest fall in modern mining history",
+   "pill": "DEBSWANA REVENUE ≈ HALVED",
+   "pill_cue": "Debswana's revenues",
+   "color": "red",
+   "source": "Source: Fortune, 'Lab-grown diamonds and Botswana's economy' (29 Nov 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The catch",
+   "emblem": "people",
+   "narration": "The whole economy felt it. It shrank by 2.8 percent in 2024, and again in 2025. Unemployment is around 21 percent, and close to 29 percent for young people.",
+   "kicker": "BOTSWANA · GDP CHANGE, 2024",
+   "value": -2.8,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "2.8 percent",
+   "caption": "and another fall in 2025",
+   "pill": "UNEMPLOYMENT ≈21%",
+   "pill_cue": "Unemployment",
+   "color": "navy",
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "A second act",
+   "narration": "Botswana is pushing back. A 2025 deal with De Beers gives the state's own diamond company 30 percent of Debswana's output to sell itself, rising to 40 percent after 2030. After sixty years, the country still has to find a second act beyond diamonds.",
+   "events": [
+    {
+     "year": "2025",
+     "label": "state sells 30% of output",
+     "cue": "A 2025 deal",
+     "hot": true
+    },
+    {
+     "year": "2030+",
+     "label": "rising to 40%",
+     "cue": "rising to 40"
+    }
+   ],
+   "source": "Source: Al Jazeera, 'Botswana at 60 challenges the story of postcolonial African failure' (1 Oct 2026)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So why didn't diamonds ruin Botswana? The state kept a real share of the mines. Its institutions limited the powerful. And it spent the money on roads, schools and health. The next test is life after diamonds.",
+   "title": "How Botswana beat the curse",
+   "items": [
+    {
+     "icon": "bank",
+     "title": "Kept a share",
+     "sub": "Debswana 50-50",
+     "cue": "The state kept"
+    },
+    {
+     "icon": "scale",
+     "title": "Strong rules",
+     "sub": "the powerful were checked",
+     "cue": "Its institutions"
+    },
+    {
+     "icon": "route",
+     "title": "Spent well",
+     "sub": "roads, schools, health",
+     "cue": "And it spent"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. Have diamonds been a blessing or a curse for Botswana? Tell us in the comments, and follow Median World for more.",
+   "line": "Blessing or curse?",
+   "ask": "Diamonds: blessing or curse?",
+   "ask_cue": "Have diamonds",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Botswana Had Just 12 km of Paved Road in 1966 #shorts",
+   "hook": "12 KM",
+   "hook_sub": "of paved road, Botswana 1966",
+   "description": "At independence in 1966 Botswana had about 12 km of paved road and 22 university graduates. By 2024 its GDP per person was above South Africa's. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 1966, Botswana had about 12 kilometres of paved road, and just 22 university graduates.",
+     "pill_cue": "and just 22"
+    },
+    {
+     "from": 2,
+     "narration": "Its income was 89 dollars per person, less than half the African average."
+    },
+    {
+     "from": 10,
+     "narration": "By 2024, Botswana was richer per person than South Africa, and almost five times the African average.",
+     "rows": [
+      {
+       "label": "Botswana",
+       "value": 7650,
+       "color": "red",
+       "fmt": "${:,.0f}",
+       "cue": "By 2024"
+      },
+      {
+       "label": "South Africa",
+       "value": 6567,
+       "color": "navy",
+       "fmt": "${:,.0f}",
+       "cue": "than South Africa"
+      },
+      {
+       "label": "Sub-Saharan avg",
+       "value": 1584,
+       "color": "grey",
+       "fmt": "${:,.0f}",
+       "cue": "almost five"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "The secret? Diamonds, used well. The full story is on Median World.",
+     "line": "Diamonds, done right",
+     "ask": "Full story on Median World",
+     "ask_cue": "The secret",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Lab-Grown Diamonds Are Hitting Botswana Hard #shorts",
+   "hook": "−43%",
+   "hook_sub": "Botswana diamond output, Q2 2025",
+   "description": "Diamonds are almost 90% of Botswana's goods exports. Lab-grown stones rose to nearly 20% of global sales, and Botswana's diamond output fell 43% in Q2 2025. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 11,
+     "narration": "Diamonds are almost 90 percent of Botswana's goods exports.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 12,
+     "narration": "But lab-grown diamonds now make up nearly 20 percent of global sales, and sell for up to 80 percent less.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 13,
+     "narration": "In mid-2025, Botswana's diamond output fell 43 percent, the steepest drop in its modern history.",
+     "value_cue": "fell 43",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "type": "end",
+     "narration": "Blessing or curse? The full story is on Median World.",
+     "line": "Blessing or curse?",
+     "ask": "Diamonds: blessing or curse?",
+     "ask_cue": "Blessing or",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

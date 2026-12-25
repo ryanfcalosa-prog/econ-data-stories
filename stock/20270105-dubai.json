@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "title": "Dubai Has Almost No Oil. So Where Does the Money Come From?",
+  "description": "Oil makes up less than 1% of Dubai's economy. How a small trading town on a creek used its short oil boom to build ports, a tax-free zone and the world's busiest international airport, and survived a $26 billion debt scare.",
+  "tags": [
+   "dubai",
+   "dubai economy",
+   "uae",
+   "dubai oil",
+   "jebel ali",
+   "dubai airport",
+   "burj khalifa",
+   "middle east",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "Oil is less than 1% of Dubai's economy today. If you had to move for a job, Dubai or Singapore? And which country should we explain next?"
+ },
+ "sources": [
+  "Zawya, 'Oil revenues make up less than 1% of Dubai's GDP now' (July 2017, Dubai Economic Development Committee) https://www.zawya.com/en/business/oil-revenues-make-up-less-than-1of-dubais-gdp-now-bssmoxjn",
+  "Government of Dubai Media Office, 'Dubai's GDP reaches AED 119.7 billion in Q1 2025' (Aug 2025) https://www.mediaoffice.ae/en/news/2025/august/14-08/dubais-gdp-reaches",
+  "Gulf News, 'Oil in Dubai: History & timeline' https://gulfnews.com/business/energy/oil-in-dubai-history--timeline-1.578333",
+  "MEED, 'Oil sector takes a smaller role in Dubai' https://www.meed.com/oil-sector-takes-a-smaller-role-in-dubai/",
+  "The National, 'Dubai Creek: the making of Sheikh Rashid's first mega project' https://www.thenationalnews.com/uae/heritage/dubai-creek-the-making-of-sheikh-rashid-s-first-mega-project-1.915365",
+  "Arabian Business, 'Jafza at 40: from 19 companies to over 11,000' (2025) https://www.arabianbusiness.com/industries/transport/jafza-at-40-how-massive-dubai-free-zone-went-from-19-companies-to-over-11000-to-become-trade-powerhouse",
+  "The National, 'Dubai airport handles record 95.2 million passengers in 2025' (Feb 2026) https://www.thenationalnews.com/business/aviation/2026/02/11/dubai-airport-handles-record-952-million-passengers-in-2025-amid-growth-of-emirates-airline",
+  "Government of Dubai Media Office, 'Dubai's tourism industry achieves third successive record-breaking year' (Feb 2026) https://mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year",
+  "Al Jazeera, 'Abu Dhabi comes to aid of neighbour' (14 Dec 2009) https://www.aljazeera.com/economy/2009/12/14/abu-dhabi-comes-to-aid-of-neighbour",
+  "NBC News / AP, 'Dubai debuts, renames world's tallest building' (Jan 2010) https://www.nbcnews.com/id/wbna34678889",
+  "Gulf News, 'Dubai's population set to cross 4 million, doubling in just 15 years' (Aug 2025) https://gulfnews.com/business/economy/dubais-population-set-to-cross-4-million-doubling-in-just-15-years-1.500246062"
+ ],
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "No oil?",
+   "bg": "dark",
+   "emblem": "tower",
+   "narration": "Dubai is famous for oil money. But oil now makes up less than one percent of Dubai's economy. Its neighbours pump oil. Dubai mostly doesn't.",
+   "kicker": "DUBAI · OIL SHARE OF GDP",
+   "value": 1,
+   "prefix": "<",
+   "suffix": "%",
+   "decimals": 0,
+   "value_cue": "less than one",
+   "caption": "according to Dubai's own government",
+   "color": "red",
+   "source": "Source: Zawya, 'Oil revenues make up less than 1% of Dubai's GDP now' (July 2017, Dubai Economic Development Committee)"
+  },
+  {
+   "type": "statement",
+   "chapter": "No oil?",
+   "narration": "So where does the money for the towers, the airport and the artificial islands come from? The answer is a plan that started before the oil, and kept going after it ran low.",
+   "text": "Where's the money from?",
+   "text_cue": "So where",
+   "sub": "a plan older than the oil",
+   "sub_cue": "The answer",
+   "icon": "magnifier"
+  },
+  {
+   "type": "bars",
+   "chapter": "No oil?",
+   "narration": "Look at Dubai's economy today. In early 2025, trade was 23 percent of it. Finance and insurance, about 13 percent. Transport and storage, another 13. Real estate, 7.5. Oil barely shows up.",
+   "title": "Dubai's economy by sector",
+   "subtitle": "share of GDP, first quarter 2025",
+   "max": 26,
+   "rows": [
+    {
+     "label": "Trade",
+     "value": 23,
+     "color": "red",
+     "fmt": "{:.0f}%",
+     "cue": "trade was"
+    },
+    {
+     "label": "Finance",
+     "value": 13.4,
+     "color": "navy",
+     "fmt": "{:.1f}%",
+     "cue": "Finance and"
+    },
+    {
+     "label": "Transport",
+     "value": 13,
+     "color": "navy",
+     "fmt": "{:.0f}%",
+     "cue": "Transport and"
+    },
+    {
+     "label": "Real estate",
+     "value": 7.5,
+     "color": "grey",
+     "fmt": "{:.1f}%",
+     "cue": "Real estate"
+    },
+    {
+     "label": "Oil",
+     "value": 0.9,
+     "color": "grey",
+     "fmt": "<1%",
+     "cue": "Oil barely"
+    }
+   ],
+   "source": "Sources: Government of Dubai Media Office, 'Dubai's GDP reaches AED 119.7 billion in Q1 2025' (Aug 2025); Zawya, 'Oil revenues make up less than 1% of Dubai's GDP now' (July 2017, Dubai Economic Development Committee)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "A town on a creek",
+   "emblem": "route",
+   "narration": "Go back to the 1950s. Dubai was a small trading town built around a creek, where merchants traded with India, Iran and East Africa. But silt kept bigger ships out. In 1959, its new ruler, Sheikh Rashid, started dredging the creek, with money from local merchants, taxes and loans.",
+   "kicker": "DUBAI CREEK DREDGING · FROM 1959",
+   "value": 388000,
+   "prefix": "£",
+   "decimals": 0,
+   "value_cue": "started dredging",
+   "caption": "estimated cost, about £10 million today",
+   "color": "navy",
+   "source": "Source: The National, 'Dubai Creek: the making of Sheikh Rashid's first mega project'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "A town on a creek",
+   "narration": "It worked. More ships came, and the town grew. Then in 1966, oil was found offshore at the Fateh field. In 1972, a new deep-water port, Port Rashid, opened next to the creek.",
+   "events": [
+    {
+     "year": "1959",
+     "label": "creek dredging",
+     "cue": "It worked"
+    },
+    {
+     "year": "1966",
+     "label": "oil found",
+     "cue": "Then in 1966",
+     "hot": true
+    },
+    {
+     "year": "1972",
+     "label": "Port Rashid opens",
+     "cue": "In 1972"
+    }
+   ],
+   "source": "Sources: Gulf News, 'Oil in Dubai: History & timeline'; The National, 'Dubai Creek: the making of Sheikh Rashid's first mega project'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Not much oil",
+   "emblem": "chart_up",
+   "narration": "But Dubai never had much oil. Its reserves were only about 4 percent of the UAE's total. Most of the country's oil is in neighbouring Abu Dhabi. Production peaked in 1991, at about 410,000 barrels a day, and has fallen steadily since.",
+   "kicker": "DUBAI OIL OUTPUT · PEAK 1991",
+   "value": 410000,
+   "decimals": 0,
+   "value_cue": "about 410,000",
+   "caption": "barrels a day, falling ever since",
+   "pill": "≈4% OF UAE RESERVES",
+   "pill_cue": "Its reserves",
+   "color": "navy",
+   "source": "Sources: Gulf News, 'Oil in Dubai: History & timeline'; MEED, 'Oil sector takes a smaller role in Dubai'"
+  },
+  {
+   "type": "statement",
+   "chapter": "Not much oil",
+   "bg": "dark",
+   "narration": "So Dubai used its oil money while it lasted to build something else: a place where the world could trade, fly and do business.",
+   "text": "Build a hub",
+   "text_cue": "to build",
+   "sub": "trade, fly, do business",
+   "sub_cue": "a place where",
+   "icon": "plane"
+  },
+  {
+   "type": "cards",
+   "chapter": "Building the hub",
+   "narration": "It bet on three things. Ports, including the giant Jebel Ali port. A free zone where foreign companies could set up easily, with no taxes. And an airport and airline linking Europe, Asia and Africa.",
+   "title": "Dubai's three bets",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Ports",
+     "sub": "Jebel Ali",
+     "cue": "Ports"
+    },
+    {
+     "icon": "bank",
+     "title": "Free zone",
+     "sub": "easy setup, no taxes",
+     "cue": "A free zone"
+    },
+    {
+     "icon": "plane",
+     "title": "Airport",
+     "sub": "linking three continents",
+     "cue": "And an airport"
+    }
+   ]
+  },
+  {
+   "type": "big_number",
+   "chapter": "Building the hub",
+   "emblem": "box",
+   "narration": "The Jebel Ali Free Zone opened in 1985 with just 19 companies. In 1986, it offered a 50-year tax exemption. Today, it hosts more than 11,000 businesses from 157 countries.",
+   "kicker": "JEBEL ALI FREE ZONE · COMPANIES",
+   "value": 11000,
+   "prefix": ">",
+   "decimals": 0,
+   "value_cue": "more than 11,000",
+   "caption": "from 157 countries, up from 19 in 1985",
+   "pill": "50-YEAR TAX EXEMPTION",
+   "pill_cue": "In 1986",
+   "color": "red",
+   "source": "Source: Arabian Business, 'Jafza at 40: from 19 companies to over 11,000' (2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Building the hub",
+   "emblem": "route",
+   "narration": "In 2024, the zone handled 194 billion dollars of non-oil trade. Together with the Jebel Ali port, it is linked to about 36 percent of Dubai's economy.",
+   "kicker": "JAFZA NON-OIL TRADE, 2024",
+   "value": 194,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "194 billion",
+   "caption": "up 15% in a year",
+   "pill": "≈36% OF DUBAI GDP WITH THE PORT",
+   "pill_cue": "Together with",
+   "color": "navy",
+   "source": "Source: Arabian Business, 'Jafza at 40: from 19 companies to over 11,000' (2025)"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The world's stopover",
+   "narration": "The airline came first. On the 25th of October 1985, Emirates made its first flight, to Karachi, with two planes leased from Pakistan International Airlines and 10 million dollars of start-up money. Today it flies to more than 150 destinations with nearly 270 planes.",
+   "events": [
+    {
+     "year": "1985",
+     "label": "first flight, 2 leased planes",
+     "cue": "On the 25th",
+     "hot": true
+    },
+    {
+     "year": "today",
+     "label": "150+ destinations",
+     "cue": "Today it flies"
+    }
+   ],
+   "source": "Source: The National, 'How Emirates took flight for the first time' (Oct 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The world's stopover",
+   "bg": "dark",
+   "emblem": "plane",
+   "narration": "The airport grew with it. In 2025, Dubai International handled a record 95.2 million passengers, making it the world's busiest airport for international travel.",
+   "kicker": "DUBAI INTERNATIONAL AIRPORT, 2025",
+   "value": 95.2,
+   "suffix": " million",
+   "decimals": 1,
+   "value_cue": "95.2 million",
+   "caption": "passengers, a new record",
+   "pill": "BUSIEST FOR INTERNATIONAL TRAVEL",
+   "pill_cue": "making it",
+   "color": "red",
+   "source": "Source: The National, 'Dubai airport handles record 95.2 million passengers in 2025' (Feb 2026)"
+  },
+  {
+   "type": "bars",
+   "chapter": "The world's stopover",
+   "narration": "Where do they come from? India sent about 11.9 million passengers, Saudi Arabia 7.5 million, Britain 6.3 million, Pakistan 4.3 million, and the United States 3.3 million.",
+   "title": "Dubai airport: top markets, 2025",
+   "subtitle": "passengers, millions",
+   "max": 13,
+   "rows": [
+    {
+     "label": "India",
+     "value": 11.9,
+     "color": "red",
+     "fmt": "{:.1f}m",
+     "cue": "India"
+    },
+    {
+     "label": "Saudi Arabia",
+     "value": 7.5,
+     "color": "navy",
+     "fmt": "{:.1f}m",
+     "cue": "Saudi Arabia"
+    },
+    {
+     "label": "UK",
+     "value": 6.3,
+     "color": "navy",
+     "fmt": "{:.1f}m",
+     "cue": "Britain"
+    },
+    {
+     "label": "Pakistan",
+     "value": 4.3,
+     "color": "grey",
+     "fmt": "{:.1f}m",
+     "cue": "Pakistan"
+    },
+    {
+     "label": "USA",
+     "value": 3.3,
+     "color": "grey",
+     "fmt": "{:.1f}m",
+     "cue": "the United States"
+    }
+   ],
+   "source": "Source: The National, 'Dubai airport handles record 95.2 million passengers in 2025' (Feb 2026)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The world's stopover",
+   "emblem": "people",
+   "narration": "Many of them stay. In 2025, Dubai welcomed a record 19.59 million international overnight visitors, the third record year in a row.",
+   "kicker": "DUBAI · INTERNATIONAL VISITORS, 2025",
+   "value": 19.59,
+   "suffix": " million",
+   "decimals": 2,
+   "value_cue": "19.59 million",
+   "caption": "overnight visitors, a record",
+   "color": "navy",
+   "source": "Source: Government of Dubai Media Office, 'Dubai's tourism industry achieves third successive record-breaking year' (Feb 2026)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The near miss",
+   "emblem": "bank",
+   "narration": "It was not all smooth. In 2009, the state company Dubai World could not pay about 26 billion dollars of debt, and property prices crashed. Neighbouring Abu Dhabi stepped in with 10 billion dollars.",
+   "kicker": "ABU DHABI RESCUE · DEC 2009",
+   "value": 10,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 0,
+   "value_cue": "10 billion",
+   "caption": "after Dubai World's $26 bn debt trouble",
+   "color": "red",
+   "source": "Source: Al Jazeera, 'Abu Dhabi comes to aid of neighbour' (14 Dec 2009)"
+  },
+  {
+   "type": "statement",
+   "chapter": "The near miss",
+   "narration": "A few weeks later, the world's tallest building opened. It had been called Burj Dubai. At the opening, it was renamed Burj Khalifa, after the ruler of Abu Dhabi.",
+   "text": "Burj Khalifa",
+   "text_cue": "renamed",
+   "sub": "renamed at its opening, January 2010",
+   "sub_cue": "It had been",
+   "icon": "tower",
+   "source": "Source: NBC News / AP, 'Dubai debuts, renames world's tallest building' (Jan 2010)"
+  },
+  {
+   "type": "before_after",
+   "chapter": "A city of newcomers",
+   "narration": "Dubai recovered, and the people kept coming. Fifty years ago, about 175,000 people lived there. In 2025, the population passed four million. Only about 300,000 are Emirati citizens.",
+   "before_label": "50 YEARS AGO",
+   "before_value": 175000,
+   "after_label": "2025",
+   "after_value": 4000000,
+   "suffix": "",
+   "decimals": 0,
+   "caption": "Dubai population",
+   "before_cue": "Fifty years",
+   "strike_cue": "In 2025",
+   "after_cue": "four million",
+   "source": "Source: Gulf News, 'Dubai's population set to cross 4 million, doubling in just 15 years' (Aug 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "A city of newcomers",
+   "emblem": "chart_up",
+   "bg": "dark",
+   "narration": "And Dubai wants more. In 2023, its ruler launched a plan called D33, which aims to double the size of Dubai's economy within ten years, and make it one of the top three cities in the world for business.",
+   "kicker": "DUBAI ECONOMIC AGENDA D33",
+   "value": 2,
+   "prefix": "×",
+   "decimals": 0,
+   "value_cue": "double the size",
+   "caption": "target: double the economy by 2033",
+   "pill": "TOP 3 GLOBAL CITY",
+   "pill_cue": "one of the top",
+   "color": "red",
+   "source": "Source: Government of Dubai Media Office, 'Mohammed bin Rashid launches Dubai Economic Agenda D33' (Jan 2023)"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So where does Dubai's money come from? Not oil. It comes from trade through its ports and free zones, from finance and property, and from millions of travellers passing through its airport.",
+   "title": "Where Dubai's money comes from",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Trade",
+     "sub": "ports and free zones",
+     "cue": "It comes from trade"
+    },
+    {
+     "icon": "bank",
+     "title": "Finance + property",
+     "sub": "banks, insurers, real estate",
+     "cue": "from finance"
+    },
+    {
+     "icon": "plane",
+     "title": "Travel",
+     "sub": "95 million passengers",
+     "cue": "and from millions"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Here is a question for you. If you had to move for a job, would you pick Dubai or Singapore? Tell us in the comments, and follow Median World for more.",
+   "line": "Dubai or Singapore?",
+   "ask": "Dubai or Singapore?",
+   "ask_cue": "If you had to",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Oil Is Less Than 1% of Dubai's Economy #shorts",
+   "hook": "<1%",
+   "hook_sub": "oil's share of Dubai's economy",
+   "description": "Dubai's government says oil is less than 1% of its GDP. Trade is about 23%, finance and transport about 13% each (Q1 2025). Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "Dubai is famous for oil money. But oil is less than one percent of its economy."
+    },
+    {
+     "from": 5,
+     "narration": "Dubai never had much. Its output peaked in 1991, at about 410,000 barrels a day, and has fallen ever since.",
+     "pill": null,
+     "pill_cue": null,
+     "value_cue": "about 410,000"
+    },
+    {
+     "from": 2,
+     "narration": "Today, trade is 23 percent of Dubai's economy. Finance about 13. Transport another 13. Oil barely shows up.",
+     "rows": [
+      {
+       "label": "Trade",
+       "value": 23,
+       "color": "red",
+       "fmt": "{:.0f}%",
+       "cue": "trade is"
+      },
+      {
+       "label": "Finance",
+       "value": 13.4,
+       "color": "navy",
+       "fmt": "{:.1f}%",
+       "cue": "Finance"
+      },
+      {
+       "label": "Transport",
+       "value": 13,
+       "color": "navy",
+       "fmt": "{:.0f}%",
+       "cue": "Transport"
+      },
+      {
+       "label": "Oil",
+       "value": 0.9,
+       "color": "grey",
+       "fmt": "<1%",
+       "cue": "Oil barely"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "narration": "So how did Dubai get rich without oil? The full story is on Median World.",
+     "line": "No oil, no problem?",
+     "ask": "Full story on Median World",
+     "ask_cue": "So how",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "Dubai's Free Zone Went From 19 to 11,000 Companies #shorts",
+   "hook": "19 → 11,000",
+   "hook_sub": "Jebel Ali Free Zone, 1985 to today",
+   "description": "Jebel Ali Free Zone opened in 1985 with 19 companies; today it hosts more than 11,000 from 157 countries and handled $194bn of non-oil trade in 2024. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 8,
+     "narration": "In 1985, Dubai opened a free zone with just 19 companies. Today, it hosts more than 11,000, from 157 countries.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 9,
+     "narration": "In 2024, it handled 194 billion dollars of trade, and none of it was oil.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 11,
+     "narration": "Add the airport: 95.2 million passengers in 2025, the busiest in the world for international travel.",
+     "pill_cue": "the busiest"
+    },
+    {
+     "type": "end",
+     "narration": "Dubai or Singapore, where would you move? The full story is on Median World.",
+     "line": "Dubai or Singapore?",
+     "ask": "Dubai or Singapore?",
+     "ask_cue": "Dubai or",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

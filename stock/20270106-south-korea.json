@@ -1,0 +1,578 @@
+{
+ "meta": {
+  "title": "South Korea Was Poorer Than Ghana. Then It Became a Donor",
+  "description": "In 1960, South Korea's income per person was lower than Ghana's. By 2009 it had joined the OECD's club of aid donors, the first OECD member to go from receiving aid to giving it. Exports, steel, ships, chips, and 227 tons of donated gold.",
+  "tags": [
+   "south korea",
+   "korea economy",
+   "korean miracle",
+   "miracle on the han river",
+   "park chung-hee",
+   "1997 asian financial crisis",
+   "gold collecting campaign",
+   "exports",
+   "economics explained",
+   "data story"
+  ],
+  "comment": "In 1960, South Korea was poorer than Ghana. Which mattered more for Korea: exports or saving? And which country should we explain next?"
+ },
+ "sources": [
+  "World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+  "Brookings, 'Korea's path from poverty to philanthropy' https://www.brookings.edu/articles/koreas-path-from-poverty-to-philanthropy",
+  "Wikipedia, 'Five-Year Plans of South Korea' https://en.wikipedia.org/wiki/Five-Year_Plans_of_South_Korea",
+  "Wikipedia, 'Gold-collecting campaign' https://en.wikipedia.org/wiki/Gold-collecting_campaign",
+  "The Korea Times, 'Korea's exports rise 8.2% in 2024 to new annual record' (1 Jan 2025) https://www.koreatimes.co.kr/amp/economy/20250101/south-koreas-exports-rise-82-in-2024-to-new-annual-record",
+  "Asia Economy, 'Last year's ODA performance of $3.94 billion' (Apr 2025), citing OECD preliminary data https://view.asiae.co.kr/en/article/2025041710032443556"
+ ],
+ "series": {
+  "KR_PC": {
+   "1960": 0.159,
+   "1961": 0.094,
+   "1962": 0.107,
+   "1963": 0.147,
+   "1964": 0.124,
+   "1965": 0.109,
+   "1966": 0.134,
+   "1967": 0.162,
+   "1968": 0.2,
+   "1969": 0.245,
+   "1970": 0.282,
+   "1971": 0.304,
+   "1972": 0.328,
+   "1973": 0.412,
+   "1974": 0.572,
+   "1975": 0.627,
+   "1976": 0.847,
+   "1977": 1.073,
+   "1978": 1.429,
+   "1979": 1.814,
+   "1980": 1.746,
+   "1981": 1.918,
+   "1982": 2.032,
+   "1983": 2.246,
+   "1984": 2.469,
+   "1985": 2.543,
+   "1986": 2.911,
+   "1987": 3.658,
+   "1988": 4.889,
+   "1989": 5.989,
+   "1990": 6.813,
+   "1991": 7.873,
+   "1992": 8.387,
+   "1993": 9.18,
+   "1994": 10.734,
+   "1995": 13.002,
+   "1996": 13.865,
+   "1997": 12.822,
+   "1998": 8.583,
+   "1999": 11.063,
+   "2000": 12.71,
+   "2001": 11.981,
+   "2002": 13.643,
+   "2003": 15.212,
+   "2004": 17.122,
+   "2005": 20.167,
+   "2006": 22.61,
+   "2007": 25.078,
+   "2008": 22.252,
+   "2009": 19.937,
+   "2010": 24.071,
+   "2011": 26.175,
+   "2012": 26.601,
+   "2013": 28.449,
+   "2014": 30.667,
+   "2015": 30.172,
+   "2016": 30.832,
+   "2017": 33.297,
+   "2018": 35.364,
+   "2019": 33.827,
+   "2020": 33.646,
+   "2021": 37.549,
+   "2022": 34.888,
+   "2023": 35.658,
+   "2024": 36.343
+  },
+  "GH_PC": {
+   "1960": 0.175,
+   "1961": 0.182,
+   "1962": 0.188,
+   "1963": 0.205,
+   "1964": 0.225,
+   "1965": 0.261,
+   "1966": 0.263,
+   "1967": 0.211,
+   "1968": 0.197,
+   "1969": 0.226,
+   "1970": 0.248,
+   "1971": 0.263,
+   "1972": 0.224,
+   "1973": 0.31,
+   "1974": 0.289,
+   "1975": 0.273,
+   "1976": 0.261,
+   "1977": 0.292,
+   "1978": 0.326,
+   "1979": 0.347,
+   "1980": 0.372,
+   "1981": 0.344,
+   "1982": 0.319,
+   "1983": 0.311,
+   "1984": 0.33,
+   "1985": 0.33,
+   "1986": 0.411,
+   "1987": 0.355,
+   "1988": 0.355,
+   "1989": 0.35,
+   "1990": 0.383,
+   "1991": 0.418,
+   "1992": 0.396,
+   "1993": 0.36,
+   "1994": 0.321,
+   "1995": 0.372,
+   "1996": 0.389,
+   "1997": 0.378,
+   "1998": 0.4,
+   "1999": 0.403,
+   "2000": 0.254,
+   "2001": 0.264,
+   "2002": 0.297,
+   "2003": 0.358,
+   "2004": 0.406,
+   "2005": 0.479,
+   "2006": 0.906,
+   "2007": 1.05,
+   "2008": 1.183,
+   "2009": 1.048,
+   "2010": 1.264,
+   "2011": 1.507,
+   "2012": 1.544,
+   "2013": 2.295,
+   "2014": 1.95,
+   "2015": 1.723,
+   "2016": 1.912,
+   "2017": 2.012,
+   "2018": 2.195,
+   "2019": 2.187,
+   "2020": 2.195,
+   "2021": 2.445,
+   "2022": 2.23,
+   "2023": 2.384,
+   "2024": 2.419
+  }
+ },
+ "scenes": [
+  {
+   "type": "big_number",
+   "chapter": "Poorer than Ghana",
+   "bg": "dark",
+   "emblem": "people",
+   "narration": "In 1960, South Korea was poorer than Ghana. World Bank data put its income at 159 dollars per person, against 175 dollars in Ghana. Fifty years later, Korea was giving aid to other countries.",
+   "kicker": "SOUTH KOREA · GDP PER PERSON, 1960",
+   "value": 159,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "159 dollars",
+   "caption": "Ghana: $175",
+   "pill": "NOW AN AID DONOR",
+   "pill_cue": "Fifty years later",
+   "color": "red",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "statement",
+   "chapter": "Poorer than Ghana",
+   "narration": "How does a country go from receiving aid to giving it, in a single lifetime? Korea was the first member of the OECD to make that switch.",
+   "text": "From receiver to giver",
+   "text_cue": "How does",
+   "sub": "in a single lifetime",
+   "sub_cue": "Korea was the first",
+   "icon": "magnifier",
+   "source": "Source: Brookings, 'Korea's path from poverty to philanthropy'"
+  },
+  {
+   "type": "statement",
+   "chapter": "After the war",
+   "narration": "Start in 1953. The Korean War had just ended, and the country was split in two. The South had few natural resources, much of its industry was in ruins, and it depended on foreign aid, mostly from the United States.",
+   "text": "1953",
+   "text_cue": "Start in 1953",
+   "sub": "a country in ruins, living on aid",
+   "sub_cue": "The South had",
+   "icon": "house"
+  },
+  {
+   "type": "big_number",
+   "chapter": "After the war",
+   "emblem": "people",
+   "narration": "In the 1950s, income per person was under 100 dollars a year, and life expectancy was little more than 50 years.",
+   "kicker": "SOUTH KOREA · 1950s",
+   "value": 100,
+   "prefix": "<$",
+   "decimals": 0,
+   "value_cue": "under 100",
+   "caption": "income per person per year",
+   "pill": "LIFE EXPECTANCY ≈50",
+   "pill_cue": "and life expectancy",
+   "color": "navy",
+   "source": "Source: Brookings, 'Korea's path from poverty to philanthropy'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "The export plan",
+   "narration": "In 1961, General Park Chung-hee took power in a military coup. He ruled for 18 years, often harshly, and economic growth was his main goal. A year after the coup, his government launched the first of a series of five-year economic plans. The goal was simple: sell to the world.",
+   "events": [
+    {
+     "year": "1961",
+     "label": "military coup",
+     "cue": "In 1961",
+     "hot": true
+    },
+    {
+     "year": "1962",
+     "label": "first five-year plan",
+     "cue": "A year after"
+    },
+    {
+     "year": "goal",
+     "label": "export",
+     "cue": "The goal"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Five-Year Plans of South Korea'"
+  },
+  {
+   "type": "cards",
+   "chapter": "The export plan",
+   "narration": "It started with cheap goods made by cheap labour: wigs, textiles and shoes. Exporters got cheap loans, and the state kept score of who sold the most abroad. Firms that failed to export lost support.",
+   "title": "How Korea pushed exports",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Simple goods",
+     "sub": "wigs, textiles, shoes",
+     "cue": "wigs"
+    },
+    {
+     "icon": "bank",
+     "title": "Cheap loans",
+     "sub": "for exporters",
+     "cue": "Exporters got"
+    },
+    {
+     "icon": "chart_up",
+     "title": "Targets",
+     "sub": "sell abroad or lose support",
+     "cue": "Firms that failed"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "chapter": "The export plan",
+   "narration": "It worked. The economy grew 8.5 percent a year during the first plan, 9.7 percent during the second, and 10.1 percent during the third.",
+   "title": "South Korea: average growth per year",
+   "subtitle": "during each five-year plan",
+   "max": 12,
+   "rows": [
+    {
+     "label": "1962–66",
+     "value": 8.5,
+     "color": "grey",
+     "fmt": "{:.1f}%",
+     "cue": "8.5 percent"
+    },
+    {
+     "label": "1967–71",
+     "value": 9.7,
+     "color": "navy",
+     "fmt": "{:.1f}%",
+     "cue": "9.7 percent"
+    },
+    {
+     "label": "1972–76",
+     "value": 10.1,
+     "color": "red",
+     "fmt": "{:.1f}%",
+     "cue": "10.1 percent"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Five-Year Plans of South Korea'"
+  },
+  {
+   "type": "before_after",
+   "chapter": "The export plan",
+   "narration": "Exports exploded. In 1971, Korea's goods exports passed 1.1 billion dollars. Just six years later, in 1977, they reached 10 billion.",
+   "before_label": "1971",
+   "before_value": 1.1,
+   "after_label": "1977",
+   "after_value": 10,
+   "suffix": " bn",
+   "decimals": 1,
+   "caption": "goods exports, US dollars",
+   "before_cue": "In 1971",
+   "strike_cue": "Just six",
+   "after_cue": "they reached",
+   "source": "Source: Wikipedia, 'Five-Year Plans of South Korea'"
+  },
+  {
+   "type": "timeline",
+   "chapter": "Steel and ships",
+   "narration": "In the 1970s, Korea moved up from light goods to heavy industry, and the state picked which industries would grow. The first highway linking Seoul and Busan opened in 1970. In 1973, the Pohang steel works finished its first phase, and the Ulsan shipyard began operating.",
+   "events": [
+    {
+     "year": "1970",
+     "label": "Seoul–Busan expressway",
+     "cue": "The first highway",
+     "hot": true
+    },
+    {
+     "year": "1973",
+     "label": "Pohang steel",
+     "cue": "In 1973"
+    },
+    {
+     "year": "1973",
+     "label": "Ulsan shipyard",
+     "cue": "and the Ulsan"
+    }
+   ],
+   "source": "Source: Wikipedia, 'Five-Year Plans of South Korea'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "Steel and ships",
+   "emblem": "bank",
+   "bg": "dark",
+   "narration": "To pay for all this, Koreans saved. In the early 1960s, the country invested about 12 percent of its income. By 1971, it invested 28 percent, and by the mid-1980s, Koreans were saving more than they invested.",
+   "kicker": "SOUTH KOREA · INVESTMENT RATE",
+   "value": 28.1,
+   "suffix": "%",
+   "decimals": 1,
+   "value_cue": "28 percent",
+   "caption": "of national income in 1971, up from 12.4% in 1962",
+   "color": "red",
+   "source": "Source: Wikipedia, 'Five-Year Plans of South Korea'"
+  },
+  {
+   "type": "line",
+   "chapter": "Korea vs Ghana",
+   "lines": [
+    {
+     "key": "KR_PC",
+     "label": "South Korea",
+     "color": "red",
+     "cue": "Put Korea"
+    },
+    {
+     "key": "GH_PC",
+     "label": "Ghana",
+     "color": "navy",
+     "cue": "Put Korea"
+    }
+   ],
+   "narration": "Put Korea next to Ghana and the gap is astonishing. By 2024, Korea's income was about 36,000 dollars per person. Ghana's was about 2,400, roughly fifteen times less.",
+   "title": "GDP per person: South Korea vs Ghana",
+   "subtitle": "thousand US dollars (current)",
+   "marks": [
+    {
+     "year": 2024,
+     "label": "2024: $36k vs $2.4k",
+     "cue": "By 2024"
+    }
+   ],
+   "draw_secs": 3,
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The 1997 crash",
+   "emblem": "dollar",
+   "narration": "It was not a smooth ride. In the 1997 Asian financial crisis, Korea ran short of dollars and needed an IMF rescue. Measured in dollars, its income per person fell from about 13,900 in 1996 to about 8,600 in 1998.",
+   "kicker": "SOUTH KOREA · GDP PER PERSON, 1998",
+   "value": 8583,
+   "prefix": "$",
+   "decimals": 0,
+   "value_cue": "about 8,600",
+   "caption": "down from $13,865 in 1996 (current dollars)",
+   "pill": "IMF RESCUE",
+   "pill_cue": "needed an IMF",
+   "color": "red",
+   "source": "Data: World Bank, World Development Indicators: GDP (current US$) and population · CC BY 4.0"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The 1997 crash",
+   "emblem": "people",
+   "bg": "dark",
+   "narration": "Companies went bankrupt and unemployment soared. Then ordinary people did something remarkable. In early 1998, about 3.5 million Koreans lined up to give their gold, wedding rings and medals included, to help pay the country's debts. They collected about 227 tons.",
+   "kicker": "GOLD-COLLECTING CAMPAIGN · 1998",
+   "value": 227,
+   "suffix": " tons",
+   "decimals": 0,
+   "value_cue": "about 227",
+   "caption": "of gold, worth about $2.1 bn",
+   "pill": "3.5 MILLION PEOPLE",
+   "pill_cue": "about 3.5 million",
+   "color": "red",
+   "source": "Source: Wikipedia, 'Gold-collecting campaign'"
+  },
+  {
+   "type": "statement",
+   "chapter": "The 1997 crash",
+   "narration": "Korea paid back its IMF-backed loans in August 2001, years ahead of schedule.",
+   "text": "Paid back early",
+   "text_cue": "paid back",
+   "sub": "August 2001",
+   "sub_cue": "in August",
+   "icon": "bank",
+   "source": "Source: Wikipedia, 'Gold-collecting campaign'"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The donor",
+   "emblem": "chart_up",
+   "narration": "Today, Korea is an export giant, home to companies like Samsung, Hyundai and LG. In 2024, it sold a record 683.8 billion dollars of goods abroad, including 141.9 billion dollars of computer chips.",
+   "kicker": "SOUTH KOREA · EXPORTS, 2024",
+   "value": 683.8,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 1,
+   "value_cue": "683.8 billion",
+   "caption": "a new record",
+   "pill": "CHIPS: $141.9 BN",
+   "pill_cue": "including",
+   "color": "navy",
+   "source": "Source: The Korea Times, 'Korea's exports rise 8.2% in 2024 to new annual record' (1 Jan 2025)"
+  },
+  {
+   "type": "big_number",
+   "chapter": "The donor",
+   "emblem": "route",
+   "narration": "And in November 2009, Korea was accepted into the OECD's club of aid donors, the Development Assistance Committee. In 2024, it gave 3.94 billion dollars in aid, its highest share of national income yet.",
+   "kicker": "SOUTH KOREA · AID GIVEN, 2024",
+   "value": 3.94,
+   "prefix": "$",
+   "suffix": " bn",
+   "decimals": 2,
+   "value_cue": "3.94 billion",
+   "caption": "0.21% of national income, a record",
+   "pill": "DONORS' CLUB SINCE 2009",
+   "pill_cue": "And in November",
+   "color": "red",
+   "source": "Sources: Brookings, 'Korea's path from poverty to philanthropy'; Asia Economy, 'Last year's ODA performance of $3.94 billion' (Apr 2025), citing OECD preliminary data"
+  },
+  {
+   "type": "cards",
+   "chapter": "Recap",
+   "narration": "So how did Korea go from poorer than Ghana to giving aid? It bet everything on exports. It moved up from wigs to steel, ships and chips. And its people saved, and pulled together when the crisis came.",
+   "title": "How Korea did it",
+   "items": [
+    {
+     "icon": "box",
+     "title": "Exports first",
+     "sub": "sell to the world",
+     "cue": "It bet"
+    },
+    {
+     "icon": "chart_up",
+     "title": "Move up",
+     "sub": "wigs → steel → chips",
+     "cue": "It moved up"
+    },
+    {
+     "icon": "people",
+     "title": "Save and pull together",
+     "sub": "even in 1998",
+     "cue": "And its people"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "narration": "Two questions for you. Which mattered more for Korea: exports, or saving? And which country should we explain next? Tell us in the comments, and follow Median World for more.",
+   "line": "Exports or saving?",
+   "ask": "Exports or saving? And which country next?",
+   "ask_cue": "Which mattered",
+   "button_cue": "and follow"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "South Korea Was Poorer Than Ghana in 1960 #shorts",
+   "hook": "$159",
+   "hook_sub": "Korea's income per person, 1960",
+   "description": "World Bank data: South Korea's GDP per person was $159 in 1960, below Ghana's $175. In 2024 it was about $36,000 vs $2,400. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 0,
+     "narration": "In 1960, South Korea was poorer than Ghana: 159 dollars per person, against 175.",
+     "pill": null,
+     "pill_cue": null
+    },
+    {
+     "from": 10,
+     "narration": "By 2024, Korea's income was about 36,000 dollars per person. Ghana's, about 2,400.",
+     "lines": [
+      {
+       "key": "KR_PC",
+       "label": "South Korea",
+       "color": "red",
+       "cue": "By 2024"
+      },
+      {
+       "key": "GH_PC",
+       "label": "Ghana",
+       "color": "navy",
+       "cue": "By 2024"
+      }
+     ]
+    },
+    {
+     "from": 15,
+     "narration": "And in 2009, Korea joined the club of aid donors. In 2024, it gave 3.94 billion dollars in aid.",
+     "pill_cue": "And in 2009"
+    },
+    {
+     "type": "end",
+     "narration": "How did Korea do it? The full story is on Median World.",
+     "line": "How did Korea do it?",
+     "ask": "Full story on Median World",
+     "ask_cue": "How did",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  },
+  {
+   "title": "3.5 Million Koreans Gave Their Gold to Save the Country #shorts",
+   "hook": "227 TONS",
+   "hook_sub": "of gold, given by ordinary Koreans",
+   "description": "In early 1998, about 3.5 million South Koreans donated about 227 tons of gold to help repay foreign debt during the Asian financial crisis. Full story on Median World.",
+   "scenes": [
+    {
+     "from": 11,
+     "narration": "In 1997, South Korea ran out of dollars and needed an IMF rescue. Income per person fell from about 13,900 dollars to about 8,600.",
+     "value_cue": "about 8,600",
+     "pill_cue": "needed an IMF"
+    },
+    {
+     "from": 12,
+     "narration": "Then about 3.5 million Koreans lined up to give their gold, wedding rings included. They collected about 227 tons.",
+     "pill_cue": "about 3.5 million"
+    },
+    {
+     "from": 13,
+     "narration": "Korea paid back its IMF-backed loans in August 2001, years early."
+    },
+    {
+     "type": "end",
+     "narration": "Would you give your gold to save your country? The full story is on Median World.",
+     "line": "Would you?",
+     "ask": "Would you give your gold?",
+     "ask_cue": "Would you",
+     "button": "FULL VIDEO",
+     "button_cue": "The full story"
+    }
+   ]
+  }
+ ]
+}

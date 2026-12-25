@@ -62,7 +62,9 @@
    "mode": "many",
    "narration": "But not a single one yawned when the person merely opened their mouth without yawning.",
    "source": "National Geographic",
-   "bg": "living_room"
+   "bg": "living_room",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "yw_animal",

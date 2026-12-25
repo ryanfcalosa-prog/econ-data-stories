@@ -38,7 +38,7 @@
    "narration": "NOAA says the Moon is the dominant force behind Earth's tides, so you'd expect them to stop.",
    "source": "NOAA National Ocean Service (tides)",
    "bg": "space",
-   "panscale": 0.6,
+   "panscale": 0.7,
    "pan": 0.5
   },
   {
@@ -52,8 +52,8 @@
    "narration": "But Live Science notes the Sun also stretches and squeezes the Earth, just less strongly.",
    "source": "Live Science",
    "bg": "space",
-   "panscale": 0.6,
-   "pan": 0.5
+   "panscale": 0.7,
+   "pan": 1.0
   },
   {
    "template": "mo_tide",
@@ -65,7 +65,7 @@
    "narration": "NOAA says the Sun's tide-generating force is about half that of the Moon.",
    "source": "NOAA National Ocean Service (tides)",
    "bg": "space",
-   "panscale": 0.6,
+   "panscale": 0.7,
    "pan": 0.5
   },
   {

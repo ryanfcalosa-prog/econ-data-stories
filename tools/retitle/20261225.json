@@ -1,0 +1,303 @@
+{
+ "note": "Viewer review 25 Dec 2026, approved by Ryan ('Ya', 18:45 WIB). Top 3 videos (Richest 1950, US vs typical, Life expectancy) are left unchanged. Every number below appears in the video's own narration.",
+ "videos": [
+  {
+   "id": "Ku62nvaw4JE",
+   "old_title": "Money Sent Home: The Countries Where It Became 30% of the Economy",
+   "title": "In Honduras, Money Sent From Abroad Is 30% of the Economy",
+   "thumb": {
+    "bg": [
+     16,
+     92,
+     96
+    ],
+    "headline": [
+     "SENT",
+     "HOME"
+    ],
+    "sub": "share of the economy, 2025",
+    "countries": [
+     {
+      "iso": "HND",
+      "value": "30%",
+      "label": "Honduras",
+      "color": "gold"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "En Honduras, el dinero enviado desde el extranjero es el 30 % de la economía",
+    "pt": "Em Honduras, o dinheiro enviado do exterior é 30% da economia",
+    "hi": "होंडुरास में विदेश से भेजा गया पैसा अर्थव्यवस्था का 30% है",
+    "de": "In Honduras macht Geld aus dem Ausland 30 % der Wirtschaft aus",
+    "id": "Di Honduras, Uang Kiriman dari Luar Negeri Mencapai 30% Ekonomi",
+    "fr": "Au Honduras, l'argent envoyé de l'étranger représente 30 % de l'économie",
+    "ja": "ホンジュラスでは海外からの送金が経済の30%に",
+    "ar": "في هندوراس، الأموال المرسلة من الخارج تعادل 30% من الاقتصاد"
+   }
+  },
+  {
+   "id": "-kn8JYii_40",
+   "old_title": "Kazakhstan vs China: Same Start, Opposite Directions",
+   "title": "China Fell to 1 Birth per Woman. Kazakhstan Rose to 3",
+   "thumb": {
+    "bg": [
+     74,
+     36,
+     92
+    ],
+    "headline": [
+     "SAME START.",
+     "THEN THIS."
+    ],
+    "sub": "births per woman, 2024",
+    "countries": [
+     {
+      "iso": "KAZ",
+      "value": "2.98",
+      "label": "Kazakhstan",
+      "color": "gold"
+     },
+     {
+      "iso": "CHN",
+      "value": "1.01",
+      "label": "China",
+      "color": "red"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "China bajó a 1 hijo por mujer. Kazajistán subió a 3",
+    "pt": "A China caiu para 1 filho por mulher. O Cazaquistão subiu para 3",
+    "hi": "चीन 1 जन्म प्रति महिला पर गिरा, कज़ाखस्तान 3 पर पहुँचा",
+    "de": "China fiel auf 1 Geburt pro Frau. Kasachstan stieg auf 3",
+    "id": "China Turun ke 1 Kelahiran per Perempuan. Kazakhstan Naik ke 3",
+    "fr": "La Chine est tombée à 1 naissance par femme. Le Kazakhstan est monté à 3",
+    "ja": "中国は女性1人あたり出生数1に低下、カザフスタンは3に上昇",
+    "ar": "الصين انخفضت إلى ولادة واحدة لكل امرأة، وكازاخستان ارتفعت إلى 3"
+   }
+  },
+  {
+   "id": "vIoHM8FH6oM",
+   "old_title": "29 Countries Grew Their Economies and Cut CO2. Here Is the Catch",
+   "title": "The UK Economy Grew 74% While CO2 Fell by Half. Here Is the Catch",
+   "thumb": {
+    "bg": [
+     28,
+     40,
+     52
+    ],
+    "headline": [
+     "RICHER",
+     "AND CLEANER?"
+    ],
+    "sub": "UK, 1990 to 2022",
+    "countries": [
+     {
+      "iso": "GBR",
+      "value": "-48%",
+      "label": "CO2 emissions",
+      "color": "green"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "La economía del Reino Unido creció un 74 % y su CO2 cayó a la mitad. Esta es la trampa",
+    "pt": "A economia do Reino Unido cresceu 74% e o CO2 caiu pela metade. Eis o porém",
+    "hi": "ब्रिटेन की अर्थव्यवस्था 74% बढ़ी और CO2 आधा हुआ। लेकिन एक पेच है",
+    "de": "Großbritanniens Wirtschaft wuchs um 74 %, das CO2 halbierte sich. Der Haken",
+    "id": "Ekonomi Inggris Tumbuh 74% dan CO2 Turun Separuh. Ini Masalahnya",
+    "fr": "L'économie britannique a crû de 74 % et son CO2 a diminué de moitié. Le piège",
+    "ja": "英国経済は74%成長しCO2は半減。ただし落とし穴が",
+    "ar": "نما اقتصاد المملكة المتحدة 74% وانخفض ثاني أكسيد الكربون إلى النصف. لكن هناك فخ"
+   }
+  },
+  {
+   "id": "qMbwDJFOBk0",
+   "old_title": "Renewable Electricity: Who Went Green, and Who Went the Other Way?",
+   "title": "Sierra Leone Went From 11% to 95% Renewable Power. Tanzania Went Backwards",
+   "thumb": {
+    "bg": [
+     20,
+     70,
+     48
+    ],
+    "headline": [
+     "GREEN...",
+     "OR NOT"
+    ],
+    "sub": "renewable share of electricity, 2024",
+    "countries": [
+     {
+      "iso": "SLE",
+      "value": "95%",
+      "label": "Sierra Leone",
+      "color": "green"
+     },
+     {
+      "iso": "TZA",
+      "value": "33%",
+      "label": "Tanzania",
+      "color": "red"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "Sierra Leona pasó del 11 % al 95 % de electricidad renovable. Tanzania retrocedió",
+    "pt": "Serra Leoa foi de 11% a 95% de eletricidade renovável. A Tanzânia regrediu",
+    "hi": "सिएरा लियोन 11% से 95% नवीकरणीय बिजली तक पहुँचा, तंज़ानिया पीछे गया",
+    "de": "Sierra Leone stieg von 11 % auf 95 % Ökostrom. Tansania ging zurück",
+    "id": "Sierra Leone Naik dari 11% ke 95% Listrik Terbarukan. Tanzania Mundur",
+    "fr": "La Sierra Leone est passée de 11 % à 95 % d'électricité renouvelable. La Tanzanie a reculé",
+    "ja": "シエラレオネは再エネ電力11%→95%、タンザニアは後退",
+    "ar": "سيراليون انتقلت من 11% إلى 95% كهرباء متجددة، وتنزانيا تراجعت"
+   }
+  },
+  {
+   "id": "yXNimqvgUIY",
+   "old_title": "Tertiary School Enrollment: 1990 vs 2024 Across 60 Nations",
+   "title": "Greece's University Enrollment Rate Hit 165%. Here Is the World Since 1990",
+   "thumb": {
+    "bg": [
+     22,
+     52,
+     110
+    ],
+    "headline": [
+     "MORE THAN",
+     "EVERYONE?"
+    ],
+    "sub": "tertiary enrollment rate, 2024",
+    "countries": [
+     {
+      "iso": "GRC",
+      "value": "165%",
+      "label": "Greece",
+      "color": "gold"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "La tasa de matrícula universitaria de Grecia llegó al 165 %. El mundo desde 1990",
+    "pt": "A taxa de matrícula universitária da Grécia chegou a 165%. O mundo desde 1990",
+    "hi": "ग्रीस में विश्वविद्यालय नामांकन दर 165% पहुँची: 1990 से दुनिया",
+    "de": "Griechenlands Studierendenquote erreichte 165 %. Die Welt seit 1990",
+    "id": "Angka Partisipasi Kuliah Yunani Mencapai 165%. Dunia Sejak 1990",
+    "fr": "Le taux d'inscription à l'université en Grèce a atteint 165 %. Le monde depuis 1990",
+    "ja": "ギリシャの大学就学率が165%に：1990年以降の世界",
+    "ar": "معدل الالتحاق بالجامعات في اليونان بلغ 165%: العالم منذ 1990"
+   }
+  },
+  {
+   "id": "IOjGTLI4n7A",
+   "old_title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+   "title": "Sri Lanka Is Only 20% Urban, Yet 100% of People Have Electricity",
+   "thumb": {
+    "bg": [
+     96,
+     52,
+     20
+    ],
+    "headline": [
+     "MOSTLY RURAL.",
+     "ALL LIT."
+    ],
+    "sub": "electricity access, 2024",
+    "countries": [
+     {
+      "iso": "LKA",
+      "value": "100%",
+      "label": "Sri Lanka",
+      "color": "gold"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "Sri Lanka es solo un 20 % urbano, pero el 100 % tiene electricidad",
+    "pt": "O Sri Lanka é só 20% urbano, mas 100% da população tem eletricidade",
+    "hi": "श्रीलंका सिर्फ़ 20% शहरी है, फिर भी 100% लोगों के पास बिजली है",
+    "de": "Sri Lanka ist nur zu 20 % städtisch, doch 100 % haben Strom",
+    "id": "Sri Lanka Hanya 20% Perkotaan, tapi 100% Penduduk Punya Listrik",
+    "fr": "Le Sri Lanka n'est urbain qu'à 20 %, pourtant 100 % ont l'électricité",
+    "ja": "スリランカの都市人口はわずか20%、それでも電化率100%",
+    "ar": "سريلانكا حضرية بنسبة 20% فقط، ومع ذلك يحصل 100% على الكهرباء"
+   }
+  },
+  {
+   "id": "XYy3R32xeuY",
+   "old_title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+   "title": "Venezuela Lost 60% of Its Income per Person. Turkmenistan More Than Doubled",
+   "thumb": {
+    "bg": [
+     110,
+     28,
+     36
+    ],
+    "headline": [
+     "SAME START",
+     "IN 1990"
+    ],
+    "sub": "GDP per person, 2025",
+    "countries": [
+     {
+      "iso": "VEN",
+      "value": "$1,519",
+      "label": "Venezuela",
+      "color": "red"
+     },
+     {
+      "iso": "TKM",
+      "value": "$8,605",
+      "label": "Turkmenistan",
+      "color": "green"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "Venezuela perdió el 60 % de su ingreso por persona. Turkmenistán lo duplicó con creces",
+    "pt": "A Venezuela perdeu 60% da renda por pessoa. O Turcomenistão mais que dobrou",
+    "hi": "वेनेज़ुएला की प्रति व्यक्ति आय 60% घटी, तुर्कमेनिस्तान की दोगुनी से ज़्यादा हुई",
+    "de": "Venezuela verlor 60 % seines Pro-Kopf-Einkommens. Turkmenistan hat es mehr als verdoppelt",
+    "id": "Venezuela Kehilangan 60% Pendapatan per Orang. Turkmenistan Naik Lebih dari Dua Kali",
+    "fr": "Le Venezuela a perdu 60 % de son revenu par habitant. Le Turkménistan l'a plus que doublé",
+    "ja": "ベネズエラは1人あたり所得の60%を失い、トルクメニスタンは2倍以上に",
+    "ar": "فنزويلا خسرت 60% من دخل الفرد، وتركمانستان ضاعفته أكثر من مرتين"
+   }
+  },
+  {
+   "id": "Uc0_L1tZspk",
+   "old_title": "Internet Users: How 116 Countries Changed from 1990 to 2024",
+   "title": "In 1990, Almost Nobody Was Online. Now Saudi Arabia Is at 100%",
+   "thumb": {
+    "bg": [
+     36,
+     36,
+     44
+    ],
+    "headline": [
+     "0% TO",
+     "100%"
+    ],
+    "sub": "internet users, 1990 to 2024",
+    "countries": [
+     {
+      "iso": "SAU",
+      "value": "100%",
+      "label": "Saudi Arabia",
+      "color": "blue"
+     }
+    ]
+   },
+   "loc_titles": {
+    "es": "En 1990 casi nadie estaba en internet. Hoy Arabia Saudí está al 100 %",
+    "pt": "Em 1990, quase ninguém estava on-line. Hoje a Arábia Saudita está em 100%",
+    "hi": "1990 में लगभग कोई ऑनलाइन नहीं था, आज सऊदी अरब 100% पर है",
+    "de": "1990 war fast niemand online. Heute liegt Saudi-Arabien bei 100 %",
+    "id": "Tahun 1990 Hampir Tak Ada yang Online. Kini Arab Saudi 100%",
+    "fr": "En 1990, presque personne n'était en ligne. Aujourd'hui, l'Arabie saoudite est à 100 %",
+    "ja": "1990年はほぼ誰もネットを使っていなかった。今やサウジアラビアは100%",
+    "ar": "في 1990 لم يكن أحد تقريبًا متصلًا بالإنترنت، والآن السعودية عند 100%"
+   }
+  }
+ ]
+}

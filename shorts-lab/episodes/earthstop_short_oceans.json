@@ -1,0 +1,160 @@
+{
+ "title": "Oceans Move",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Stop Earth Slowly and the Oceans Run to the Poles #shorts",
+  "description": "One giant continent.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#science",
+   "#whatif"
+  ],
+  "tags": [
+   "what if earth stopped spinning",
+   "earth rotation",
+   "thought experiment",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "water_wave",
+   "title": [
+    "WHERE DO",
+    "OCEANS GO?"
+   ],
+   "narration": "Slow Earth's spin to a stop, and the oceans would drain toward the poles.",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "THE BULGE",
+   "title": [
+    "A BULGING",
+    "MIDDLE"
+   ],
+   "mode": "round",
+   "a": "21.4 km",
+   "narration": "Esri says Earth's equator sits about 21.4 kilometers farther from the center than its poles, thanks to spin.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "THE WATER",
+   "title": [
+    "AN OCEAN",
+    "BULGE"
+   ],
+   "a": "8 km",
+   "narration": "It says the ocean's own bulge stands about 8 kilometers high at the equator today.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "MIGRATION",
+   "title": [
+    "OCEANS",
+    "MOVE"
+   ],
+   "mode": "poles",
+   "narration": "Without spin, Esri says, the oceans would gradually migrate toward the poles as the bulge relaxes.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "SHALLOWER",
+   "title": [
+    "THE MIDDLE",
+    "DRAINS"
+   ],
+   "mode": "round",
+   "narration": "BBC Science Focus says ocean depth near the equator would drop by about 8 kilometers.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "NEW MAP",
+   "title": [
+    "ONE BIG",
+    "CONTINENT"
+   ],
+   "mode": "poles",
+   "narration": "The result, Esri says: one huge equatorial megacontinent and two large polar oceans.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "HEAT",
+   "title": [
+    "THE",
+    "HOTTEST"
+   ],
+   "mode": "hot",
+   "narration": "And with a day lasting a year, that central continent would get the hottest of all.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "globe_showing_americas",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "And what would happen if Earth stopped all at once instead? Full video below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "more than 21.4 km (or 1/3 of 1 percent) longer than the polar axis",
+   "scene": 2,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "the huge bulge of oceanic water\u2014which is now about 8 km high at the equator",
+   "scene": 3,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "the oceans would gradually migrate toward the poles and cause land in the equatorial region to emerge.",
+   "scene": 4,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "the oceans would move towards the poles, dropping ocean depth by 8km around the equator",
+   "scene": 5,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "This would eventually result in a huge equatorial megacontinent and two large polar oceans.",
+   "scene": 6,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "Once Earth doesn\u2019t spin on its own axis, a day lasts as long as a year.",
+   "scene": 7,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "The huge central continent would get the hottest",
+   "scene": 7,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  }
+ ],
+ "music": "mallet"
+}

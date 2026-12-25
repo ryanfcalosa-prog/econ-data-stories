@@ -1011,6 +1011,78 @@
    },
    "custom": true
   },
+  "es_globe": {
+   "desc": "Earth stops: the whole globe in space. mode spin (default): Earth turns steadily with a dashed line round its middle and a bright arrow sliding east along it. mode stop: Earth halts with a jolt and small houses and trees on its surface streak off eastward. mode slow: Earth turns slower and slower while a clock beside it runs on, then it barely moves. mode round: a slightly squashed Earth, wider at the middle, slowly relaxes into a rounder ball while its blue water slides toward the top and bottom.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "es_surface": {
+   "desc": "Earth stops: down on the ground in a sudden stop. mode wind (default): a wall of wind streaks rushes across a town, bending trees flat and pushing houses sideways. mode scour: the wind strips the ground bare, rocks and soil flying off to the right, leaving bare bedrock. mode tilt: a person stands on a flat field while a big arrow showing which way is down swings over at an angle, and the person leans to match.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "es_map": {
+   "desc": "Earth stops: a flat world map. mode now (default): the blue oceans and green continents of today scattered across the map, with an equator line. mode poles: the oceans drain toward the top and bottom edges into two big polar seas, while a wide band of brown land rises across the middle. mode hot: that middle band of land glows orange and red, with heat shimmer rising from it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "es_daynight": {
+   "desc": "Earth stops: day and night without a spin. mode orbit (default): a non-spinning Earth circles the Sun with a red pin on it; the pin side stays lit for half the trip around and dark for the other half. mode sunset: a landscape where the Sun hangs low on the horizon and barely moves while the sky glows orange. mode heat: a thermometer climbing beside a lake that shrinks as steam rises off it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "es_air": {
+   "desc": "Earth stops: air and shields. mode coriolis (default): seen from above, a storm cloud spiral turns steadily around its eye. mode straight: on a globe that no longer spins, air arrows flow straight from the hot middle toward the top and bottom. mode shield: curved magnetic field lines loop around Earth and bend a stream of yellow particles from the Sun aside; then the lines fade and the particles reach the planet.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "es_compare": {
+   "desc": "Earth stops: the two versions side by side. On the left half, a red-tinted Earth jolts to a stop with debris streaking off; on the right half, a blue-tinted Earth slows gently while a calendar flips page after page. A line divides them, and a glowing marker shows which side the narration is on (field b: left or right).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "el_shaft": {
    "desc": "Elevator: building cutaway, car and counterweight trade height over a sheave; modes ride/top/rails.",
    "fields": {

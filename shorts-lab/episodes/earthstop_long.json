@@ -1,0 +1,1244 @@
+{
+ "title": "Earth Stops",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "What If Earth Stopped Spinning? It Matters How Fast It Stops",
+  "description": "Two thought experiments: a sudden stop with 1,100 mph winds, and a slow stop that moves the oceans, stretches the day to a year and stills the storms.",
+  "hashtags": [
+   "#space",
+   "#science",
+   "#whatif"
+  ],
+  "tags": [
+   "what if earth stopped spinning",
+   "earth rotation",
+   "thought experiment",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "globe_showing_americas",
+   "title": [
+    "WHAT IF",
+    "IT STOPPED?"
+   ],
+   "narration": "Right now, Earth is spinning, carrying you east at hundreds of miles per hour without a sound.",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "TWO VERSIONS",
+   "title": [
+    "HOW FAST",
+    "IT STOPS"
+   ],
+   "narration": "So what if it simply stopped? That depends hugely on one thing: how fast it stops.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "TWO VERSIONS",
+   "title": [
+    "TWO",
+    "WHAT-IFS"
+   ],
+   "mode": "slow",
+   "narration": "So this video looks at two thought experiments. Neither can really happen, but both teach us something.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "TWO VERSIONS",
+   "title": [
+    "A OR B",
+    ""
+   ],
+   "b": "left",
+   "narration": "Version A: Earth stops all at once. Version B: it slows over decades until it stands still.",
+   "source": "Astronomy magazine / Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "TWO VERSIONS",
+   "title": [
+    "WHO",
+    "WE ASKED"
+   ],
+   "mode": "slow",
+   "narration": "We'll use what geologists, mapmakers, NOAA and science writers say, and flag what's an estimate.",
+   "source": "Esri ArcUser / Space.com",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "TWO VERSIONS",
+   "title": [
+    "ONLY THE",
+    "SPIN"
+   ],
+   "narration": "In both versions, we'll keep Earth on its usual path around the Sun. Only the spin changes.",
+   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "ONCE A",
+    "DAY"
+   ],
+   "narration": "First, how fast are we moving? NOAA's SciJinks says it takes Earth 24 hours to rotate once.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "DIFFERENT",
+    "SPEEDS"
+   ],
+   "narration": "Different parts of Earth move at different speeds, SciJinks notes. The equator moves fastest of all.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "ABOUT",
+    "1,000 MPH"
+   ],
+   "a": "~1,000 mph",
+   "narration": "Astronomy magazine puts the ground at the equator at around 1,000 miles per hour.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "FAST EITHER",
+    "WAY"
+   ],
+   "narration": "Space.com rounds it a little higher. Either way, the ground at the equator moves remarkably fast.",
+   "source": "Space.com",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "ALL",
+    "TOGETHER"
+   ],
+   "narration": "We don't feel it because everything around us, air included, moves along at the same speed.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "A SUDDEN",
+    "BRAKE"
+   ],
+   "b": "left",
+   "narration": "It's like riding in a smooth car: you only feel the speed when it suddenly brakes.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "HOW FAST WE MOVE",
+   "title": [
+    "THE",
+    "TROUBLE"
+   ],
+   "mode": "tilt",
+   "narration": "Keep that in mind, because the trouble starts when the ground stops and everything else doesn't.",
+   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "VERSION",
+    "A"
+   ],
+   "mode": "stop",
+   "narration": "Version A. Astronomy magazine says a sudden stop would be enormously catastrophic for much of the surface.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "THE BODY",
+    "STOPS"
+   ],
+   "b": "left",
+   "narration": "Here's why. The planet's rocky body halts, but everything sitting on it keeps its speed.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "FLYING",
+    "EAST"
+   ],
+   "mode": "stop",
+   "narration": "Astronomy says everything sitting on top of the planet would go flying eastward.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "STILL",
+    "MOVING"
+   ],
+   "mode": "tilt",
+   "narration": "Buildings, cars, trees and people near the equator would still be moving at about that speed.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "EVERYTHING",
+    "DESTROYED"
+   ],
+   "mode": "stop",
+   "narration": "BBC Science Focus puts it bluntly: if Earth stopped suddenly, everything on the surface would be destroyed.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "THEY",
+    "MEAN IT"
+   ],
+   "b": "left",
+   "narration": "This is the part scientists describe with words like catastrophic and destroyed, and they mean it.",
+   "source": "Astronomy magazine / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE SUDDEN STOP",
+   "title": [
+    "RIPPED",
+    "APART"
+   ],
+   "mode": "scour",
+   "narration": "Smithsonian geologist James Zimbelman told Live Science the movement would scour the surface while ripping it apart.",
+   "source": "Space.com",
+   "bg": "space"
+  },
+  {
+   "template": "question",
+   "object": "globe_showing_americas",
+   "title": [
+    "WHAT ABOUT",
+    "THE AIR?"
+   ],
+   "narration": "Even after the ground stops, the air above it keeps going. So what does the air do?",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE WIND",
+   "title": [
+    "A WALL",
+    "OF WIND"
+   ],
+   "a": "~1,000 mph winds",
+   "narration": "The Smithsonian says the atmosphere would keep moving. At the equator, that means winds of roughly 1,000 miles per hour.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE WIND",
+   "title": [
+    "THE WHOLE",
+    "SKY"
+   ],
+   "mode": "stop",
+   "narration": "That's not a gust. It's the whole sky moving east at the ground's old speed.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE WIND",
+   "title": [
+    "SCOURED",
+    "CLEAN"
+   ],
+   "narration": "Astronomy says high speed winds, nearly as fast as the planet's spin, would scour the surface clean.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE WIND",
+   "title": [
+    "DOWN TO",
+    "BEDROCK"
+   ],
+   "mode": "scour",
+   "narration": "The Smithsonian adds that land would be wiped clean of anything not attached to bedrock.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE WIND",
+   "title": [
+    "CARRIED",
+    "EAST"
+   ],
+   "mode": "stop",
+   "narration": "Anything loose, from soil and stones to cars, would be carried far east with the wind.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "A: THE WIND",
+   "title": [
+    "THE SEA",
+    "SURGES"
+   ],
+   "narration": "Oceans would surge too, since water keeps moving, though the sources focus on wind and land.",
+   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "A: THE WIND",
+   "title": [
+    "THE FIRST",
+    "HOURS"
+   ],
+   "b": "left",
+   "narration": "Winds would slow over time, but the damage in those first hours would be enormous.",
+   "source": "Astronomy magazine / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "A: THE AFTERMATH",
+   "title": [
+    "THEN",
+    "WHAT?"
+   ],
+   "narration": "After a sudden stop, the planet would stand still, and Version B's problems would begin too.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "A: THE AFTERMATH",
+   "title": [
+    "LONG DAYS",
+    "LONG NIGHTS"
+   ],
+   "narration": "One side would face the Sun for months, while the other sat in darkness.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "A: THE AFTERMATH",
+   "title": [
+    "AND THEN",
+    "THE HEAT"
+   ],
+   "mode": "heat",
+   "narration": "Version A's survivors, if any, would face Version B's heat and darkness on top of everything else.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "A: THE AFTERMATH",
+   "title": [
+    "TRY",
+    "VERSION B"
+   ],
+   "b": "right",
+   "narration": "But in Version A, there'd be almost nobody left to notice. So let's try the gentler version.",
+   "source": "BBC Science Focus / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "VERSION",
+    "B"
+   ],
+   "mode": "slow",
+   "narration": "Version B. Esri's Witold Fraczek imagined Earth's rotation slowing down and stopping over a few decades.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "STILL",
+    "DRAMATIC"
+   ],
+   "b": "right",
+   "narration": "No sudden jolt, no wall of wind. Astronomy says the effects would still be dramatic.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "STILL A",
+    "DISASTER"
+   ],
+   "mode": "slow",
+   "narration": "BBC Science Focus agrees: even if it slowed over several years, it would still be a disaster.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "BILLIONS",
+    "OF YEARS"
+   ],
+   "b": "right",
+   "narration": "The Smithsonian notes that a stop spread over billions of years would avoid the violent winds altogether.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "WINDING",
+    "DOWN"
+   ],
+   "mode": "slow",
+   "narration": "Over decades, the spin would wind down gently, the way a coasting bicycle wheel slows.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: THE SLOW STOP",
+   "title": [
+    "A NEW",
+    "DANGER"
+   ],
+   "mode": "straight",
+   "narration": "In Version B, the danger isn't speed. It's what stillness does to water, air and daylight.",
+   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "A BULGING",
+    "MIDDLE"
+   ],
+   "mode": "round",
+   "a": "21.4 km",
+   "narration": "Start with shape. Esri says the equator sits about 21.4 kilometers farther from Earth's center than the poles.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "FLUNG",
+    "OUTWARD"
+   ],
+   "narration": "That bulge comes from spin. The faster-moving middle flings outward a little, like a twirling skirt.",
+   "source": "Esri ArcUser / NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "AN OCEAN",
+    "BULGE"
+   ],
+   "a": "8 km",
+   "narration": "The oceans bulge too. Esri says the ocean's bulge is about 8 kilometers high at the equator.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "OCEANS",
+    "TO THE POLES"
+   ],
+   "mode": "poles",
+   "narration": "Take the spin away, and Esri says the oceans would gradually migrate toward the poles.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "SHALLOWER",
+    "MIDDLE"
+   ],
+   "mode": "round",
+   "narration": "BBC Science Focus says ocean depth would drop by about 8 kilometers around the equator.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "NEW",
+    "LAND"
+   ],
+   "mode": "poles",
+   "narration": "Land at the equator would emerge, Esri says, as the water drained away north and south.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "PILING",
+    "UP"
+   ],
+   "mode": "round",
+   "narration": "In other words, oceans now spread around the middle would pile up at the top and bottom.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "TWO",
+    "POOLS"
+   ],
+   "narration": "Imagine today's map, then pour almost all its seawater into two pools, one at each pole.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "ONE BIG",
+    "CONTINENT"
+   ],
+   "mode": "poles",
+   "narration": "Esri says the result would be a huge equatorial megacontinent and two large polar oceans.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "A BELT",
+    "OF LAND"
+   ],
+   "mode": "round",
+   "narration": "It's one of the strangest maps science can draw: a world wrapped in a belt of land.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "B: OCEANS ON THE MOVE",
+   "title": [
+    "THE GENTLE",
+    "VERSION"
+   ],
+   "b": "right",
+   "narration": "This all happens in the gentle version, with no wind, just a planet slowly coming to rest.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "STILL",
+    "ORBITING"
+   ],
+   "narration": "Next, sunlight. With no spin, Earth would still circle the Sun once a year.",
+   "source": "Esri ArcUser / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "A DAY,",
+    "A YEAR"
+   ],
+   "mode": "slow",
+   "narration": "Esri and BBC Science Focus agree that a day would then last as long as a year.",
+   "source": "Esri ArcUser / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "HALF AND",
+    "HALF"
+   ],
+   "narration": "The Smithsonian spells it out: half a year of daylight, then half a year of night.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "LONG",
+    "SUNSETS"
+   ],
+   "mode": "sunset",
+   "narration": "Astronomy notes one small upside: we could look forward to some very long-lasting sunsets.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "DAYS-LONG",
+    "SUNSETS"
+   ],
+   "narration": "Imagine a sunset that could last for days as the Sun creeps across a still sky.",
+   "source": "Astronomy magazine / Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "WELL OVER",
+    "100\u00b0C"
+   ],
+   "mode": "heat",
+   "narration": "Months of daylight means heat. BBC Science Focus says it'd climb well over 100 degrees Celsius.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "THE",
+    "HOTTEST"
+   ],
+   "mode": "hot",
+   "narration": "It says the huge central continent, baking under the Sun, would get the hottest of all.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "BOILING",
+    "AWAY"
+   ],
+   "mode": "heat",
+   "narration": "Remaining lakes and rivers would boil away, it says, and be blown poleward by fierce winds.",
+   "source": "BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "ESTIMATES",
+    "ONLY"
+   ],
+   "narration": "Meanwhile the night side would sit in darkness for months. Those extremes are estimates, not measurements.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: A YEAR-LONG DAY",
+   "title": [
+    "A CLIMATE",
+    "CATASTROPHE"
+   ],
+   "mode": "hot",
+   "narration": "Esri sums it up as a catastrophic change in climate, with disastrous geologic adjustments.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "CURVING",
+    "AIR"
+   ],
+   "narration": "Weather would change in another way too. Today, Earth's spin makes moving air curve.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "THE CORIOLIS",
+    "EFFECT"
+   ],
+   "narration": "SciJinks says air currents, ocean currents and even airplanes are deflected by the Coriolis effect.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "STORMS",
+    "SPIN"
+   ],
+   "narration": "It says storms in the Northern Hemisphere spin counterclockwise, and in the Southern Hemisphere, clockwise.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "WHY STORMS",
+    "TWIST"
+   ],
+   "narration": "SciJinks adds that this deflection is exactly what causes tropical cyclones to spin.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "STRAIGHT",
+    "TO THE POLES"
+   ],
+   "mode": "straight",
+   "narration": "With no spin, the Smithsonian says, air would flow from the equator to the poles instead.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "NO MORE",
+    "SPIRALS?"
+   ],
+   "narration": "So the familiar spinning storms we know would likely stop forming the way they do now.",
+   "source": "NOAA SciJinks / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "NEW",
+    "CURRENTS"
+   ],
+   "narration": "Ocean currents, which SciJinks says are also deflected, would likely flow in new paths too.",
+   "source": "NOAA SciJinks",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: AIR AND STORMS",
+   "title": [
+    "A NEW",
+    "PATTERN"
+   ],
+   "mode": "straight",
+   "narration": "Air heated on the day side would flow toward cooler regions in a very different pattern.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly / BBC Science Focus",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: THE SHIELD",
+   "title": [
+    "THE",
+    "SHIELD"
+   ],
+   "mode": "shield",
+   "narration": "One more possible loss: Astronomy says a motionless planet would likely end our magnetic field.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: THE SHIELD",
+   "title": [
+    "A",
+    "PROTECTOR"
+   ],
+   "narration": "That matters, because Earth's magnetic field protects us from cosmic rays and storms from the Sun.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_air",
+   "chapter": "B: THE SHIELD",
+   "title": [
+    "LIKELY,",
+    "NOT CERTAIN"
+   ],
+   "mode": "shield",
+   "narration": "Note the word likely. Scientists aren't certain exactly how a stopped Earth would affect the field.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "B: THE SHIELD",
+   "title": [
+    "MORE",
+    "RADIATION?"
+   ],
+   "narration": "Without that shield, more radiation from space would reach the surface, though how much is uncertain.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "B: THE SHIELD",
+   "title": [
+    "SLOW",
+    "BUT HUGE"
+   ],
+   "b": "right",
+   "narration": "So Version B is slower and quieter than Version A, but over time, it changes nearly everything.",
+   "source": "Astronomy magazine / Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "COULD IT",
+    "HAPPEN?"
+   ],
+   "narration": "So, could any of this actually happen? Astronomy says our planet should never stop spinning completely.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "A TINY",
+    "SLOWDOWN"
+   ],
+   "mode": "slow",
+   "narration": "Earth is slowing, but very gently. Astronomy says a day gets about 1.7 milliseconds longer every century.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "VERY",
+    "SLOW"
+   ],
+   "narration": "At that rate, any big change takes far longer than all of human history.",
+   "source": "Astronomy magazine / Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "SUNRISE AS",
+    "USUAL"
+   ],
+   "narration": "So you can relax: tomorrow will still have a sunrise, about 24 hours after today's.",
+   "source": "NOAA SciJinks / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "NO",
+    "DISASTER"
+   ],
+   "narration": "And the Smithsonian notes that a slowdown over billions of years avoids the deadly winds entirely.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "COULD IT HAPPEN?",
+   "title": [
+    "JUST",
+    "WHAT-IFS"
+   ],
+   "narration": "So both versions stay where they belong, in thought experiments, not in our forecasts.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_globe",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SUDDEN",
+    "STOP"
+   ],
+   "mode": "stop",
+   "narration": "So here's the answer. Stop Earth suddenly, and everything on the surface keeps flying east.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_surface",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SCOURED",
+    "LAND"
+   ],
+   "narration": "Winds near 1,000 miles per hour would scour the land down to bedrock.",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "THE ANSWER",
+   "title": [
+    "VERSION A",
+    "IN SHORT"
+   ],
+   "b": "left",
+   "narration": "That's Version A: over in hours, and almost nothing on the surface survives it.",
+   "source": "BBC Science Focus / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_map",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SLOW",
+    "STOP"
+   ],
+   "mode": "poles",
+   "narration": "Stop it slowly, and the oceans drain toward the poles, leaving one huge continent around the middle.",
+   "source": "Esri ArcUser",
+   "bg": "space"
+  },
+  {
+   "template": "es_daynight",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A STRANGE",
+    "WORLD"
+   ],
+   "narration": "Days would last a year, storms would lose their spin, and our magnetic shield might fade.",
+   "source": "Esri ArcUser / NOAA SciJinks / Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "es_compare",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ONE",
+    "CHANGE"
+   ],
+   "narration": "Two very different endings, both coming from one simple change: Earth no longer turning on its axis.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "globe_showing_americas",
+   "title": [
+    "SUDDEN OR",
+    "SLOW?"
+   ],
+   "narration": "One for you: which version sounds scarier, the sudden stop or the slow one? Tell us below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "If Earth stopped spinning all at once, it would be enormously catastrophic for much of the planet\u2019s surface.",
+   "scene": 2,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "If the slowdown happened more gradually, the effects would still be dramatic,",
+   "scene": 2,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "our planet should never stop spinning completely.",
+   "scene": 3,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "What would happen if the earth\u2019s rotation slowed down and finally stopped spinning over a period of a few decades?",
+   "scene": 4,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "Witold Fraczek was a longtime employee of Esri",
+   "scene": 5,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "senior geologist emeritus at the Smithsonian's National Air and Space Museum",
+   "scene": 5,
+   "url": "https://www.space.com/what-if-earth-stopped-spinning.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "a day would last as long as a year.",
+   "scene": 6,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "If spinning stopped completely you would get 1/2 year daylight and 1/2 year night.",
+   "scene": 6,
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+  },
+  {
+   "claim": "It takes the Earth 24 hours to rotate one time.",
+   "scene": 7,
+   "url": "https://scijinks.gov/coriolis/",
+   "source": "NOAA SciJinks"
+  },
+  {
+   "claim": "Different parts of the Earth move at different speeds.",
+   "scene": 8,
+   "url": "https://scijinks.gov/coriolis/",
+   "source": "NOAA SciJinks"
+  },
+  {
+   "claim": "at about 1,100 mph (1,770 km/h)",
+   "scene": 9,
+   "url": "https://www.space.com/what-if-earth-stopped-spinning.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "at the equator, this works out to around 1,000 miles per hour.",
+   "scene": 10,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "If suddenly Earth stopped spinning, the atmosphere would continue moving at 1100 mph at the equator.",
+   "scene": 11,
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+  },
+  {
+   "claim": "Stop the planet suddenly, and everything sitting on top of it would go flying eastward.",
+   "scene": 12,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "If the planet stopped suddenly, everything on the surface would be destroyed",
+   "scene": 18,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "The movement would scour the surface while ripping it apart,",
+   "scene": 20,
+   "url": "https://www.space.com/what-if-earth-stopped-spinning.html",
+   "source": "Space.com"
+  },
+  {
+   "claim": "In the aftermath, high speed winds, still rotating nearly as fast as the planet, would scour the surface clean.",
+   "scene": 23,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "Land masses would be wiped clean of anything not attached to bedrock.",
+   "scene": 25,
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+  },
+  {
+   "claim": "But a motionless planet would also likely mean the end of our magnetic field.",
+   "scene": 29,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "Everywhere receives six months of daylight, gradually heating up the planet to well over 100\u00b0C.",
+   "scene": 31,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "If it slowed down over several years, it would still be a disaster.",
+   "scene": 35,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "However, if it happened over billions of years this would not be the case.",
+   "scene": 36,
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+  },
+  {
+   "claim": "the oceans would gradually migrate toward the poles and cause land in the equatorial region to emerge.",
+   "scene": 38,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "air would move from the equator to the poles rather than parallel to the equator",
+   "scene": 38,
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+   "source": "Smithsonian National Air and Space Museum, How Things Fly"
+  },
+  {
+   "claim": "more than 21.4 km (or 1/3 of 1 percent) longer than the polar axis",
+   "scene": 39,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "the huge bulge of oceanic water\u2014which is now about 8 km high at the equator",
+   "scene": 41,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "the oceans would move towards the poles, dropping ocean depth by 8km around the equator",
+   "scene": 43,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "Equatorial waters would move toward polar areas, initially causing a significant reduction in depth",
+   "scene": 44,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "This would eventually result in a huge equatorial megacontinent and two large polar oceans.",
+   "scene": 46,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "Once Earth doesn\u2019t spin on its own axis, a day lasts as long as a year.",
+   "scene": 51,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "though we could look forward to some very long-lasting sunsets",
+   "scene": 53,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "The huge central continent would get the hottest",
+   "scene": 56,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "any remaining lakes and rivers would boil away and be blown to the poles by fierce winds",
+   "scene": 57,
+   "url": "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/",
+   "source": "BBC Science Focus"
+  },
+  {
+   "claim": "would cause a catastrophic change in climate and disastrous geologic adjustments",
+   "scene": 59,
+   "url": "https://www.esri.com/news/arcuser/0610/nospin.html",
+   "source": "Esri ArcUser"
+  },
+  {
+   "claim": "Anything traveling long distances, like air currents, ocean currents pushed by air, and airplanes, will all be deflected because of the Coriolis Effect!",
+   "scene": 60,
+   "url": "https://scijinks.gov/coriolis/",
+   "source": "NOAA SciJinks"
+  },
+  {
+   "claim": "Storms in the Northern Hemisphere spin counterclockwise and those in the Southern Hemisphere spin clockwise.",
+   "scene": 62,
+   "url": "https://scijinks.gov/coriolis/",
+   "source": "NOAA SciJinks"
+  },
+  {
+   "claim": "This deflection is what causes tropical cyclones to spin.",
+   "scene": 63,
+   "url": "https://scijinks.gov/coriolis/",
+   "source": "NOAA SciJinks"
+  },
+  {
+   "claim": "Earth\u2019s magnetic field protects us from cosmic rays and electromagnetic storms from the Sun, among other things.",
+   "scene": 69,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "a day gets about 1.7 milliseconds longer every century",
+   "scene": 74,
+   "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+   "source": "Astronomy magazine"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
+}

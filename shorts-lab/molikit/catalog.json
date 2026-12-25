@@ -2469,6 +2469,78 @@
    },
    "custom": true
   },
+  "lt_cloud": {
+   "desc": "Lightning: inside the storm. mode charge (default): a big storm cloud with small ice bits bouncing and colliding inside it, plus signs gathering at the top and minus signs at the bottom. mode leader: a jagged yellow channel steps down from the cloud in short jumps while a thin streamer rises from a tree to meet it. mode flash: the channel lights up as one bright bolt and the whole sky flickers white. mode thunder: after the flash, rings of sound spread outward from the bolt across the sky.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lt_ways": {
+   "desc": "Lightning: how it reaches a person, shown on a field with a tree and a person. mode direct (default): the bolt comes straight down onto the person in the open. mode side: the bolt hits the tree and a short spark jumps sideways to the person standing next to it. mode ground: the bolt hits the ground and bright rings of current spread out through the soil under the person. mode contact: the bolt hits a long wire fence and the current runs along the wire to the person touching it. mode streamer: thin upward streamers rise from the person, the tree and a post toward the cloud as the bolt connects to one of them.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lt_body": {
+   "desc": "Lightning: a calm, simple outline of a standing person (no injuries drawn) with one area highlighted. mode nerve (default): glowing lines of nerves run from the head down the arms and legs and pulse softly. mode heart: a big heart icon on the chest beats, pauses, then starts beating again. mode skin: a light, feathery, branching pattern draws itself along one arm, like frost on a window. mode ear: sound waves arrive at the ear and a small spark marks the eardrum. mode eye: a large eye icon beside the head slowly clouds over and clears. mode legs: the legs fade to blue and tingle, then warm back to normal color.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lt_meter": {
+   "desc": "Lightning: big numbers. mode temp (default): a tall thermometer beside a bolt, its red column racing to the top, with a small Sun next to it for comparison; field b is the big figure. mode count: a big figure (field b) with a row of small person icons lighting up one by one beneath it. mode odds: a wide grid of tiny grey dots with a single yellow dot that blinks; field b is the big figure. mode miles: a storm on the left and a person on the right with a dashed line between them that stretches; field b is the big distance.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lt_chart": {
+   "desc": "Lightning: simple bar charts that grow from the bottom. mode fish (default): five bars for deaths during fishing, camping, boating, soccer and golf, each with its number and a small icon, the fishing bar tallest. mode sex: two bars, the left one about four times taller than the right. mode outdoors: a big circle that fills about two thirds with yellow for leisure activities.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "lt_safe": {
+   "desc": "Lightning: staying safe. mode house (default): a house with a storm outside and a person safe inside, while a tap and a corded phone in the house blink with red crosses. mode car: a closed hard-top car in the rain, a bolt hits it and the current flows around the metal body to the ground while the person inside stays calm. mode tree: a person under a lone tree with a big red cross over the scene. mode count: a flash, then a stopwatch counting seconds next to a divide-by-five sign. mode wait: a clock hand sweeping round half the face after the last thunder, with a door that opens at the end.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "lk_cut": {
    "desc": "Locks: a cylinder lock cut open from the side: the outer housing, the plug along the bottom, and five pin stacks, each with a spring, a red driver pin and a blue key pin of a different length, with the shear line dashed across. mode none: no key; the springs push the red pins down so they cross the dashed line, and the plug only shudders when it tries to turn. mode key: a key slides in, each blue pin rises until every gap sits exactly on the line, the line turns green and the plug drops a little as it turns. mode wrong: a different key lifts the pins to the wrong heights, some red pins still cross the line, it stays red and the plug only shudders.",
    "fields": {

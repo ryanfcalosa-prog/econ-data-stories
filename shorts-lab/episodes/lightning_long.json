@@ -1,0 +1,1548 @@
+{
+ "title": "Lightning",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "What Lightning Really Does to a Person (It Is Usually Not a Direct Hit)",
+  "description": "How a bolt forms, the five ways it reaches people, what it does to nerves, heart, skin, ears and eyes, who gets struck, the myths, and how to stay safe.",
+  "hashtags": [
+   "#lightning",
+   "#science",
+   "#weather"
+  ],
+  "tags": [
+   "struck by lightning",
+   "lightning safety",
+   "lightning injuries",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "cloud_with_lightning",
+   "title": [
+    "STRUCK BY",
+    "LIGHTNING"
+   ],
+   "narration": "Every year, lightning strikes people across the United States, and most of them live to tell it.",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "ONE FLASH",
+   "title": [
+    "MOST",
+    "SURVIVE"
+   ],
+   "mode": "flash",
+   "narration": "The CDC says about 10 percent of people struck by lightning die. So most survive.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "ONE FLASH",
+   "title": [
+    "VERY",
+    "RARE"
+   ],
+   "mode": "odds",
+   "a": "under one in a million",
+   "narration": "The CDC says the yearly odds of any one person being struck by lightning are extremely small.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "ONE FLASH",
+   "title": [
+    "WHAT",
+    "HAPPENS?"
+   ],
+   "narration": "So what really happens in that split second? And what does it actually do to a person?",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "ONE FLASH",
+   "title": [
+    "STEP BY",
+    "STEP"
+   ],
+   "narration": "We'll follow one strike from the cloud to the ground, then into the body, step by step.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "ONE FLASH",
+   "title": [
+    "WHO",
+    "WE ASKED"
+   ],
+   "mode": "heart",
+   "narration": "We'll use what weather and medical experts say, and flag where science is still unsure.",
+   "source": "National Weather Service / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "ICE",
+    "COLLIDES"
+   ],
+   "narration": "Inside a storm cloud, bits of ice crash together, and NOAA says that transfers electric charge.",
+   "source": "NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "STEPPING",
+    "DOWN"
+   ],
+   "mode": "leader",
+   "narration": "When the charge builds high enough, a channel called a stepped leader starts working its way down.",
+   "source": "NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "REACHING",
+    "UP"
+   ],
+   "mode": "streamer",
+   "narration": "Down below, the ground answers. Thin streamers reach up from trees, posts, and sometimes people.",
+   "source": "National Weather Service / NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "THE",
+    "FLASH"
+   ],
+   "mode": "flash",
+   "narration": "When a streamer meets the leader, NOAA says the return stroke produces the flash we see.",
+   "source": "NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "SUPER",
+    "HOT"
+   ],
+   "b": "50,000\u00b0F",
+   "narration": "The National Weather Service says lightning can heat the air to 50,000 degrees Fahrenheit.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "HOTTER THAN",
+    "THE SUN"
+   ],
+   "mode": "flash",
+   "narration": "That's about five times hotter than the surface of the Sun, and the air explodes outward.",
+   "source": "National Weather Service / NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "THE",
+    "THUNDER"
+   ],
+   "mode": "thunder",
+   "narration": "NOAA says thunder begins as a shock wave, then becomes ordinary sound after about 10 yards.",
+   "source": "NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "BUILDING THE BOLT",
+   "title": [
+    "EVERY",
+    "YEAR"
+   ],
+   "mode": "count",
+   "b": "25 million",
+   "narration": "Across the US, the Weather Service says lightning flashes this many times every year.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "FIVE",
+    "WAYS"
+   ],
+   "mode": "leader",
+   "narration": "So how does lightning reach a person? Weather experts describe five different ways it happens.",
+   "source": "National Weather Service / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "DIRECT",
+    "STRIKE"
+   ],
+   "narration": "The first is the one everyone pictures: a direct strike, when the bolt hits the person.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "OUT IN",
+    "THE OPEN"
+   ],
+   "mode": "odds",
+   "a": "out in the open",
+   "narration": "The Weather Service says direct strikes most often happen to people out in open areas.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "LESS",
+    "COMMON"
+   ],
+   "narration": "Direct strikes are less common than the other ways, it says, but potentially the most deadly.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "SIDE",
+    "FLASH"
+   ],
+   "mode": "side",
+   "narration": "Second is a side flash. The bolt hits something tall, like a tree, then jumps sideways.",
+   "source": "National Weather Service / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "TOO",
+    "CLOSE"
+   ],
+   "mode": "tree",
+   "narration": "Side flashes, the Weather Service says, usually happen within a foot or two of the struck object.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "GROUND",
+    "CURRENT"
+   ],
+   "mode": "ground",
+   "narration": "Third, and most common, is ground current. The energy spreads outward through the soil.",
+   "source": "National Weather Service / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "THE MOST",
+    "HARM"
+   ],
+   "mode": "count",
+   "a": "the most common",
+   "narration": "The Weather Service says ground current causes the most lightning deaths and injuries of all.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "THROUGH THE",
+    "GROUND"
+   ],
+   "mode": "ground",
+   "narration": "Anyone standing nearby can be reached by that current coming up through the ground.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "THROUGH",
+    "WIRES"
+   ],
+   "mode": "contact",
+   "narration": "Fourth is conduction. Lightning can travel long distances through wires and other metal.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "PIPES AND",
+    "PHONES"
+   ],
+   "narration": "That's why the CDC says lightning can travel through plumbing, and not to use corded phones.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "A PATH",
+    "TO FOLLOW"
+   ],
+   "mode": "contact",
+   "narration": "Metal doesn't attract lightning, the Weather Service says. It just gives it a path to follow.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "CAUGHT IN",
+    "A STREAMER"
+   ],
+   "mode": "streamer",
+   "narration": "Fifth are the streamers themselves. People caught in one can be hurt or even killed.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "FIVE WAYS IN",
+   "title": [
+    "NOT JUST",
+    "DIRECT HITS"
+   ],
+   "mode": "flash",
+   "narration": "So the bolt doesn't need to hit you directly for lightning to cause real harm.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "THE",
+    "NERVES"
+   ],
+   "narration": "Now, the body. The Weather Service calls lightning mainly an injury to the nervous system.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "THE",
+    "HEART"
+   ],
+   "mode": "heart",
+   "narration": "But the most urgent danger is the heart. Merck says it may stop beating.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "CARDIAC",
+    "ARREST"
+   ],
+   "mode": "count",
+   "b": "10%",
+   "narration": "The CDC says when people die from lightning, it's most commonly from cardiac arrest.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "BREATHING",
+    "STOPS"
+   ],
+   "narration": "Merck adds that when the heart stops or beats erratically, breathing often stops too.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "IT CAN",
+    "RESTART"
+   ],
+   "mode": "heart",
+   "narration": "Here's the hopeful part: Merck says the heart may start beating again on its own.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "QUICK",
+    "HELP"
+   ],
+   "mode": "count",
+   "a": "they survive",
+   "narration": "And people whose heartbeat and breathing resume survive, which is why quick help matters.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "ONLY SKIN",
+    "DEEP"
+   ],
+   "mode": "skin",
+   "narration": "Merck also says the brief exposure often limits skin damage to the outer layer.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "INSIDE THE BODY",
+   "title": [
+    "FEW",
+    "BURNS"
+   ],
+   "narration": "The Weather Service agrees that serious burns seldom occur. It's mostly about nerves, not burns.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "BRANCHING",
+    "MARKS"
+   ],
+   "mode": "skin",
+   "narration": "Some people get a strange mark. Merck describes minor burns with a feathering, branching pattern.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "LIKE THE",
+    "BOLT"
+   ],
+   "mode": "leader",
+   "narration": "It can look a little like the branching path of the bolt itself.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "NO MARKS",
+    "AT ALL"
+   ],
+   "mode": "skin",
+   "narration": "Others show no marks at all, Merck says, even after a real strike.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "THE",
+    "EARS"
+   ],
+   "mode": "ear",
+   "narration": "The ears can be hurt too. Merck says the eardrums are often perforated.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "A SHOCK",
+    "WAVE"
+   ],
+   "mode": "thunder",
+   "narration": "Remember, thunder starts as a shock wave right beside the lightning channel, NOAA says.",
+   "source": "NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "THE",
+    "EYES"
+   ],
+   "mode": "eye",
+   "narration": "Eyes can be affected as well. The CDC lists eye injuries, including lightning-induced cataracts.",
+   "source": "CDC, Lightning FAQ / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "NUMB",
+    "LEGS"
+   ],
+   "mode": "legs",
+   "narration": "One of the strangest effects: Merck says both legs often become temporarily paralyzed and numb.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "A NAME",
+    "FOR IT"
+   ],
+   "mode": "odds",
+   "a": "keraunoparalysis",
+   "narration": "It even has a name, keraunoparalysis. The key word in Merck's description is temporarily.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "WHAT IT LEAVES",
+   "title": [
+    "CONFUSED",
+    "AFTERWARD"
+   ],
+   "narration": "Right after a strike, Merck says people may be confused and struggle to remember recent events.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "LASTING",
+    "EFFECTS"
+   ],
+   "mode": "heart",
+   "narration": "For some, the effects last. Merck says nerve injury often brings long-term problems.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "LONG",
+    "AFTER"
+   ],
+   "mode": "wait",
+   "narration": "Those can include chronic pain and sleep difficulties, Merck says, long after the storm has passed.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "MEMORY",
+    "TROUBLE"
+   ],
+   "narration": "The Weather Service lists problems taking in new information and reaching old memories.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "ONLY",
+    "SOME"
+   ],
+   "mode": "odds",
+   "a": "only some symptoms",
+   "narration": "And it says most survivors experience only some of these symptoms, not all of them.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "HIDDEN",
+    "INJURY"
+   ],
+   "narration": "Brain scans often look normal, it says, because the injury is in how the brain works.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "LIKE A",
+    "CONCUSSION"
+   ],
+   "narration": "The Weather Service compares it to a concussion: hard to see on a picture, but real.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "LOOKS",
+    "FINE"
+   ],
+   "mode": "heart",
+   "narration": "So a survivor can look completely fine on the outside and still struggle for a long time afterward.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "THE",
+    "EXPERT"
+   ],
+   "narration": "That factsheet comes from Dr. Mary Ann Cooper, an emergency medicine professor emeritus.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "FAMILY AND",
+    "FRIENDS"
+   ],
+   "narration": "Among the things it says help most: a supportive network of family and friends.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE LONG ROAD",
+   "title": [
+    "A SENSE",
+    "OF HUMOR"
+   ],
+   "mode": "heart",
+   "narration": "And, it adds, a sense of humor, because not all of it will go away.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "EACH",
+    "YEAR"
+   ],
+   "mode": "count",
+   "b": "26",
+   "narration": "From 2006 through 2025, the CDC says lightning killed an average of 26 people a year.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_chart",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "MOSTLY",
+    "MEN"
+   ],
+   "mode": "sex",
+   "narration": "And males made up about four times as many lightning victims as females, it says.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_chart",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "FREE",
+    "TIME"
+   ],
+   "mode": "outdoors",
+   "b": "64%",
+   "narration": "An earlier NOAA study found 64 percent of lightning deaths happened during leisure activities.",
+   "source": "NOAA, fishing study",
+   "bg": "city"
+  },
+  {
+   "template": "lt_chart",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "GONE",
+    "FISHING"
+   ],
+   "narration": "Fishing topped that list with 26 deaths, followed by camping, boating, soccer and golf.",
+   "source": "NOAA, fishing study",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "THE",
+    "STUDY"
+   ],
+   "mode": "count",
+   "b": "238",
+   "narration": "That study, by Weather Service specialist John Jensenius, looked at 238 deaths over seven years.",
+   "source": "NOAA, fishing study",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "SUMMER",
+    "STORMS"
+   ],
+   "mode": "flash",
+   "narration": "The CDC says most strikes happen in summer, especially July, in the afternoon and evening.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "WHO GETS STRUCK",
+   "title": [
+    "OUTSIDE",
+    "RISK"
+   ],
+   "mode": "tree",
+   "narration": "So the risk isn't really bad luck. It's mostly about being outside when a storm arrives.",
+   "source": "NOAA, fishing study / National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "MYTHS",
+   "title": [
+    "MYTH",
+    "ONE"
+   ],
+   "mode": "leader",
+   "narration": "Now, some myths. First: lightning never strikes the same place twice. It often does.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "MYTHS",
+   "title": [
+    "AGAIN AND",
+    "AGAIN"
+   ],
+   "mode": "count",
+   "b": "25",
+   "narration": "The CDC says the Empire State Building is hit by lightning about 25 times a year.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "MYTHS",
+   "title": [
+    "TALL AND",
+    "POINTY"
+   ],
+   "mode": "streamer",
+   "narration": "The Weather Service says height, pointy shape and isolation are what control where it strikes.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "MYTHS",
+   "title": [
+    "MYTH",
+    "TWO"
+   ],
+   "mode": "contact",
+   "narration": "Myth two: metal attracts lightning. It says metal makes absolutely no difference to where it strikes.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "MYTHS",
+   "title": [
+    "MYTH",
+    "THREE"
+   ],
+   "mode": "miles",
+   "b": "10 miles",
+   "narration": "Myth three: no rain means you're safe. The CDC says lightning can strike 10 miles from rainfall.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "MYTHS",
+   "title": [
+    "FROM THE",
+    "BLUE"
+   ],
+   "mode": "thunder",
+   "narration": "The Weather Service says bolts from the blue can strike 10 to 15 miles from the storm.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "MYTHS",
+   "title": [
+    "MYTH",
+    "FOUR"
+   ],
+   "mode": "tree",
+   "narration": "Myth four: crouching keeps you safe. The Weather Service says it doesn't make you safer outdoors.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "MYTHS",
+   "title": [
+    "MYTH",
+    "FIVE"
+   ],
+   "mode": "heart",
+   "narration": "And myth five: a person who was struck stays charged. The body doesn't store electricity.",
+   "source": "National Weather Service / CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "MYTHS",
+   "title": [
+    "SAFE TO",
+    "TOUCH"
+   ],
+   "narration": "The CDC is blunt: lightning victims do not carry an electrical charge, so help them right away.",
+   "source": "CDC, Lightning FAQ / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "GET",
+    "INSIDE"
+   ],
+   "narration": "So what actually works? The Weather Service says the only completely safe action is getting inside.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "SAFE",
+    "SHELTER"
+   ],
+   "mode": "car",
+   "narration": "A safe shelter, the CDC says, is a fully enclosed vehicle or has four walls and roof.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "INSIDE",
+    "THE HOUSE"
+   ],
+   "narration": "Indoors, a house is safe if you avoid anything that conducts electricity, the Weather Service says.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "A HARD-TOP",
+    "CAR"
+   ],
+   "mode": "car",
+   "narration": "NOAA says an enclosed metal vehicle, like a car or school bus, makes a decent alternative.",
+   "source": "NOAA JetStream",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "NOT",
+    "SAFE"
+   ],
+   "mode": "tree",
+   "narration": "But convertibles offer no safety, NOAA says, even with the top up. And never shelter under trees.",
+   "source": "NOAA JetStream / CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "HEAR",
+    "THUNDER?"
+   ],
+   "mode": "thunder",
+   "narration": "If you can hear thunder, the Weather Service says, you're likely within striking distance.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "WITHIN",
+    "REACH"
+   ],
+   "mode": "miles",
+   "b": "10 miles",
+   "narration": "Normally, you can hear thunder about 10 miles from a lightning strike, it says.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "COUNT",
+    "IT"
+   ],
+   "mode": "count",
+   "narration": "To estimate the distance, count the seconds from flash to thunder and divide by five.",
+   "source": "NOAA JetStream",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "HOW FAR",
+    "AWAY?"
+   ],
+   "mode": "miles",
+   "b": "3 miles",
+   "narration": "A count of 15 seconds means the lightning is about 3 miles away, NOAA says.",
+   "source": "NOAA JetStream",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "WAIT",
+    "30 MINUTES"
+   ],
+   "mode": "wait",
+   "narration": "And stay in shelter at least 30 minutes after the last thunder, NOAA advises.",
+   "source": "NOAA JetStream",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "STAYING SAFE",
+   "title": [
+    "CALL",
+    "FOR HELP"
+   ],
+   "mode": "heart",
+   "narration": "If someone is struck, they carry no charge, so it's safe to help. Merck says call for emergency help right away.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_cloud",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ONE",
+    "BOLT"
+   ],
+   "mode": "flash",
+   "narration": "So here's what really happens. A bolt heats the air to about 50,000 degrees Fahrenheit.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "THE ANSWER",
+   "title": [
+    "FIVE",
+    "WAYS"
+   ],
+   "mode": "ground",
+   "narration": "It can reach you directly, through a nearby object, the ground, wires, or a streamer.",
+   "source": "Merck Manual / National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NERVES AND",
+    "HEART"
+   ],
+   "narration": "Inside, it mostly hits the nervous system, and the biggest danger is the heart stopping.",
+   "source": "National Weather Service / CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "THE ANSWER",
+   "title": [
+    "MOST",
+    "SURVIVE"
+   ],
+   "mode": "count",
+   "b": "10%",
+   "narration": "About 10 percent of people struck die, the CDC says. Most survive, some with lasting effects.",
+   "source": "CDC, Lightning FAQ / Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "THE ANSWER",
+   "title": [
+    "GO",
+    "INDOORS"
+   ],
+   "narration": "And NOAA's rule is simple: when thunder roars, go indoors, and stay there for 30 minutes.",
+   "source": "NOAA JetStream",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "cloud_with_lightning",
+   "title": [
+    "DID YOU",
+    "KNOW?"
+   ],
+   "narration": "One for you: did you know most lightning injuries aren't from a direct hit? Tell us below.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "About 10% of people struck by lightning die, most commonly from cardiac arrest.",
+   "scene": 2,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "The odds of being struck by lightning each year is less than one in a million.",
+   "scene": 3,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Lightning is primarily an injury to the nervous system, often with brain injury and nerve injury.",
+   "scene": 4,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Direct strikes are not as common as the other ways people are struck by lightning, but they are potentially the most deadly.",
+   "scene": 5,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "After a person has been struck by lightning, the heart may stop beating",
+   "scene": 6,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "rebounding collisions between the graupel ice crystals cause charge to be transferred",
+   "scene": 7,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "The graupel and crystals gain opposite signs of charge",
+   "scene": 7,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "A stepped leader is the development of the downward lightning channel.",
+   "scene": 8,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "people caught in \"streamers\" are at risk of being killed or injured by lightning.",
+   "scene": 9,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Since opposites attract, an upward streamer is sent out from the object about to be struck.",
+   "scene": 9,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "It is the return stroke that produces the visible flash",
+   "scene": 10,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "lightning can heat the air it passes through to 50,000 degrees Fahrenheit",
+   "scene": 11,
+   "url": "https://weather.gov/safety/lightning-temperature",
+   "source": "National Weather Service: How hot is lightning?"
+  },
+  {
+   "claim": "(5 times hotter than the surface of the sun)",
+   "scene": 12,
+   "url": "https://weather.gov/safety/lightning-temperature",
+   "source": "National Weather Service: How hot is lightning?"
+  },
+  {
+   "claim": "Thunder starts as a shockwave from the explosively expanding lightning channel when a large current causes rapid heating.",
+   "scene": 12,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "The disturbance is a shock wave for the first 10 yards, after which it becomes an ordinary sound wave, or thunder.",
+   "scene": 13,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "there are about 25 million lightning flashes every year.",
+   "scene": 14,
+   "url": "https://www.weather.gov/safety/lightning-science-overview",
+   "source": "National Weather Service: Lightning science overview"
+  },
+  {
+   "claim": "Lightning can strike a person directly.",
+   "scene": 15,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Most often, direct strikes occur to victims who are in open areas.",
+   "scene": 17,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Side flashes generally occur when the victim is within a foot or two of the object that is struck.",
+   "scene": 19,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Electricity from lightning can reach a person who is touching or near an object that has been struck.",
+   "scene": 19,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "the ground current causes the most lightning deaths and injuries.",
+   "scene": 21,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Electrical current can reach a person through the ground.",
+   "scene": 21,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Lightning can travel long distances in wires or other metal surfaces.",
+   "scene": 24,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Lightning can travel through plumbing.",
+   "scene": 25,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Do not use corded phones.",
+   "scene": 25,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Metal does not attract lightning, but it provides a path for the lightning to follow.",
+   "scene": 26,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "When the heart stops or beats erratically, breathing often stops.",
+   "scene": 32,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "The heart may beat again on its own",
+   "scene": 33,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "People whose heartbeat and breathing resume survive.",
+   "scene": 34,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Emergency medical assistance should be called.",
+   "scene": 34,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "The brief duration of the exposure frequently limits the damage to the outer layer of skin.",
+   "scene": 35,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Serious burns seldom occur.",
+   "scene": 36,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "The skin may also show no marks at all or may have minor burns that have a feathering, branching pattern,",
+   "scene": 37,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "The eardrums are often perforated.",
+   "scene": 40,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "eye injuries (including lightning-induced cataracts)",
+   "scene": 42,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Many eye injuries can develop, including cataracts.",
+   "scene": 42,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Often both legs become temporarily paralyzed and numb (keraunoparalysis).",
+   "scene": 43,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "The person may be confused, think slowly, and have difficulty concentrating and remembering recent events.",
+   "scene": 45,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "People with nerve injury often have long-term problems, including chronic pain, sleep difficulties",
+   "scene": 46,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Problems coding new information and accessing old information",
+   "scene": 48,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Most survivors experience only some of the symptoms below:",
+   "scene": 49,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "the injury is in how the brain works, not in what it looks like on a picture kind of test.",
+   "scene": 50,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Care of the brain injury and chronic pain problems is similar to that for concussion and nerve injury from other causes.",
+   "scene": 51,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "There is no \u2018specific\u2019 treatment for lightning injuries.",
+   "scene": 52,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Dr. Mary Ann Cooper, Professor Emeritus, Departments of Emergency Medicine and Bioengineering",
+   "scene": 53,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Having a supportive family/friends network.",
+   "scene": 54,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Having a sense of humor because not all of this will go away.",
+   "scene": 55,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "From 2006 through 2025, lightning caused an average of 26 deaths per year.",
+   "scene": 56,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Males accounted for approximately four times as many lightning strike victims as females between 2006 and 2025.",
+   "scene": 57,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "64 percent of lightning deaths since 2006 occurred while people were participating in leisure activities",
+   "scene": 58,
+   "url": "https://www.noaa.gov/noaa-study-finds-fishing-tops-us-lightning-death-activities",
+   "source": "NOAA: Study finds fishing tops U.S. lightning death activities"
+  },
+  {
+   "claim": "fishing topping the list at 26 deaths",
+   "scene": 59,
+   "url": "https://www.noaa.gov/noaa-study-finds-fishing-tops-us-lightning-death-activities",
+   "source": "NOAA: Study finds fishing tops U.S. lightning death activities"
+  },
+  {
+   "claim": "fishing is followed by camping (15 deaths), boating (14 deaths), soccer (12 deaths) and golf (8 deaths)",
+   "scene": 59,
+   "url": "https://www.noaa.gov/noaa-study-finds-fishing-tops-us-lightning-death-activities",
+   "source": "NOAA: Study finds fishing tops U.S. lightning death activities"
+  },
+  {
+   "claim": "John Jensenius, a lightning safety specialist with the National Weather Service, conducted the study",
+   "scene": 60,
+   "url": "https://www.noaa.gov/noaa-study-finds-fishing-tops-us-lightning-death-activities",
+   "source": "NOAA: Study finds fishing tops U.S. lightning death activities"
+  },
+  {
+   "claim": "examining demographic information for 238 deaths attributed to lightning over the last seven years",
+   "scene": 60,
+   "url": "https://www.noaa.gov/noaa-study-finds-fishing-tops-us-lightning-death-activities",
+   "source": "NOAA: Study finds fishing tops U.S. lightning death activities"
+  },
+  {
+   "claim": "For instance, most lightning strikes occur in the summer months, especially July, during the afternoon and evening.",
+   "scene": 61,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "There is little you can do to substantially reduce your risk if you are outside in a thunderstorm.",
+   "scene": 62,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "Lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object.",
+   "scene": 63,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "For example, the Empire State Building is hit by lightning about 25 times a year.",
+   "scene": 64,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Height, pointy shape, and isolation are the dominant factors controlling where a lightning bolt will strike.",
+   "scene": 65,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "The presence of metal makes absolutely no difference on where lightning strikes.",
+   "scene": 66,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "Lightning often strikes outside areas of heavy rain and can strike as far as 10 miles away from any rainfall.",
+   "scene": 67,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "'Bolts from the blue' can strike 10-15 miles from the thunderstorm.",
+   "scene": 68,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "Crouching doesn't make you any safer outdoors.",
+   "scene": 69,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "The human body does not store electricity.",
+   "scene": 70,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "Lightning victims DO NOT carry an electrical charge",
+   "scene": 70,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "A person struck by lightning does not retain electricity, so there is no danger in providing first aid.",
+   "scene": 71,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "The only completely safe action is to get inside a safe building or vehicle.",
+   "scene": 72,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  },
+  {
+   "claim": "A safe shelter is a fully enclosed vehicle or a shelter that has four walls and a roof.",
+   "scene": 73,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "A house is a safe place to be during a thunderstorm as long as you avoid anything that conducts electricity.",
+   "scene": 74,
+   "url": "https://www.weather.gov/safety/lightning-myths",
+   "source": "National Weather Service: Lightning myths"
+  },
+  {
+   "claim": "an enclosed metal vehicle such as an automobile, van, or school bus makes a decent alternative.",
+   "scene": 75,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  },
+  {
+   "claim": "Convertible vehicles offer no safety from lightning, even if the top is \"up\".",
+   "scene": 76,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  },
+  {
+   "claim": "Do NOT lie on the ground or shelter under a tree.",
+   "scene": 76,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "Since lightning can strike outward 10 miles from a thunderstorm, if you hear thunder, you are likely within striking distance from the storm.",
+   "scene": 77,
+   "url": "https://www.weather.gov/safety/lightning-science-overview",
+   "source": "National Weather Service: Lightning science overview"
+  },
+  {
+   "claim": "Normally, you can hear thunder about 10 miles from a lightning strike.",
+   "scene": 78,
+   "url": "https://www.weather.gov/safety/lightning-science-overview",
+   "source": "National Weather Service: Lightning science overview"
+  },
+  {
+   "claim": "Divide the number of seconds by five to get the distance in miles",
+   "scene": 79,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  },
+  {
+   "claim": "then the lightning is 3 miles (5 km) away from you (15 divided by 5).",
+   "scene": 80,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  },
+  {
+   "claim": "Stay in safe shelter at least 30 minutes after the last sound of thunder.",
+   "scene": 81,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  },
+  {
+   "claim": "Emergency medical assistance should be called.",
+   "scene": 82,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "When thunder roars, go indoors and stay there until 30 minutes after the last clap of thunder",
+   "scene": 87,
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "source": "NOAA JetStream: Lightning safety"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
+}

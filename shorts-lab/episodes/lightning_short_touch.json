@@ -1,0 +1,163 @@
+{
+ "title": "Safe To Touch",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Is It Safe to Touch Someone Struck by Lightning? #shorts",
+  "description": "Yes, and here is why it matters.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#lightning",
+   "#firstaid"
+  ],
+  "tags": [
+   "struck by lightning",
+   "lightning safety",
+   "lightning injuries",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "cloud_with_lightning",
+   "title": [
+    "SAFE TO",
+    "TOUCH?"
+   ],
+   "narration": "Is it safe to touch someone who was just struck by lightning? Yes, it is.",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "NO CHARGE",
+   "title": [
+    "NO",
+    "CHARGE"
+   ],
+   "narration": "The CDC is clear about it: lightning victims do not carry an electrical charge.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "THE HEART",
+   "title": [
+    "THE",
+    "HEART"
+   ],
+   "mode": "heart",
+   "narration": "That matters, because Merck says the heart may stop beating after a lightning strike.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_meter",
+   "chapter": "THE RISK",
+   "title": [
+    "CARDIAC",
+    "ARREST"
+   ],
+   "mode": "count",
+   "b": "10%",
+   "narration": "About 10 percent of people struck die, the CDC says, most commonly from cardiac arrest.",
+   "source": "CDC, Lightning FAQ",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "HOPE",
+   "title": [
+    "IT CAN",
+    "RESTART"
+   ],
+   "mode": "heart",
+   "narration": "Merck says the heart may beat again on its own. Those whose heartbeat and breathing resume survive.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_body",
+   "chapter": "HELP",
+   "title": [
+    "CALL",
+    "FOR HELP"
+   ],
+   "narration": "So the first step is simple: Merck says emergency medical help should be called right away.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "FIRST AID",
+   "title": [
+    "NO",
+    "DANGER"
+   ],
+   "narration": "A person struck does not retain electricity, Merck says, so there's no danger in giving first aid.",
+   "source": "Merck Manual",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "cloud_with_lightning",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So how does lightning reach people in the first place? There are five ways. Full video below.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Lightning victims DO NOT carry an electrical charge",
+   "scene": 2,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "After a person has been struck by lightning, the heart may stop beating",
+   "scene": 3,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "About 10% of people struck by lightning die, most commonly from cardiac arrest.",
+   "scene": 4,
+   "url": "https://www.cdc.gov/lightning/faq/",
+   "source": "CDC: Frequently asked questions about lightning"
+  },
+  {
+   "claim": "The heart may beat again on its own",
+   "scene": 5,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "People whose heartbeat and breathing resume survive.",
+   "scene": 5,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Emergency medical assistance should be called.",
+   "scene": 6,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "Emergency medical assistance should be called.",
+   "scene": 6,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  },
+  {
+   "claim": "A person struck by lightning does not retain electricity, so there is no danger in providing first aid.",
+   "scene": 7,
+   "url": "https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries",
+   "source": "Merck Manual Consumer Version: Lightning injuries"
+  }
+ ],
+ "music": "mystery"
+}

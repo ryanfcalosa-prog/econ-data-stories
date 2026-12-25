@@ -1,0 +1,157 @@
+{
+ "title": "Five Ways",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Most Lightning Injuries Are Not Direct Hits #shorts",
+  "description": "Five ways lightning reaches people.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#lightning",
+   "#weather"
+  ],
+  "tags": [
+   "struck by lightning",
+   "lightning safety",
+   "lightning injuries",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "high_voltage",
+   "title": [
+    "NOT A",
+    "DIRECT HIT"
+   ],
+   "narration": "Most people hurt by lightning are never actually hit by the bolt itself.",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "DIRECT",
+   "title": [
+    "DIRECT",
+    "STRIKE"
+   ],
+   "narration": "The Weather Service says direct strikes are less common than the other ways, though potentially deadliest.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "SIDE FLASH",
+   "title": [
+    "SIDE",
+    "FLASH"
+   ],
+   "mode": "side",
+   "narration": "A side flash jumps from a struck tree or object to someone a foot or two away.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "GROUND",
+   "title": [
+    "GROUND",
+    "CURRENT"
+   ],
+   "mode": "ground",
+   "narration": "Ground current spreads through the soil, and it causes the most lightning deaths and injuries.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "WIRES",
+   "title": [
+    "THROUGH",
+    "WIRES"
+   ],
+   "mode": "contact",
+   "narration": "Lightning can also travel long distances through wires and other metal, like a fence.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "lt_ways",
+   "chapter": "STREAMERS",
+   "title": [
+    "STREAMERS",
+    "RISE"
+   ],
+   "mode": "streamer",
+   "narration": "And people caught in the upward streamers rising to meet a bolt can be hurt or killed.",
+   "source": "National Weather Service / NOAA Severe Storms Lab",
+   "bg": "city"
+  },
+  {
+   "template": "lt_safe",
+   "chapter": "SAFETY",
+   "title": [
+    "GET",
+    "INSIDE"
+   ],
+   "narration": "That's why the only completely safe action, the Weather Service says, is getting indoors.",
+   "source": "National Weather Service",
+   "bg": "city"
+  },
+  {
+   "template": "outro",
+   "hero": "cloud_with_lightning",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what does lightning actually do inside the human body? The full video is below.",
+   "bg": "city"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Direct strikes are not as common as the other ways people are struck by lightning, but they are potentially the most deadly.",
+   "scene": 2,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Side flashes generally occur when the victim is within a foot or two of the object that is struck.",
+   "scene": 3,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "the ground current causes the most lightning deaths and injuries.",
+   "scene": 4,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Lightning can travel long distances in wires or other metal surfaces.",
+   "scene": 5,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "people caught in \"streamers\" are at risk of being killed or injured by lightning.",
+   "scene": 6,
+   "url": "https://www.weather.gov/safety/lightning-struck",
+   "source": "National Weather Service: How lightning strikes people"
+  },
+  {
+   "claim": "Since opposites attract, an upward streamer is sent out from the object about to be struck.",
+   "scene": 6,
+   "url": "https://nssl.noaa.gov/education/svrwx101/lightning/faq",
+   "source": "NOAA National Severe Storms Laboratory: Lightning FAQ"
+  },
+  {
+   "claim": "The only completely safe action is to get inside a safe building or vehicle.",
+   "scene": 7,
+   "url": "https://www.weather.gov/safety/lightning-medical",
+   "source": "National Weather Service: Medical aspects of lightning"
+  }
+ ],
+ "music": "mystery"
+}

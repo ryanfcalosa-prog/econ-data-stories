@@ -1,0 +1,96 @@
+{
+ "kind": "youtube#video",
+ "etag": "Ykh75Ala5q4tvykT1xv7ZseXE8U",
+ "id": "IOjGTLI4n7A",
+ "snippet": {
+  "publishedAt": "2026-12-19T18:45:59Z",
+  "channelId": "UCn5Wew6f29YgNB_2Vt7Pxzw",
+  "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+  "description": "This video examines global data on urban population share and access to electricity across 126 countries in 2024. The figures show a rank correlation of 0.63 between the two measures, with several nations sitting noticeably above or below the general pattern.\n\nWe also compare these figures with data from 1990, when the rank correlation across 46 countries stood at 0.15, and trace how specific national numbers changed across recent decades.\n\n#Data #GlobalStats #Urbanization\n\nChapters\n0:00 Intro\n0:25 Urban population share vs Access to electricity, 2024\n1:21 Above the trend, 2024\n2:21 Below the trend, 2024\n3:20 The same chart in 1990\n4:18 Sri Lanka over time\n5:20 Tajikistan over time\n6:24 Central African Republic over time\n7:18 South Sudan over time\n8:17 What the chart says, and what it doesn't\n9:28 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below.",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/IOjGTLI4n7A/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/IOjGTLI4n7A/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/IOjGTLI4n7A/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/IOjGTLI4n7A/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/IOjGTLI4n7A/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Median World",
+  "tags": [
+   "data visualization",
+   "electricity access",
+   "global statistics",
+   "public data",
+   "south sudan",
+   "sri lanka",
+   "tajikistan",
+   "urbanization",
+   "world bank"
+  ],
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en",
+  "localized": {
+   "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+   "description": "This video examines global data on urban population share and access to electricity across 126 countries in 2024. The figures show a rank correlation of 0.63 between the two measures, with several nations sitting noticeably above or below the general pattern.\n\nWe also compare these figures with data from 1990, when the rank correlation across 46 countries stood at 0.15, and trace how specific national numbers changed across recent decades.\n\n#Data #GlobalStats #Urbanization\n\nChapters\n0:00 Intro\n0:25 Urban population share vs Access to electricity, 2024\n1:21 Above the trend, 2024\n2:21 Below the trend, 2024\n3:20 The same chart in 1990\n4:18 Sri Lanka over time\n5:20 Tajikistan over time\n6:24 Central African Republic over time\n7:18 South Sudan over time\n8:17 What the chart says, and what it doesn't\n9:28 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below."
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en": {
+   "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+   "description": "This video examines global data on urban population share and access to electricity across 126 countries in 2024. The figures show a rank correlation of 0.63 between the two measures, with several nations sitting noticeably above or below the general pattern.\n\nWe also compare these figures with data from 1990, when the rank correlation across 46 countries stood at 0.15, and trace how specific national numbers changed across recent decades.\n\n#Data #GlobalStats #Urbanization\n\nChapters\n0:00 Intro\n0:25 Urban population share vs Access to electricity, 2024\n1:21 Above the trend, 2024\n2:21 Below the trend, 2024\n3:20 The same chart in 1990\n4:18 Sri Lanka over time\n5:20 Tajikistan over time\n6:24 Central African Republic over time\n7:18 South Sudan over time\n8:17 What the chart says, and what it doesn't\n9:28 Sources and recap\n\nData sources\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nThis channel describes public statistics. It is not financial or investment advice and takes no political position. Narration is AI-generated; every figure comes from the public sources listed below."
+  },
+  "pt": {
+   "title": "População urbana vs acesso à eletricidade: o que mostram os números globais?",
+   "description": "Este vídeo analisa dados globais sobre a parcela de população urbana e o acesso à eletricidade em 126 países em 2024. Os números mostram uma correlação de postos de 0,63 entre as duas medidas, com vários países bem acima ou abaixo do padrão geral.\n\nTambém comparamos esses números com os dados de 1990, quando a correlação de postos em 46 países era de 0,15, e acompanhamos como os números de alguns países mudaram nas últimas décadas.\n\n#Data #GlobalStats #Urbanization\n\nCapítulos\n0:00 Introdução\n0:25 População urbana vs acesso à eletricidade, 2024\n1:21 Acima da tendência, 2024\n2:21 Abaixo da tendência, 2024\n3:20 O mesmo gráfico em 1990\n4:18 Sri Lanka ao longo do tempo\n5:20 Tajiquistão ao longo do tempo\n6:24 República Centro-Africana ao longo do tempo\n7:18 Sudão do Sul ao longo do tempo\n8:17 O que o gráfico diz e o que não diz\n9:28 Fontes e resumo\n\nFontes de dados\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nEste canal descreve estatísticas públicas. Não é aconselhamento financeiro ou de investimento e não assume posição política. A narração é gerada por IA; cada número vem das fontes públicas listadas."
+  },
+  "de": {
+   "title": "Städtischer Bevölkerungsanteil vs Stromzugang: Was zeigen die weltweiten Zahlen?",
+   "description": "Dieses Video untersucht weltweite Daten zum städtischen Bevölkerungsanteil und zum Stromzugang in 126 Ländern im Jahr 2024. Die Zahlen zeigen eine Rangkorrelation von 0,63 zwischen beiden Größen, wobei mehrere Länder deutlich über oder unter dem allgemeinen Muster liegen.\n\nAußerdem vergleichen wir diese Zahlen mit den Daten von 1990, als die Rangkorrelation über 46 Länder bei 0,15 lag, und verfolgen, wie sich die Werte einzelner Länder in den letzten Jahrzehnten verändert haben.\n\n#Data #GlobalStats #Urbanization\n\nKapitel\n0:00 Einleitung\n0:25 Städtischer Anteil vs Stromzugang, 2024\n1:21 Über dem Trend, 2024\n2:21 Unter dem Trend, 2024\n3:20 Dasselbe Diagramm 1990\n4:18 Sri Lanka im Zeitverlauf\n5:20 Tadschikistan im Zeitverlauf\n6:24 Zentralafrikanische Republik im Zeitverlauf\n7:18 Südsudan im Zeitverlauf\n8:17 Was das Diagramm zeigt und was nicht\n9:28 Quellen und Zusammenfassung\n\nDatenquellen\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nDieser Kanal beschreibt öffentliche Statistiken. Er bietet keine Finanz- oder Anlageberatung und bezieht keine politische Position. Die Erzählstimme ist KI-generiert; jede Zahl stammt aus den genannten öffentlichen Quellen."
+  },
+  "hi": {
+   "title": "शहरी आबादी बनाम बिजली तक पहुँच: वैश्विक आँकड़े क्या दिखाते हैं?",
+   "description": "यह वीडियो 2024 में 126 देशों में शहरी आबादी के हिस्से और बिजली तक पहुँच के वैश्विक आँकड़ों को देखता है। आँकड़े दोनों मापों के बीच 0.63 का रैंक सहसंबंध दिखाते हैं, और कई देश सामान्य पैटर्न से साफ़ ऊपर या नीचे हैं।\n\nहम इन आँकड़ों की तुलना 1990 से भी करते हैं, जब 46 देशों में रैंक सहसंबंध 0.15 था, और देखते हैं कि हाल के दशकों में कुछ देशों के आँकड़े कैसे बदले।\n\n#Data #GlobalStats #Urbanization\n\nअध्याय\n0:00 परिचय\n0:25 शहरी आबादी बनाम बिजली तक पहुँच, 2024\n1:21 ट्रेंड से ऊपर, 2024\n2:21 ट्रेंड से नीचे, 2024\n3:20 1990 में वही चार्ट\n4:18 समय के साथ श्रीलंका\n5:20 समय के साथ ताजिकिस्तान\n6:24 समय के साथ सेंट्रल अफ़्रीकन रिपब्लिक\n7:18 समय के साथ दक्षिण सूडान\n8:17 चार्ट क्या कहता है, और क्या नहीं\n9:28 स्रोत और सार\n\nडेटा स्रोत\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nयह चैनल सार्वजनिक आँकड़ों का वर्णन करता है। यह वित्तीय या निवेश सलाह नहीं है और कोई राजनीतिक पक्ष नहीं लेता। वर्णन AI से तैयार किया गया है; हर आँकड़ा ऊपर दिए गए सार्वजनिक स्रोतों से है।"
+  },
+  "ar": {
+   "title": "نسبة سكان الحضر مقابل الوصول إلى الكهرباء: ماذا تُظهر الأرقام العالمية؟",
+   "description": "يتناول هذا الفيديو البيانات العالمية عن نسبة سكان الحضر والوصول إلى الكهرباء في 126 دولة في عام 2024. تُظهر الأرقام معامل ارتباط رتب يبلغ 0.63 بين المقياسين، مع وقوع عدة دول فوق النمط العام أو تحته بوضوح.\n\nونقارن هذه الأرقام أيضًا ببيانات عام 1990، حين بلغ معامل ارتباط الرتب 0.15 عبر 46 دولة، ونتتبع كيف تغيرت أرقام دول بعينها خلال العقود الأخيرة.\n\n#Data #GlobalStats #Urbanization\n\nالفصول\n0:00 مقدمة\n0:25 نسبة سكان الحضر مقابل الوصول إلى الكهرباء، 2024\n1:21 فوق الاتجاه، 2024\n2:21 تحت الاتجاه، 2024\n3:20 الرسم نفسه في عام 1990\n4:18 سريلانكا عبر الزمن\n5:20 طاجيكستان عبر الزمن\n6:24 جمهورية أفريقيا الوسطى عبر الزمن\n7:18 جنوب السودان عبر الزمن\n8:17 ما يقوله الرسم وما لا يقوله\n9:28 المصادر والخلاصة\n\nمصادر البيانات\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nتعرض هذه القناة إحصاءات عامة. وهي ليست نصيحة مالية أو استثمارية ولا تتخذ أي موقف سياسي. التعليق الصوتي مُنشأ بالذكاء الاصطناعي، وكل رقم مأخوذ من المصادر العامة المذكورة."
+  },
+  "ja": {
+   "title": "都市人口の割合と電気へのアクセス：世界のデータは何を示すのか？",
+   "description": "この動画では、2024年の126か国について、都市人口の割合と電気へのアクセスに関する世界のデータを見ていきます。2つの指標の順位相関は0.63で、いくつかの国は全体のパターンを大きく上回ったり下回ったりしています。\n\nまた、46か国の順位相関が0.15だった1990年のデータと比べ、ここ数十年で各国の数字がどう変わったかをたどります。\n\n#Data #GlobalStats #Urbanization\n\nチャプター\n0:00 イントロ\n0:25 都市人口の割合と電気へのアクセス（2024年）\n1:21 傾向線より上（2024年）\n2:21 傾向線より下（2024年）\n3:20 1990年の同じグラフ\n4:18 スリランカの推移\n5:20 タジキスタンの推移\n6:24 中央アフリカ共和国の推移\n7:18 南スーダンの推移\n8:17 グラフが示すこと、示さないこと\n9:28 出典とまとめ\n\nデータ出典\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nこのチャンネルは公的統計を紹介するものです。金融・投資の助言ではなく、政治的な立場も取りません。ナレーションはAIで生成しています。すべての数字は上記の公的な出典に基づいています。"
+  },
+  "fr": {
+   "title": "Population urbaine vs accès à l'électricité : que montrent les chiffres mondiaux ?",
+   "description": "Cette vidéo examine les données mondiales sur la part de population urbaine et l'accès à l'électricité dans 126 pays en 2024. Les chiffres montrent une corrélation de rang de 0,63 entre ces deux mesures, plusieurs pays se situant nettement au-dessus ou au-dessous de la tendance générale.\n\nNous comparons aussi ces chiffres avec les données de 1990, lorsque la corrélation de rang sur 46 pays était de 0,15, et retraçons l'évolution de certains pays au cours des dernières décennies.\n\n#Data #GlobalStats #Urbanization\n\nChapitres\n0:00 Introduction\n0:25 Population urbaine vs accès à l'électricité, 2024\n1:21 Au-dessus de la tendance, 2024\n2:21 En dessous de la tendance, 2024\n3:20 Le même graphique en 1990\n4:18 Le Sri Lanka dans le temps\n5:20 Le Tadjikistan dans le temps\n6:24 La République centrafricaine dans le temps\n7:18 Le Soudan du Sud dans le temps\n8:17 Ce que dit le graphique, et ce qu'il ne dit pas\n9:28 Sources et récapitulatif\n\nSources des données\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nCette chaîne décrit des statistiques publiques. Il ne s'agit pas de conseils financiers ou d'investissement, et elle ne prend aucune position politique. La narration est générée par IA ; chaque chiffre provient des sources publiques indiquées."
+  },
+  "es": {
+   "title": "Población urbana vs acceso a la electricidad: ¿qué muestran las cifras mundiales?",
+   "description": "Este vídeo analiza datos mundiales sobre la proporción de población urbana y el acceso a la electricidad en 126 países en 2024. Las cifras muestran una correlación de rangos de 0,63 entre ambas medidas, con varios países claramente por encima o por debajo del patrón general.\n\nTambién comparamos estas cifras con los datos de 1990, cuando la correlación de rangos en 46 países era de 0,15, y seguimos cómo cambiaron las cifras de algunos países en las últimas décadas.\n\n#Data #GlobalStats #Urbanization\n\nCapítulos\n0:00 Introducción\n0:25 Población urbana vs acceso a la electricidad, 2024\n1:21 Por encima de la tendencia, 2024\n2:21 Por debajo de la tendencia, 2024\n3:20 El mismo gráfico en 1990\n4:18 Sri Lanka a lo largo del tiempo\n5:20 Tayikistán a lo largo del tiempo\n6:24 República Centroafricana a lo largo del tiempo\n7:18 Sudán del Sur a lo largo del tiempo\n8:17 Lo que dice el gráfico y lo que no\n9:28 Fuentes y resumen\n\nFuentes de datos\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nEste canal describe estadísticas públicas. No es asesoramiento financiero ni de inversión y no adopta ninguna postura política. La narración está generada con IA; cada cifra procede de las fuentes públicas indicadas."
+  },
+  "id": {
+   "title": "Porsi Penduduk Kota vs Akses Listrik: Apa Kata Angka Global?",
+   "description": "Video ini membahas data global tentang porsi penduduk perkotaan dan akses listrik di 126 negara pada 2024. Angkanya menunjukkan korelasi peringkat 0,63 antara kedua ukuran, dengan beberapa negara berada jelas di atas atau di bawah pola umum.\n\nKami juga membandingkan angka ini dengan data 1990, saat korelasi peringkat di 46 negara adalah 0,15, dan menelusuri perubahan angka beberapa negara dalam beberapa dekade terakhir.\n\n#Data #GlobalStats #Urbanization\n\nBab\n0:00 Pembuka\n0:25 Porsi penduduk perkotaan vs akses listrik, 2024\n1:21 Di atas tren, 2024\n2:21 Di bawah tren, 2024\n3:20 Grafik yang sama pada 1990\n4:18 Sri Lanka dari waktu ke waktu\n5:20 Tajikistan dari waktu ke waktu\n6:24 Republik Afrika Tengah dari waktu ke waktu\n7:18 Sudan Selatan dari waktu ke waktu\n8:17 Apa yang ditunjukkan grafik, dan apa yang tidak\n9:28 Sumber dan rangkuman\n\nSumber data\n- World Bank, World Development Indicators (SP.URB.TOTL.IN.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS\n- World Bank, World Development Indicators (EG.ELC.ACCS.ZS) · CC BY 4.0\n  https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS\n\nChannel ini menyajikan statistik publik. Ini bukan nasihat keuangan atau investasi dan tidak mengambil posisi politik. Narasi dibuat dengan AI; setiap angka berasal dari sumber publik yang tercantum."
+  }
+ }
+}

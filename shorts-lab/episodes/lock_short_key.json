@@ -78,10 +78,10 @@
    "bg": "kitchen",
    "hero": "locked",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "SHUT WITH",
+    "NO KEY?"
    ],
-   "narration": "Moli wants to know how a padlock snaps shut without a key. Full video below."
+   "narration": "So only the right key lines up the pins. But how does a padlock snap shut with no key at all? The full video opens one up."
   }
  ],
  "claims": [
@@ -103,5 +103,6 @@
    "url": "https://explainthatstuff.com/yalelock.html",
    "source": "Explain that Stuff"
   }
- ]
+ ],
+ "music": "mallet"
 }

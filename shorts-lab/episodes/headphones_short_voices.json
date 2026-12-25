@@ -81,10 +81,10 @@
    "bg": "kitchen",
    "hero": "headphone",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "QUIETER WITH",
+    "MORE SOUND?"
    ],
-   "narration": "Moli wants to know how a tiny speaker can make the world quieter by adding even more sound. Full video below."
+   "narration": "But how can a tiny speaker make things quieter by adding more sound? The full video shows the trick."
   }
  ],
  "claims": [
@@ -112,5 +112,6 @@
    "url": "https://www.sonos.com/en/blog/how-does-noise-canceling-work",
    "source": "Sonos"
   }
- ]
+ ],
+ "music": "mystery"
 }

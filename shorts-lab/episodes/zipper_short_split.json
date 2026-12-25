@@ -80,10 +80,10 @@
    "bg": "kitchen",
    "hero": "zipper",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY NOT",
+    "JUST YANK?"
    ],
-   "narration": "Moli wants to know why you can't just yank a closed zipper apart. Full video below."
+   "narration": "But why can't you just yank a closed zipper apart? The full video shows the hooks."
   }
  ],
  "claims": [
@@ -117,5 +117,6 @@
    "url": "https://en.wikipedia.org/wiki/Zipper",
    "source": "Wikipedia"
   }
- ]
+ ],
+ "music": "lofi"
 }

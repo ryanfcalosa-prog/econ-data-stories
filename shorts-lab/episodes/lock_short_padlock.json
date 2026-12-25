@@ -84,10 +84,10 @@
    "bg": "kitchen",
    "hero": "locked",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY ONLY",
+    "ONE KEY?"
    ],
-   "narration": "Moli wants to know why only one key can turn that lock. Full video below."
+   "narration": "But why can only one key turn the lock? The full video shows the pins inside."
   }
  ],
  "claims": [
@@ -133,5 +133,6 @@
    "url": "https://theengineeringmindset.com/how-padlocks-work/",
    "source": "The Engineering Mindset"
   }
- ]
+ ],
+ "music": "mallet"
 }

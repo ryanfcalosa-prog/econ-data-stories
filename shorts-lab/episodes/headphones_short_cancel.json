@@ -79,10 +79,10 @@
    "bg": "kitchen",
    "hero": "headphone",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY NOT",
+    "VOICES?"
    ],
-   "narration": "Moli wants to know why that trick fails on voices. Full video below."
+   "narration": "So the trick works on engines. But why does it struggle with voices? The full video explains."
   }
  ],
  "claims": [
@@ -104,5 +104,6 @@
    "url": "https://explainthatstuff.com/noisecancellingheadphones.html",
    "source": "Explain that Stuff"
   }
- ]
+ ],
+ "music": "mystery"
 }

@@ -86,10 +86,10 @@
    "bg": "kitchen",
    "hero": "light_bulb",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "NO WIRE",
+    "AT ALL?"
    ],
-   "narration": "Moli wants to know how one chip can make light without any glowing wire. Full video below."
+   "narration": "But how does one tiny chip make light with no glowing wire at all? The full video zooms inside."
   }
  ],
  "claims": [
@@ -117,5 +117,6 @@
    "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
    "source": "ENERGY STAR"
   }
- ]
+ ],
+ "music": "pulse"
 }

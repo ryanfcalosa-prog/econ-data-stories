@@ -135,14 +135,14 @@
    "source": "ENERGY STAR"
   },
   {
-   "template": "ld_diode",
+   "template": "ld_bulb",
    "bg": "micro",
    "chapter": "INSIDE THE CHIP",
    "title": [
     "A",
     "DIODE"
    ],
-   "mode": "off",
+   "mode": "parts",
    "narration": "To see how a chip makes light, zoom way in. An LED is a kind of diode. HowStuffWorks calls a diode the simplest sort of semiconductor device.",
    "source": "HowStuffWorks (LEDs)"
   },
@@ -233,14 +233,14 @@
    "source": "HowStuffWorks (LEDs)"
   },
   {
-   "template": "ld_drop",
+   "template": "ld_race",
    "bg": "micro",
    "chapter": "THE DROP",
    "title": [
     "STRAIGHT",
     "TO LIGHT"
    ],
-   "mode": "red",
+   "mode": "heat",
    "a": "red light",
    "narration": "That's a big difference from the old bulb. There, light came from heating a whole wire. Here, each bit of light comes straight from one electron giving up a little energy.",
    "source": "HowStuffWorks (LEDs)"
@@ -266,7 +266,7 @@
     "GAP SETS",
     "COLOR"
    ],
-   "mode": "red",
+   "mode": "blue",
    "a": "small gap, red",
    "narration": "The size of the drop matters. HowStuffWorks says the size of the gap determines the color of the light. A smaller drop gives redder light.",
    "source": "HowStuffWorks (LEDs)"
@@ -346,7 +346,8 @@
    "a": "blue chip",
    "b": "white",
    "narration": "ENERGY STAR puts both options in one line: to produce white light, different color LEDs are combined or covered with a phosphor material.",
-   "source": "ENERGY STAR"
+   "source": "ENERGY STAR",
+   "mode": "rgb"
   },
   {
    "template": "ld_white",
@@ -464,14 +465,14 @@
    "source": "ENERGY STAR"
   },
   {
-   "template": "ld_bulb",
+   "template": "ld_race",
    "bg": "kitchen",
    "chapter": "THE HEAT",
    "title": [
     "KEEP IT",
     "COOL"
    ],
-   "mode": "heat",
+   "mode": "life",
    "a": "tiny chips",
    "b": "heat sink",
    "narration": "ENERGY STAR calls thermal management generally the single most important factor in how well an LED performs over its lifetime.",
@@ -568,7 +569,7 @@
    "source": "ENERGY STAR"
   },
   {
-   "template": "ld_dim",
+   "template": "ld_race",
    "bg": "kitchen",
    "chapter": "FADING SLOWLY",
    "title": [
@@ -578,7 +579,8 @@
    "a": "old bulb",
    "b": "LED",
    "narration": "Compare the old bulb. It shines at full strength right up until its wire breaks, and then it gives no light at all.",
-   "source": "HowStuffWorks (LEDs)"
+   "source": "HowStuffWorks (LEDs)",
+   "mode": "life"
   },
   {
    "template": "ld_dim",
@@ -817,7 +819,7 @@
    "source": "HowStuffWorks (LEDs)"
   },
   {
-   "claim": "The size of the gap determines the frequency of the photon – in other words, it determines the color of the light.",
+   "claim": "The size of the gap determines the frequency of the photon \u2013 in other words, it determines the color of the light.",
    "scene": 19,
    "url": "https://electronics.howstuffworks.com/led.htm",
    "source": "HowStuffWorks (LEDs)"
@@ -936,5 +938,8 @@
    "url": "https://www.energy.gov/eere/ssl/led-basics",
    "source": "U.S. Department of Energy"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
 }

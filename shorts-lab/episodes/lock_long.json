@@ -129,14 +129,13 @@
    "source": "Explain that Stuff"
   },
   {
-   "template": "lk_cut",
+   "template": "lk_key",
    "bg": "kitchen",
    "chapter": "THE PINS",
    "title": [
     "KEY",
     "PINS"
    ],
-   "mode": "none",
    "a": "key pins",
    "narration": "The lower ones are key pins. Wikipedia says they come in various lengths, and they're rounded so the key can slide over them easily.",
    "source": "Wikipedia"
@@ -155,14 +154,14 @@
    "source": "Wikipedia"
   },
   {
-   "template": "lk_cut",
+   "template": "lk_pin",
    "bg": "kitchen",
    "chapter": "THE PINS",
    "title": [
     "THE",
     "SPRINGS"
    ],
-   "mode": "none",
+   "mode": "low",
    "narration": "Explain that Stuff says a set of small springs just above the pins keeps them in place. Wikipedia says the springs push the pins down into the plug.",
    "source": "Explain that Stuff / Wikipedia"
   },
@@ -403,14 +402,14 @@
    "narration": "So a door lock is a plug held by pins until the right key lines them up. Moli has two more questions. How does a padlock snap shut, and how old is this idea?"
   },
   {
-   "template": "lk_pad",
+   "template": "lk_cut",
    "bg": "kitchen",
    "chapter": "THE PADLOCK",
    "title": [
     "A TINY",
     "CYLINDER"
    ],
-   "mode": "locked",
+   "mode": "key",
    "narration": "A padlock uses the same pin trick. Explain that Stuff calls key padlocks essentially portable, miniaturized versions with super-small cylinders and pin tumblers.",
    "source": "Explain that Stuff"
   },
@@ -459,20 +458,19 @@
     "PUSHED",
     "OUTWARD"
    ],
-   "mode": "locked",
+   "mode": "close",
    "b": "latches",
    "narration": "A spring sits between them. It says this spring pushes against each latch, forcing it outward, so the latches stay pressed into the notches.",
    "source": "The Engineering Mindset"
   },
   {
-   "template": "lk_pad",
+   "template": "lk_turn",
    "bg": "kitchen",
    "chapter": "OPENING IT",
    "title": [
     "KEY",
     "IN"
    ],
-   "mode": "open",
    "narration": "The key cylinder sits below, with a cam on the end. The Engineering Mindset says the plug is free to rotate once the correct key is inserted.",
    "source": "The Engineering Mindset"
   },
@@ -855,5 +853,8 @@
    "url": "https://explainthatstuff.com/yalelock.html",
    "source": "Explain that Stuff"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mallet"
 }

@@ -79,10 +79,10 @@
    "bg": "kitchen",
    "hero": "zipper",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHAT'S IN",
+    "THE SLIDER?"
    ],
-   "narration": "Moli wants to know what's inside the slider that closes it again. Full video below."
+   "narration": "So pulling won't open it. But what's inside the slider that closes it again? The full video cuts it open."
   }
  ],
  "claims": [
@@ -128,5 +128,6 @@
    "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
    "source": "HowStuffWorks"
   }
- ]
+ ],
+ "music": "lofi"
 }

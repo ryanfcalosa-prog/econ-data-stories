@@ -84,15 +84,15 @@
    "bg": "kitchen",
    "hero": "light_bulb",
    "title": [
-    "FULL VIDEO",
-    "BELOW"
+    "WHY NO",
+    "BURNOUT?"
    ],
-   "narration": "Moli wants to know why that same white bulb never burns out like the old ones. Full video below."
+   "narration": "So white is a trick. But why does an LED fade instead of burning out? The full video explains."
   }
  ],
  "claims": [
   {
-   "claim": "The size of the gap determines the frequency of the photon – in other words, it determines the color of the light.",
+   "claim": "The size of the gap determines the frequency of the photon \u2013 in other words, it determines the color of the light.",
    "scene": 2,
    "url": "https://electronics.howstuffworks.com/led.htm",
    "source": "HowStuffWorks (LEDs)"
@@ -109,5 +109,6 @@
    "url": "https://www.energy.gov/eere/ssl/led-basics",
    "source": "U.S. Department of Energy"
   }
- ]
+ ],
+ "music": "pulse"
 }

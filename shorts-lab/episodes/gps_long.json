@@ -51,7 +51,7 @@
    "source": "GPS.gov"
   },
   {
-   "template": "gp_orbit",
+   "template": "gp_signal",
    "bg": "space",
    "chapter": "THE SATELLITES",
    "title": [
@@ -199,7 +199,7 @@
    "source": "Penn State"
   },
   {
-   "template": "gp_time",
+   "template": "gp_signal",
    "bg": "space",
    "chapter": "TIME IS DISTANCE",
    "title": [
@@ -221,7 +221,7 @@
    "source": "Penn State"
   },
   {
-   "template": "gp_time",
+   "template": "gp_signal",
    "bg": "space",
    "chapter": "TIME IS DISTANCE",
    "title": [
@@ -276,7 +276,7 @@
    "source": "NIST"
   },
   {
-   "template": "gp_clock",
+   "template": "gp_signal",
    "bg": "space",
    "chapter": "THE CLOCKS",
    "title": [
@@ -298,7 +298,7 @@
    "source": "NIST"
   },
   {
-   "template": "gp_clock",
+   "template": "gp_signal",
    "bg": "space",
    "chapter": "THE CLOCKS",
    "title": [
@@ -306,7 +306,8 @@
     "TIMES"
    ],
    "narration": "Penn State adds that because the satellites carry such accurate clocks, the time each signal was sent is always known.",
-   "source": "Penn State"
+   "source": "Penn State",
+   "mode": "listen"
   },
   {
    "template": "gp_clock",
@@ -339,7 +340,8 @@
     "THE TIMES"
    ],
    "narration": "NIST says the receiver in your phone compares the time signals from the satellites with its own internal clock.",
-   "source": "NIST"
+   "source": "NIST",
+   "mode": "reset"
   },
   {
    "template": "gp_sphere",
@@ -984,5 +986,8 @@
    "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
    "source": "Physics Today"
   }
- ]
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
 }

@@ -31,6 +31,7 @@ video:
   max_words: 1400
   min_minutes: 8
   max_minutes: 12
+  motion_min_minutes: 5      # motion-style videos (econpipe/motion.py): one story, no padding
   fps: 30
   reveal_seconds: 4.0          # how long a chart takes to draw itself
   # 2 since 23 Dec 2026 (Ryan: 1 long + 2 Shorts a day). Four near-identical Shorts from one story,

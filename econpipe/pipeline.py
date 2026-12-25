@@ -246,7 +246,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     datasets, pop, regions = load_data(offline)
     from . import queue as q
     item = None if offline else q.next_ready(state["history"], cfg)
-    script, story, queued_shorts, queued_meta = None, None, None, {}
+    script, story, queued_shorts, queued_meta, motion_story = None, None, None, {}, None
     if item:
         story = Story(**item["story"])
         log(f"[queue] using queued story '{story.working_title}' ({item['_path'].name})")
@@ -254,12 +254,16 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
             script = write_checked_script(llm, story, cfg, state["history"], offline, first_draft=item["script"],
                                           claude_reviewed=checks.claude_review_ok(item))
             queued_shorts, queued_meta = item.get("shorts"), item.get("meta", {})
+            motion_story = item.get("motion")
+            if motion_story and (motion_story.get("review") or {}).get("verdict") != "pass":
+                log("[motion] motion block has no passing Claude review; using the classic renderer")
+                motion_story = None
         except Abort as exc:
             log(f"[queue] queued story failed checks, falling back to Gemini topics: {exc}")
             if not dry_run:
                 q.mark_used(item, failed=True)
             item["_failed"] = True
-            script = None
+            script, motion_story = None, None
     stories = [] if script else choose_stories(llm, datasets, pop, regions, cfg, state["history"], seed)
     for story in stories[:3]:  # if the script for one story keeps failing checks, try the next story
         log(f"[topic] writing '{story.working_title}'")
@@ -279,6 +283,8 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
     if checks.policy_check(meta.get("title", "") + " " + meta.get("description", "")):
         meta["description"] = ""
     meta["title"] = script["title"] if len(meta.get("title", "")) > 70 or not meta.get("title") else meta["title"]
+    if motion_story and motion_story.get("meta"):  # the motion version tells its own story: its own title/description
+        meta.update({k: v for k, v in motion_story["meta"].items() if v})
     (run_dir / "script.json").write_text(json.dumps({"script": script, "meta": meta}, indent=1))
 
     brand = cfg["channel"]["name"]
@@ -304,16 +310,32 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
 
     from . import video
     long_path = run_dir / "long.mp4"
-    info = video.build_long(segments, narrator, brand, palette, cfg["video"], work, long_path, log)
+    info = None
+    if motion_story and model_ok:
+        from . import motion
+        try:
+            info = motion.render(motion_story, long_path, cfg["voice"], work / "motion", seed=state.get("runs", 0), log=log)
+            chap = info["chapters"]
+            srcs = "\n".join(f"- {x}" for x in motion_story.get("sources", [])) or \
+                "\n".join(f"- {c.replace('Source: ', '')}" for c in dict.fromkeys(story.credits))
+            desc = (f"{meta['description'].strip()}\n\nChapters\n{chap}\n\nSources\n{srcs}\n\n"
+                    f"{cfg['channel']['disclaimer'].strip()}")
+            result_style = "motion"
+        except Exception as exc:  # never leave a day empty: fall back to the chart renderer
+            log(f"[motion] render failed, falling back to the classic renderer: {exc}")
+            info = None
+    if info is None:
+        result_style = "classic"
+        info = video.build_long(segments, narrator, brand, palette, cfg["video"], work, long_path, log)
+        starts, t = [], 0.0
+        # rebuild starts from rendered scene files for exact chapter times
+        for i in range(len(segments)):
+            starts.append(t)
+            t += video.ffprobe_duration(work / f"scene_{i:02}.mp4")
+        chap = chapters(segments, starts)
+        desc = description(meta, story, cfg, chap)
     minutes = info["duration"] / 60
-    log(f"[video] long video {minutes:.1f} min")
-    starts, t = [], 0.0
-    # rebuild starts from rendered scene files for exact chapter times
-    for i in range(len(segments)):
-        starts.append(t)
-        t += video.ffprobe_duration(work / f"scene_{i:02}.mp4")
-    chap = chapters(segments, starts)
-    desc = description(meta, story, cfg, chap)
+    log(f"[video] long video {minutes:.1f} min ({result_style})")
     if story.format == "ranking":  # the final table, like the top of a league table
         thumb_scene = [s for s in story.scenes if s["chart"]["type"] == "bars"][-1]
     else:
@@ -330,7 +352,7 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         log(f"[shorts] {p.name} {d:.1f}s")
 
     result = {"status": "rendered", "title": meta["title"], "minutes": round(minutes, 2), "run_dir": str(run_dir),
-              "shorts": [s["path"] for s in shorts], "synthetic": story.synthetic}
+              "shorts": [s["path"] for s in shorts], "synthetic": story.synthetic, "style": result_style}
     (run_dir / "description.txt").write_text(desc, encoding="utf-8")
 
     translations = {}
@@ -341,15 +363,19 @@ def run(offline: bool = False, dry_run: bool = False, seed: int | None = None) -
         result["translations"] = sorted(translations)
 
     vmin, vmax = cfg["video"]["min_minutes"], cfg["video"]["max_minutes"]
+    if result_style == "motion":  # one tight story; better short than padded
+        vmin = cfg["video"].get("motion_min_minutes", vmin)
     length_ok = vmin - 0.5 <= minutes <= vmax + 0.5
     can_upload = cfg["upload"]["enabled"] and not dry_run and not story.synthetic and length_ok
     if not length_ok:
         log(f"[upload] skipped: {minutes:.1f} min is outside {vmin}-{vmax} min")
+    spoken = " ".join(sc["narration"] for sc in motion_story["scenes"]) if result_style == "motion" else \
+        script["intro"] + " " + full_text(script)
     publish_at = checks.next_publish_time(cfg["schedule"]["veto_window_hours"], cfg["schedule"]["publish_hour_utc"])
     entry = {"created_at": checks.utcnow().isoformat(), "title": meta["title"], "format": story.format,
              "indicators": story.indicators, "countries": story.countries,
-             "opener": " ".join(script["intro"].split()[:6]),
-             "ngram_hashes": sorted(checks.gram_hashes(full_text(script), cfg["anti_repetition"]["script_ngram"]))}
+             "opener": " ".join(spoken.split()[:6]),
+             "ngram_hashes": sorted(checks.gram_hashes(spoken, cfg["anti_repetition"]["script_ngram"]))}
     if can_upload:
         from . import youtube
         yt = youtube.client()

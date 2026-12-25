@@ -573,18 +573,70 @@ def narrate(story: dict, workdir: Path, cfg_voice: dict):
     return out
 
 
-def render(story: dict, out_mp4: Path, cfg_voice: dict, workdir: Path, stills: Path | None = None, seed: int = 7):
+def _ts(t: float) -> str:
+    h, r = divmod(t, 3600); m, sec = divmod(r, 60)
+    return f"{int(h):02d}:{int(m):02d}:{int(sec):02d},{int((sec % 1) * 1000):03d}"
+
+
+def write_srt(scenes: list[Ctx], path: Path) -> Path:
+    """Sentence-level captions spread over each scene's speech by character share."""
+    import re
+    out, n = [], 1
+    for c in scenes:
+        parts = [p for p in re.split(r"(?<=[.!?:])\s+", c.s["narration"]) if p]
+        tot = sum(len(p) for p in parts) or 1; t = c.start + LEAD
+        for p in parts:
+            d = c.speech * len(p) / tot
+            out.append(f"{n}\n{_ts(t)} --> {_ts(t + d - 0.05)}\n{p}\n"); n += 1; t += d
+    path.write_text("\n".join(out), encoding="utf-8")
+    return path
+
+
+def chapter_lines(scenes: list[Ctx]) -> str:
+    """YouTube chapters: first at 0:00, merged by `chapter`, each at least 10 s apart."""
+    lines, prev, last_t = [], None, -99.0
+    for c in scenes:
+        name = "The takeaway" if c.s["type"] == "end" else c.s.get("chapter") or prev
+        if name and name != prev and (not lines or c.start - last_t >= 10):
+            m, sec = divmod(int(c.start) if lines else 0, 60)
+            lines.append(f"{m}:{sec:02} {name}"); prev, last_t = name, c.start
+    return "\n".join(lines)
+
+
+def validate(story: dict) -> list[str]:
+    """Problems that would break a render: unknown types, cues missing from the narration, missing series."""
+    probs = []
+    for i, s in enumerate(story.get("scenes", [])):
+        if s.get("type") not in TEMPLATES: probs.append(f"scene {i}: unknown type {s.get('type')!r}"); continue
+        if not s.get("narration"): probs.append(f"scene {i}: no narration")
+        cues = [v for k, v in s.items() if k.endswith("_cue") and v]
+        for lst in ("rows", "items", "events", "cards"):
+            cues += [x.get("cue") for x in s.get(lst, []) if x.get("cue")]
+        for cu in cues:
+            if cu not in s.get("narration", ""): probs.append(f"scene {i}: cue {cu!r} not in narration")
+        if s["type"] == "line" and s.get("series_key") not in story.get("series", {}):
+            probs.append(f"scene {i}: series {s.get('series_key')!r} missing")
+    if not story.get("scenes") or story["scenes"][-1].get("type") != "end":
+        probs.append("last scene must be type 'end'")
+    return probs
+
+
+def render(story: dict, out_mp4: Path, cfg_voice: dict, workdir: Path, stills: Path | None = None, seed: int = 7,
+           log=print) -> dict:
     import soundfile as sf
     from . import music
+    probs = validate(story)
+    if probs: raise ValueError("motion story invalid: " + "; ".join(probs[:5]))
     speech = narrate(story, workdir, cfg_voice)
     scenes = build(story, [s for _, s in speech])
     total = scenes[-1].start + scenes[-1].dur
+    log(f"[motion] {len(scenes)} scenes, {total / 60:.1f} min, music seed {seed}")
     if stills:
         stills.mkdir(parents=True, exist_ok=True)
         for i, c in enumerate(scenes):
             for f in (0.4, 0.95):
                 render_at(scenes, c.start + c.dur * f, total).save(stills / f"{i:02d}_{c.s['type']}_{int(f * 100)}.jpg", quality=85)
-        return total
+        return {"duration": total}
     SR = 24000
     nar = np.zeros(int((total + 0.5) * SR), np.float32)
     for (a, _), c in zip(speech, scenes):
@@ -596,8 +648,10 @@ def render(story: dict, out_mp4: Path, cfg_voice: dict, workdir: Path, stills: P
                           str(out_mp4)], stdin=subprocess.PIPE)
     for k in range(int(total * FPS)):
         p.stdin.write(render_at(scenes, k / FPS, total).tobytes())
-    p.stdin.close(); p.wait()
-    return total
+    p.stdin.close()
+    if p.wait() != 0: raise RuntimeError("ffmpeg failed")
+    srt = write_srt(scenes, out_mp4.with_suffix(".en.srt"))
+    return {"duration": total, "srt": str(srt), "chapters": chapter_lines(scenes)}
 
 
 if __name__ == "__main__":
@@ -609,4 +663,4 @@ if __name__ == "__main__":
     a = ap.parse_args()
     cfg = settings()
     st = json.loads(Path(a.story).read_text())
-    print("seconds:", render(st, Path(a.out), cfg["voice"], Path(a.work), Path(a.stills) if a.stills else None))
+    print(render(st, Path(a.out), cfg["voice"], Path(a.work), Path(a.stills) if a.stills else None))

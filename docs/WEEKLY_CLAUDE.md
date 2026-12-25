@@ -44,6 +44,11 @@ Work in priority order; stop cleanly if the session runs out.
 - Run `python tools/validate_queue.py` until every item is OK, then commit + push to main.
   The produce run still re-checks; if an item fails it falls back to Gemini.
 
+## 1c. Motion style (from 26 Dec 2026)
+Every queued item should also get a `"motion"` block (see docs/MOTION.md): one story with sourced causes,
+about 8 minutes, visuals changing every 4-6 s, with `motion.review` after you have checked every number and
+cause. Keep the classic `script` valid too: it is the fallback. Run `python tools/validate_queue.py`.
+
 ## 2. Translations (published/<video_id>/)
 - Every upload saves `meta.json` and `long.en.srt` there.
 - For each video without `loc/UPLOADED`, write for each language in

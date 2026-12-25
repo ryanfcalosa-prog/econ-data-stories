@@ -61,6 +61,27 @@ def validate(p: Path, cfg: dict, history: list[dict], when=None) -> list[str]:
         t = sh.get("narration", "")
         if checks.numbers_check(t, story["facts"]) or checks.policy_check(t) or len(t.split()) > 125:
             probs.append(f"short {sh.get('scene_id')} fails checks (numbers/policy/over 125 words)")
+    mo = item.get("motion")
+    if mo:
+        from econpipe import motion
+        probs += [f"motion: {x}" for x in motion.validate(mo)]
+        geo = motion.geo()
+        for i, sc in enumerate(mo.get("scenes", [])):
+            if sc.get("map") and sc["map"] not in geo:
+                probs.append(f"motion: scene {i} map {sc['map']!r} not in world110m.json")
+        rv = mo.get("review") or {}
+        if rv.get("verdict") != "pass" or not rv.get("sources") or not rv.get("checked_at"):
+            probs.append('motion.review missing: check every number and cause against its source, then add '
+                         '"review": {"verdict": "pass", "checked_at": "<ISO>", "sources": ["url", ...]}')
+        m = mo.get("meta", {})
+        if len(m.get("title", "")) > 70:
+            probs.append("motion: meta.title over 70 characters")
+        words = sum(len(sc.get("narration", "").split()) for sc in mo.get("scenes", []))
+        if words < 700:
+            probs.append(f"motion: {words} words is under 700 (about 5 min, motion_min_minutes)")
+        mtext = " ".join(sc.get("narration", "") for sc in mo.get("scenes", []))
+        if checks.policy_check(mtext + " " + m.get("title", "") + " " + m.get("description", "")):
+            probs.append("motion: policy hit")
     return probs
 
 

@@ -1,7 +1,5 @@
-# Style sample: "Leprechaun economics" (Ireland 2015)
+# Motion style sample
 
-One-off ~80 s sample of a proposed faster Median World style: hook in the first second,
-a new visual beat every 4-6 s, one story with sourced causes. Not part of the daily pipeline.
-
-Run (paths are hard-coded to /tmp/mw): `python tts.py script.json`, then `python render.py video out.mp4`.
-Needs DM Serif Display (OFL) at /tmp/mw/fonts and datasets/gdp's gdp.csv at /tmp/mw/gdp.csv.
+`ireland_full.json` is the 5:39 trial story (Ireland 2015, "leprechaun economics"), uploaded as an extra on
+27 Dec 2026 (youtu.be/BRh_w9YiS3o). It doubles as the fixture for tests/test_motion.py.
+Render: `python -m econpipe.motion tools/style_sample/ireland_full.json out.mp4`.

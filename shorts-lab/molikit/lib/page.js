@@ -31,7 +31,7 @@
     MK.HIDE_TITLE = !!(spec.lean && MK.SHOT && (MK.SHOT.b > 0 || (MK.SHOT.cur[2] || 1) > 1.05));
     const tail = i === spec.scenes.length - 1 ? (TL.tail || 2.8) : 0;
     const r = tpl ? tpl.draw(p, tl, d, t, L, tail) : { stage: `<text x="540" y="400" font-size="60" text-anchor="middle" fill="red">unknown template ${p.template}</text>`, over: '' };
-    const bgName = p.bg || r.bg || 'kitchen';
+    const bgName = (p.template === 'hook' && L.name === 'short') ? 'space' : (p.bg || r.bg || 'kitchen');
     const bg = (MK.BG[bgName] || MK.BG.kitchen).draw(L, t, p);
     const st = L.stage;
     let s = bg + `<g transform="translate(${st.x} ${st.y}) scale(${st.s})">${r.stage}</g>`;

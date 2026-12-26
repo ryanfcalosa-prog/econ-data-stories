@@ -22,10 +22,10 @@
    "template": "hook",
    "hero": "mountain",
    "title": [
-    "EVEREST",
-    "UNDERWATER"
+    "ITS PEAK",
+    "DISAPPEARS"
    ],
-   "narration": "If you put Mount Everest at the bottom of the deepest ocean trench, it would vanish underwater.",
+   "narration": "Drop Mount Everest into the deepest ocean trench, and it would vanish underwater.",
    "bg": "space"
   },
   {

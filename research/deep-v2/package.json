@@ -1,0 +1,10 @@
+{
+  "name": "deep-v2",
+  "private": true,
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/inter": "6.0.0",
+    "@fontsource/jetbrains-mono": "6.0.0",
+    "@fontsource/fraunces": "6.0.0"
+  }
+}

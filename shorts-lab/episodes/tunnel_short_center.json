@@ -22,10 +22,10 @@
    "template": "hook",
    "hero": "globe_showing_americas",
    "title": [
-    "ZERO",
-    "GRAVITY"
+    "EARTH'S",
+    "CENTER"
    ],
-   "narration": "At the very center of the Earth, gravity drops all the way to zero.",
+   "narration": "Fall to the very center of the Earth, and gravity drops all the way to zero.",
    "bg": "space"
   },
   {
@@ -36,7 +36,7 @@
     "PULLS"
    ],
    "mode": "float",
-   "narration": "Physicist Christopher Baird says that's because there's an equal amount of matter pulling in all directions.",
+   "narration": "Physicist Christopher Baird says that's because equal matter pulls on you from every direction.",
    "source": "West Texas A&M (Baird)",
    "bg": "space",
    "panscale": 0.75,
@@ -90,7 +90,7 @@
     "DOWN"
    ],
    "mode": "drag",
-   "narration": "With thick air, Baird says, you'd slowly lose momentum and stop your yo-yo motion.",
+   "narration": "Add thick air, Baird says, and you slowly lose momentum. Your yo-yo ride fades out.",
    "source": "West Texas A&M (Baird)",
    "bg": "space",
    "panscale": 0.75,
@@ -117,7 +117,7 @@
     "FULL VIDEO",
     "BELOW"
    ],
-   "narration": "But how long would that first fall take? The full video below has the answer.",
+   "narration": "But how long would your first fall take? The full video below has the answer.",
    "bg": "space"
   }
  ],

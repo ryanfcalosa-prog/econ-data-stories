@@ -149,10 +149,11 @@
     draw(p, tl, d, t, L) {
       let s = '';
       if (p.mode === 'ash') {
-        s += `<g transform="rotate(${5 * Math.sin(t * 1.3)} 690 120)"><path d="M560,120 L820,120 L760,330 L620,330 Z" fill="#B88A55" stroke="${INK}" stroke-width="6"/><ellipse cx="690" cy="130" rx="130" ry="26" fill="#8C8C8C"/>`;
+        s += `<g transform="rotate(${9 * Math.sin(t * 1.6)} 690 120)"><path d="M560,120 L820,120 L760,330 L620,330 Z" fill="#B88A55" stroke="${INK}" stroke-width="6"/><ellipse cx="690" cy="130" rx="130" ry="26" fill="#8C8C8C"/>`;
         for (let i = 0; i < 5; i++) { const q = (t * 0.6 + i / 5) % 1; s += `<circle cx="${620 + i * 35 + 10 * Math.sin(t * 2 + i)}" cy="${110 - q * 90}" r="${8 + 10 * q}" fill="#BDBDBD" opacity="${0.7 * (1 - q)}"/>`; }
         s += '</g>';
-        for (let i = 0; i < 6; i++) { const q = (t * 0.9 + i / 6) % 1; s += `<ellipse cx="${690 + (i % 3 - 1) * 20}" cy="${340 + q * 160}" rx="9" ry="13" fill="#C9B6F2" stroke="#6B4FB8" stroke-width="3"/>`; }
+        for (let i = 0; i < 8; i++) { const q = (t * 1.2 + i / 8) % 1; s += `<ellipse cx="${690 + (i % 3 - 1) * 22}" cy="${340 + q * 170}" rx="13" ry="19" fill="#C9B6F2" stroke="#6B4FB8" stroke-width="3"/>`; }
+        { const w = 6 * Math.sin(t * 6); s += `<g transform="rotate(${-35 + 4 * Math.sin(t * 1.3)} 470 40)"><path d="M400,0 L520,0 L510,90 L410,90 Z" fill="#9FD3FF" stroke="${INK}" stroke-width="5"/></g><path d="M520,70 Q${600 + w},${40} ${660 + w},110" fill="none" stroke="#74C0FC" stroke-width="${12 + 3 * Math.sin(t * 7)}" stroke-linecap="round" opacity="0.9"/>`; for (let i = 0; i < 3; i++) { const r = 20 + (((t * 1.1) + i / 3) % 1) * 90; s += `<ellipse cx="690" cy="540" rx="${r}" ry="${r * 0.25}" fill="none" stroke="#6B4FB8" stroke-width="4" opacity="${1 - r / 110}"/>`; } }
         s += `<path d="M590,500 L790,500 L770,580 L610,580 Z" fill="#E8E0FF" stroke="${INK}" stroke-width="5"/>` + lab(1100, 470, p.a || 'lye (alkali)', seg(tl, 0.8, 1.3), '#6B4FB8', 32);
         if (p.year) s += `<g transform="translate(1200 200) scale(${1 + 0.05 * Math.sin(t * 2.2)}) translate(-1200 -200)">${big(1200, 200, p.year, 80, '#B45309')}</g>`;
         return out(p, s, tl, L, 'kitchen');

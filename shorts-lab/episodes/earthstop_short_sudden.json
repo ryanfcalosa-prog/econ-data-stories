@@ -49,7 +49,9 @@
    "mode": "stop",
    "narration": "Stop the planet suddenly, Astronomy says, and everything sitting on top would go flying eastward.",
    "source": "Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "es_surface",
@@ -60,7 +62,9 @@
    ],
    "narration": "The Smithsonian says the atmosphere itself would keep moving, at roughly the ground's old speed.",
    "source": "Smithsonian, How Things Fly",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "es_surface",
@@ -72,7 +76,9 @@
    "mode": "scour",
    "narration": "It says land would be wiped clean of anything not attached to bedrock.",
    "source": "Smithsonian, How Things Fly",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "es_compare",
@@ -84,7 +90,9 @@
    "b": "left",
    "narration": "Luckily, Astronomy says our planet should never stop spinning completely. This is only a thought experiment.",
    "source": "Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "es_globe",
@@ -96,7 +104,9 @@
    "mode": "slow",
    "narration": "Earth is slowing, but days only grow about 1.7 milliseconds longer every century.",
    "source": "Astronomy magazine",
-   "bg": "space"
+   "bg": "space",
+   "panscale": 0.62,
+   "pan": 0.5
   },
   {
    "template": "outro",

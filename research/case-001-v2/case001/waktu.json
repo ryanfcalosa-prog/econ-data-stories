@@ -1,0 +1,149 @@
+[
+ {
+  "adegan": 1,
+  "siapa": "moli",
+  "teks": "This con man walked a princess into the White House.",
+  "mulai": 0,
+  "akhir": 2.642
+ },
+ {
+  "adegan": 1,
+  "siapa": "moli",
+  "teks": "Then a tablecloth sent him to prison.",
+  "mulai": 2.822,
+  "akhir": 4.752
+ },
+ {
+  "adegan": 2,
+  "siapa": "moli",
+  "teks": "Case one.",
+  "mulai": 5.202,
+  "akhir": 5.889
+ },
+ {
+  "adegan": 3,
+  "siapa": "moli",
+  "teks": "Nineteen twenty-one. A woman calling herself Princess Fatima of Afghanistan wants to meet the President.",
+  "mulai": 6.289,
+  "akhir": 12.075
+ },
+ {
+  "adegan": 3,
+  "siapa": "moli",
+  "teks": "Washington is ignoring her.",
+  "mulai": 12.275,
+  "akhir": 13.903
+ },
+ {
+  "adegan": 4,
+  "siapa": "moli",
+  "teks": "Then, a navy officer walks into her hotel.",
+  "mulai": 14.253,
+  "akhir": 16.634
+ },
+ {
+  "adegan": 4,
+  "siapa": "perwira",
+  "teks": "My deepest apologies, Your Highness. You'll meet the President within a week.",
+  "mulai": 16.834,
+  "akhir": 21.224
+ },
+ {
+  "adegan": 5,
+  "siapa": "moli",
+  "teks": "There is no such officer.",
+  "mulai": 21.624,
+  "akhir": 22.973
+ },
+ {
+  "adegan": 5,
+  "siapa": "moli",
+  "teks": "His name is Stanley Weyman. He's from Brooklyn. He came by subway.",
+  "mulai": 23.223,
+  "akhir": 26.981
+ },
+ {
+  "adegan": 6,
+  "siapa": "moli",
+  "teks": "And somehow, it works.",
+  "mulai": 27.381,
+  "akhir": 28.524
+ },
+ {
+  "adegan": 6,
+  "siapa": "moli",
+  "teks": "He gets her into the White House, to meet President Harding.",
+  "mulai": 28.724,
+  "akhir": 31.61
+ },
+ {
+  "adegan": 7,
+  "siapa": "moli",
+  "teks": "He even poses for photos on the lawn.",
+  "mulai": 31.91,
+  "akhir": 33.878
+ },
+ {
+  "adegan": 8,
+  "siapa": "moli",
+  "teks": "He almost gets away with it.",
+  "mulai": 34.278,
+  "akhir": 35.651
+ },
+ {
+  "adegan": 9,
+  "siapa": "moli",
+  "teks": "But the princess had given him some tablecloths. A present, for the Secretary of State's wife.",
+  "mulai": 35.951,
+  "akhir": 40.986
+ },
+ {
+  "adegan": 10,
+  "siapa": "moli",
+  "teks": "Two months later, she writes to the Secretary. Did your wife ever get them?",
+  "mulai": 41.336,
+  "akhir": 44.994
+ },
+ {
+  "adegan": 11,
+  "siapa": "perwira",
+  "teks": "What tablecloths?",
+  "mulai": 45.344,
+  "akhir": 46.552
+ },
+ {
+  "adegan": 12,
+  "siapa": "moli",
+  "teks": "Two years in prison.",
+  "mulai": 47.002,
+  "akhir": 48.086
+ },
+ {
+  "adegan": 13,
+  "siapa": "moli",
+  "teks": "But here's the part that gets me. There's no evidence she was ever a princess.",
+  "mulai": 48.586,
+  "akhir": 52.426
+ },
+ {
+  "adegan": 14,
+  "siapa": "moli",
+  "teks": "So a fake officer may have taken a fake princess, to meet the real President.",
+  "mulai": 52.826,
+  "akhir": 56.953
+ },
+ {
+  "adegan": 15,
+  "siapa": "moli",
+  "teks": "Case closed.",
+  "mulai": 57.403,
+  "akhir": 58.214
+ },
+ {
+  "adegan": 15,
+  "siapa": "moli",
+  "teks": "Or is it?",
+  "mulai": 58.764,
+  "akhir": 59.495
+ }
+]

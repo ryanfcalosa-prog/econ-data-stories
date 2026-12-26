@@ -19,6 +19,11 @@
     desc: 'Opening. The topic object (hero) reacts, the big question appears, Moli wonders.',
     fields: { bg: 'bg', hero: 'object', mood: 'moods', title: 'lines' },
     draw(p, tl, d, t, L) {
+      if (L.name === 'short') {   // first second matters: everything already on screen at t=0, dark, big moving hero, no mascot
+        const sw = 6 * Math.sin(t * 2.2), sc = 1 + 0.06 * Math.sin(t * 3.1);
+        const st = `<ellipse cx="540" cy="${700 + 8 * Math.sin(t * 3.1)}" rx="${250 * sc}" ry="34" fill="#000" opacity="0.35"/><g transform="translate(540 ${430 + 14 * Math.sin(t * 2.6)}) rotate(${sw}) scale(${sc}) translate(-540 -430)">` + obj(p.hero, 540, 430, 700, { t, mood: 'wow', look: [0, -6] }) + '</g>';
+        return { stage: st, over: MK.title(L, p.title, 1) };
+      }
       let st = stand(p, 540, 640) + obj(p.hero, 540, 410, 470, { t, mood: mood2(p, tl, d, ['smile', 'wow']), look: [0, -6] });
       st += MK.qmarks(t, [[880, 200, 100], [900, 460, 80], [140, 150, 70]].map(([x, y, z], i) => [x, y, z * eb(seg(tl, 0.4 + i * 0.15, 0.8 + i * 0.15))]));
       const over = moliAt(L, t, { k: seg(tl, 0.15, 0.7), look: [10, -14], tilt: -6, bubble: seg(tl, 0.9, 1.3), bubbleX: 70, bubbleY: -290 })

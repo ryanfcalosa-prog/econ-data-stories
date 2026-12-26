@@ -241,6 +241,12 @@ def tts(spec, out, a):
         lead = 0.0
         if toks is None:
             w = trim(w)
+        elif i == 0:   # first line: cut the TTS lead-in silence so the voice starts right away
+            idx = np.where(np.abs(w) > 0.01)[0]
+            cut = max(0, int(idx[0]) - int(0.03 * SR)) if len(idx) else 0
+            if cut:
+                w = w[cut:]
+                toks = [(x, max(0.0, ts - cut / SR)) for x, ts in toks]
         sf.write(os.path.join(out, f"scene{i + 1:02d}.wav"), w, SR)
         d = len(w) / SR
         words.append(match_words(tx, toks, d) if toks else spread_words(tx, d))

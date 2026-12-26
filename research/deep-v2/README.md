@@ -10,7 +10,7 @@
 ## Render
     ./compose.sh                       # all-3D version -> out/deep-v2-3d.mp4
     ./compose.sh ~/shorts-lab/share/night/ltx-deep [snail_open] [atolla] [snail_mid] [floor]
-GPU test: `CHROME_GL=egl node shoot.js /tmp/t 0 60` vs without CHROME_GL (SwiftShader); prints ms/frame and the renderer name.
+GPU: compose.sh uses CHROME_GL=vulkan by default (Spark 26 Dec: 25 ms/frame with 3 jobs = 0.75 min per video minute; egl fell back to SwiftShader; CPU 3 jobs 35 ms).
 
 ## Manim test
     python3 -m venv ~/shorts-lab/.venv-manim && ~/shorts-lab/.venv-manim/bin/pip install manim==0.22.1

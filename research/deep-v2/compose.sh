@@ -7,6 +7,7 @@ cd "$(dirname "$0")"
 CLIPS=${1:-}
 N=1449   # 48.3 s * 30
 J=${JOBS:-3}
+export CHROME_GL=${CHROME_GL-vulkan}   # Spark: vulkan = NVIDIA GB10 (egl falls back to SwiftShader); CHROME_GL= forces CPU
 mkdir -p out
 render(){ local dir=$1 layer=$2; rm -rf "$dir"; local step=$(( (N+J-1)/J ));
   for k in $(seq 0 $((J-1))); do a=$((k*step)); b=$(( (k+1)*step )); [ $b -gt $N ] && b=$N; node shoot.js "$dir" $a $b 30 1.5 $layer & done; wait; }

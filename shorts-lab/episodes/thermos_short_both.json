@@ -23,10 +23,10 @@
    "bg": "kitchen",
    "hero": "thermos",
    "title": [
-    "HOT AND",
-    "COLD?"
+    "SAME",
+    "BOTTLE"
    ],
-   "narration": "A thermos keeps coffee hot. So why does the very same bottle keep ice water cold? It isn't doing two different jobs. It's doing just one."
+   "narration": "A thermos keeps coffee hot and ice water cold. It isn't doing two jobs. It's doing just one."
   },
   {
    "template": "th_flask",

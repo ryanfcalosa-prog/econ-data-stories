@@ -26,7 +26,7 @@
     "CUP OR",
     "BUCKET?"
    ],
-   "narration": "Pour water into a toilet one cup at a time, and nothing happens. Dump in a bucket, and it flushes. The secret is speed."
+   "narration": "Pour water into a toilet a cup at a time, and nothing happens. Dump a bucket, and it flushes."
   },
   {
    "template": "tl_pour",

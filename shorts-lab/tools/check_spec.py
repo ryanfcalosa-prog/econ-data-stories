@@ -83,6 +83,36 @@ def numbers_in(text):
     return out
 
 
+# First second of a Short (26 Dec 2026: Molipedia Shorts kept only 24% of viewers past the swipe).
+# The feed decides in 1-2 s, so the opening line must land the surprise at once, without filler,
+# and the screen text must add something the voice does not say.
+HOOK_FILLER = ("here's why", "here's the", "here's what", "here's how", "ever wonder", "ever wondered",
+               "let's", "in this video", "did you know", "today we")
+HOOK_MAX_FIRST = 16   # words in the first spoken sentence
+HOOK_MAX_SCENE = 22   # words in the whole hook scene
+
+
+def first_second(s):
+    errs = []
+    nar = s.get("narration", "")
+    first = re.split(r"(?<=[.?!])\s+", nar.strip())[0] if nar.strip() else ""
+    nf, ns = len(first.split()), len(nar.split())
+    if nf > HOOK_MAX_FIRST:
+        errs.append(f"scene 1: first sentence has {nf} words, max {HOOK_MAX_FIRST}; say the surprise first")
+    if ns > HOOK_MAX_SCENE:
+        errs.append(f"scene 1: hook has {ns} words, max {HOOK_MAX_SCENE}; move the rest to scene 2")
+    low = nar.lower().replace("\u2019", "'")
+    for f in HOOK_FILLER:
+        if f in low:
+            errs.append(f"scene 1: drop the filler '{f}'; the next scene already explains")
+    tw = [w for w in re.findall(r"[a-z0-9']+", " ".join(s.get("title", [])).lower()) if len(w) > 2]
+    nw = set(re.findall(r"[a-z0-9']+", first.lower()))
+    tw = [w for w in tw if not w[0].isdigit()]
+    if len(tw) >= 2 and all(w in nw for w in tw):
+        errs.append("scene 1: the title repeats the spoken line; show different words (a number, a contrast)")
+    return errs
+
+
 def check(spec, fmt="short"):
     cat, fluent, objects = load_catalog()
     T, FT = cat["templates"], cat["field_types"]
@@ -116,6 +146,8 @@ def check(spec, fmt="short"):
         errs.append("scene 1 must use the hook template")
     if not sample and sc and sc[-1].get("template") != "outro":
         errs.append("the last scene must use the outro template")
+    if fmt == "short" and not sample and sc:
+        errs += first_second(sc[0])
     total_words = 0
     for i, s in enumerate(sc, 1):
         w = f"scene {i}"

@@ -585,7 +585,14 @@
    ],
    "label": "warming power",
    "narration": "American fridges switched to a gas called HFC-134a in the mid-1990s. It spares the ozone layer, but on the scale of how much a gas warms the planet, it scores 1,430.",
-   "source": "EPA, Low-GWP domestic refrigeration"
+   "source": "EPA, Low-GWP domestic refrigeration",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "fr_gwp",
@@ -596,7 +603,14 @@
    ],
    "label": "warming power",
    "narration": "Newer fridges increasingly use isobutane. Compared with the old fridge gas CFC-12, which scores 10,900 on that same warming scale, isobutane scores just 3.",
-   "source": "EPA, Low-GWP domestic refrigeration"
+   "source": "EPA, Low-GWP domestic refrigeration",
+   "shots": [
+    [
+     880,
+     200,
+     1.0
+    ]
+   ]
   },
   {
    "template": "fr_thermo",

@@ -26,7 +26,7 @@
     "SKIPPED",
     "STITCHES?"
    ],
-   "narration": "Ever finished a seam and found gaps where stitches should be? Your sewing machine skipped them, and the reason comes down to a split second."
+   "narration": "Gaps in your seam? Your sewing machine skipped stitches, in a split second."
   },
   {
    "template": "sm_loop",
@@ -82,7 +82,7 @@
     "NEVER",
     "LETS GO?"
    ],
-   "narration": "But how does a machine tie two threads together without ever letting go? The full video shows the trick."
+   "narration": "But how does a machine tie two threads together without ever letting go? The long video answers it."
   }
  ],
  "claims": [
@@ -99,7 +99,7 @@
    "source": "Sailrite"
   },
   {
-   "claim": "This process requires exact timing within the machine\u2019s movement to successfully create a stitch.",
+   "claim": "This process requires exact timing within the machine’s movement to successfully create a stitch.",
    "scene": 3,
    "url": "https://sailrite.com/How-a-Sewing-Machine-Works",
    "source": "Sailrite"

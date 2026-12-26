@@ -675,18 +675,18 @@
   {
    "template": "vc_fan",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "PUSHED, NOT PULLED",
    "title": [
     "LOW",
     "INSIDE"
    ],
-   "narration": "So here's the answer. A motor spins a fan that shoves air out the back, leaving lower pressure inside the machine.",
+   "narration": "A motor spins a fan that shoves air out the back, leaving lower pressure inside the machine.",
    "source": "HowStuffWorks"
   },
   {
    "template": "vc_straw",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "PUSHED, NOT PULLED",
    "title": [
     "PUSHED",
     "IN"
@@ -698,7 +698,7 @@
   {
    "template": "vc_bag",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "PUSHED, NOT PULLED",
    "title": [
     "KEEP AIR",
     "MOVING"
@@ -714,7 +714,7 @@
     "WHAT GOT",
     "SUCKED UP?"
    ],
-   "narration": "Here's one for you. What's the strangest thing you've ever accidentally vacuumed up? A sock, an earring, a whole Lego? Tell us in the comments."
+   "narration": "What's the strangest thing you've ever vacuumed up by accident? A sock, an earring, a whole Lego?"
   }
  ],
  "claims": [
@@ -791,7 +791,7 @@
    "source": "Cosmos"
   },
   {
-   "claim": "Without the fan, a vacuum couldn\u2019t work at all.",
+   "claim": "Without the fan, a vacuum couldn’t work at all.",
    "scene": 18,
    "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work",
    "source": "Reviewed"
@@ -803,7 +803,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "In a typical cleaner, the electric motor is rated at about 500\u20131000 watts,",
+   "claim": "In a typical cleaner, the electric motor is rated at about 500–1000 watts,",
    "scene": 20,
    "url": "https://explainthatstuff.com/vacuumcleaner.html",
    "source": "Explain that Stuff"
@@ -845,7 +845,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "It doesn\u2019t just hold dirt, it also acts as a filter for the air coming out of the vacuum\u2019s exhaust.",
+   "claim": "It doesn’t just hold dirt, it also acts as a filter for the air coming out of the vacuum’s exhaust.",
    "scene": 30,
    "url": "https://www.reviewed.com/vacuums/features/back-to-basics-how-do-vacuum-cleaners-work",
    "source": "Reviewed"

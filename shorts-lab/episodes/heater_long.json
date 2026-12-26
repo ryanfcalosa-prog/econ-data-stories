@@ -117,7 +117,7 @@
     "TUBE"
    ],
    "mode": "draw",
-   "narration": "iFixit says the same thing: incoming cold water gets channeled directly to the bottom of the tank through that long tube.",
+   "narration": "IFixit says the same thing: incoming cold water gets channeled directly to the bottom of the tank through that long tube.",
    "source": "iFixit"
   },
   {
@@ -173,7 +173,7 @@
     "UP THE",
     "MIDDLE"
    ],
-   "narration": "iFixit says the exhaust gases leave through a vent pipe that runs up the center of the tank, straight through the water.",
+   "narration": "IFixit says the exhaust gases leave through a vent pipe that runs up the center of the tank, straight through the water.",
    "source": "iFixit"
   },
   {
@@ -219,7 +219,7 @@
     "HEIGHTS"
    ],
    "mode": "elec",
-   "narration": "iFixit says there are usually two or three electric coils, inserted into the side of the tank at different heights.",
+   "narration": "IFixit says there are usually two or three electric coils, inserted into the side of the tank at different heights.",
    "source": "iFixit"
   },
   {
@@ -355,7 +355,7 @@
     "UP"
    ],
    "mode": "draw",
-   "narration": "iFixit adds that cold water coming in at the bottom pushes the already-hot water up to the top, where the outlet is waiting.",
+   "narration": "IFixit adds that cold water coming in at the bottom pushes the already-hot water up to the top, where the outlet is waiting.",
    "source": "iFixit"
   },
   {
@@ -438,7 +438,7 @@
     "SLOWER",
     "COOLING"
    ],
-   "narration": "iFixit says that layer of insulation keeps the hot water from cooling down quickly, so the burner doesn't have to fire up as often.",
+   "narration": "IFixit says that layer of insulation keeps the hot water from cooling down quickly, so the burner doesn't have to fire up as often.",
    "source": "iFixit"
   },
   {
@@ -493,7 +493,7 @@
     "LESS",
     "NOBLE"
    ],
-   "narration": "iFixit says the rod is made of a less noble metal than steel, such as aluminum, magnesium or zinc. That means it gives up its metal more easily.",
+   "narration": "IFixit says the rod is made of a less noble metal than steel, such as aluminum, magnesium or zinc. That means it gives up its metal more easily.",
    "source": "iFixit"
   },
   {
@@ -603,19 +603,19 @@
   {
    "template": "wh_tank",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "HOT ON TOP",
    "title": [
     "IN LOW,",
     "OUT HIGH"
    ],
    "mode": "draw",
-   "narration": "So here's the answer. Cold water goes down the dip tube to the bottom, and hot water leaves from a pipe at the very top.",
+   "narration": "Cold water goes down the dip tube to the bottom, and hot water leaves from a pipe at the very top.",
    "source": "HowStuffWorks"
   },
   {
    "template": "wh_tank",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "HOT ON TOP",
    "title": [
     "HOT",
     "RISES"
@@ -626,7 +626,7 @@
   {
    "template": "wh_anode",
    "bg": "micro",
-   "chapter": "THE ANSWER",
+   "chapter": "HOT ON TOP",
    "title": [
     "THE ROD",
     "TAKES IT"
@@ -642,7 +642,7 @@
     "TANK OR",
     "TANKLESS?"
    ],
-   "narration": "Here's one for you. Which do you think wastes more heat, a full tank sitting hot all night, or a tankless heater? Tell us in the comments."
+   "narration": "Which wastes more heat, a full tank sitting hot all night, or a tankless heater?"
   }
  ],
  "claims": [

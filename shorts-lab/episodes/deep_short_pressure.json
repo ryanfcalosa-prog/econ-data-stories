@@ -63,7 +63,7 @@
     "1,000 TIMES",
     "MORE"
    ],
-   "b": "1,000\u00d7",
+   "b": "1,000×",
    "narration": "Live Science says that's more than 1,000 times the air pressure at sea level.",
    "source": "Live Science",
    "bg": "space",
@@ -118,7 +118,7 @@
     "FULL VIDEO",
     "BELOW"
    ],
-   "narration": "So who has actually been all the way down there? The full video is below.",
+   "narration": "So who has actually been all the way down there? That's in the long video.",
    "bg": "space"
   }
  ],
@@ -130,7 +130,7 @@
    "source": "UCL Culture Online"
   },
   {
-   "claim": "Sometimes pressure is also measured in \u2018psi\u2019 (and in the deepest point in the ocean, it is 15,750 psi).",
+   "claim": "Sometimes pressure is also measured in ‘psi’ (and in the deepest point in the ocean, it is 15,750 psi).",
    "scene": 3,
    "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
    "source": "UCL Culture Online"

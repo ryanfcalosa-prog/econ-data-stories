@@ -657,18 +657,18 @@
   {
    "template": "gp_signal",
    "bg": "space",
-   "chapter": "THE ANSWER",
+   "chapter": "IT JUST LISTENS",
    "title": [
     "THEY",
     "BROADCAST"
    ],
-   "narration": "So here's the answer. Satellites constantly broadcast their time and position, and your phone just listens.",
+   "narration": "Satellites constantly broadcast their time and position, and your phone just listens.",
    "source": "NIST / Explain that Stuff"
   },
   {
    "template": "gp_orbit",
    "bg": "space",
-   "chapter": "THE ANSWER",
+   "chapter": "IT JUST LISTENS",
    "title": [
     "THE RING",
     "OVERHEAD"
@@ -679,7 +679,7 @@
   {
    "template": "gp_time",
    "bg": "space",
-   "chapter": "THE ANSWER",
+   "chapter": "IT JUST LISTENS",
    "title": [
     "TIME TO",
     "DISTANCE"
@@ -690,7 +690,7 @@
   {
    "template": "gp_sphere",
    "bg": "space",
-   "chapter": "THE ANSWER",
+   "chapter": "IT JUST LISTENS",
    "title": [
     "WHERE THEY",
     "MEET"
@@ -701,7 +701,7 @@
   {
    "template": "gp_relat",
    "bg": "space",
-   "chapter": "THE ANSWER",
+   "chapter": "IT JUST LISTENS",
    "title": [
     "EINSTEIN",
     "INCLUDED"
@@ -718,7 +718,7 @@
     "WRONG",
     "PLACE?"
    ],
-   "narration": "Where's the strangest place your phone's map has ever placed you? A rooftop, a lake, the wrong side of town? Tell us in the comments."
+   "narration": "Where's the strangest place your phone's map has ever placed you? A rooftop, a lake, the wrong side of town?"
   }
  ],
  "claims": [
@@ -957,7 +957,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "Today\u2019s GPS is so accurate that it can locate your position to within 4.9 meters (16 feet)",
+   "claim": "Today’s GPS is so accurate that it can locate your position to within 4.9 meters (16 feet)",
    "scene": 50,
    "url": "https://www.nist.gov/node/1875741",
    "source": "NIST"

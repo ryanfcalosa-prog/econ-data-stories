@@ -270,7 +270,7 @@
     "NOT",
     "ATTACHED"
    ],
-   "narration": "Here's the answer. The society says the bobbin is not attached to the rest of the machine. It isn't fixed to anything around it.",
+   "narration": "The society says the bobbin is not attached to the rest of the machine. It isn't fixed to anything around it.",
    "source": "American Mathematical Society"
   },
   {
@@ -681,18 +681,18 @@
   {
    "template": "sm_needle",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "THE LOOP TRICK",
    "title": [
     "A LOOP",
     "BELOW"
    ],
-   "narration": "So here's the answer. The needle's eye sits near the point, so it can poke a loop of thread through the cloth without ever letting go.",
+   "narration": "The needle's eye sits near the point, so it can poke a loop of thread through the cloth without ever letting go.",
    "source": "HowStuffWorks / Sailrite"
   },
   {
    "template": "sm_hook",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "THE LOOP TRICK",
    "title": [
     "AROUND THE",
     "BOBBIN"
@@ -703,7 +703,7 @@
   {
    "template": "sm_lock",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "THE LOOP TRICK",
    "title": [
     "AGAIN AND",
     "AGAIN"
@@ -719,7 +719,7 @@
     "MACHINE",
     "OR HAND?"
    ],
-   "narration": "Here's one for you. Have you ever sewn something by machine, or do you still reach for a needle and thread? Tell us in the comments."
+   "narration": "Have you ever sewn something by machine, or do you still reach for a needle and thread?"
   }
  ],
  "claims": [
@@ -766,7 +766,7 @@
    "source": "Explain that Stuff"
   },
   {
-   "claim": "This process requires exact timing within the machine\u2019s movement to successfully create a stitch.",
+   "claim": "This process requires exact timing within the machine’s movement to successfully create a stitch.",
    "scene": 13,
    "url": "https://sailrite.com/How-a-Sewing-Machine-Works",
    "source": "Sailrite"

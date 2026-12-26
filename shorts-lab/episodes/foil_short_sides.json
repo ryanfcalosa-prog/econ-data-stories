@@ -23,10 +23,10 @@
    "bg": "kitchen",
    "hero": "shallow_pan_of_food",
    "title": [
-    "SHINY AND",
-    "DULL"
+    "NOT A",
+    "COOKING TIP"
    ],
-   "narration": "Every roll of foil has a shiny side and a dull side. It isn't a secret cooking trick you need to learn. It's simply a fingerprint left behind by the factory."
+   "narration": "Every roll of foil has a shiny side and a dull side. It's a factory fingerprint."
   },
   {
    "template": "af_roll",
@@ -83,7 +83,7 @@
     "WHY NO",
     "RUST?"
    ],
-   "narration": "So the dull side is just a mark from the mill. But why doesn't foil rust like iron? The full video explains."
+   "narration": "So the dull side is just a mark from the mill. But why doesn't foil rust like iron? That's in the long video."
   }
  ],
  "claims": [

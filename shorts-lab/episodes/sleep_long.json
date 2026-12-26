@@ -769,7 +769,7 @@
     "TEENS",
     "NEED MORE"
    ],
-   "b": "8\u201310 hours",
+   "b": "8–10 hours",
    "narration": "And for teenagers, the CDC recommends even more sleep, somewhere between 8 and 10 hours a night.",
    "source": "CDC: About sleep",
    "bg": "living_room"
@@ -973,7 +973,7 @@
   },
   {
    "template": "sl_meter",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "17",
     "HOURS"
@@ -986,7 +986,7 @@
   },
   {
    "template": "sl_brain",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "24",
     "HOURS"
@@ -998,7 +998,7 @@
   },
   {
    "template": "sl_brain",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "TWO",
     "DAYS"
@@ -1010,7 +1010,7 @@
   },
   {
    "template": "sl_brain",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "THREE",
     "DAYS"
@@ -1022,7 +1022,7 @@
   },
   {
    "template": "sl_body",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "THE",
     "COST"
@@ -1033,7 +1033,7 @@
   },
   {
    "template": "sl_clock",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "NOT WORTH",
     "IT"
@@ -1045,7 +1045,7 @@
   },
   {
    "template": "sl_bed",
-   "chapter": "THE ANSWER",
+   "chapter": "HOUR BY HOUR",
    "title": [
     "SLEEP",
     "MATTERS"
@@ -1061,7 +1061,7 @@
     "HOW MUCH",
     "DID YOU GET?"
    ],
-   "narration": "One for you: how many hours of sleep did you get last night? Tell us below.",
+   "narration": "How many hours of sleep did you get last night?",
    "bg": "living_room"
   }
  ],
@@ -1079,7 +1079,7 @@
    "source": "NPR"
   },
   {
-   "claim": "Sleep deprivation is a condition that occurs if you don\u2019t get enough sleep.",
+   "claim": "Sleep deprivation is a condition that occurs if you don’t get enough sleep.",
    "scene": 5,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
    "source": "NHLBI: What are sleep deprivation and deficiency?"
@@ -1109,7 +1109,7 @@
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "Adult 18\u201360 years 7 or more hours",
+   "claim": "Adult 18–60 years 7 or more hours",
    "scene": 12,
    "url": "https://www.cdc.gov/sleep/about/",
    "source": "CDC: About sleep"
@@ -1181,7 +1181,7 @@
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "we\u2019re likely to see higher levels of inflammatory markers in the blood",
+   "claim": "we’re likely to see higher levels of inflammatory markers in the blood",
    "scene": 21,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
@@ -1199,19 +1199,19 @@
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "Microsleep is a protective reflex on our brain\u2019s part, one that we\u2019re rarely aware of.",
+   "claim": "Microsleep is a protective reflex on our brain’s part, one that we’re rarely aware of.",
    "scene": 25,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "Microsleep refers to brief moments of sleep that happen when you\u2019re normally awake.",
+   "claim": "Microsleep refers to brief moments of sleep that happen when you’re normally awake.",
    "scene": 26,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "You can\u2019t control microsleep, and you might not be aware of it.",
+   "claim": "You can’t control microsleep, and you might not be aware of it.",
    "scene": 27,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
@@ -1247,13 +1247,13 @@
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "You\u2019ll be irritable, anxious, depressed and struggle with executive functioning and thinking",
+   "claim": "You’ll be irritable, anxious, depressed and struggle with executive functioning and thinking",
    "scene": 34,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "You might also start to hallucinate: to see or hear things that aren\u2019t there.",
+   "claim": "You might also start to hallucinate: to see or hear things that aren’t there.",
    "scene": 35,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
@@ -1271,7 +1271,7 @@
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "it\u2019s important that pulling all-nighters doesn\u2019t become your standard operating procedure",
+   "claim": "it’s important that pulling all-nighters doesn’t become your standard operating procedure",
    "scene": 38,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
@@ -1283,13 +1283,13 @@
    "source": "NPR"
   },
   {
-   "claim": "The experiment began during their school\u2019s winter break on Dec. 28, 1963.",
+   "claim": "The experiment began during their school’s winter break on Dec. 28, 1963.",
    "scene": 41,
    "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
    "source": "NPR"
   },
   {
-   "claim": "He had been awake for 11 days straight \u2014 264 hours \u2014 a new Guinness World Record.",
+   "claim": "He had been awake for 11 days straight — 264 hours — a new Guinness World Record.",
    "scene": 42,
    "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
    "source": "NPR"
@@ -1301,7 +1301,7 @@
    "source": "NPR"
   },
   {
-   "claim": "it was crazy where you couldn\u2019t remember things",
+   "claim": "it was crazy where you couldn’t remember things",
    "scene": 44,
    "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
    "source": "NPR"
@@ -1367,13 +1367,13 @@
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "Studies show that a good night\u2019s sleep improves learning and problem-solving skills.",
+   "claim": "Studies show that a good night’s sleep improves learning and problem-solving skills.",
    "scene": 57,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "Ongoing sleep deficiency can change the way your body\u2019s natural defense against germs and sickness responds.",
+   "claim": "Ongoing sleep deficiency can change the way your body’s natural defense against germs and sickness responds.",
    "scene": 58,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
@@ -1403,7 +1403,7 @@
    "source": "NHLBI: What are sleep deprivation and deficiency?"
   },
   {
-   "claim": "Teen 13\u201317 years 8\u201310 hours",
+   "claim": "Teen 13–17 years 8–10 hours",
    "scene": 64,
    "url": "https://www.cdc.gov/sleep/about/",
    "source": "CDC: About sleep"
@@ -1439,7 +1439,7 @@
    "source": "NHLBI: What are sleep deprivation and deficiency?"
   },
   {
-   "claim": "It\u2019s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
+   "claim": "It’s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
    "scene": 70,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
@@ -1469,13 +1469,13 @@
    "source": "CDC: About sleep"
   },
   {
-   "claim": "If you feel too tired to get through the activities of your daily life, then it\u2019s time to speak to a doctor.",
+   "claim": "If you feel too tired to get through the activities of your daily life, then it’s time to speak to a doctor.",
    "scene": 80,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "it\u2019s a good idea to get evaluated by a psychiatrist or psychologist",
+   "claim": "it’s a good idea to get evaluated by a psychiatrist or psychologist",
    "scene": 81,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"

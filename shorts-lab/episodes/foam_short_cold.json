@@ -23,10 +23,10 @@
    "bg": "kitchen",
    "hero": "thermometer",
    "title": [
-    "STIFF",
-    "PILLOW?"
+    "NOT",
+    "WORN OUT"
    ],
-   "narration": "Your memory foam pillow feels soft at night, but on a cold morning it can feel oddly stiff. It isn't worn out. It's reacting to the temperature."
+   "narration": "Memory foam feels soft at night but stiff on a cold morning. It isn't worn out."
   },
   {
    "template": "mm_heat",
@@ -82,7 +82,7 @@
     "WHY DOES IT",
     "STAY?"
    ],
-   "narration": "But why does your handprint stay in the foam for a few seconds? The full video explains."
+   "narration": "But why does your handprint stay in the foam for a few seconds?"
   }
  ],
  "claims": [

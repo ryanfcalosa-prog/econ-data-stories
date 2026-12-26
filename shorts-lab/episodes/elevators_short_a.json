@@ -26,7 +26,7 @@
    ],
    "hero": "elevator",
    "mood": "wow",
-   "narration": "Ever wonder what holds this box up? It is not a lone rope and a prayer. There are layers of backups."
+   "narration": "An elevator doesn't hang on one rope and a prayer. It has layers of backups."
   },
   {
    "template": "el_ropes",
@@ -91,7 +91,7 @@
     "LIFT YOU?"
    ],
    "hero": "elevator",
-   "narration": "So the safety is layered. But does the motor really lift your whole weight? The full video has a twist."
+   "narration": "So the safety is layered. But does the motor really lift your whole weight?"
   }
  ],
  "claims": [

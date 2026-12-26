@@ -4,7 +4,7 @@
  "faces": false,
  "youtube": {
   "title": "What If You Fell Into a Black Hole? What You Feel vs What Your Friend Sees",
-  "description": "A thought experiment built on NASA\u2019s supercomputer simulation: fall into a giant black hole like the one at the center of our galaxy, while a friend watches from far away. What black holes are, how big they get, how we photograph them, why small ones are worse, and why your friend never sees you cross.",
+  "description": "A thought experiment built on NASA’s supercomputer simulation: fall into a giant black hole like the one at the center of our galaxy, while a friend watches from far away. What black holes are, how big they get, how we photograph them, why small ones are worse, and why your friend never sees you cross.",
   "hashtags": [
    "#space",
    "#science",
@@ -1040,7 +1040,7 @@
   },
   {
    "template": "bh_fall",
-   "chapter": "THE ANSWER",
+   "chapter": "THE WHOLE FALL",
    "title": [
     "THE",
     "ANSWER"
@@ -1051,7 +1051,7 @@
   },
   {
    "template": "bh_clock",
-   "chapter": "THE ANSWER",
+   "chapter": "THE WHOLE FALL",
    "title": [
     "YOUR FRIEND",
     "SEES"
@@ -1062,7 +1062,7 @@
   },
   {
    "template": "bh_clock",
-   "chapter": "THE ANSWER",
+   "chapter": "THE WHOLE FALL",
    "title": [
     "THEN",
     "NOODLES"
@@ -1075,7 +1075,7 @@
   },
   {
    "template": "bh_fall",
-   "chapter": "THE ANSWER",
+   "chapter": "THE WHOLE FALL",
    "title": [
     "SMALL ONES",
     "ARE WORSE"
@@ -1092,7 +1092,7 @@
     "WHICH",
     "WOULD YOU BE?"
    ],
-   "narration": "One for you: would you rather fall in, or be the friend watching from far away?",
+   "narration": "Would you rather fall in, or be the friend watching from far away?",
    "bg": "space"
   }
  ],
@@ -1116,7 +1116,7 @@
    "source": "NASA: black hole visualization"
   },
   {
-   "claim": "strong enough that nothing \u2013 not even light \u2013 can escape",
+   "claim": "strong enough that nothing – not even light – can escape",
    "scene": 4,
    "url": "https://science.nasa.gov/universe/black-holes/",
    "source": "NASA Science: black holes"
@@ -1278,13 +1278,13 @@
    "source": "NASA Imagine the Universe"
   },
   {
-   "claim": "linked together eight existing radio observatories across the planet to form a single \u201cEarth-sized\u201d virtual telescope",
+   "claim": "linked together eight existing radio observatories across the planet to form a single “Earth-sized” virtual telescope",
    "scene": 39,
    "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
    "source": "U.S. National Science Foundation"
   },
   {
-   "claim": "the EHT collaboration\u2019s 2019 release of the first image of a black hole, called M87*",
+   "claim": "the EHT collaboration’s 2019 release of the first image of a black hole, called M87*",
    "scene": 40,
    "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
    "source": "U.S. National Science Foundation"
@@ -1296,13 +1296,13 @@
    "source": "U.S. National Science Foundation"
   },
   {
-   "claim": "a dark central region (called a \u201cshadow\u201d) surrounded by a bright ring-like structure.",
+   "claim": "a dark central region (called a “shadow”) surrounded by a bright ring-like structure.",
    "scene": 42,
    "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
    "source": "U.S. National Science Foundation"
   },
   {
-   "claim": "our galaxy\u2019s black hole is more than a thousand times smaller and less massive than M87*",
+   "claim": "our galaxy’s black hole is more than a thousand times smaller and less massive than M87*",
    "scene": 43,
    "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
    "source": "U.S. National Science Foundation"
@@ -1368,7 +1368,7 @@
    "source": "Live Science"
   },
   {
-   "claim": "Even though a human falling into a supermassive black hole wouldn\u2019t be spaghettified",
+   "claim": "Even though a human falling into a supermassive black hole wouldn’t be spaghettified",
    "scene": 62,
    "url": "https://www.astronomy.com/science/ask-astro-why-are-small-black-holes-more-dangerous-than-big-ones/",
    "source": "Astronomy magazine"

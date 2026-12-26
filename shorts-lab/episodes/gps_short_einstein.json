@@ -26,7 +26,7 @@
     "THANKS,",
     "EINSTEIN"
    ],
-   "narration": "Your phone's map only works because someone took Einstein seriously. Without his relativity, GPS would put you in the wrong place within a day."
+   "narration": "Your phone's map only works because someone took Einstein seriously."
   },
   {
    "template": "gp_clock",
@@ -82,7 +82,7 @@
     "NEVER TALKS",
     "BACK?"
    ],
-   "narration": "So Einstein keeps GPS honest. But how does your phone find you without ever talking to a satellite? The full video explains."
+   "narration": "So Einstein keeps GPS honest. But how does your phone find you without ever talking to a satellite?"
   }
  ],
  "claims": [

@@ -984,19 +984,19 @@
   },
   {
    "template": "qz_crystal",
-   "chapter": "THE ANSWER",
+   "chapter": "A RINGING CRYSTAL",
    "title": [
     "KEEP IT",
     "RINGING"
    ],
    "mode": "shake",
-   "narration": "So here's the answer. A battery and circuit keep a tiny quartz crystal ringing.",
+   "narration": "A battery and circuit keep a tiny quartz crystal ringing.",
    "source": "Explain that Stuff / HowStuffWorks",
    "bg": "living_room"
   },
   {
    "template": "qz_crystal",
-   "chapter": "THE ANSWER",
+   "chapter": "A RINGING CRYSTAL",
    "title": [
     "32,768",
     "SWINGS"
@@ -1008,7 +1008,7 @@
   },
   {
    "template": "qz_count",
-   "chapter": "THE ANSWER",
+   "chapter": "A RINGING CRYSTAL",
    "title": [
     "ONE PULSE",
     "A SECOND"
@@ -1019,7 +1019,7 @@
   },
   {
    "template": "qz_motor",
-   "chapter": "THE ANSWER",
+   "chapter": "A RINGING CRYSTAL",
    "title": [
     "AND",
     "TICK"
@@ -1036,7 +1036,7 @@
     "WHAT'S ON",
     "YOUR WRIST?"
    ],
-   "narration": "One for you: do you wear a quartz watch, a mechanical one, or none? Tell us below.",
+   "narration": "Do you wear a quartz watch, a mechanical one, or none at all?",
    "bg": "living_room"
   }
  ],

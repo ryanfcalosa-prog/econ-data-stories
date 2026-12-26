@@ -617,18 +617,18 @@
   {
    "template": "mm_cells",
    "bg": "micro",
-   "chapter": "THE ANSWER",
+   "chapter": "SLOW CELLS",
    "title": [
     "OPEN",
     "BUBBLES"
    ],
-   "narration": "So here's the answer. Memory foam is a polyurethane foam full of open cells, made to flow slowly and come back slowly.",
+   "narration": "Memory foam is a polyurethane foam full of open cells, made to flow slowly and come back slowly.",
    "source": "Wikipedia"
   },
   {
    "template": "mm_press",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "SLOW CELLS",
    "title": [
     "THE SLOW",
     "COMEBACK"
@@ -639,7 +639,7 @@
   {
    "template": "mm_heat",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "SLOW CELLS",
    "title": [
     "HEAT",
     "DECIDES"
@@ -650,7 +650,7 @@
   {
    "template": "mm_seat",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "SLOW CELLS",
    "title": [
     "SAME",
     "SLOW TRICK"
@@ -667,7 +667,7 @@
     "COLD",
     "PILLOW?"
    ],
-   "narration": "Here's one for you. Have you ever noticed your memory foam pillow feeling a lot harder on a cold winter morning? Tell us in the comments, and what Moli should sink into next."
+   "narration": "Has your memory foam pillow ever felt a lot harder on a cold winter morning?"
   }
  ],
  "claims": [

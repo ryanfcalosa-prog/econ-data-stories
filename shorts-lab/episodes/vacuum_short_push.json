@@ -23,10 +23,10 @@
    "bg": "living_room",
    "hero": "broom",
    "title": [
-    "IT DOESN'T",
-    "SUCK"
+    "PUSHED,",
+    "NOT PULLED"
    ],
-   "narration": "Your vacuum cleaner doesn't actually suck anything up. The dirt is pushed in by the air in your room. Here's how that works."
+   "narration": "Your vacuum doesn't suck anything up. The air in your room pushes the dirt in."
   },
   {
    "template": "vc_fan",
@@ -81,7 +81,7 @@
     "WHY DOES IT",
     "GET WEAKER?"
    ],
-   "narration": "So the room air does the pushing. But why does a vacuum get weaker the longer you clean? The full video explains."
+   "narration": "So the room air does the pushing. But why does a vacuum get weaker the longer you clean?"
   }
  ],
  "claims": [

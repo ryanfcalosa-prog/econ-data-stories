@@ -961,18 +961,18 @@
   },
   {
    "template": "bk_steer",
-   "chapter": "THE ANSWER",
+   "chapter": "ALWAYS CATCHING ITSELF",
    "title": [
     "ALWAYS",
     "CATCHING"
    ],
-   "narration": "So here's the answer. A moving bike is always starting to fall, and steering keeps catching it.",
+   "narration": "A moving bike is always starting to fall, and steering keeps catching it.",
    "source": "MIT School of Engineering / Wikipedia",
    "bg": "city"
   },
   {
    "template": "bk_bike",
-   "chapter": "THE ANSWER",
+   "chapter": "ALWAYS CATCHING ITSELF",
    "title": [
     "WHEELS",
     "UNDER YOU"
@@ -984,7 +984,7 @@
   },
   {
    "template": "bk_bike",
-   "chapter": "THE ANSWER",
+   "chapter": "ALWAYS CATCHING ITSELF",
    "title": [
     "SPEED",
     "HELPS"
@@ -995,7 +995,7 @@
   },
   {
    "template": "bk_riderless",
-   "chapter": "THE ANSWER",
+   "chapter": "ALWAYS CATCHING ITSELF",
    "title": [
     "THE BIKE",
     "HELPS TOO"
@@ -1012,7 +1012,7 @@
     "NO HANDS?",
     ""
    ],
-   "narration": "Here's one for you. Can you ride with no hands? Tell us in the comments.",
+   "narration": "Can you ride with no hands, and how long can you keep it straight?",
    "bg": "city"
   }
  ],
@@ -1066,7 +1066,7 @@
    "source": "MIT School of Engineering"
   },
   {
-   "claim": "When riding, you\u2019re always making tiny corrections.",
+   "claim": "When riding, you’re always making tiny corrections.",
    "scene": 9,
    "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
    "source": "University of Cambridge"
@@ -1108,7 +1108,7 @@
    "source": "MIT School of Engineering"
   },
   {
-   "claim": "It\u2019s virtually impossible to ride along a narrow straight line",
+   "claim": "It’s virtually impossible to ride along a narrow straight line",
    "scene": 21,
    "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
    "source": "University of Cambridge"
@@ -1144,7 +1144,7 @@
    "source": "Wikipedia"
   },
   {
-   "claim": "the self-stable range is 5.3\u20138.0 m/s (12\u201318 mph).",
+   "claim": "the self-stable range is 5.3–8.0 m/s (12–18 mph).",
    "scene": 40,
    "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
    "source": "Wikipedia"
@@ -1186,7 +1186,7 @@
    "source": "Wikipedia"
   },
   {
-   "claim": "at a leisurely riding speed they don\u2019t spin quickly enough.",
+   "claim": "at a leisurely riding speed they don’t spin quickly enough.",
    "scene": 51,
    "url": "https://www.cam.ac.uk/research/news/opinion-how-does-a-bike-stay-upright-surprisingly-its-all-in-the-mind",
    "source": "University of Cambridge"

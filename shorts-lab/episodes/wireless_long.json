@@ -687,8 +687,8 @@
     "TOO"
    ],
    "mode": "car",
-   "narration": "The same idea scales up. T\u00dcV Nord describes charging electric cars through the air, not a cable.",
-   "source": "T\u00dcV Nord"
+   "narration": "The same idea scales up. TÜV Nord describes charging electric cars through the air, not a cable.",
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_coils",
@@ -699,8 +699,8 @@
     "COIL"
    ],
    "mode": "field",
-   "narration": "A coil in the ground is fed with power and makes a magnetic field, T\u00dcV Nord explains.",
-   "source": "T\u00dcV Nord"
+   "narration": "A coil in the ground is fed with power and makes a magnetic field, TÜV Nord explains.",
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_pad",
@@ -713,7 +713,7 @@
    "mode": "car",
    "a": "a coil in the car",
    "narration": "A coil in the car picks up that field, and it becomes current for the battery.",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_coils",
@@ -724,8 +724,8 @@
     "ON TARGET"
    ],
    "mode": "offset",
-   "narration": "Alignment still matters. T\u00dcV Nord says the system checks that the car sits directly above the coil.",
-   "source": "T\u00dcV Nord"
+   "narration": "Alignment still matters. TÜV Nord says the system checks that the car sits directly above the coil.",
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_pad",
@@ -737,7 +737,7 @@
    ],
    "mode": "cat",
    "narration": "Sensors also watch for living beings or unknown objects coming close to the charging area, it says.",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_metal",
@@ -749,7 +749,7 @@
    ],
    "mode": "coin",
    "narration": "Unknown objects matter, because stray metal near a pad is what chargers try to keep track of.",
-   "source": "T\u00dcV Nord / Wikipedia"
+   "source": "TÜV Nord / Wikipedia"
   },
   {
    "template": "wc_pad",
@@ -760,8 +760,8 @@
     "IS FINE"
    ],
    "mode": "cat",
-   "narration": "T\u00dcV Nord even says a cat running under the car during charging wouldn't come to harm.",
-   "source": "T\u00dcV Nord"
+   "narration": "TÜV Nord even says a cat running under the car during charging wouldn't come to harm.",
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_loss",
@@ -772,8 +772,8 @@
     "BAR"
    ],
    "a": "80 to 85 percent",
-   "narration": "T\u00dcV Nord says car systems must reach at least 80 to 85 percent efficiency under their standard.",
-   "source": "T\u00dcV Nord"
+   "narration": "TÜV Nord says car systems must reach at least 80 to 85 percent efficiency under their standard.",
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_pad",
@@ -786,7 +786,7 @@
    "mode": "car",
    "a": "cable: 93 to 95%",
    "narration": "By cable, it says, about 93 to 95 percent of the electricity flows into a car's battery.",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "template": "wc_loss",
@@ -929,19 +929,19 @@
   {
    "template": "wc_ac",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "A FLIPPING FIELD",
    "title": [
     "A CHANGING",
     "FIELD"
    ],
    "mode": "poles",
-   "narration": "So here's the answer. The pad's current keeps flipping, which makes a magnetic field that keeps changing.",
+   "narration": "The pad's current keeps flipping, which makes a magnetic field that keeps changing.",
    "source": "Wireless Power Consortium / HKUST Science Focus"
   },
   {
    "template": "wc_induce",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "A FLIPPING FIELD",
    "title": [
     "CURRENT",
     "IN THE PHONE"
@@ -952,7 +952,7 @@
   {
    "template": "wc_magnet",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "A FLIPPING FIELD",
    "title": [
     "NO WIRE",
     "NEEDED"
@@ -963,7 +963,7 @@
   {
    "template": "wc_brush",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "A FLIPPING FIELD",
    "title": [
     "A SPLIT",
     "TRANSFORMER"
@@ -975,7 +975,7 @@
   {
    "template": "wc_talk",
    "bg": "living_room",
-   "chapter": "THE ANSWER",
+   "chapter": "A FLIPPING FIELD",
    "title": [
     "CHECK AND",
     "LISTEN"
@@ -991,7 +991,7 @@
     "CABLE",
     "OR PAD?"
    ],
-   "narration": "Here's one for you. Do you charge with a cable or a pad? Tell us below."
+   "narration": "Do you charge with a cable or a pad, and has your phone ever missed the spot overnight?"
   }
  ],
  "claims": [
@@ -1245,31 +1245,31 @@
    "claim": "is not transmitted via a cable, but through the air",
    "scene": 57,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "The charging infrastructure features a coil which is fed with electrical power, generating a magnetic field.",
    "scene": 58,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "This magnetic field is picked up in turn by a coil in the vehicle, thereby generating induction current.",
    "scene": 59,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "a check is carried out to ensure that the car is directly above the induction coil",
    "scene": 60,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "the system uses suitable sensors to detect that living beings or unknown objects are approaching the charging area",
    "scene": 61,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "foreign object detection to prevent heating of metal objects near transmitter",
@@ -1281,19 +1281,19 @@
    "claim": "even if a cat were to run under the car during charging",
    "scene": 63,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "they must achieve, at the very least, an efficiency rate of between 80 and 85 percent.",
    "scene": 64,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "in which about 93 to 95 percent of the electricity flows into the battery.",
    "scene": 65,
    "url": "https://www.tuev-nord.de/en/knowledge/explore/how-does-inductive-charging-work/",
-   "source": "T\u00dcV Nord"
+   "source": "TÜV Nord"
   },
   {
    "claim": "averages between 50 and 70 percent efficiency",

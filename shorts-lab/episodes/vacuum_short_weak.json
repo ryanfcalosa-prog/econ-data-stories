@@ -26,7 +26,7 @@
     "LOSING",
     "POWER?"
    ],
-   "narration": "Your vacuum feels strong with a fresh bag, then gets weaker and weaker as you clean. The motor isn't tired. The air is getting stuck."
+   "narration": "Your vacuum gets weaker as you clean. The motor isn't tired. The air is stuck."
   },
   {
    "template": "vc_bag",
@@ -81,7 +81,7 @@
     "DOES IT",
     "REALLY SUCK?"
    ],
-   "narration": "So airflow is everything. But does a vacuum really suck at all? The full video has a surprise."
+   "narration": "So airflow is everything. But does a vacuum really suck at all? That's in the long video."
   }
  ],
  "claims": [

@@ -106,7 +106,7 @@
     "WHY NOT",
     "STRAIGHT?"
    ],
-   "narration": "So a moving bike steers itself. But why can't you ride along a perfectly straight line? The full video explains.",
+   "narration": "So a moving bike steers itself. But why can't you ride along a perfectly straight line? That's in the long video.",
    "bg": "city"
   }
  ],
@@ -142,7 +142,7 @@
    "source": "Cornell Chronicle"
   },
   {
-   "claim": "the self-stable range is 5.3\u20138.0 m/s (12\u201318 mph).",
+   "claim": "the self-stable range is 5.3–8.0 m/s (12–18 mph).",
    "scene": 6,
    "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
    "source": "Wikipedia"

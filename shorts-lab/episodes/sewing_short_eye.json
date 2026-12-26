@@ -23,10 +23,10 @@
    "bg": "living_room",
    "hero": "thread",
    "title": [
-    "WRONG",
-    "END?"
+    "NOT A",
+    "MISTAKE"
    ],
-   "narration": "A sewing machine needle has its eye at the wrong end, right next to the point. That isn't a mistake. It's the whole trick."
+   "narration": "A sewing machine needle has its eye at the wrong end. That's the whole trick."
   },
   {
    "template": "sm_needle",
@@ -80,7 +80,7 @@
     "WHY SKIP",
     "A STITCH?"
    ],
-   "narration": "So the eye sits at the point. But why does a machine sometimes skip a stitch? The full video explains."
+   "narration": "So the eye sits at the point. But why does a machine sometimes skip a stitch?"
   }
  ],
  "claims": [

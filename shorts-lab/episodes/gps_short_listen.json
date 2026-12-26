@@ -26,7 +26,7 @@
     "IT NEVER",
     "TALKS BACK"
    ],
-   "narration": "Your phone finds you with GPS without sending the satellites a single message. It doesn't need to talk to them at all. So how does it know where you are?"
+   "narration": "Your phone finds you with GPS without sending the satellites a single message."
   },
   {
    "template": "gp_signal",
@@ -82,7 +82,7 @@
     "WHY WOULD",
     "IT DRIFT?"
    ],
-   "narration": "So your phone only listens. But why would GPS drift miles off every day without a fix from Einstein? The full video explains."
+   "narration": "So your phone only listens. But why would GPS drift miles off every day without a fix from Einstein? Find out in the full episode."
   }
  ],
  "claims": [

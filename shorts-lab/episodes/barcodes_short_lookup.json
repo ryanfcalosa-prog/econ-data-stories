@@ -92,7 +92,7 @@
     "WHY NOT",
     "RED?"
    ],
-   "narration": "So the price lives in the store. But why can't a scanner read a barcode printed in red? The full video explains."
+   "narration": "So the price lives in the store. But why can't a scanner read a barcode printed in red?"
   }
  ],
  "claims": [
@@ -115,7 +115,7 @@
    "source": "Explain that Stuff, 2025"
   },
   {
-   "claim": "A standard UPC-A barcode \u2013 the flagship 12\u2013digit format used predominantly by retailers throughout North America \u2013 tells a specific story to a scanner.",
+   "claim": "A standard UPC-A barcode – the flagship 12–digit format used predominantly by retailers throughout North America – tells a specific story to a scanner.",
    "scene": 5,
    "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
    "source": "GS1 US, Guide to UPCs"

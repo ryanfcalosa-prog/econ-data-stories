@@ -26,7 +26,7 @@
     "LEAVE IT",
     "IN"
    ],
-   "narration": "Your credit card has to stay in the reader for a few seconds, and there's a reason."
+   "narration": "Your card has to sit in the reader for a few seconds. There's a reason."
   },
   {
    "template": "cc_term",
@@ -105,12 +105,12 @@
     "A NEW CODE",
     "EVERY TIME?"
    ],
-   "narration": "But why does the card make a brand new code every time? The full video explains."
+   "narration": "But why does the card make a brand new code every time? That's in the long video."
   }
  ],
  "claims": [
   {
-   "claim": "wait for the terminal\u2019s instructions before you remove your card.",
+   "claim": "wait for the terminal’s instructions before you remove your card.",
    "scene": 2,
    "url": "https://www.consumerfinance.gov/archive/blog/whats-that-chip-doing-on-my-credit-card/",
    "source": "CFPB"

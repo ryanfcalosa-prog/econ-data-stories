@@ -746,7 +746,7 @@
     "WHAT DID IT",
     "CHECK?"
    ],
-   "narration": "Next time you hear that beep, what do you think the register just checked? Tell us in the comments, and what Moli should scan next."
+   "narration": "Next time you hear that beep, what do you think the register just checked?"
   }
  ],
  "claims": [
@@ -781,13 +781,13 @@
    "source": "GS1 US, Guide to UPCs"
   },
   {
-   "claim": "A standard UPC-A barcode \u2013 the flagship 12\u2013digit format used predominantly by retailers throughout North America \u2013 tells a specific story to a scanner.",
+   "claim": "A standard UPC-A barcode – the flagship 12–digit format used predominantly by retailers throughout North America – tells a specific story to a scanner.",
    "scene": 7,
    "url": "https://www.gs1us.org/upcs-barcodes-prefixes/guide-to-upcs",
    "source": "GS1 US, Guide to UPCs"
   },
   {
-   "claim": "We could simply print the number itself, but the trouble with decimal numbers is that they're easy to confuse (a misprinted eight could look like a three to a computer, while six is identical to nine if you turn it upside down\u2014which could cause all sorts of chaos at the checkout if you scanned your cornflakes the wrong way up).",
+   "claim": "We could simply print the number itself, but the trouble with decimal numbers is that they're easy to confuse (a misprinted eight could look like a three to a computer, while six is identical to nine if you turn it upside down—which could cause all sorts of chaos at the checkout if you scanned your cornflakes the wrong way up).",
    "scene": 8,
    "url": "https://www.explainthatstuff.com/barcodescanners.html",
    "source": "Explain that Stuff, 2025"
@@ -985,7 +985,7 @@
    "source": "GS1 US, Guide to UPCs"
   },
   {
-   "claim": "Most products carry a simple barcode known as the UPC (universal product code) \u2014a line of vertical stripes with a set of numbers printed underneath it (so someone can manually key in the product number if the barcode is misprinted or damaged in the store and won't scan through the barcode reader).",
+   "claim": "Most products carry a simple barcode known as the UPC (universal product code) —a line of vertical stripes with a set of numbers printed underneath it (so someone can manually key in the product number if the barcode is misprinted or damaged in the store and won't scan through the barcode reader).",
    "scene": 35,
    "url": "https://www.explainthatstuff.com/barcodescanners.html",
    "source": "Explain that Stuff, 2025"
@@ -1093,7 +1093,7 @@
    "source": "Denso Wave, QR story"
   },
   {
-   "claim": "Through industrywide collaboration facilitated by GS1, brands globally are beginning their transition from UPCs to new 2D barcodes, or QR codes, on product packaging, and retailers have set a target date to accept them at checkout by 2027 \u2013 a GS1 US initiative labeled Sunrise 2027.",
+   "claim": "Through industrywide collaboration facilitated by GS1, brands globally are beginning their transition from UPCs to new 2D barcodes, or QR codes, on product packaging, and retailers have set a target date to accept them at checkout by 2027 – a GS1 US initiative labeled Sunrise 2027.",
    "scene": 49,
    "url": "https://www.gs1us.org/industries-and-insights/media-center/press-releases/gs1-us-celebrates-50-year-barcode-scanniversary",
    "source": "GS1 US, 2024"

@@ -118,7 +118,7 @@
     "FULL VIDEO",
     "BELOW"
    ],
-   "narration": "So what else happens hour by hour without sleep? The full video is below.",
+   "narration": "So what else happens hour by hour without sleep? Find out in the full episode.",
    "bg": "living_room"
   }
  ],
@@ -148,7 +148,7 @@
    "source": "NIH NIBIB"
   },
   {
-   "claim": "Studies show that a good night\u2019s sleep improves learning and problem-solving skills.",
+   "claim": "Studies show that a good night’s sleep improves learning and problem-solving skills.",
    "scene": 5,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
@@ -166,7 +166,7 @@
    "source": "Cleveland Clinic"
   },
   {
-   "claim": "You might also start to hallucinate: to see or hear things that aren\u2019t there.",
+   "claim": "You might also start to hallucinate: to see or hear things that aren’t there.",
    "scene": 7,
    "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
    "source": "Cleveland Clinic"

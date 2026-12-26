@@ -22,10 +22,10 @@
    "template": "hook",
    "hero": "gem_stone",
    "title": [
-    "SQUEEZE",
-    "A CRYSTAL"
+    "IN YOUR",
+    "WATCH"
    ],
-   "narration": "Squeeze a quartz crystal, and it makes a tiny bit of electricity. Your watch depends on it.",
+   "narration": "Squeeze a quartz crystal, and it makes a tiny bit of electricity. Your watch needs that.",
    "bg": "living_room"
   },
   {
@@ -105,7 +105,7 @@
     "WHY THAT",
     "NUMBER?"
    ],
-   "narration": "So the crystal keeps the beat. But why does your watch count to such a strange number? The full video explains.",
+   "narration": "So the crystal keeps the beat. But why does your watch count to such a strange number? The long video answers it.",
    "bg": "living_room"
   }
  ],

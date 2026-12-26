@@ -617,7 +617,7 @@
     "HOT"
    ],
    "mode": "cool",
-   "a": "770 \u00b0C",
+   "a": "770 °C",
    "narration": "The University of Michigan says that for iron, this temperature is 770 degrees Celsius.",
    "source": "Univ. of Michigan MSE",
    "bg": "lab"
@@ -945,19 +945,19 @@
   },
   {
    "template": "mg_atom",
-   "chapter": "THE ANSWER",
+   "chapter": "SPINS THAT LINE UP",
    "title": [
     "TINY",
     "PULLS"
    ],
    "mode": "lone",
-   "narration": "So here's the answer. In iron, some electron spins don't cancel, giving each atom a pull.",
+   "narration": "In iron, some electron spins don't cancel, giving each atom a pull.",
    "source": "HowStuffWorks / Explain that Stuff",
    "bg": "lab"
   },
   {
    "template": "mg_domain",
-   "chapter": "THE ANSWER",
+   "chapter": "SPINS THAT LINE UP",
    "title": [
     "LINED",
     "UP"
@@ -969,7 +969,7 @@
   },
   {
    "template": "mg_bar",
-   "chapter": "THE ANSWER",
+   "chapter": "SPINS THAT LINE UP",
    "title": [
     "AN INVISIBLE",
     "TUG"
@@ -980,7 +980,7 @@
   },
   {
    "template": "mg_metal",
-   "chapter": "THE ANSWER",
+   "chapter": "SPINS THAT LINE UP",
    "title": [
     "NOTHING",
     "TO ALIGN"
@@ -998,7 +998,7 @@
     "YOUR",
     "TURN"
    ],
-   "narration": "Here's one for you. What's the strangest thing you've ever stuck to a magnet? Tell us below, and what Moli should explain next."
+   "narration": "What's the strangest thing you've ever stuck to a magnet?"
   }
  ],
  "claims": [

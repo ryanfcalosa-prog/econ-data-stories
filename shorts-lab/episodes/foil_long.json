@@ -605,19 +605,19 @@
   {
    "template": "af_cast",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "ROLLED TWICE",
    "title": [
     "HOT, THEN",
     "COLD"
    ],
    "mode": "coil",
-   "narration": "So here's the answer. Foil starts as molten aluminum, gets rolled hot into a thick coil, and then rolled cold, again and again.",
+   "narration": "Foil starts as molten aluminum, gets rolled hot into a thick coil, and then rolled cold, again and again.",
    "source": "EAFA"
   },
   {
    "template": "af_roll",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "ROLLED TWICE",
    "title": [
     "TWO",
     "SHEETS"
@@ -629,7 +629,7 @@
   {
    "template": "af_sides",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "ROLLED TWICE",
    "title": [
     "SAME",
     "EITHER WAY"
@@ -640,7 +640,7 @@
   {
    "template": "af_barrier",
    "bg": "kitchen",
-   "chapter": "THE ANSWER",
+   "chapter": "ROLLED TWICE",
    "title": [
     "A HANDY",
     "SHEET"
@@ -656,12 +656,12 @@
     "SHINY",
     "OR DULL?"
    ],
-   "narration": "Here's one for you. Now that you know why foil has a dull side, which side have you been using? Tell us in the comments."
+   "narration": "Now that you know why foil has a dull side, which side have you been using?"
   }
  ],
  "claims": [
   {
-   "claim": "ranging from about 0.006 mm to the upper ISO defined limit of 0.2 mm (200 \u00b5m)",
+   "claim": "ranging from about 0.006 mm to the upper ISO defined limit of 0.2 mm (200 µm)",
    "scene": 2,
    "url": "https://www.alufoil.org/Alufoil-Production",
    "source": "EAFA"

@@ -444,7 +444,7 @@
     "1,000 TIMES",
     "MORE"
    ],
-   "b": "1,000\u00d7",
+   "b": "1,000×",
    "narration": "Live Science says that's more than 1,000 times the air pressure at sea level.",
    "source": "Live Science",
    "bg": "space"
@@ -954,7 +954,7 @@
   },
   {
    "template": "dp_column",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "THE",
     "ANSWER"
@@ -966,7 +966,7 @@
   },
   {
    "template": "dp_dark",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "TOTAL",
     "DARK"
@@ -977,7 +977,7 @@
   },
   {
    "template": "dp_dark",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "NEAR",
     "FREEZING"
@@ -989,7 +989,7 @@
   },
   {
    "template": "dp_press",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "CRUSHING",
     "WEIGHT"
@@ -1001,7 +1001,7 @@
   },
   {
    "template": "dp_life",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "LIFE",
     "NEARBY"
@@ -1012,7 +1012,7 @@
   },
   {
    "template": "dp_life",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "DEEPEST",
     "CATCH"
@@ -1024,7 +1024,7 @@
   },
   {
    "template": "dp_sub",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "A FEW",
     "VISITORS"
@@ -1036,7 +1036,7 @@
   },
   {
    "template": "dp_map",
-   "chapter": "THE ANSWER",
+   "chapter": "AT THE BOTTOM",
    "title": [
     "STILL",
     "A MYSTERY"
@@ -1053,7 +1053,7 @@
     "WOULD YOU",
     "GO?"
    ],
-   "narration": "One for you: would you ever ride down to the deepest point in the ocean? Comment below.",
+   "narration": "Would you ever ride down to the deepest point in the ocean?",
    "bg": "space"
   }
  ],
@@ -1191,7 +1191,7 @@
    "source": "Woods Hole Oceanographic Institution"
   },
   {
-   "claim": "from 3,000 to 6,500 meters (9,842 to 21,325 feet) depth, where sunlight doesn\u2019t penetrate",
+   "claim": "from 3,000 to 6,500 meters (9,842 to 21,325 feet) depth, where sunlight doesn’t penetrate",
    "scene": 28,
    "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
    "source": "Woods Hole Oceanographic Institution"
@@ -1209,7 +1209,7 @@
    "source": "Scientific American"
   },
   {
-   "claim": "temperatures fall toward 4\u00b0C",
+   "claim": "temperatures fall toward 4°C",
    "scene": 32,
    "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
    "source": "Woods Hole Oceanographic Institution"
@@ -1221,7 +1221,7 @@
    "source": "Live Science"
   },
   {
-   "claim": "Sometimes pressure is also measured in \u2018psi\u2019 (and in the deepest point in the ocean, it is 15,750 psi).",
+   "claim": "Sometimes pressure is also measured in ‘psi’ (and in the deepest point in the ocean, it is 15,750 psi).",
    "scene": 35,
    "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
    "source": "UCL Culture Online"
@@ -1305,19 +1305,19 @@
    "source": "WHOI Oceanus: snailfish"
   },
   {
-   "claim": "well adapted for feasting on crustaceans\u2014an abundant food source in deep-sea trenches",
+   "claim": "well adapted for feasting on crustaceans—an abundant food source in deep-sea trenches",
    "scene": 51,
    "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
    "source": "WHOI Oceanus: snailfish"
   },
   {
-   "claim": "as fish aren\u2019t believed to be able to live below 27,000 feet of depth",
+   "claim": "as fish aren’t believed to be able to live below 27,000 feet of depth",
    "scene": 53,
    "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
    "source": "Naval History and Heritage Command"
   },
   {
-   "claim": "their report of a type of \u2018flatfish\u2019 provoked scientific controversy",
+   "claim": "their report of a type of ‘flatfish’ provoked scientific controversy",
    "scene": 54,
    "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
    "source": "Naval History and Heritage Command"
@@ -1329,7 +1329,7 @@
    "source": "Naval History and Heritage Command"
   },
   {
-   "claim": "the pilot, Swiss engineer Jacques Piccard, son of Trieste\u2019s designer",
+   "claim": "the pilot, Swiss engineer Jacques Piccard, son of Trieste’s designer",
    "scene": 58,
    "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
    "source": "Naval History and Heritage Command"

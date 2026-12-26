@@ -120,7 +120,7 @@
     "FULL VIDEO",
     "BELOW"
    ],
-   "narration": "So what happens if you go days without sleep? The full video is below.",
+   "narration": "So what happens if you go days without sleep?",
    "bg": "living_room"
   }
  ],
@@ -156,19 +156,19 @@
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "Microsleep refers to brief moments of sleep that happen when you\u2019re normally awake.",
+   "claim": "Microsleep refers to brief moments of sleep that happen when you’re normally awake.",
    "scene": 6,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "You can\u2019t control microsleep, and you might not be aware of it.",
+   "claim": "You can’t control microsleep, and you might not be aware of it.",
    "scene": 6,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"
   },
   {
-   "claim": "It\u2019s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
+   "claim": "It’s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
    "scene": 7,
    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
    "source": "NHLBI: How sleep affects your health"

@@ -933,19 +933,19 @@
   },
   {
    "template": "hd_dryer",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "FAN",
     "AND COIL"
    ],
    "mode": "cut",
-   "narration": "Here's the answer. A motor spins a fan that pushes air across a hot coil.",
+   "narration": "A motor spins a fan that pushes air across a hot coil.",
    "source": "HowStuffWorks / Ingenia",
    "bg": "bathroom"
   },
   {
    "template": "hd_air",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "MORE ROOM",
     "FOR WATER"
@@ -956,7 +956,7 @@
   },
   {
    "template": "hd_air",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "FRESH",
     "AIR"
@@ -968,7 +968,7 @@
   },
   {
    "template": "hd_safety",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "ON",
     "GUARD"
@@ -979,7 +979,7 @@
   },
   {
    "template": "hd_hair",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "SHAPE",
     "SET"
@@ -991,7 +991,7 @@
   },
   {
    "template": "hd_dryer",
-   "chapter": "THE ANSWER",
+   "chapter": "FAN PLUS HOT COIL",
    "title": [
     "THANK",
     "THE WIND"
@@ -1008,7 +1008,7 @@
     "DRYER OR",
     "AIR?"
    ],
-   "narration": "One for you: do you blow-dry your hair or let it air dry? Tell us below."
+   "narration": "Do you blow-dry your hair, or let it air dry?"
   }
  ],
  "claims": [

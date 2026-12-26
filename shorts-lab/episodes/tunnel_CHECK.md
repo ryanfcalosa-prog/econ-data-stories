@@ -35,3 +35,9 @@ All eight pages were opened again (Live Science; Phys.org on the Klotz paper; US
 - "Well under an hour" (scene 62) sums up the 38 to 42 minute estimates.
 - Where you would come out on the other side is left out, because no source on the list covers it.
 - The code has not been run in Molikit Studio.
+
+## Rewrite 2026-12-26: "What if you…" style (test against the Moon video)
+- Narration only; templates, modes, claims, sources, scene count unchanged. Long 1,377 words (check_spec 0 problems, ≈495 s), Shorts 121 words each.
+- Second person present tense throughout (≈6.4 "you" per 100 words, was ≈3): cold open in motion ("You step off the edge…"), the rules framed as "your rules", one decision beat at the far side (scene 50, "climb out quickly, right then"), outro asks "Do you climb out, or ride again?" (title CLIMB OUT / OR RIDE?).
+- No new numbers; every number in a scene was already in that scene. Scene 72 says "your neat answer" (no 38 there, to keep numbers tied to claims).
+- Short 2 hook title changed to EARTH'S / CENTER so the screen text differs from the spoken line.

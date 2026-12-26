@@ -25,7 +25,7 @@
     "HOW",
     "LONG?"
    ],
-   "narration": "If you jumped into a hole through the Earth, how long would the fall take?",
+   "narration": "You jump into a hole through the Earth. How long until you reach the other side?",
    "bg": "space"
   },
   {
@@ -37,7 +37,7 @@
    ],
    "mode": "clock",
    "b": "42 min",
-   "narration": "For decades, the textbook answer was about 42 minutes, according to Live Science's report.",
+   "narration": "For decades, the textbook answer was about 42 minutes, Live Science reports.",
    "source": "Live Science",
    "bg": "space",
    "panscale": 0.75,
@@ -51,7 +51,7 @@
     "MARBLE"
    ],
    "mode": "marble",
-   "narration": "That number assumed the Earth was uniform in density throughout, like a giant marble.",
+   "narration": "That assumed the Earth had the same density all the way through, like a giant marble.",
    "source": "Live Science",
    "bg": "space",
    "panscale": 0.75,
@@ -65,7 +65,7 @@
     "LAYERS"
    ],
    "mode": "layered",
-   "narration": "Physicist Alexander Klotz at McGill University redid it using Earth's real layers, measured from seismic data.",
+   "narration": "Physicist Alexander Klotz at McGill redid the math with Earth's real layers, measured from seismic data.",
    "source": "Live Science / Phys.org (2015-03)",
    "bg": "space",
    "panscale": 0.75,
@@ -80,7 +80,7 @@
    ],
    "mode": "clock",
    "b": "38 min",
-   "narration": "His answer: about 38 minutes and 11 seconds, around 4 minutes faster than thought.",
+   "narration": "His answer: about 38 minutes and 11 seconds. You arrive around 4 minutes faster than thought.",
    "source": "Live Science",
    "bg": "space",
    "panscale": 0.75,
@@ -94,7 +94,7 @@
     "SPEED"
    ],
    "b": "17,895 mph",
-   "narration": "Along the way, Live Science says you'd reach speeds of over 17,895 miles per hour.",
+   "narration": "Along the way, Live Science says you'd pass 17,895 miles per hour.",
    "source": "Live Science",
    "bg": "space",
    "panscale": 0.75,
@@ -107,7 +107,7 @@
     "WITH",
     "AIR"
    ],
-   "narration": "With air, one study found 1.8 years just to reach the center, Science News reports.",
+   "narration": "But add air, and one study found it takes 1.8 years just to reach the center.",
    "source": "Science News",
    "bg": "space",
    "panscale": 0.75,
@@ -120,7 +120,7 @@
     "FULL VIDEO",
     "BELOW"
    ],
-   "narration": "So what happens when you reach the very center of the Earth? The full video is below.",
+   "narration": "So why don't you stop at the very center of the Earth? The full video is below.",
    "bg": "space"
   }
  ],
@@ -162,7 +162,7 @@
    "source": "Live Science"
   },
   {
-   "claim": "The scientists calculated that it would take you a whopping 1.8 years to get to Earth\u2019s center under such conditions.",
+   "claim": "The scientists calculated that it would take you a whopping 1.8 years to get to Earth’s center under such conditions.",
    "scene": 7,
    "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
    "source": "Science News"

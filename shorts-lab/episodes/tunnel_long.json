@@ -1,0 +1,1416 @@
+{
+ "title": "Tunnel",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "Jump Into a Hole Through the Earth and You Would Not Stop at the Center",
+  "description": "A thought experiment: an airless tunnel through a still Earth. The layers you pass, the speed, zero gravity at the center, the 38-minute answer, and why nobody can dig it.",
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#whatif"
+  ],
+  "tags": [
+   "tunnel through the earth",
+   "fall through earth",
+   "thought experiment",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "hole",
+   "title": [
+    "JUMP",
+    "IN?"
+   ],
+   "narration": "Imagine a hole straight through the Earth. You jump in. What happens next?",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE IDEA",
+   "title": [
+    "THEY DID",
+    "THE MATH"
+   ],
+   "narration": "Physicists have actually worked this out, and the answer is stranger than just falling forever.",
+   "source": "Phys.org (2015-03) / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE IDEA",
+   "title": [
+    "ONE",
+    "WAY"
+   ],
+   "mode": "clock",
+   "b": "38 min",
+   "narration": "Their best estimate says the one-way trip takes about 38 minutes from one side to the other.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE IDEA",
+   "title": [
+    "AND",
+    "BACK"
+   ],
+   "mode": "yoyo",
+   "narration": "And if nobody catches you at the far end, you'd fall right back in again.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE IDEA",
+   "title": [
+    "JUST A",
+    "WHAT-IF"
+   ],
+   "mode": "layers",
+   "narration": "But first, a big disclaimer. Nobody can dig this hole. It's a thought experiment.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "THE IDEA",
+   "title": [
+    "WHO",
+    "WE ASKED"
+   ],
+   "mode": "layered",
+   "narration": "We'll lean on physicists, NASA and USGS, and say which numbers come from models.",
+   "source": "Phys.org (2015-03) / NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "THE RULES",
+   "title": [
+    "RULE",
+    "ONE"
+   ],
+   "narration": "So we'll set rules. The tunnel runs straight through the center to the exact opposite spot.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE RULES",
+   "title": [
+    "NO",
+    "AIR"
+   ],
+   "narration": "Next, the tunnel holds no air at all, so nothing slows you down on the way.",
+   "source": "Live Science / Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE RULES",
+   "title": [
+    "NO",
+    "SPIN"
+   ],
+   "mode": "cut",
+   "narration": "Earth is treated as not rotating, an assumption one published study also made.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "THE RULES",
+   "title": [
+    "MAGIC",
+    "WALLS"
+   ],
+   "mode": "hot",
+   "narration": "And somehow, the walls survive the heat and pressure. Real physics would end the trip here.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "THE RULES",
+   "title": [
+    "SAME AS",
+    "THE EXPERTS"
+   ],
+   "mode": "marble",
+   "narration": "These rules match what the physicists assume, like Live Science's airless gravity tunnel.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE RULES",
+   "title": [
+    "STEP",
+    "OFF"
+   ],
+   "mode": "float",
+   "narration": "And you start from a standstill, just stepping off the edge into the hole.",
+   "source": "Phys.org (2015-03)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE RULES",
+   "title": [
+    "ALL THE",
+    "WAY DOWN"
+   ],
+   "mode": "layers",
+   "narration": "With those rules, we can ride all the way down and see each layer go by.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "THE",
+    "CRUST"
+   ],
+   "b": "19 miles",
+   "narration": "First stop, the crust. NASA says it goes about 19 miles deep on average on land.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "THINNER",
+    "AT SEA"
+   ],
+   "mode": "cut",
+   "narration": "Under oceans it's thinner. USGS says the oceanic crust at Hawaii is about 5 kilometers thick.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "FOUR",
+    "LAYERS"
+   ],
+   "mode": "layered",
+   "narration": "NASA lists four main layers on the way down: crust, mantle, outer core and inner core.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "DEEPEST",
+    "HOLE"
+   ],
+   "b": "7.5 miles",
+   "narration": "The deepest hole humans ever dug, Scientific American says, reaches about 7.5 miles down.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "NOT EVEN",
+    "CLOSE"
+   ],
+   "mode": "compare",
+   "narration": "That's the Kola Superdeep Borehole. It's still shallower than NASA's average land crust.",
+   "source": "Scientific American / NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "TOO",
+    "HOT"
+   ],
+   "mode": "hot",
+   "b": "356\u00b0F",
+   "narration": "Down there, rock reached about 356 degrees Fahrenheit, almost twice as hot as predicted.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "20",
+    "YEARS"
+   ],
+   "narration": "It took about 20 years to dig, and the hole is only nine inches wide.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "THEY",
+    "GAVE UP"
+   ],
+   "mode": "hot",
+   "narration": "Engineers gave up when they hit unexpectedly high temperatures. The rock behaved more like plastic.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "STOP 1: THE CRUST",
+   "title": [
+    "KEEP",
+    "FALLING"
+   ],
+   "narration": "In our imaginary tunnel, though, you just keep falling, and you keep speeding up.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "THE",
+    "MANTLE"
+   ],
+   "mode": "mantle",
+   "b": "1,800 miles",
+   "narration": "Next comes the mantle, the thickest layer. NASA says it's about 1,800 miles thick.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "HOT AND",
+    "GOOEY"
+   ],
+   "mode": "layers",
+   "narration": "NASA describes the mantle as a hot, viscous mixture of molten rock, slow and gooey.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "LIKE",
+    "JELLO"
+   ],
+   "mode": "hot",
+   "narration": "Universe Today puts it more vividly: rock that squishes and oozes around like jello.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "NEAR",
+    "MELTING"
+   ],
+   "mode": "mantle",
+   "narration": "USGS says that 100 to 200 kilometers down, rock is already near its melting point.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "PICKING UP",
+    "SPEED"
+   ],
+   "narration": "You're picking up speed the whole way, as gravity keeps pulling you toward the center.",
+   "source": "West Texas A&M (Baird) / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "STOP 2: THE MANTLE",
+   "title": [
+    "LIKE A",
+    "SWING"
+   ],
+   "narration": "Physicist Christopher Baird compares it to a child on a swing, speeding up toward the lowest point.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "OUTER",
+    "CORE"
+   ],
+   "mode": "outer",
+   "b": "1,400 miles",
+   "narration": "Then the outer core. NASA says it's about 1,400 miles thick, made of iron and nickel fluids.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "A LIQUID",
+    "LAYER"
+   ],
+   "mode": "layered",
+   "narration": "USGS says the outer core is presumed to be liquid, based on how earthquake waves travel.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "READING",
+    "WAVES"
+   ],
+   "mode": "cut",
+   "narration": "That's how we know any of this. Nobody has been there. We read earthquake waves.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "INNER",
+    "CORE"
+   ],
+   "mode": "inner",
+   "b": "9,800\u00b0F",
+   "narration": "Deeper still, the inner core. NASA says it can reach 9,800 degrees Fahrenheit.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "FAR",
+    "HOTTER"
+   ],
+   "mode": "hot",
+   "narration": "That's far hotter than Kola's rock, roughly 356 degrees against 9,800 degrees Fahrenheit.",
+   "source": "Scientific American / NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "A METAL",
+    "BALL"
+   ],
+   "mode": "layers",
+   "narration": "It's a solid ball of iron and nickel, NASA says, about 759 miles in radius.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "SOLID",
+    "METAL"
+   ],
+   "mode": "layered",
+   "narration": "USGS says it's considered solid because of how P and S waves pass through it.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "ONLY",
+    "15%"
+   ],
+   "narration": "And USGS adds that the whole core forms only about 15 percent of Earth's volume.",
+   "source": "USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "CRUSHING",
+    "PRESSURE"
+   ],
+   "mode": "hot",
+   "narration": "Even with heat protection, Baird notes the crushing pressure down there would kill you.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "STOP 3: THE CORE",
+   "title": [
+    "TOP",
+    "SPEED"
+   ],
+   "b": "17,895 mph",
+   "narration": "In our rules you survive, and Live Science says you'd top 17,895 miles per hour.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE CENTER",
+   "title": [
+    "THE",
+    "CENTER"
+   ],
+   "mode": "float",
+   "narration": "Then you reach the very center of the Earth, and something odd happens to gravity.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE CENTER",
+   "title": [
+    "THE",
+    "DEEPEST"
+   ],
+   "mode": "layers",
+   "narration": "This is the deepest point of the whole trip, deep inside that solid iron and nickel ball.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "THE CENTER",
+   "title": [
+    "ZERO",
+    "GRAVITY"
+   ],
+   "narration": "Baird says gravity at the center is zero, because there's equal matter in all directions.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE CENTER",
+   "title": [
+    "PULLS",
+    "CANCEL"
+   ],
+   "mode": "float",
+   "narration": "Everything around you pulls equally in every direction, so the pulls cancel out.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE CENTER",
+   "title": [
+    "HALFWAY",
+    "THERE"
+   ],
+   "narration": "In the simple marble model, Universe Today says you'd reach this halfway point after 21 minutes.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE CENTER",
+   "title": [
+    "FULL",
+    "SPEED"
+   ],
+   "b": "28,000 km/h",
+   "narration": "It puts your speed at that halfway point at about 28,000 kilometers per hour.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE CENTER",
+   "title": [
+    "NO",
+    "STOPPING"
+   ],
+   "narration": "But you don't stop there. Like the swing overshooting its lowest point, you carry on.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "SLOWING",
+    "DOWN"
+   ],
+   "narration": "Now gravity pulls back toward the center, so you slow down as you rise.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "IN",
+    "REVERSE"
+   ],
+   "narration": "On the way up, you pass the same layers again, in reverse order, back to the crust.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "THE",
+    "MIRROR"
+   ],
+   "narration": "Without air, you slow down on the far side just as you sped up going in.",
+   "source": "West Texas A&M (Baird) / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "THE FAR",
+    "SIDE"
+   ],
+   "mode": "yoyo",
+   "narration": "And you arrive at the opposite surface just as you come to a gentle stop.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "CLIMB",
+    "OUT"
+   ],
+   "mode": "cut",
+   "narration": "Live Science says you'd need to climb out quickly at that exact moment.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "LIKE A",
+    "YO-YO"
+   ],
+   "mode": "yoyo",
+   "narration": "Otherwise you drop in again, hurtling back and forth inside the tunnel, like a yo-yo.",
+   "source": "Live Science / West Texas A&M University, Science Questions with Surprising Answers",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE FAR SIDE",
+   "title": [
+    "OVER AND",
+    "OVER"
+   ],
+   "narration": "In a perfect airless tunnel, that back-and-forth trip could repeat over and over.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "HOW LONG?",
+   "title": [
+    "THE OLD",
+    "ANSWER"
+   ],
+   "mode": "clock",
+   "b": "42 min",
+   "narration": "So how long is the trip? For decades, the textbook answer was about 42 minutes.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "HOW LONG?",
+   "title": [
+    "LIKE A",
+    "MARBLE"
+   ],
+   "mode": "marble",
+   "narration": "That answer assumed the planet was uniform in density throughout, like a marble.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "HOW LONG?",
+   "title": [
+    "NOT",
+    "SIMPLE"
+   ],
+   "mode": "layers",
+   "narration": "But Live Science notes Earth's density doesn't rise in a simple way as you go down.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "HOW LONG?",
+   "title": [
+    "REAL",
+    "LAYERS"
+   ],
+   "mode": "layered",
+   "narration": "Alexander Klotz at McGill University in Montreal decided to use Earth's real layers instead.",
+   "source": "Live Science / Phys.org (2015-03)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "HOW LONG?",
+   "title": [
+    "SEISMIC",
+    "DATA"
+   ],
+   "mode": "cut",
+   "narration": "He modeled Earth's internal structure as measured from seismic data, Phys.org reports, layer by layer.",
+   "source": "Phys.org (2015-03)",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "HOW LONG?",
+   "title": [
+    "THE NEW",
+    "ANSWER"
+   ],
+   "mode": "clock",
+   "b": "38 min",
+   "narration": "His answer: about 38 minutes and 11 seconds, around 4 minutes faster than thought.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "HOW LONG?",
+   "title": [
+    "PUBLISHED",
+    "WORK"
+   ],
+   "narration": "That result appeared in a 2015 paper in the American Journal of Physics.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "HOW LONG?",
+   "title": [
+    "TO THE",
+    "CENTER"
+   ],
+   "mode": "clock",
+   "b": "19 min",
+   "narration": "Another study, from King's College, found about 19 minutes just to reach the center.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "HOW LONG?",
+   "title": [
+    "UNDER AN",
+    "HOUR"
+   ],
+   "mode": "yoyo",
+   "narration": "Different models give slightly different numbers, but they agree on the overall picture. So whichever model you trust, the one-way trip takes well under an hour.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "BREAKING",
+    "RULES"
+   ],
+   "narration": "Now let's start breaking our own rules, one at a time, starting with the air.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "DRAG",
+    "WINS"
+   ],
+   "mode": "drag",
+   "narration": "Science News reports that with air and wall friction, you'd be slowed by drag.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "WITH",
+    "AIR"
+   ],
+   "mode": "clock",
+   "b": "1.8 years",
+   "narration": "With air in the tunnel, the King's College scientists calculated 1.8 years to reach the center.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "LOSING",
+    "MOMENTUM"
+   ],
+   "mode": "drag",
+   "narration": "Baird describes the same thing: in thick air, you lose momentum and stop at the center.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "STUCK",
+    "FLOATING"
+   ],
+   "mode": "float",
+   "narration": "You'd end up stuck floating at the center of the Earth, he writes.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "EMPTY",
+    "IT"
+   ],
+   "mode": "cut",
+   "narration": "That's why the researchers concluded the tunnel would have to be emptied of all air.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "EARTH",
+    "SPINS"
+   ],
+   "narration": "Rotation is the next rule. Real Earth spins, and the study simply assumed it didn't.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "WALL",
+    "FRICTION"
+   ],
+   "mode": "hot",
+   "narration": "Even without air, Science News says you'd feel friction from contact with the walls or rails.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "THE",
+    "HEAT"
+   ],
+   "mode": "inner",
+   "b": "9,800\u00b0F",
+   "narration": "And then there's the heat, with temperatures as high as 9,800 degrees Fahrenheit at the inner core.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "THE",
+    "PRESSURE"
+   ],
+   "mode": "hot",
+   "narration": "Plus pressure. Baird says even with heat protection, the pressure alone would kill you.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "WHAT SPOILS IT",
+   "title": [
+    "FALLS",
+    "APART"
+   ],
+   "mode": "compare",
+   "narration": "So with air, a spinning Earth, hot walls and crushing pressure, the neat answer falls apart.",
+   "source": "Science News / West Texas A&M University, Science Questions with Surprising Answers",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "COULD WE",
+    "DIG IT?"
+   ],
+   "narration": "So could we ever dig it? Universe Today says it's practically impossible on every level.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "BARELY",
+    "SCRATCHED"
+   ],
+   "mode": "compare",
+   "narration": "It says we can barely dig a few kilometers into the outer crust.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "IT",
+    "STOPPED"
+   ],
+   "narration": "Kola was a real attempt to go deep, and Scientific American says drilling stopped in 1992.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "FELL",
+    "SHORT"
+   ],
+   "mode": "hot",
+   "b": "9 miles",
+   "narration": "Even Kola aimed for around 9 miles and stopped short at about 7.5.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "NINE",
+    "INCHES"
+   ],
+   "narration": "Its hole was only nine inches wide, about 23 centimeters, nowhere near wide enough for a person.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "te_depth",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "FORGET",
+    "IT"
+   ],
+   "mode": "mantle",
+   "narration": "And it says to forget digging through the mantle, where rock oozes like jello.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "OUT OF",
+    "REACH"
+   ],
+   "mode": "layers",
+   "narration": "Or through Earth's metal inner core. That part is completely out of reach.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "A LONG",
+    "TUNNEL"
+   ],
+   "mode": "compare",
+   "a": "12,742 km",
+   "narration": "The whole tunnel would be about 12,742 kilometers long, on average, Universe Today says.",
+   "source": "Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "te_density",
+   "chapter": "COULD WE DIG IT?",
+   "title": [
+    "EARTH'S",
+    "WIDTH"
+   ],
+   "narration": "Compare that with NASA's figure: Earth is 7,926 miles wide at the equator. Kola's 7.5 miles is just a tiny scratch on a planet that size.",
+   "source": "NASA Science: Earth facts",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE",
+    "ANSWER"
+   ],
+   "narration": "So here's the answer. Jump into an airless tunnel through a still Earth, and you fall.",
+   "source": "Science News",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE ANSWER",
+   "title": [
+    "LAYER BY",
+    "LAYER"
+   ],
+   "mode": "layers",
+   "narration": "You'd pass the crust, a gooey mantle, a liquid outer core, and a solid inner core.",
+   "source": "NASA Science: Earth facts / USGS: The Interior of the Earth",
+   "bg": "space"
+  },
+  {
+   "template": "te_globe",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ALL FROM",
+    "MODELS"
+   ],
+   "mode": "cut",
+   "narration": "Every number here comes from models built on earthquake waves, since no one has ever been there.",
+   "source": "USGS: The Interior of the Earth / Phys.org (2015-03)",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE ANSWER",
+   "title": [
+    "FAST",
+    "FALL"
+   ],
+   "b": "17,895 mph",
+   "narration": "You speed up all the way down, passing 17,895 miles per hour, Live Science says.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "THE ANSWER",
+   "title": [
+    "RIGHT",
+    "THROUGH"
+   ],
+   "mode": "float",
+   "narration": "At the center, gravity drops to zero, and you shoot straight through without stopping.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE ANSWER",
+   "title": [
+    "38",
+    "MINUTES"
+   ],
+   "mode": "yoyo",
+   "narration": "You slow down on the far side and reach the surface about 38 minutes later.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "te_swing",
+   "chapter": "THE ANSWER",
+   "title": [
+    "OR",
+    "STUCK"
+   ],
+   "mode": "drag",
+   "narration": "Add air, though, and you'd lose momentum and end up floating at the center instead.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space"
+  },
+  {
+   "template": "te_drill",
+   "chapter": "THE ANSWER",
+   "title": [
+    "ONLY A",
+    "WHAT-IF"
+   ],
+   "mode": "hot",
+   "narration": "And in the real world, heat and pressure mean nobody could ever make this trip.",
+   "source": "West Texas A&M (Baird) / Universe Today via Phys.org",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "hole",
+   "title": [
+    "WOULD YOU",
+    "JUMP?"
+   ],
+   "narration": "One for you: if this tunnel existed, would you take the trip? Tell us below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "If someone were to drill a hole all the way through the planet",
+   "scene": 2,
+   "url": "https://phys.org/news/2015-03-fall-hole-earth.amp",
+   "source": "Phys.org (2015-03)"
+  },
+  {
+   "claim": "Klotz finds the fall would take only about 38 minutes and 11 seconds, about 4 minutes faster than thought.",
+   "scene": 2,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "or else they could drop in again, hurtling back and forth inside the gravity tunnel",
+   "scene": 4,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Now, this is practically impossible on every level.",
+   "scene": 5,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "This paper examines the gravity tunnel using the internal structure of Earth as ascertained from seismic data.",
+   "scene": 6,
+   "url": "https://phys.org/news/2015-03-fall-hole-earth.amp",
+   "source": "Phys.org (2015-03)"
+  },
+  {
+   "claim": "Earth is composed of four main layers",
+   "scene": 6,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "connecting your location with the exact opposite spot on the Earth",
+   "scene": 7,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "there was no air resistance in the gravity tunnel",
+   "scene": 8,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "that the Earth is not rotating and that there is no drag from friction or air in the tunnel",
+   "scene": 8,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "Even if you managed to protect your body from high temperatures, this high pressure would kill you.",
+   "scene": 10,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "The outermost layer, Earth's crust, goes about 19 miles (30 kilometers) deep on average on land.",
+   "scene": 14,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "The oceanic crust at the island of Hawaii is about 5 kilometers thick.",
+   "scene": 15,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "the deepest hole ever dug reaches approximately 7.5 miles below the Earth's surface (or 12,262 meters)",
+   "scene": 17,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "temperatures of around 180 degrees Celsius (or a scorching 356 degrees Fahrenheit)",
+   "scene": 19,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "This was almost twice as hot as they'd predicted.",
+   "scene": 19,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "a depth that took about 20 years to reach",
+   "scene": 20,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "the hole is only nine inches in diameter (that's about 23 centimeters)",
+   "scene": 20,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "the scientists and engineers were forced to give up when they hit unexpectedly high temperatures",
+   "scene": 21,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "described the rocks at those depths as behaving more like plastic than rock",
+   "scene": 21,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "speeds over 8 kilometers per second (17,895 mph)",
+   "scene": 22,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "This hot, viscous mixture of molten rock is about 1,800 miles (2,900 kilometers) thick",
+   "scene": 23,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "Forget digging down through the hotter part of the crust, into the mantle, where rock squishes and oozes around like jello.",
+   "scene": 25,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "Between 100 and 200 kilometers below the Earth\u2019s surface, the temperature of the rock is near the melting point.",
+   "scene": 26,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "This motion is much like a yo-yo or a child on a playground swing who is continually overshooting the lowest point.",
+   "scene": 27,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "Associate Professor of Physics at West Texas A&M University",
+   "scene": 28,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "This layer is about 1,400 miles (2,300 kilometers) thick, made of iron and nickel fluids.",
+   "scene": 29,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "The outer core is presumed to be liquid",
+   "scene": 30,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "Our current information comes from studies of the paths and characteristics of earthquake waves",
+   "scene": 30,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "There the temperature is as high as 9,800 degrees Fahrenheit (5,400 degrees Celsius).",
+   "scene": 32,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "The inner core is a solid sphere made of iron and nickel metals about 759 miles (1,221 kilometers) in radius.",
+   "scene": 34,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  },
+  {
+   "claim": "The inner core is considered to be solid because of the behavior of P and S waves passing through it.",
+   "scene": 35,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "actually forms only 15 percent of the Earth\u2019s volume",
+   "scene": 36,
+   "url": "https://pubs.usgs.gov/gip/interior",
+   "source": "USGS: The Interior of the Earth"
+  },
+  {
+   "claim": "The strength of gravity at the center of earth is zero because there are equal amounts of matter in all directions",
+   "scene": 39,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "By the time you reached the halfway point, after falling for 21 minutes, you'd be traveling at 28,000 kilometers per hour.",
+   "scene": 43,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "was about 42 minutes and 12 seconds",
+   "scene": 53,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "assumed the planet was uniform in density throughout like a marble",
+   "scene": 54,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "The density of the planet does not rise in a straightforward manner the farther down one goes.",
+   "scene": 55,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Alexander Klotz at McGill University in Montreal",
+   "scene": 56,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Klotz argues that it is time to start taking the different densities of the Earth\u2019s layers into consideration",
+   "scene": 56,
+   "url": "https://phys.org/news/2015-03-fall-hole-earth.amp",
+   "source": "Phys.org (2015-03)"
+  },
+  {
+   "claim": "In a 2015 paper in American Journal of Physics, Klotz",
+   "scene": 59,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "In such a scenario, the scientists determined it would take roughly 19 minutes to get to the center.",
+   "scene": 60,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "Thomas Concannon and Gerardo Giordano from King\u2019s College in Wilkes-Barre, Pa.",
+   "scene": 60,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "propelled by the force of gravity but impeded by the drag of air resistance and the friction of the tunnel walls",
+   "scene": 63,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "The scientists calculated that it would take you a whopping 1.8 years to get to Earth\u2019s center under such conditions.",
+   "scene": 65,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "With such thick air, you eventually lose momentum and stop your yo-yo motion about the center of the earth.",
+   "scene": 66,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "You end up stuck floating at the center of the earth.",
+   "scene": 67,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "The scientists concluded that the tunnel would have to be emptied of all air in order to function as intended.",
+   "scene": 68,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "you would feel friction from contact with the walls or rails",
+   "scene": 70,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  },
+  {
+   "claim": "We can barely dig a tunnel just a few kilometers into the reasonable outer crust of the Earth.",
+   "scene": 75,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "Since the drilling was stopped in 1992",
+   "scene": 76,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "around 9 miles (that's ~14,500 meters)",
+   "scene": 77,
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "And you can completely forget digging through the Earth's metal inner core",
+   "scene": 80,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "A tunnel, dug from one side of the Earth to the other would be, on average, 12,742 km.",
+   "scene": 81,
+   "url": "https://phys.org/news/2015-11-dug-tunnel-earth.html",
+   "source": "Universe Today via Phys.org"
+  },
+  {
+   "claim": "With an equatorial diameter of 7,926 miles (12,756 kilometers)",
+   "scene": 82,
+   "url": "https://science.nasa.gov/earth/facts/",
+   "source": "NASA Science: Earth facts"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pulse"
+}

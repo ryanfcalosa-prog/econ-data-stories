@@ -1,0 +1,1487 @@
+{
+ "title": "No Sleep",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "What Happens to You After 17, 24, 48 and 72 Hours Without Sleep",
+  "description": "Hour by hour, what sleep loss does to attention, mood, memory and the body, the 1964 record that is no longer tracked, why sleep rinses the brain, and how much sleep adults need.",
+  "hashtags": [
+   "#sleep",
+   "#science",
+   "#health"
+  ],
+  "tags": [
+   "sleep deprivation",
+   "what happens without sleep",
+   "sleep science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "sleeping_face",
+   "title": [
+    "NO SLEEP",
+    "FOR DAYS?"
+   ],
+   "narration": "What happens to your body and brain if you skip sleep for days? Science has answers.",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "WHY ASK",
+   "title": [
+    "NOT A",
+    "CHALLENGE"
+   ],
+   "narration": "First, this isn't a challenge. Every expert here treats sleep as something you truly need.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "WHY ASK",
+   "title": [
+    "A BASIC",
+    "NEED"
+   ],
+   "narration": "The National Heart, Lung, and Blood Institute calls sleep a basic human need, like eating and breathing.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "WHY ASK",
+   "title": [
+    "NO MORE",
+    "RECORDS"
+   ],
+   "mode": "calendar",
+   "narration": "Guinness World Records even stopped tracking sleep deprivation, citing the harmful effects of sleeplessness.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHY ASK",
+   "title": [
+    "WHAT IT",
+    "MEANS"
+   ],
+   "narration": "Sleep deprivation, the NHLBI says, is simply what happens when you don't get enough sleep.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "WHY ASK",
+   "title": [
+    "HOUR BY",
+    "HOUR"
+   ],
+   "narration": "So we'll follow the clock, hour by hour, using what sleep doctors and health agencies report.",
+   "source": "Cleveland Clinic / NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "WHY ASK",
+   "title": [
+    "JUST",
+    "ESTIMATES"
+   ],
+   "mode": "bac",
+   "narration": "And we'll point out where findings are estimates, like comparisons to blood alcohol levels.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "HOUR 17",
+   "title": [
+    "DAY",
+    "ONE"
+   ],
+   "mode": "wake",
+   "narration": "Say you wake up early one morning and simply never go back to bed.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "HOUR 17",
+   "title": [
+    "LIKE A",
+    "DRINK"
+   ],
+   "mode": "bac",
+   "b": "0.05%",
+   "narration": "After 17 hours awake, a CDC course says it's like a 0.05 percent blood alcohol level.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 17",
+   "title": [
+    "SLOWING",
+    "DOWN"
+   ],
+   "mode": "focus",
+   "narration": "The NHLBI says sleep loss can mean slower reactions, more mistakes, and tasks that take longer.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 17",
+   "title": [
+    "HARDER TO",
+    "THINK"
+   ],
+   "narration": "It also says you might have trouble learning, focusing and reacting, even in ordinary tasks.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 17",
+   "title": [
+    "BEDTIME",
+    "PASSES"
+   ],
+   "mode": "days",
+   "narration": "This is roughly where a normal day ends, and a normal night of sleep would begin.",
+   "source": "CDC: About sleep",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 24",
+   "title": [
+    "A FULL",
+    "DAY"
+   ],
+   "b": "24 hours",
+   "narration": "Now it's been a full day. Cleveland Clinic lists reduced reaction time and irritability.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "HOUR 24",
+   "title": [
+    "LIKE",
+    "DRUNK"
+   ],
+   "mode": "bac",
+   "b": "0.10%",
+   "narration": "The CDC course compares 24 hours awake to a blood alcohol level of 0.10 percent.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "HOUR 24",
+   "title": [
+    "THE LEGAL",
+    "LIMIT"
+   ],
+   "b": "0.08%",
+   "narration": "For comparison, it notes the US legal driving limit is a blood alcohol level of 0.08 percent.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "HOUR 24",
+   "title": [
+    "SAME",
+    "ANSWER"
+   ],
+   "mode": "temp",
+   "narration": "Cleveland Clinic agrees: 24 hours without sleep is comparable to a blood alcohol level of 0.1 percent.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 24",
+   "title": [
+    "MEMORY",
+    "SLIPS"
+   ],
+   "mode": "focus",
+   "narration": "Cleveland Clinic also lists diminished memory and attention by the time you reach 24 hours.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "HOUR 24",
+   "title": [
+    "THE",
+    "EXPERT"
+   ],
+   "mode": "nod",
+   "narration": "The Cleveland Clinic expert quoted here, Michelle Drerup, works in behavioral sleep medicine.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 24",
+   "title": [
+    "CRANKY",
+    "MOOD"
+   ],
+   "mode": "mood",
+   "narration": "The NHLBI says sleep loss can leave you frustrated, cranky, or worried around other people.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_road",
+   "chapter": "HOUR 24",
+   "title": [
+    "LIKE DRUNK",
+    "DRIVING"
+   ],
+   "narration": "And it says sleep loss harms driving as much as being drunk, or more.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 36",
+   "title": [
+    "A DAY AND",
+    "A HALF"
+   ],
+   "b": "36 hours",
+   "narration": "At 36 hours, Cleveland Clinic says the body starts to show it, not just the mind.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "HOUR 36",
+   "title": [
+    "INFLAMMATION",
+    "RISES"
+   ],
+   "mode": "temp",
+   "narration": "It says you're likely to see higher levels of inflammatory markers in the blood.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 36",
+   "title": [
+    "UPS AND",
+    "DOWNS"
+   ],
+   "mode": "mood",
+   "narration": "You can expect swings in mood, attention, body temperature and appetite, it adds.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 36",
+   "title": [
+    "ANOTHER",
+    "DAY"
+   ],
+   "mode": "days",
+   "narration": "The sun has now set and risen again, and you still haven't slept at all.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 48",
+   "title": [
+    "TWO",
+    "DAYS"
+   ],
+   "b": "48 hours",
+   "narration": "By 48 hours, Cleveland Clinic describes microsleep becoming a real part of the picture.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 48",
+   "title": [
+    "MICRO",
+    "SLEEP"
+   ],
+   "mode": "micro",
+   "narration": "The NHLBI defines microsleep as brief moments of sleep that happen when you're normally awake.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "HOUR 48",
+   "title": [
+    "NO",
+    "CONTROL"
+   ],
+   "mode": "nod",
+   "narration": "You can't control microsleep, it says, and you might not even be aware of it.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 48",
+   "title": [
+    "UP TO",
+    "30 SECONDS"
+   ],
+   "mode": "micro",
+   "narration": "Cleveland Clinic calls it a protective reflex we're rarely aware of, lasting up to 30 seconds.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_road",
+   "chapter": "HOUR 48",
+   "title": [
+    "BEHIND",
+    "THE WHEEL"
+   ],
+   "narration": "Up to 30 seconds is a long time if you happen to be behind the wheel.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "HOUR 48",
+   "title": [
+    "TINY",
+    "LAPSES"
+   ],
+   "mode": "nod",
+   "narration": "NPR quotes Guinness describing microsleeps as momentary lapses into sleep lasting just a few seconds.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 48",
+   "title": [
+    "WHERE",
+    "WAS I?"
+   ],
+   "narration": "Coming out of one, Cleveland Clinic says, you may wake up feeling disoriented and lost.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 48",
+   "title": [
+    "MISSED",
+    "IT"
+   ],
+   "mode": "days",
+   "narration": "The NHLBI says you may even sleep through part of a lecture without realizing it.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "HOUR 72",
+   "title": [
+    "THREE",
+    "DAYS"
+   ],
+   "b": "72 hours",
+   "narration": "At 72 hours, three full days, the effects become much harder to ignore.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 72",
+   "title": [
+    "HARD",
+    "DAYS"
+   ],
+   "mode": "mood",
+   "narration": "Cleveland Clinic says you'll be irritable, anxious and depressed, and struggle with thinking.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 72",
+   "title": [
+    "NOT",
+    "REAL"
+   ],
+   "mode": "see",
+   "narration": "You might also start to hallucinate, it says, seeing or hearing things that aren't there.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "HOUR 72",
+   "title": [
+    "BRAIN",
+    "CHANGES"
+   ],
+   "mode": "focus",
+   "narration": "The NHLBI notes that sleep loss changes activity in some parts of the brain.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "HOUR 72",
+   "title": [
+    "KIDS",
+    "TOO"
+   ],
+   "narration": "In children, the NHLBI says, sleep loss can bring anger, impulsiveness and mood swings.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "HOUR 72",
+   "title": [
+    "NOT A",
+    "HABIT"
+   ],
+   "mode": "wake",
+   "narration": "That's one reason Cleveland Clinic says all-nighters should never become your standard operating procedure.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "THE",
+    "RECORD"
+   ],
+   "mode": "calendar",
+   "narration": "The best-known case started as a school science project, and NPR has told its story.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "THE RECORD",
+   "title": [
+    "RANDY",
+    "GARDNER"
+   ],
+   "mode": "wake",
+   "narration": "NPR says 17-year-old Randy Gardner, a self-proclaimed science nerd, decided to stay awake.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "WINTER",
+    "BREAK"
+   ],
+   "mode": "days",
+   "narration": "The experiment began during the school winter break, on December 28, 1963, NPR reports.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "11 DAYS",
+    "AWAKE"
+   ],
+   "b": "264 hours",
+   "narration": "It lasted 11 days straight, 264 hours, setting a new Guinness World Record.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE RECORD",
+   "title": [
+    "MORE",
+    "IRRITABLE"
+   ],
+   "mode": "mood",
+   "narration": "Gardner later told NPR: the longer I stayed awake, the more irritable I got.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE RECORD",
+   "title": [
+    "HARD TO",
+    "REMEMBER"
+   ],
+   "narration": "Gardner also told NPR that at points it was crazy, and you couldn't remember things.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "THE RECORD",
+   "title": [
+    "WATCHED",
+    "CLOSELY"
+   ],
+   "narration": "A U.S. Navy medic helped keep watch over Gardner's health during the experiment.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "A SLEEP",
+    "SCIENTIST"
+   ],
+   "mode": "days",
+   "narration": "A young Stanford sleep researcher, William C. Dement, drove to San Diego to meet Gardner.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "THE",
+    "END"
+   ],
+   "mode": "calendar",
+   "narration": "It ended on January 8, 1964, when Gardner reached the last day of the experiment.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "THE RECORD",
+   "title": [
+    "14 HOURS",
+    "OF SLEEP"
+   ],
+   "narration": "When it was over, NPR says, Gardner slept for 14 hours at a naval hospital.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE RECORD",
+   "title": [
+    "THE",
+    "RECORD"
+   ],
+   "mode": "calendar",
+   "b": "11 days",
+   "narration": "Cleveland Clinic puts the record at 11 days and 25 minutes without sleep.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "THE RECORD",
+   "title": [
+    "NO LONGER",
+    "TRACKED"
+   ],
+   "mode": "wake",
+   "narration": "And remember, Guinness later stopped tracking these attempts altogether, citing the harm of sleeplessness.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "A NIGHTLY",
+    "RINSE"
+   ],
+   "mode": "wash",
+   "narration": "So why does sleep matter so much? Part of the answer may be a nightly brain rinse.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "THE",
+    "STUDY"
+   ],
+   "mode": "days",
+   "narration": "Researchers at Boston University monitored brain activity during sleep, an NIH institute reports.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "DEEP",
+    "SLEEP"
+   ],
+   "mode": "wash",
+   "narration": "In deep sleep, with slow rhythmic brain waves, they saw fluid moving through the brain.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "WASHING",
+    "WASTE"
+   ],
+   "narration": "The researchers believe this could help rinse the brain, likely removing toxic waste built up by day.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "SLOW",
+    "WAVES"
+   ],
+   "narration": "NIBIB says this deep sleep is characterized by slow rhythmic waves of electrical activity.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "SHARPER",
+    "MIND"
+   ],
+   "mode": "focus",
+   "narration": "Sleep also helps you pay attention, make decisions, and be creative, the NHLBI says.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "BETTER",
+    "LEARNING"
+   ],
+   "narration": "And it says studies show a good night's sleep improves learning and problem-solving skills.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "GERM",
+    "DEFENSES"
+   ],
+   "mode": "shield",
+   "narration": "Sleep matters for the body's defenses too. Ongoing sleep loss can change how they respond to germs.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "BLOOD",
+    "SUGAR"
+   ],
+   "mode": "sugar",
+   "narration": "The NHLBI says sleep deficiency raises blood sugar above normal, which may raise diabetes risk.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "WHAT SLEEP DOES",
+   "title": [
+    "HEART",
+    "HEALTH"
+   ],
+   "mode": "heart",
+   "narration": "The CDC lists heart disease, high blood pressure and stroke among risks that good sleep can lower.",
+   "source": "CDC: About sleep",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "VERY",
+    "COMMON"
+   ],
+   "mode": "bars",
+   "b": "1 in 3",
+   "narration": "The NHLBI says about 1 in 3 US adults report not getting enough rest or sleep.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "DAYTIME",
+    "DOZING"
+   ],
+   "mode": "nod",
+   "b": "40%",
+   "narration": "Nearly 40 percent of adults say they doze off during the day without meaning to, monthly.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "HOW",
+    "MUCH?"
+   ],
+   "b": "7+ hours",
+   "narration": "The CDC says adults up to age 60 need 7 or more hours of sleep each night.",
+   "source": "CDC: About sleep",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "TEENS",
+    "NEED MORE"
+   ],
+   "b": "8\u201310 hours",
+   "narration": "And for teenagers, the CDC recommends even more sleep, somewhere between 8 and 10 hours a night.",
+   "source": "CDC: About sleep",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "IT",
+    "ADDS UP"
+   ],
+   "narration": "The NHLBI notes that even losing just 1 to 2 hours a night can add up.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "LOWER",
+    "RISK"
+   ],
+   "mode": "heart",
+   "narration": "Adults who regularly sleep 7 to 8 hours have lower risk of obesity and high blood pressure.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "MORE",
+    "INJURIES"
+   ],
+   "mode": "bars",
+   "narration": "The NHLBI also links sleep deficiency to a higher chance of injury in adults, teens and children.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "RESTLESS",
+    "KIDS"
+   ],
+   "mode": "focus",
+   "narration": "Children who are short on sleep may be overly active and have trouble paying attention, it says.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "SHORT ON SLEEP",
+   "title": [
+    "WRONG",
+    "TIME"
+   ],
+   "mode": "days",
+   "narration": "The NHLBI also counts sleeping at the wrong time of day as a kind of sleep deficiency.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_road",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "ON THE",
+    "ROAD"
+   ],
+   "narration": "On the road, the NHLBI says driver sleepiness is a factor in about 100,000 crashes each year.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "A REAL",
+    "COST"
+   ],
+   "b": "1,500",
+   "narration": "By its estimate, those crashes lead to about 1,500 deaths every year in the United States.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_road",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "A BAD",
+    "MIX"
+   ],
+   "narration": "And the CDC course warns that even a little alcohol plus long wakefulness makes performance worse.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "ONE FULL",
+    "DAY"
+   ],
+   "mode": "bac",
+   "b": "0.10%",
+   "narration": "Remember: 24 hours awake is similar to a blood alcohol level of 0.10 percent.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "PAST THE",
+    "LIMIT"
+   ],
+   "b": "0.08%",
+   "narration": "The US legal limit for driving is 0.08 percent, so a full day awake compares to a level above it.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_road",
+   "chapter": "ON THE ROAD",
+   "title": [
+    "EVERYDAY",
+    "LIFE"
+   ],
+   "narration": "That's why the NHLBI says sleep deficiency can interfere with work, school, driving and social life.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "SLEEPING",
+    "IT OFF"
+   ],
+   "narration": "After the record, NPR says Gardner slept 14 hours and woke up groggy, but not unusually so.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "ONE",
+    "CASE"
+   ],
+   "mode": "calendar",
+   "narration": "Still, that's a single case, and Guinness stopped tracking these records because of the harm.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "EVERY",
+    "NIGHT"
+   ],
+   "mode": "wash",
+   "narration": "Each night of sleep gives the brain another chance at its nightly rinse.",
+   "source": "NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "ESSENTIAL",
+    "SLEEP"
+   ],
+   "narration": "As the CDC puts it, good sleep is essential for our health and our emotional well-being.",
+   "source": "CDC: About sleep",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "STILL",
+    "LEARNING"
+   ],
+   "narration": "Researchers are still learning exactly how sleep protects the brain, and that rinse is one clue.",
+   "source": "NIH NIBIB: Sleep triggers brain fluid refresh",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "GETTING IT BACK",
+   "title": [
+    "A BASIC",
+    "NEED"
+   ],
+   "narration": "And the NHLBI's reminder from the start still holds: sleep is a basic human need.",
+   "source": "NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "THE ANSWER",
+   "title": [
+    "17",
+    "HOURS"
+   ],
+   "mode": "bac",
+   "b": "0.05%",
+   "narration": "So what happens without sleep? By 17 hours, you're impaired like a 0.05 percent blood alcohol level.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE ANSWER",
+   "title": [
+    "24",
+    "HOURS"
+   ],
+   "mode": "focus",
+   "narration": "By 24 hours, that's closer to 0.10 percent, and memory and attention suffer.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours / Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TWO",
+    "DAYS"
+   ],
+   "mode": "micro",
+   "narration": "By two days, microsleeps can steal up to 30 seconds without you noticing.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THREE",
+    "DAYS"
+   ],
+   "mode": "see",
+   "narration": "By three days, you may hallucinate, seeing or hearing things that aren't there.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_body",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE",
+    "COST"
+   ],
+   "narration": "And sleep loss slows reactions, worsens mood, and raises health risks over time.",
+   "source": "NHLBI: How sleep affects your health / NHLBI: What are sleep deprivation and deficiency?",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_clock",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NOT WORTH",
+    "IT"
+   ],
+   "mode": "calendar",
+   "narration": "The record was 11 days, and Guinness no longer tracks it, because of the harm.",
+   "source": "NPR",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SLEEP",
+    "MATTERS"
+   ],
+   "narration": "Sleep isn't optional. It's how the brain rinses itself and the body stays healthy.",
+   "source": "NHLBI: What are sleep deprivation and deficiency? / NIH NIBIB",
+   "bg": "living_room"
+  },
+  {
+   "template": "outro",
+   "hero": "sleeping_face",
+   "title": [
+    "HOW MUCH",
+    "DID YOU GET?"
+   ],
+   "narration": "One for you: how many hours of sleep did you get last night? Tell us below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sleeping is a basic human need, like eating, drinking, and breathing.",
+   "scene": 2,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "In 1996, the GWR stopped tracking sleep deprivation, citing the \"harmful\" effects of sleeplessness.",
+   "scene": 4,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "Sleep deprivation is a condition that occurs if you don\u2019t get enough sleep.",
+   "scene": 5,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "behavioral sleep medicine expert",
+   "scene": 6,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "You might have trouble learning, focusing, and reacting.",
+   "scene": 6,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "Being awake for 17 hours is similar to having a BAC of 0.05%.",
+   "scene": 7,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "You may take longer to finish tasks, have a slower reaction time, and make more mistakes.",
+   "scene": 10,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Adult 18\u201360 years 7 or more hours",
+   "scene": 12,
+   "url": "https://www.cdc.gov/sleep/about/",
+   "source": "CDC: About sleep"
+  },
+  {
+   "claim": "What happens if you go 24 hours without sleep?",
+   "scene": 13,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Reduced reaction time.",
+   "scene": 13,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Irritability.",
+   "scene": 13,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Being awake for 24 hours is similar to having a BAC of 0.10%.",
+   "scene": 14,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Note that the United States defines legal intoxication for purposes of driving as a BAC of 0.08% or greater.",
+   "scene": 15,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "going 24 hours without sleep is comparable to having a blood alcohol content of 0.1%",
+   "scene": 16,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Diminished memory and attention.",
+   "scene": 17,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Michelle Drerup, PsyD, DBSM",
+   "scene": 18,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Sleep deficiency also can make you feel frustrated, cranky, or worried in social situations.",
+   "scene": 19,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "Yet studies show that sleep deficiency harms your driving ability as much or more than being drunk.",
+   "scene": 20,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "What happens if you go 36 hours without sleep?",
+   "scene": 21,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "we\u2019re likely to see higher levels of inflammatory markers in the blood",
+   "scene": 21,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "you can expect to experience fluctuations in your mood, attention, body temperature and appetite",
+   "scene": 23,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "What happens if you go 48 hours without sleep?",
+   "scene": 25,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Microsleep is a protective reflex on our brain\u2019s part, one that we\u2019re rarely aware of.",
+   "scene": 25,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Microsleep refers to brief moments of sleep that happen when you\u2019re normally awake.",
+   "scene": 26,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "You can\u2019t control microsleep, and you might not be aware of it.",
+   "scene": 27,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "This involuntary phenomenon can last up to 30 seconds.",
+   "scene": 28,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "momentary lapses into sleep that last for just a few seconds",
+   "scene": 30,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "Alternatively, you may wake up feeling disoriented.",
+   "scene": 31,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "You may have slept through part of the lecture and not realized it.",
+   "scene": 32,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "What happens if you go 72 (or more) hours without sleep?",
+   "scene": 33,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "You\u2019ll be irritable, anxious, depressed and struggle with executive functioning and thinking",
+   "scene": 34,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "You might also start to hallucinate: to see or hear things that aren\u2019t there.",
+   "scene": 35,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "Studies also show that sleep deficiency changes activity in some parts of the brain.",
+   "scene": 36,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Sleep-deficient children may feel angry and impulsive, have mood swings, feel sad or depressed, or lack motivation.",
+   "scene": 37,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "it\u2019s important that pulling all-nighters doesn\u2019t become your standard operating procedure",
+   "scene": 38,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "The oldest son, 17-year-old Randy Gardner, was a self-proclaimed \"science nerd.\"",
+   "scene": 39,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "The experiment began during their school\u2019s winter break on Dec. 28, 1963.",
+   "scene": 41,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "He had been awake for 11 days straight \u2014 264 hours \u2014 a new Guinness World Record.",
+   "scene": 42,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "The longer I stayed awake, the more irritable I got.",
+   "scene": 43,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "it was crazy where you couldn\u2019t remember things",
+   "scene": 44,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "a U.S. Navy medic named Lt. Cmdr. John J. Ross",
+   "scene": 45,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "a young Stanford sleep researcher named William C. Dement was so intrigued that he drove to San Diego to meet Gardner.",
+   "scene": 46,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "On Jan. 8, 1964, Gardner reached the last day of the experiment.",
+   "scene": 47,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "So, at the naval hospital, Gardner slept for 14 hours.",
+   "scene": 48,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "he made it 11 days and 25 minutes without sleep",
+   "scene": 49,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "The researchers believe this movement of CSF could contribute to a rinsing of the brain",
+   "scene": 51,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "Researchers at Boston University simultaneously monitored neural activity",
+   "scene": 52,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "characterized by slow rhythmic waves of electrical activity",
+   "scene": 53,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "which is likely to remove toxic waste products that build up during the day",
+   "scene": 54,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "Sleep also helps you pay attention, make decisions, and be creative.",
+   "scene": 56,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Studies show that a good night\u2019s sleep improves learning and problem-solving skills.",
+   "scene": 57,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Ongoing sleep deficiency can change the way your body\u2019s natural defense against germs and sickness responds.",
+   "scene": 58,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Sleep deficiency results in a higher-than-normal blood sugar level, which may raise your risk of diabetes.",
+   "scene": 59,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Lower your risk of chronic conditions like:",
+   "scene": 60,
+   "url": "https://www.cdc.gov/sleep/about/",
+   "source": "CDC: About sleep"
+  },
+  {
+   "claim": "about 1 in 3 adults in the United States reported not getting enough rest or sleep every day.",
+   "scene": 61,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "Nearly 40% of adults report falling asleep during the day without meaning to at least once a month.",
+   "scene": 62,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "Teen 13\u201317 years 8\u201310 hours",
+   "scene": 64,
+   "url": "https://www.cdc.gov/sleep/about/",
+   "source": "CDC: About sleep"
+  },
+  {
+   "claim": "even a loss of just 1 to 2 hours per night",
+   "scene": 65,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "adults who regularly get 7-8 hours of sleep a night have a lower risk of obesity and high blood pressure.",
+   "scene": 66,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Sleep deficiency is also linked to a higher chance of injury in adults, teens, and children.",
+   "scene": 67,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "Children who are sleep deficient might be overly active and have problems paying attention.",
+   "scene": 68,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "sleep at the wrong time of day",
+   "scene": 69,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "It\u2019s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
+   "scene": 70,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Warning: the combination of even a low dose of alcohol and extended wakefulness reduces performance even further.",
+   "scene": 72,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Sleep deficiency can interfere with work, school, driving, and social functioning.",
+   "scene": 75,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation",
+   "source": "NHLBI: What are sleep deprivation and deficiency?"
+  },
+  {
+   "claim": "groggy, but not any groggier than a normal person",
+   "scene": 76,
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "source": "NPR"
+  },
+  {
+   "claim": "Good sleep is essential for our health and emotional well-being.",
+   "scene": 79,
+   "url": "https://www.cdc.gov/sleep/about/",
+   "source": "CDC: About sleep"
+  },
+  {
+   "claim": "If you feel too tired to get through the activities of your daily life, then it\u2019s time to speak to a doctor.",
+   "scene": 80,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "it\u2019s a good idea to get evaluated by a psychiatrist or psychologist",
+   "scene": 81,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "lofi"
+}

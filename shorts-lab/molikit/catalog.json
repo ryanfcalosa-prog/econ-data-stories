@@ -676,6 +676,78 @@
    },
    "custom": true
   },
+  "bh_hole": {
+   "desc": "Black hole: the black hole itself. Default: a black disk with a bright orange disk of gas wrapped around it, a thin yellow ring hugging its edge, and specks of gas swirling round. mode photon: thin glowing rings of light pulse just outside the dark center while the starfield bends around it. mode horizon: a dashed circle marks the boundary of no return around the black disk, with an arrow that goes in and never comes back. mode shadow: a blurry orange ring around a dark center, like the real telescope picture, gently shimmering.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bh_fall": {
+   "desc": "Black hole: a cartoon astronaut (never hurt or shown in pain) and the fall. Default: the astronaut drifts toward a black hole on the right, getting smaller, while the glowing disk swirls. mode stretch: the astronaut is drawn tall and thin like a noodle as arrows pull the head and feet apart (a cartoon of stretching, no injury). mode freeze: on the left a friend watches through a window; on the right the falling astronaut slows down, turns red and fades near the edge without ever crossing. mode safe: a calm astronaut floats past a dashed boundary line with a thumbs-up, nothing changing as they cross.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bh_clock": {
+   "desc": "Black hole: time. Default: two clocks side by side, the left one far from the black hole ticking at a normal pace, the right one beside the black hole ticking slowly. mode countdown: one big countdown clock with its hand racing, the big figure (field b) beside it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bh_squeeze": {
+   "desc": "Black hole: squeezing things down. mode earth (default): a big blue Earth shrinks smaller and smaller until it is a tiny marble, then grows back; field b is the big figure. mode sun: the same with the yellow Sun shrinking to a tiny dot. mode escape: a rocket blasts up off a planet against a dial showing its speed, then a ray of light tries to leave a black hole and bends back.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bh_scale": {
+   "desc": "Black hole: sizes and distances. mode types (default): three black holes side by side, a tiny one, a medium one and a huge one, each with its glowing ring. mode mass: a big black circle grows on the left while a row of small suns lines up beside it, with the big figure (field b). mode distance: Earth on the left and a black hole far to the right with a long dashed line between them and light pulses traveling along it, with the big figure (field b).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "bh_scope": {
+   "desc": "Black hole: how we study them. mode dishes (default): a globe with radio dishes dotted around it, linked by glowing lines into one Earth-sized telescope, pulses running along the links. mode computer: rows of supercomputer cabinets with blinking lights while a small black hole picture builds up on a screen. mode orbit: stars swing around an invisible center in tight loops, revealing something unseen there.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "cd_burn": {
    "desc": "Candles: a candle cut open down the middle with its flame. A shallow pool of melted wax sits on top; yellow drops of liquid wax climb up the wick, turn into pale vapor at the top of the wick and stream into the flame. mode melt: the pool starts empty and spreads as the flame heats the top. mode heat: orange arcs of heat spread out from the flame and back down onto the wax, which keeps melting. mode start: a just-lit candle whose small flame flickers and gives off a little smoke before it settles.",
    "fields": {
@@ -1001,6 +1073,78 @@
   },
   "cc_history": {
    "desc": "Chip card: history. mode test (default): an old-fashioned bank counter with a prototype chip card glowing on it and a big year from field a. mode switch: a long row of checkout terminals lighting up green one after another, with a big year from field a.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_column": {
+   "desc": "Deepest ocean: a tall cross-section of the ocean from the bright surface to the black trench floor, banded from light blue to near black, with a small submersible sinking down it; field b is the big depth figure. mode zones: the bands glow one after another from top to bottom as the marker passes them. mode everest: a grey mountain sits on the trench floor with its peak still well under the surface line. mode average: a dashed line marks the average ocean depth, far above the trench floor.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_dark": {
+   "desc": "Deepest ocean: light and cold. mode light (default): sunbeams slant down from the surface and fade to nothing as the water turns black. mode glow: total darkness with small living lights blinking on and off in different colors. mode cold: dark water with a thermometer whose red column sits just above the freezing mark while frosty specks drift. mode silt: a cloud of brown sediment billows up from the seafloor and hides everything.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_press": {
+   "desc": "Deepest ocean: pressure. mode gauge (default): a big round pressure gauge whose needle pushes into the red, with the big figure (field b). mode elephants: grey elephant shapes stacked on a small box that squashes and springs back. mode cup: a cup sinks into dark water and shrinks smaller and smaller, then rises back up still small.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_sub": {
+   "desc": "Deepest ocean: crewed vessels. mode trieste (default): a wide old float-shaped vessel with a round crew ball underneath sinks slowly, dropping small iron pellets. mode float: a cutaway of the same vessel showing its big hull filled with fuel tanks for floating, sloshing gently. mode window: a close-up of a round viewing port with a thin crack spreading across it. mode modern: a tall, slim modern submersible glides down past the trench wall with lights shining ahead.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_life": {
+   "desc": "Deepest ocean: deep-sea life (gentle, never scary). mode snail (default): a small pale pink snailfish with a soft, wobbly, see-through body glides slowly near the seafloor. mode crust: small shrimp-like crustaceans scurry over the seafloor and swirl around bait. mode school: a big school of small fish swirls in the dim twilight water. mode flat: a flat fish shape on the seafloor with a large question mark pulsing above it.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "dp_map": {
+   "desc": "Deepest ocean: maps. mode trench (default): a sea chart with a small island and a long curved dark trench line running past it, a pin pulsing at its southern end. mode mapped: a grid over the seafloor where a little under a third of the squares fill in with color, with the big figure (field b). mode seen: the same grid, all grey, with one tiny glowing dot that is all we have seen.",
    "fields": {
     "bg": "bg",
     "chapter": "text",
@@ -3973,6 +4117,78 @@
    },
    "custom": true
   },
+  "sl_clock": {
+   "desc": "No sleep: the passing hours. Default: a big round clock whose hands race round, with the big figure for hours awake (field b) beside it. mode days: a window where the Sun and the Moon take turns crossing the sky over and over. mode calendar: a desk calendar whose pages flip one after another, with the big figure (field b).",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sl_brain": {
+   "desc": "No sleep: a calm, simple brain diagram. Default: the brain with small sparks of activity flickering across it. mode focus: a beam of attention from the brain toward a target that wobbles and keeps missing. mode wash: blue waves of fluid sweep through the brain from bottom to top, carrying small grey specks away. mode micro: the brain fades dark for a moment, then lights up again, like a blink. mode mood: a little grey storm cloud hovers over the brain and drifts. mode see: soft, ghostly shapes drift around the brain that are not really there.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sl_meter": {
+   "desc": "No sleep: simple meters. Default: a half-circle gauge whose needle swings, with the big figure (field b). mode bac: two tall bars side by side, a clock icon over the left one and a glass icon over the right one, both rising to the same height, with the big figure (field b). mode bars: a row of person icons, some of them highlighted, with the big figure (field b) or a label.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sl_road": {
+   "desc": "No sleep: a quiet road at night seen from behind a car. The road lines rush toward the viewer, the car drifts gently toward the edge line and back, and a yellow warning sign with a sleepy face glows at the roadside. Nothing crashes.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sl_body": {
+   "desc": "No sleep: a calm outline of a person (nothing frightening drawn) with one area highlighted. Default: the whole outline breathes slowly with a soft glow. mode heart: a red heart on the chest beats. mode sugar: a blood drop beside the figure fills up with small sugar cubes. mode shield: a shield in front of the figure flickers, with small germ dots bouncing toward it. mode temp: a thermometer beside the figure rises and falls with small flame-like marks for inflammation.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "sl_bed": {
+   "desc": "No sleep: a bedroom at night. mode sleep (default): a person asleep in bed under a blanket that rises and falls, with Z letters floating up and a soft moon in the window. mode wake: the person sits up in bed with wide eyes while a clock on the nightstand ticks. mode nod: a person sitting at a desk whose head slowly nods down and jerks back up.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
   "sd_ceiling": {
    "desc": "Smoke detector: a ceiling with a round alarm. mode calm: nothing happens but dust drifts; smoke: grey smoke rises and the alarm rings; toast: a toaster below puffs light smoke and the alarm rings.",
    "fields": {
@@ -4560,6 +4776,78 @@
   },
   "ts_clean": {
    "desc": "Cleaning and interference: a film, case, glove or stylus over the glass, or a cloth wiping smudges away.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_globe": {
+   "desc": "Tunnel through Earth: a cutaway Earth showing its layers (thin crust, thick orange mantle, yellow outer core, pale inner core). mode tunnel (default): a straight tunnel runs through the center and a small falling figure moves down through the center and up the other side, back and forth. mode layers: the layers glow one after another from the outside in. mode cut: the cutaway slice slowly turns with earthquake-wave lines bending through it. mode compare: a tiny red notch at the surface marks the deepest hole ever drilled next to the huge distance to the center.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_depth": {
+   "desc": "Tunnel through Earth: a stop on the way down. A tall depth gauge on the left with a marker sliding down it, and a wide window showing the layer the faller is passing, with the faller drifting down through it; field b is the big figure. mode crust (default): brown rock in bands with small stones drifting up past. mode mantle: thick orange rock that slowly swirls and oozes. mode outer: a glowing yellow liquid that ripples and flows. mode inner: a pale, glowing solid ball of metal that shimmers with heat.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_speed": {
+   "desc": "Tunnel through Earth: speed, time and the center. mode speed (default): a big speedometer whose needle swings up and down as the faller speeds up and slows; field b is the big figure. mode clock: a big stopwatch whose hand sweeps round; field b is the big time. mode float: a figure floating at the center with equal arrows pulling in every direction around it, gently turning.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_swing": {
+   "desc": "Tunnel through Earth: everyday comparisons. mode swing (default): a child on a playground swing rushing back and forth past the lowest point. mode yoyo: a ball rolling back and forth in a U-shaped track, rising to the same height on each side. mode drag: the same ball in the U-shaped track, each swing a little smaller until it rests at the bottom.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_drill": {
+   "desc": "Tunnel through Earth: real drilling. mode drill (default): a drilling tower on the surface with a long drill string pushing down into brown rock, the bit spinning at the bottom; field b is the big figure. mode hot: the drill bit glowing red deep underground while a thermometer beside it climbs and the rock around it sags and bends like soft plastic; field b is the big figure.",
+   "fields": {
+    "bg": "bg",
+    "chapter": "text",
+    "title": "lines",
+    "mode": "text",
+    "a": "text",
+    "b": "text"
+   },
+   "custom": true
+  },
+  "te_density": {
+   "desc": "Tunnel through Earth: how the planet is built. Default: side by side, a plain grey marble of one even material on the left and the layered Earth on the right, both turning. mode marble: only the even grey marble, big, with evenly spaced dots showing the same density everywhere. mode layered: only the layered Earth, big, with dots packed more tightly toward the dense core.",
    "fields": {
     "bg": "bg",
     "chapter": "text",

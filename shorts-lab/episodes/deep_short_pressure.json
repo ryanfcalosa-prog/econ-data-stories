@@ -1,0 +1,164 @@
+{
+ "title": "Ocean Pressure",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "The Deepest Ocean Feels Like 100 Elephants on Your Head #shorts",
+  "description": "Pressure at the Challenger Deep.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#ocean",
+   "#science"
+  ],
+  "tags": [
+   "challenger deep",
+   "mariana trench",
+   "deep sea",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "elephant",
+   "title": [
+    "100",
+    "ELEPHANTS"
+   ],
+   "narration": "At the deepest point in the ocean, the pressure feels like 100 elephants on your head.",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "UCL",
+   "title": [
+    "THE",
+    "COMPARISON"
+   ],
+   "mode": "elephants",
+   "narration": "That comparison comes from UCL, describing the bottom of the Mariana Trench, called the Challenger Deep.",
+   "source": "UCL Culture Online",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_press",
+   "chapter": "PSI",
+   "title": [
+    "IN",
+    "NUMBERS"
+   ],
+   "b": "15,750 psi",
+   "narration": "In numbers, UCL says it's about 15,750 pounds per square inch at the very bottom.",
+   "source": "UCL Culture Online",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_column",
+   "chapter": "TIMES",
+   "title": [
+    "1,000 TIMES",
+    "MORE"
+   ],
+   "b": "1,000\u00d7",
+   "narration": "Live Science says that's more than 1,000 times the air pressure at sea level.",
+   "source": "Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_press",
+   "chapter": "CUPS",
+   "title": [
+    "SHRINKING",
+    "CUPS"
+   ],
+   "mode": "cup",
+   "narration": "UCL describes cups sent to the bottom: the pressure makes them shrink before they come back.",
+   "source": "UCL Culture Online",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_life",
+   "chapter": "LIFE",
+   "title": [
+    "SOFT",
+    "SURVIVORS"
+   ],
+   "narration": "Yet snailfish live surprisingly deep, with soft bones and gooey, gelatinous bodies, WHOI says.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_life",
+   "chapter": "TMAO",
+   "title": [
+    "A SECRET",
+    "CHEMICAL"
+   ],
+   "mode": "crust",
+   "narration": "And a chemical called TMAO keeps water from being pushed into their proteins, WHOI adds.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "diving_mask",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So who has actually been all the way down there? The full video is below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "the pressure at the bottom of the deepest point in the ocean would feel like 100 adult elephants standing on your head!",
+   "scene": 2,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "Sometimes pressure is also measured in \u2018psi\u2019 (and in the deepest point in the ocean, it is 15,750 psi).",
+   "scene": 3,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "On the floor of the Challenger Deep, the pressure is more than 1,000 times the standard atmospheric pressure at sea level.",
+   "scene": 4,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "The pressure makes the cups shrink before they come back up to the surface!",
+   "scene": 5,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "To compensate, the fish adapted to life in the extreme deep with soft bones, a less dense skeleton, and a gooey, gelatinous substance that helps it stay buoyant.",
+   "scene": 6,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "TMAO keeps water from being pushed into the proteins.",
+   "scene": 7,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  }
+ ],
+ "music": "pluck"
+}

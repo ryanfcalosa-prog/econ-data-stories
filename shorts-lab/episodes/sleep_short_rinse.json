@@ -1,0 +1,182 @@
+{
+ "title": "Brain Rinse",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Your Brain May Rinse Itself While You Sleep #shorts",
+  "description": "What deep sleep does.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#sleep",
+   "#brain"
+  ],
+  "tags": [
+   "sleep deprivation",
+   "what happens without sleep",
+   "sleep science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "brain",
+   "title": [
+    "A BRAIN",
+    "RINSE"
+   ],
+   "narration": "While you sleep deeply, fluid may be rinsing waste out of your brain.",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THE STUDY",
+   "title": [
+    "THE",
+    "STUDY"
+   ],
+   "mode": "wash",
+   "narration": "Researchers at Boston University monitored brain activity during sleep, an NIH institute reports.",
+   "source": "NIH NIBIB",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_bed",
+   "chapter": "DEEP SLEEP",
+   "title": [
+    "DEEP",
+    "SLEEP"
+   ],
+   "narration": "In deep sleep, marked by slow rhythmic brain waves, fluid moved through the brain in waves.",
+   "source": "NIH NIBIB",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "WASTE",
+   "title": [
+    "WASHING",
+    "WASTE"
+   ],
+   "mode": "wash",
+   "narration": "They believe this could help rinse the brain, likely removing toxic waste that builds up by day.",
+   "source": "NIH NIBIB",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "BENEFITS",
+   "title": [
+    "SHARPER",
+    "MIND"
+   ],
+   "mode": "focus",
+   "narration": "The NHLBI adds that good sleep improves learning and problem-solving, and helps you pay attention.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "MICROSLEEP",
+   "title": [
+    "UP TO",
+    "30 SECONDS"
+   ],
+   "mode": "micro",
+   "narration": "Skip sleep, and Cleveland Clinic says microsleeps of up to 30 seconds can creep in.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "THREE DAYS",
+   "title": [
+    "NOT",
+    "REAL"
+   ],
+   "mode": "see",
+   "narration": "After about three days awake, it says, you might hallucinate, seeing or hearing things that aren't there.",
+   "source": "Cleveland Clinic",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "sleeping_face",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what else happens hour by hour without sleep? The full video is below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Researchers at Boston University simultaneously monitored neural activity",
+   "scene": 2,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "characterized by slow rhythmic waves of electrical activity",
+   "scene": 3,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "The researchers believe this movement of CSF could contribute to a rinsing of the brain",
+   "scene": 3,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "which is likely to remove toxic waste products that build up during the day",
+   "scene": 4,
+   "url": "https://www.nibib.nih.gov/news-events/newsroom/sleep-triggers-brain-fluid-refresh",
+   "source": "NIH NIBIB"
+  },
+  {
+   "claim": "Studies show that a good night\u2019s sleep improves learning and problem-solving skills.",
+   "scene": 5,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Sleep also helps you pay attention, make decisions, and be creative.",
+   "scene": 5,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "This involuntary phenomenon can last up to 30 seconds.",
+   "scene": 6,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "You might also start to hallucinate: to see or hear things that aren\u2019t there.",
+   "scene": 7,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  },
+  {
+   "claim": "What happens if you go 72 (or more) hours without sleep?",
+   "scene": 7,
+   "url": "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+   "source": "Cleveland Clinic"
+  }
+ ],
+ "music": "lofi"
+}

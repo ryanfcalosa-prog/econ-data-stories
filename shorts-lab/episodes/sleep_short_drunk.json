@@ -1,0 +1,178 @@
+{
+ "title": "Awake Like Drunk",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Awake 17 Hours Is Like a 0.05% Blood Alcohol Level #shorts",
+  "description": "A comparison from a CDC training course.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#sleep",
+   "#health"
+  ],
+  "tags": [
+   "sleep deprivation",
+   "what happens without sleep",
+   "sleep science",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "alarm_clock",
+   "title": [
+    "17 HOURS",
+    "AWAKE"
+   ],
+   "narration": "Being awake for 17 hours can affect you like a blood alcohol level of 0.05 percent.",
+   "bg": "living_room"
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "SOURCE",
+   "title": [
+    "A CDC",
+    "COURSE"
+   ],
+   "mode": "bac",
+   "b": "0.05%",
+   "narration": "That comparison comes from a CDC training course for nurses who work long shifts.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "24 HOURS",
+   "title": [
+    "ONE FULL",
+    "DAY"
+   ],
+   "mode": "bars",
+   "b": "0.10%",
+   "narration": "At 24 hours awake, it says the effect is like a blood alcohol level of 0.10 percent.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "THE LIMIT",
+   "title": [
+    "LEGAL",
+    "LIMIT"
+   ],
+   "b": "0.08%",
+   "narration": "That's above the US legal driving limit, which the course notes is 0.08 percent.",
+   "source": "CDC NIOSH training for nurses on shift work and long hours",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_road",
+   "chapter": "DRIVING",
+   "title": [
+    "LIKE DRUNK",
+    "DRIVING"
+   ],
+   "narration": "The NHLBI says sleep loss harms driving ability as much as being drunk, or more.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_brain",
+   "chapter": "MICROSLEEP",
+   "title": [
+    "MICRO",
+    "SLEEP"
+   ],
+   "mode": "micro",
+   "narration": "Part of the danger is microsleep: brief moments of sleep you can't control or even notice.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "sl_meter",
+   "chapter": "THE COST",
+   "title": [
+    "EVERY",
+    "YEAR"
+   ],
+   "b": "1,500",
+   "narration": "The NHLBI estimates driver sleepiness plays a part in about 100,000 crashes and 1,500 deaths a year.",
+   "source": "NHLBI: How sleep affects your health",
+   "bg": "living_room",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "sleeping_face",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what happens if you go days without sleep? The full video is below.",
+   "bg": "living_room"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "NIOSH Training for Nurses on Shift Work and Long Work Hours",
+   "scene": 2,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Being awake for 17 hours is similar to having a BAC of 0.05%.",
+   "scene": 2,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Being awake for 24 hours is similar to having a BAC of 0.10%.",
+   "scene": 3,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Note that the United States defines legal intoxication for purposes of driving as a BAC of 0.08% or greater.",
+   "scene": 4,
+   "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "source": "CDC NIOSH training for nurses on shift work and long hours"
+  },
+  {
+   "claim": "Yet studies show that sleep deficiency harms your driving ability as much or more than being drunk.",
+   "scene": 5,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "Microsleep refers to brief moments of sleep that happen when you\u2019re normally awake.",
+   "scene": 6,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "You can\u2019t control microsleep, and you might not be aware of it.",
+   "scene": 6,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  },
+  {
+   "claim": "It\u2019s estimated that driver sleepiness is a factor in about 100,000 car accidents each year, resulting in about 1,500 deaths.",
+   "scene": 7,
+   "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+   "source": "NHLBI: How sleep affects your health"
+  }
+ ],
+ "music": "lofi"
+}

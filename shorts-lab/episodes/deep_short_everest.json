@@ -1,0 +1,175 @@
+{
+ "title": "Everest Sinks",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Mount Everest Would Disappear in the Deepest Ocean Trench #shorts",
+  "description": "How deep the Challenger Deep goes.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#ocean",
+   "#science"
+  ],
+  "tags": [
+   "challenger deep",
+   "mariana trench",
+   "deep sea",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "mountain",
+   "title": [
+    "EVEREST",
+    "UNDERWATER"
+   ],
+   "narration": "If you put Mount Everest at the bottom of the deepest ocean trench, it would vanish underwater.",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "DEPTH",
+   "title": [
+    "THE",
+    "DEPTH"
+   ],
+   "b": "35,876 ft",
+   "narration": "NOAA says the Challenger Deep is about 35,876 feet deep, in the western Pacific.",
+   "source": "NOAA Ocean Service",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_column",
+   "chapter": "EVEREST",
+   "title": [
+    "STILL",
+    "UNDERWATER"
+   ],
+   "mode": "everest",
+   "narration": "Scientific American says Everest's peak would still sit around 7,000 feet below sea level.",
+   "source": "Scientific American",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "DARK",
+   "title": [
+    "NO",
+    "SUNLIGHT"
+   ],
+   "narration": "It's completely dark there. NOAA says sunlight does not penetrate below about 3,280 feet.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "COLD",
+   "title": [
+    "NEAR",
+    "FREEZING"
+   ],
+   "mode": "cold",
+   "narration": "And Scientific American says the water at the bottom is just above freezing, all the time.",
+   "source": "Scientific American",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "TRIESTE",
+   "title": [
+    "THE FIRST",
+    "DIVE"
+   ],
+   "narration": "The first people to reach it, back in 1960, rode down in a vessel called Trieste.",
+   "source": "Naval History and Heritage Command / Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "dp_map",
+   "chapter": "UNSEEN",
+   "title": [
+    "BARELY",
+    "SEEN"
+   ],
+   "mode": "seen",
+   "narration": "Still, NOAA says explorers have seen less than 0.001 percent of the deep seafloor.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "diving_mask",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what, if anything, actually lives that far down? The full video has the answer.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Challenger Deep is approximately 10,935 meters (35,876 feet) deep.",
+   "scene": 2,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "located beneath the western Pacific Ocean in the southern end of the Mariana Trench",
+   "scene": 2,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "its peak would still sit around 7,000 feet below sea level",
+   "scene": 3,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "Sunlight does not penetrate the eternal darkness below 1,000 meters (3,280 feet)",
+   "scene": 4,
+   "url": "https://oceanexplorer.noaa.gov/facts/light-distributed.html",
+   "source": "NOAA Ocean Exploration: light in the ocean"
+  },
+  {
+   "claim": "Temperatures are just above freezing, and everything is drowning in darkness.",
+   "scene": 5,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "On 23 January 1960, the auxiliary ocean tug USS Wandank (ATA-204) arrived at the dive location with Trieste in tow.",
+   "scene": 6,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "They became the first people to reach the deepest part of the ocean, at about 35,814 feet (10,916 m).",
+   "scene": 6,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "explorers have seen less than 0.001% of the deep ocean seafloor",
+   "scene": 7,
+   "url": "https://oceanexplorer.noaa.gov/facts/explored.html",
+   "source": "NOAA Ocean Exploration: how much has been explored"
+  }
+ ],
+ "music": "pluck"
+}

@@ -1,0 +1,1395 @@
+{
+ "title": "Deepest Point",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "The Deepest Point in the Ocean: How Dark, How Cold, How Crushing?",
+  "description": "Five questions about the Challenger Deep: how deep, how dark, how cold, how crushing, and who lives there. Then the 1960 Trieste dive, the dives since, and how little of the deep we have seen.",
+  "hashtags": [
+   "#ocean",
+   "#science",
+   "#deepsea"
+  ],
+  "tags": [
+   "challenger deep",
+   "mariana trench",
+   "deep sea",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "diving_mask",
+   "title": [
+    "THE DEEPEST",
+    "POINT"
+   ],
+   "narration": "Imagine sinking to the deepest point in the ocean. What would you find down there?",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "THE QUESTION",
+   "title": [
+    "CHALLENGER",
+    "DEEP"
+   ],
+   "b": "35,876 ft",
+   "narration": "It's called the Challenger Deep, and NOAA says it's about 35,876 feet down.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "THE QUESTION",
+   "title": [
+    "WHERE",
+    "IS IT?"
+   ],
+   "narration": "It lies beneath the western Pacific Ocean, at the southern end of the Mariana Trench.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "THE QUESTION",
+   "title": [
+    "FIVE",
+    "QUESTIONS"
+   ],
+   "narration": "We'll ask five simple questions: how deep, how dark, how cold, how crushing, and who lives there.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE QUESTION",
+   "title": [
+    "WHO",
+    "WENT"
+   ],
+   "narration": "Then we'll meet the few people who have actually made the trip, starting in 1960.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "THE QUESTION",
+   "title": [
+    "A REAL",
+    "PLACE"
+   ],
+   "mode": "zones",
+   "narration": "This is a real place, not a thought experiment, and people have actually been there.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "THE QUESTION",
+   "title": [
+    "WHO",
+    "WE ASKED"
+   ],
+   "narration": "Our facts come from ocean scientists, NOAA and the U.S. Navy, and estimates are flagged.",
+   "source": "NOAA Ocean Service / Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "THE QUESTION",
+   "title": [
+    "HOW MUCH",
+    "WE KNOW"
+   ],
+   "mode": "seen",
+   "narration": "And we'll end with how little of the deep ocean anyone has actually seen.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "DEEPER THAN",
+    "EVEREST"
+   ],
+   "b": "35,876 ft",
+   "narration": "Live Science gives the same figure: about 35,876 feet, deeper than Mount Everest is tall.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "STILL",
+    "UNDERWATER"
+   ],
+   "mode": "everest",
+   "narration": "Drop Everest in, and Scientific American says its peak would still sit about 7,000 feet underwater.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "A LONG",
+    "TRENCH"
+   ],
+   "a": "1,580 miles long",
+   "narration": "The Mariana Trench itself is about 1,580 miles long, according to Live Science.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "THE",
+    "AVERAGE"
+   ],
+   "mode": "average",
+   "b": "12,080 ft",
+   "narration": "Most of the ocean is far shallower. NOAA puts the average depth at about 12,080 feet.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "NOT EVEN",
+    "HALFWAY"
+   ],
+   "narration": "To picture it, NOAA's average ocean depth of 12,080 feet is not even halfway down.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "NEAR",
+    "GUAM"
+   ],
+   "narration": "NOAA says the trench lies southwest of Guam, a U.S. territorial island in the Pacific.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "ALMOST",
+    "7 MILES"
+   ],
+   "b": "~7 miles",
+   "narration": "In everyday terms, Scientific American says the trench is almost 7 miles deep, straight down.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "THE HADAL",
+    "ZONE"
+   ],
+   "mode": "zones",
+   "narration": "Ocean scientists at WHOI call the region from 6,000 to 11,000 meters deep the hadal zone.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "ONLY IN",
+    "TRENCHES"
+   ],
+   "narration": "These hadal depths, WHOI notes, occur only in ocean trenches found across the world.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "TALLER THAN",
+    "MOUNTAINS"
+   ],
+   "mode": "everest",
+   "narration": "That's deeper than any mountain on land is tall, Live Science notes, including Everest.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW DEEP?",
+   "title": [
+    "SINK IN",
+    "STAGES"
+   ],
+   "narration": "Light, temperature and pressure all change as you go down, so let's sink in stages.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DARK?",
+   "title": [
+    "HOW",
+    "DARK?"
+   ],
+   "narration": "Now, how dark is it? WHOI says sunlight only reaches about 656 feet down.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DARK?",
+   "title": [
+    "THE SUNLIT",
+    "ZONE"
+   ],
+   "mode": "zones",
+   "narration": "NOAA calls that top 656 feet the euphotic zone, the part with enough sunlight.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "HOW DARK?",
+   "title": [
+    "TWILIGHT",
+    "ZONE"
+   ],
+   "mode": "school",
+   "narration": "Below comes the twilight zone, 200 to 1,000 meters down, just beyond the reach of sunlight.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DARK?",
+   "title": [
+    "FULL OF",
+    "FISH"
+   ],
+   "mode": "zones",
+   "narration": "WHOI says that twilight zone may hold more fish by weight than the rest of the ocean.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DARK?",
+   "title": [
+    "ETERNAL",
+    "DARK"
+   ],
+   "narration": "Below about 3,280 feet, NOAA says, sunlight does not penetrate at all. It's eternal darkness.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DARK?",
+   "title": [
+    "LIVING",
+    "LIGHT"
+   ],
+   "mode": "glow",
+   "narration": "The only light down there, NOAA says, is made by living things themselves.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DARK?",
+   "title": [
+    "MIDNIGHT",
+    "ZONE"
+   ],
+   "mode": "zones",
+   "narration": "WHOI says the midnight zone stretches to about 13,100 feet, and it's in perpetual darkness.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DARK?",
+   "title": [
+    "GLOWING",
+    "ANIMALS"
+   ],
+   "mode": "glow",
+   "narration": "Many deep animals make their own light, the only light that exists at those depths.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW DARK?",
+   "title": [
+    "THE",
+    "ABYSS"
+   ],
+   "mode": "average",
+   "narration": "WHOI says the abyssal zone runs from 3,000 to 6,500 meters, where sunlight doesn't penetrate.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW DARK?",
+   "title": [
+    "NO",
+    "SUNLIGHT"
+   ],
+   "narration": "So at the Challenger Deep, almost 7 miles down, there is no sunlight at all.",
+   "source": "NOAA Ocean Exploration: light in the ocean / Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "HOW DARK?",
+   "title": [
+    "LIFE",
+    "UP TOP"
+   ],
+   "narration": "Scientific American says most ocean life lives above a depth of about 660 feet.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW COLD?",
+   "title": [
+    "HOW",
+    "COLD?"
+   ],
+   "mode": "cold",
+   "narration": "Next, how cold? Scientific American says temperatures down there are just above freezing.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW COLD?",
+   "title": [
+    "COLDER",
+    "DOWN"
+   ],
+   "mode": "zones",
+   "narration": "WHOI says ocean temperatures fall toward about 4 degrees Celsius as you go deeper and deeper.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW COLD?",
+   "title": [
+    "COLD AND",
+    "DARK"
+   ],
+   "mode": "cold",
+   "narration": "So the deepest water is cold and completely dark, with no sunrise ever reaching it.",
+   "source": "Scientific American / NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "HOW COLD?",
+   "title": [
+    "HARD TO",
+    "EXPLORE"
+   ],
+   "mode": "modern",
+   "narration": "Cold water, no light and huge pressure make the deep one of the hardest places to explore.",
+   "source": "Scientific American / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "HOW",
+    "CRUSHING?"
+   ],
+   "b": "15,750 psi",
+   "narration": "Now the big one, pressure. UCL says the deepest point reaches 15,750 pounds per square inch.",
+   "source": "UCL Culture Online",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "100",
+    "ELEPHANTS"
+   ],
+   "mode": "elephants",
+   "narration": "UCL compares the feeling to 100 adult elephants standing on your head at once.",
+   "source": "UCL Culture Online",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "1,000 TIMES",
+    "MORE"
+   ],
+   "b": "1,000\u00d7",
+   "narration": "Live Science says that's more than 1,000 times the air pressure at sea level.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "SHRINKING",
+    "CUPS"
+   ],
+   "mode": "cup",
+   "narration": "UCL describes cups sent to the bottom: the pressure makes them shrink before coming back up.",
+   "source": "UCL Culture Online",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "RISING",
+    "STEADILY"
+   ],
+   "mode": "zones",
+   "narration": "WHOI notes the pressure rises steadily all the way down to the seafloor.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "IN",
+    "BARS"
+   ],
+   "b": "1,086 bars",
+   "narration": "In scientific units, UCL says the bottom of the trench has 1,086 bars of pressure.",
+   "source": "UCL Culture Online",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "1,100",
+    "TIMES"
+   ],
+   "narration": "WHOI's snailfish article puts the hadal pressure at 1,100 times greater than the atmosphere.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "HOW CRUSHING?",
+   "title": [
+    "ROUGHLY",
+    "SPEAKING"
+   ],
+   "mode": "elephants",
+   "narration": "Sources round it differently, from about 1,000 to 1,100 times the pressure at sea level.",
+   "source": "Live Science / WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "ANYONE",
+    "HOME?"
+   ],
+   "narration": "So can anything live with that much pressure? Surprisingly, yes, at least partway down.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "DEEPEST",
+    "FISH"
+   ],
+   "mode": "zones",
+   "b": "8,336 m",
+   "narration": "A University of Western Australia team filmed a snailfish at a record 8,336 meters deep.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "ANOTHER",
+    "TRENCH"
+   ],
+   "a": "Izu-Ogasawara Trench",
+   "narration": "It was in the Izu-Ogasawara Trench, south of Japan, not in the Mariana Trench.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "THE",
+    "EXPEDITION"
+   ],
+   "narration": "The expedition was led by UWA Professor Alan Jamieson, its chief scientist, the university says.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "FIRST",
+    "CATCH"
+   ],
+   "mode": "crust",
+   "narration": "The team also caught snailfish below 8,000 meters, the first fish ever collected from that deep.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "SOFT AND",
+    "GOOEY"
+   ],
+   "narration": "WHOI says snailfish cope with soft bones, a less dense skeleton, and a gooey, gelatinous body.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "A HELPFUL",
+    "CHEMICAL"
+   ],
+   "a": "TMAO",
+   "narration": "A chemical called TMAO helps too. It keeps water from being pushed into their proteins.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "PEN",
+    "SIZED"
+   ],
+   "narration": "Biologist Mackenzie Gerringer, quoted by WHOI, studies these fish. Each is about the size of a pen.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "DINNER",
+    "TIME"
+   ],
+   "mode": "crust",
+   "narration": "They feed on crustaceans, WHOI says, an abundant food source in deep-sea trenches.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "FRAGILE",
+    "BUT TOUGH"
+   ],
+   "narration": "Their translucent skin and delicate frame look fragile, yet they live where we never could.",
+   "source": "WHOI Oceanus: snailfish",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "A FISH",
+    "LIMIT"
+   ],
+   "b": "27,000 ft",
+   "narration": "The Navy notes that fish aren't believed to be able to live below about 27,000 feet.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "WHO LIVES THERE?",
+   "title": [
+    "A",
+    "FLATFISH?"
+   ],
+   "mode": "flat",
+   "narration": "That's why the very first dive's report of a flatfish at the bottom caused a scientific controversy.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "THE FIRST",
+    "DIVE"
+   ],
+   "narration": "That first dive happened on January 23, 1960, in a vessel called Trieste.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "TOWED",
+    "OUT"
+   ],
+   "narration": "The Navy says the ocean tug USS Wandank arrived at the dive location with Trieste in tow.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "DON",
+    "WALSH"
+   ],
+   "narration": "The Navy says the officer in charge of Trieste for the deep dive was Lieutenant Don Walsh.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "JACQUES",
+    "PICCARD"
+   ],
+   "mode": "float",
+   "narration": "The pilot was Swiss engineer Jacques Piccard, son of the vessel's designer, the Navy says.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "A GAS-FILLED",
+    "FLOAT"
+   ],
+   "narration": "Trieste floated with 22,000 gallons of aviation gasoline in its hull, according to the Navy.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "GOING",
+    "DOWN"
+   ],
+   "narration": "The descent took four hours and 47 minutes, the Navy says, reaching the bottom at 35,797 feet.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "A CRACKED",
+    "WINDOW"
+   ],
+   "mode": "window",
+   "narration": "On the dive, the Navy says, a viewing port in Trieste's entrance tube had cracked.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "A CLOUD",
+    "OF SILT"
+   ],
+   "mode": "silt",
+   "narration": "At the bottom, a cloud of stirred-up sediment ended their view after about 20 minutes.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "BACK",
+    "UP"
+   ],
+   "narration": "Then they dropped iron ballast and rose. The ascent took three hours and 15 minutes.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "THE",
+    "FIRST"
+   ],
+   "b": "35,814 ft",
+   "narration": "Live Science puts their depth at about 35,814 feet, the first people to reach the deepest point.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "THE FIRST DIVE",
+   "title": [
+    "WHAT DID",
+    "THEY SEE?"
+   ],
+   "mode": "flat",
+   "narration": "And their flatfish? Since fish aren't thought to live that deep, scientists questioned what they saw.",
+   "source": "Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "JAMES",
+    "CAMERON"
+   ],
+   "mode": "modern",
+   "narration": "Decades later, filmmaker James Cameron dove 35,787 feet in the Deepsea Challenger submersible.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "CLOSE TO",
+    "THE BOTTOM"
+   ],
+   "mode": "zones",
+   "narration": "Cameron's dive, at 35,787 feet, came within a short distance of the 1960 depth.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "THE",
+    "RECORD"
+   ],
+   "narration": "Then explorer and businessman Victor Vescovo made the deepest dive on record, at 35,853 feet.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "SAME",
+    "PRESSURE"
+   ],
+   "mode": "modern",
+   "narration": "Every crewed dive has to survive the same crushing pressure waiting at the bottom.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "ALMOST",
+    "ALL THE WAY"
+   ],
+   "b": "35,853 ft",
+   "narration": "So the record dive reached 35,853 feet, just shy of NOAA's figure for the full depth.",
+   "source": "Live Science / NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "UNDER",
+    "PRESSURE"
+   ],
+   "mode": "elephants",
+   "narration": "Each of these dives faced pressure more than 1,000 times that at sea level.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "WHO CAME NEXT",
+   "title": [
+    "NUMBERS",
+    "DIFFER"
+   ],
+   "mode": "zones",
+   "narration": "Notice the depth figures differ slightly between sources: 35,797, 35,814 and 35,876 feet.",
+   "source": "Naval History and Heritage Command / Live Science / NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "BARELY",
+    "SEEN"
+   ],
+   "mode": "seen",
+   "narration": "Here's the humbling part. NOAA says explorers have seen less than 0.001 percent of the deep seafloor.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "A VAST",
+    "TRENCH"
+   ],
+   "narration": "Even the trench itself, about 1,580 miles long, has barely been seen up close.",
+   "source": "Live Science / NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "MAPPED",
+    "SO FAR"
+   ],
+   "mode": "mapped",
+   "b": "28.7%",
+   "narration": "As of April 2026, NOAA says 28.7 percent of the global seafloor had been mapped in detail.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "STILL",
+    "UNKNOWN"
+   ],
+   "mode": "glow",
+   "narration": "NOAA puts it simply: a very large majority of the ocean remains to be explored.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "MOSTLY",
+    "DEEP"
+   ],
+   "mode": "average",
+   "narration": "Remember, NOAA's average ocean depth is about 12,080 feet, so most of the ocean is deep.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "BELOW THE",
+    "LIGHT"
+   ],
+   "narration": "Much of that deep water lies in the abyssal zone, below the reach of sunlight.",
+   "source": "Woods Hole Oceanographic Institution",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "A HIDDEN",
+    "WORLD"
+   ],
+   "mode": "school",
+   "narration": "So the deepest point is just one corner of a vast, mostly unseen world.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "HOW MUCH WE HAVE SEEN",
+   "title": [
+    "BIT BY",
+    "BIT"
+   ],
+   "mode": "mapped",
+   "narration": "Every new dive and every new map adds a little to what we know about the deep.",
+   "source": "NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "dp_column",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE",
+    "ANSWER"
+   ],
+   "b": "35,876 ft",
+   "narration": "So what's at the deepest point? About 35,876 feet of water above you, NOAA says.",
+   "source": "NOAA Ocean Service",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "THE ANSWER",
+   "title": [
+    "TOTAL",
+    "DARK"
+   ],
+   "narration": "Sunlight stops long before you get there, so it's completely dark except for living light.",
+   "source": "NOAA Ocean Exploration: light in the ocean",
+   "bg": "space"
+  },
+  {
+   "template": "dp_dark",
+   "chapter": "THE ANSWER",
+   "title": [
+    "NEAR",
+    "FREEZING"
+   ],
+   "mode": "cold",
+   "narration": "The water there is just above freezing, according to Scientific American's account of the trench.",
+   "source": "Scientific American",
+   "bg": "space"
+  },
+  {
+   "template": "dp_press",
+   "chapter": "THE ANSWER",
+   "title": [
+    "CRUSHING",
+    "WEIGHT"
+   ],
+   "mode": "elephants",
+   "narration": "The pressure feels like 100 elephants on your head, UCL says, over 15,750 pounds per square inch.",
+   "source": "UCL Culture Online",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "THE ANSWER",
+   "title": [
+    "LIFE",
+    "NEARBY"
+   ],
+   "narration": "Snailfish reach about 8,336 meters, but fish probably can't live at the very bottom.",
+   "source": "University of Western Australia / Naval History and Heritage Command",
+   "bg": "space"
+  },
+  {
+   "template": "dp_life",
+   "chapter": "THE ANSWER",
+   "title": [
+    "DEEPEST",
+    "CATCH"
+   ],
+   "mode": "crust",
+   "narration": "And the deepest fish ever caught came from below 8,000 meters, UWA reports.",
+   "source": "University of Western Australia",
+   "bg": "space"
+  },
+  {
+   "template": "dp_sub",
+   "chapter": "THE ANSWER",
+   "title": [
+    "A FEW",
+    "VISITORS"
+   ],
+   "mode": "modern",
+   "narration": "Only a few crewed dives, starting with Trieste in 1960, have ever reached the bottom.",
+   "source": "Naval History and Heritage Command / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "dp_map",
+   "chapter": "THE ANSWER",
+   "title": [
+    "STILL",
+    "A MYSTERY"
+   ],
+   "mode": "seen",
+   "narration": "Nearly 7 miles of dark, cold water, and most of the deep still unseen.",
+   "source": "Scientific American / NOAA Ocean Exploration: how much has been explored",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "diving_mask",
+   "title": [
+    "WOULD YOU",
+    "GO?"
+   ],
+   "narration": "One for you: would you ever ride down to the deepest point in the ocean? Comment below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Challenger Deep is approximately 10,935 meters (35,876 feet) deep.",
+   "scene": 2,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "located beneath the western Pacific Ocean in the southern end of the Mariana Trench",
+   "scene": 3,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "On 23 January 1960, the auxiliary ocean tug USS Wandank (ATA-204) arrived at the dive location with Trieste in tow.",
+   "scene": 5,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "They became the first people to reach the deepest part of the ocean, at about 35,814 feet (10,916 m).",
+   "scene": 6,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "explorers have seen less than 0.001% of the deep ocean seafloor",
+   "scene": 8,
+   "url": "https://oceanexplorer.noaa.gov/facts/explored.html",
+   "source": "NOAA Ocean Exploration: how much has been explored"
+  },
+  {
+   "claim": "The bottom of the Mariana Trench is about 35,876 feet (10,935 meters) deep, making it deeper than Mount Everest is tall.",
+   "scene": 9,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "its peak would still sit around 7,000 feet below sea level",
+   "scene": 10,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "The Mariana Trench is about 1,580 miles (2,550 kilometers) long",
+   "scene": 11,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "The average depth of the ocean is about 3,682 meters (12,080 feet).",
+   "scene": 12,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "runs several hundred kilometers southwest of the U.S. territorial island of Guam",
+   "scene": 14,
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+   "source": "NOAA Ocean Service"
+  },
+  {
+   "claim": "almost 7 miles (or just under 36,201 feet)",
+   "scene": 15,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "The region extending from 6,000 to 11,000 meters is called the hadal, or hadalpelagic, zone",
+   "scene": 16,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "They occur only in trenches across the world.",
+   "scene": 17,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "pressure rises steadily all the way to the seafloor",
+   "scene": 19,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "Because water strongly absorbs light, sunlight penetrates only to depths of about 200 meters (656 feet).",
+   "scene": 20,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "The upper 200 meters (656 feet) of the ocean is called the euphotic zone.",
+   "scene": 21,
+   "url": "https://oceanexplorer.noaa.gov/facts/light-distributed.html",
+   "source": "NOAA Ocean Exploration: light in the ocean"
+  },
+  {
+   "claim": "It lies 200 to 1,000 meters below the ocean surface, just beyond the reach of sunlight.",
+   "scene": 22,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "Scientists estimate the twilight zone may contain more fish biomass than all the rest of the ocean combined.",
+   "scene": 23,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "Sunlight does not penetrate the eternal darkness below 1,000 meters (3,280 feet)",
+   "scene": 24,
+   "url": "https://oceanexplorer.noaa.gov/facts/light-distributed.html",
+   "source": "NOAA Ocean Exploration: light in the ocean"
+  },
+  {
+   "claim": "The only light available at these depths is generated by organisms.",
+   "scene": 25,
+   "url": "https://oceanexplorer.noaa.gov/facts/light-distributed.html",
+   "source": "NOAA Ocean Exploration: light in the ocean"
+  },
+  {
+   "claim": "The midnight zone, or bathypelagic, extends to about 4,000 meters (about 13,100 feet)",
+   "scene": 26,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "is in perpetual darkness",
+   "scene": 26,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "from 3,000 to 6,500 meters (9,842 to 21,325 feet) depth, where sunlight doesn\u2019t penetrate",
+   "scene": 28,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "most ocean life lives above a depth of 660 feet",
+   "scene": 30,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "Temperatures are just above freezing, and everything is drowning in darkness.",
+   "scene": 31,
+   "url": "https://www.scientificamerican.com/article/the-mariana-trench-is-7-miles-deep-whats-down-there/",
+   "source": "Scientific American"
+  },
+  {
+   "claim": "temperatures fall toward 4\u00b0C",
+   "scene": 32,
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/",
+   "source": "Woods Hole Oceanographic Institution"
+  },
+  {
+   "claim": "On the floor of the Challenger Deep, the pressure is more than 1,000 times the standard atmospheric pressure at sea level.",
+   "scene": 34,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Sometimes pressure is also measured in \u2018psi\u2019 (and in the deepest point in the ocean, it is 15,750 psi).",
+   "scene": 35,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "the pressure at the bottom of the deepest point in the ocean would feel like 100 adult elephants standing on your head!",
+   "scene": 36,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "The pressure makes the cups shrink before they come back up to the surface!",
+   "scene": 38,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "the bottom of the Mariana Trench has 1,086 bars of pressure.",
+   "scene": 40,
+   "url": "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean",
+   "source": "UCL Culture Online"
+  },
+  {
+   "claim": "the pressure is 1,100 times greater than that of the atmosphere",
+   "scene": 41,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "the unknown snailfish species of the genus Pseudoliparis, at a depth of 8,336m.",
+   "scene": 43,
+   "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+   "source": "University of Western Australia"
+  },
+  {
+   "claim": "In the Izu-Ogasawara Trench, south of Japan",
+   "scene": 45,
+   "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+   "source": "University of Western Australia"
+  },
+  {
+   "claim": "UWA Professor Alan Jamieson",
+   "scene": 46,
+   "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+   "source": "University of Western Australia"
+  },
+  {
+   "claim": "chief scientist of the expedition",
+   "scene": 46,
+   "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+   "source": "University of Western Australia"
+  },
+  {
+   "claim": "These snailfish, Pseudoliparis belyaevi, were the first fish to be collected from depths greater than 8,000m",
+   "scene": 47,
+   "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish",
+   "source": "University of Western Australia"
+  },
+  {
+   "claim": "To compensate, the fish adapted to life in the extreme deep with soft bones, a less dense skeleton, and a gooey, gelatinous substance that helps it stay buoyant.",
+   "scene": 48,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "TMAO keeps water from being pushed into the proteins.",
+   "scene": 49,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "an associate professor of biology at the State University of New York",
+   "scene": 50,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "Soft bones. Translucent skin. Delicate frame. All in a body about the size of a pen.",
+   "scene": 50,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "well adapted for feasting on crustaceans\u2014an abundant food source in deep-sea trenches",
+   "scene": 51,
+   "url": "https://www.whoi.edu/oceanus/feature/squishy-survivor-snailfish-hadal-zone/",
+   "source": "WHOI Oceanus: snailfish"
+  },
+  {
+   "claim": "as fish aren\u2019t believed to be able to live below 27,000 feet of depth",
+   "scene": 53,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "their report of a type of \u2018flatfish\u2019 provoked scientific controversy",
+   "scene": 54,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "The crew of Trieste for the deep dive was the officer-in-charge, Lieutenant Don Walsh,",
+   "scene": 57,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "the pilot, Swiss engineer Jacques Piccard, son of Trieste\u2019s designer",
+   "scene": 58,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "Most of its hull held 22,000 gallons of aviation gasoline for buoyancy.",
+   "scene": 59,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "The descent took four hours and 47 minutes and reached the bottom at 35,797 feet.",
+   "scene": 60,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "the viewing port in the entrance/exit tube had cracked",
+   "scene": 61,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "after 20 minutes, the cloud of sediment raised by the submersible precluded any further observation",
+   "scene": 62,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "After dropping the iron ballast, the ascent took three hours and 15 minutes.",
+   "scene": 63,
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "claim": "filmmaker James Cameron dove 35,787 feet (10,908 m) in the Deepsea Challenger submersible vessel",
+   "scene": 66,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "explorer and businessman Victor Vescovo made the deepest dive on record, at 35,853 feet (10,927 m)",
+   "scene": 68,
+   "url": "https://www.livescience.com/how-deep-is-the-mariana-trench",
+   "source": "Live Science"
+  },
+  {
+   "claim": "As of April 2026, 28.7% of the global seafloor had been mapped",
+   "scene": 75,
+   "url": "https://oceanexplorer.noaa.gov/facts/explored.html",
+   "source": "NOAA Ocean Exploration: how much has been explored"
+  },
+  {
+   "claim": "a very large majority of the ocean remains to be explored.",
+   "scene": 76,
+   "url": "https://oceanexplorer.noaa.gov/facts/explored.html",
+   "source": "NOAA Ocean Exploration: how much has been explored"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "pluck"
+}

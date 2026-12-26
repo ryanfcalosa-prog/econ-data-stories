@@ -1,0 +1,174 @@
+{
+ "title": "12.8 Seconds",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "NASA Says You Would Have 12.8 Seconds Inside a Black Hole #shorts",
+  "description": "NASA\u2019s black hole fall simulation.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#space",
+   "#science"
+  ],
+  "tags": [
+   "black hole",
+   "spaghettification",
+   "nasa",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "spaghetti",
+   "title": [
+    "12.8",
+    "SECONDS"
+   ],
+   "narration": "Fall into a giant black hole, and NASA says you'd have 12.8 seconds after crossing the edge.",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "NASA",
+   "title": [
+    "THE",
+    "SIMULATION"
+   ],
+   "mode": "computer",
+   "narration": "That number comes from a NASA supercomputer simulation that sent a camera falling into a black hole.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "MASS",
+   "title": [
+    "THE",
+    "GIANT"
+   ],
+   "mode": "mass",
+   "b": "4.3 million suns",
+   "narration": "The black hole in the simulation matches the giant at the center of our galaxy.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "FALL",
+   "title": [
+    "3 HOURS",
+    "DOWN"
+   ],
+   "mode": "countdown",
+   "b": "~3 hours",
+   "narration": "From its starting point, the camera takes about 3 hours to fall to the event horizon.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "EDGE",
+   "title": [
+    "IN ONE",
+    "PIECE"
+   ],
+   "mode": "safe",
+   "narration": "In a giant like this, Astronomy magazine says you wouldn't be spaghettified at the horizon.",
+   "source": "Astronomy magazine",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "INSIDE",
+   "title": [
+    "NOT FAR",
+    "TO GO"
+   ],
+   "mode": "horizon",
+   "b": "79,500 miles",
+   "narration": "But once inside, NASA says, there are only 79,500 miles left to the singularity.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "NOODLES",
+   "title": [
+    "LIKE",
+    "NOODLES"
+   ],
+   "mode": "stretch",
+   "narration": "Then infalling objects stretch out like noodles. Scientists call it spaghettification, and it's quick.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "rocket",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what would your friend see, watching from far away? The full video has the answer.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "used the Discover supercomputer at the NASA Center for Climate Simulation",
+   "scene": 2,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "Once the camera crosses the horizon, its destruction by spaghettification is just 12.8 seconds away.",
+   "scene": 2,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "with 4.3 million times the mass of our Sun, equivalent to the monster located at the center of our Milky Way galaxy",
+   "scene": 3,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "the camera takes about 3 hours to fall to the event horizon",
+   "scene": 4,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "Even though a human falling into a supermassive black hole wouldn\u2019t be spaghettified",
+   "scene": 5,
+   "url": "https://www.astronomy.com/science/ask-astro-why-are-small-black-holes-more-dangerous-than-big-ones/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "only 79,500 miles (128,000 kilometers) to the singularity",
+   "scene": 6,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "Infalling objects stretch out like noodles",
+   "scene": 7,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  }
+ ],
+ "music": "mystery"
+}

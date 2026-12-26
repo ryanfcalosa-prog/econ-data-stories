@@ -1,0 +1,172 @@
+{
+ "title": "Fall Time",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Falling Through the Earth Takes 38 Minutes, Not 42 #shorts",
+  "description": "Why the textbook answer changed.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#physics",
+   "#whatif"
+  ],
+  "tags": [
+   "tunnel through the earth",
+   "fall through earth",
+   "thought experiment",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "stopwatch",
+   "title": [
+    "HOW",
+    "LONG?"
+   ],
+   "narration": "If you jumped into a hole through the Earth, how long would the fall take?",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "OLD ANSWER",
+   "title": [
+    "THE OLD",
+    "ANSWER"
+   ],
+   "mode": "clock",
+   "b": "42 min",
+   "narration": "For decades, the textbook answer was about 42 minutes, according to Live Science's report.",
+   "source": "Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_density",
+   "chapter": "MARBLE",
+   "title": [
+    "LIKE A",
+    "MARBLE"
+   ],
+   "mode": "marble",
+   "narration": "That number assumed the Earth was uniform in density throughout, like a giant marble.",
+   "source": "Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_density",
+   "chapter": "LAYERS",
+   "title": [
+    "REAL",
+    "LAYERS"
+   ],
+   "mode": "layered",
+   "narration": "Physicist Alexander Klotz at McGill University redid it using Earth's real layers, measured from seismic data.",
+   "source": "Live Science / Phys.org (2015-03)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_speed",
+   "chapter": "NEW ANSWER",
+   "title": [
+    "THE NEW",
+    "ANSWER"
+   ],
+   "mode": "clock",
+   "b": "38 min",
+   "narration": "His answer: about 38 minutes and 11 seconds, around 4 minutes faster than thought.",
+   "source": "Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_speed",
+   "chapter": "SPEED",
+   "title": [
+    "TOP",
+    "SPEED"
+   ],
+   "b": "17,895 mph",
+   "narration": "Along the way, Live Science says you'd reach speeds of over 17,895 miles per hour.",
+   "source": "Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_globe",
+   "chapter": "AIR",
+   "title": [
+    "WITH",
+    "AIR"
+   ],
+   "narration": "With air, one study found 1.8 years just to reach the center, Science News reports.",
+   "source": "Science News",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "hole",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what happens when you reach the very center of the Earth? The full video is below.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "was about 42 minutes and 12 seconds",
+   "scene": 2,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "assumed the planet was uniform in density throughout like a marble",
+   "scene": 3,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Alexander Klotz at McGill University in Montreal",
+   "scene": 4,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "This paper examines the gravity tunnel using the internal structure of Earth as ascertained from seismic data.",
+   "scene": 4,
+   "url": "https://phys.org/news/2015-03-fall-hole-earth.amp",
+   "source": "Phys.org (2015-03)"
+  },
+  {
+   "claim": "Klotz finds the fall would take only about 38 minutes and 11 seconds, about 4 minutes faster than thought.",
+   "scene": 5,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "speeds over 8 kilometers per second (17,895 mph)",
+   "scene": 6,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "The scientists calculated that it would take you a whopping 1.8 years to get to Earth\u2019s center under such conditions.",
+   "scene": 7,
+   "url": "https://www.sciencenews.org/article/falling-through-earth-would-be-drag",
+   "source": "Science News"
+  }
+ ],
+ "music": "pulse"
+}

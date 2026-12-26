@@ -1,0 +1,1440 @@
+{
+ "title": "Into a Black Hole",
+ "format": "long",
+ "faces": false,
+ "youtube": {
+  "title": "What If You Fell Into a Black Hole? What You Feel vs What Your Friend Sees",
+  "description": "A thought experiment built on NASA\u2019s supercomputer simulation: fall into a giant black hole like the one at the center of our galaxy, while a friend watches from far away. What black holes are, how big they get, how we photograph them, why small ones are worse, and why your friend never sees you cross.",
+  "hashtags": [
+   "#space",
+   "#science",
+   "#blackhole"
+  ],
+  "tags": [
+   "black hole",
+   "spaghettification",
+   "nasa",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "rocket",
+   "title": [
+    "INTO A",
+    "BLACK HOLE"
+   ],
+   "narration": "Imagine falling into a black hole. What would you feel, and what would anyone else see?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE SETUP",
+   "title": [
+    "TWO",
+    "VIEWPOINTS"
+   ],
+   "narration": "Here's the plan: you fall in, while a friend watches safely from very far away.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "THE SETUP",
+   "title": [
+    "STEP BY",
+    "STEP"
+   ],
+   "narration": "At every step, we'll compare what you experience with what your far-away friend sees.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE SETUP",
+   "title": [
+    "A THOUGHT",
+    "EXPERIMENT"
+   ],
+   "narration": "This is a thought experiment. Nobody has fallen into a black hole and reported back.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "THE SETUP",
+   "title": [
+    "NASA",
+    "SIMULATION"
+   ],
+   "mode": "computer",
+   "narration": "Our guide is a NASA supercomputer simulation that sent a virtual camera falling into one.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "THE SETUP",
+   "title": [
+    "THE",
+    "ASSUMPTION"
+   ],
+   "mode": "mass",
+   "b": "4.3 million suns",
+   "narration": "The assumption: a giant black hole, as heavy as the one at the center of our galaxy.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE SETUP",
+   "title": [
+    "SMALL IS",
+    "DIFFERENT"
+   ],
+   "mode": "stretch",
+   "narration": "A small black hole would be very different, and much more violent. We'll see why.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE SETUP",
+   "title": [
+    "WHO",
+    "WE ASKED"
+   ],
+   "mode": "horizon",
+   "narration": "Our facts come from NASA, the National Science Foundation and astronomy writers, and estimates are flagged.",
+   "source": "NASA: black hole visualization / U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "WHAT IS",
+    "IT?"
+   ],
+   "mode": "photon",
+   "narration": "First, what is a black hole? NASA says gravity there is so strong light cannot escape.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "NOTHING",
+    "ESCAPES"
+   ],
+   "mode": "escape",
+   "narration": "Nothing, not even light, can get back out once it falls past a certain boundary.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "NOT REALLY",
+    "A HOLE"
+   ],
+   "narration": "Despite the name, NASA says these objects aren't really holes in space at all.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "PACKED",
+    "TIGHT"
+   ],
+   "mode": "sun",
+   "a": "packed tight",
+   "narration": "They're huge amounts of matter packed into very tiny spaces, according to NASA.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "ATOM-SIZED",
+    "BUT HEAVY"
+   ],
+   "a": "tiny but heavy",
+   "narration": "NASA describes black holes as small as a single atom, with the mass of a large mountain.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "SQUEEZE THE",
+    "EARTH"
+   ],
+   "b": "9 mm",
+   "narration": "Squeeze Earth's mass into a ball with a radius of 9 millimeters, and light couldn't escape.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "SQUEEZE THE",
+    "SUN"
+   ],
+   "mode": "sun",
+   "b": "3 km",
+   "narration": "The Sun would have to be squeezed into a ball with a radius of about 3 kilometers.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "ESCAPE",
+    "SPEED"
+   ],
+   "mode": "escape",
+   "a": "11.2 km per second",
+   "narration": "For comparison, a rocket must reach about 11.2 kilometers per second just to escape Earth's gravity.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "THE EVENT",
+    "HORIZON"
+   ],
+   "mode": "horizon",
+   "narration": "The boundary is called the event horizon, the point of no return, NASA's Imagine site says.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "NO",
+    "SURFACE"
+   ],
+   "mode": "safe",
+   "narration": "NASA says the event horizon isn't a surface like Earth's. There's nothing solid to land on.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "THE",
+    "SINGULARITY"
+   ],
+   "mode": "photon",
+   "narration": "At the very center sits what scientists call the singularity, a point that's vanishingly small.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHAT IS IT?",
+   "title": [
+    "INFINITE",
+    "DENSITY"
+   ],
+   "a": "infinite density",
+   "narration": "NASA's Imagine site says that tiny central point has, in effect, an infinite density.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "DIFFERENT",
+    "SIZES"
+   ],
+   "narration": "Black holes come in very different sizes. The smaller kind forms from dying stars.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW BIG?",
+   "title": [
+    "BORN FROM",
+    "A STAR"
+   ],
+   "narration": "NASA says stellar black holes form when the center of a very massive star collapses on itself.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "STELLAR",
+    "MASS"
+   ],
+   "mode": "mass",
+   "b": "up to 20 suns",
+   "narration": "A stellar black hole can be up to 20 times the mass of the Sun, NASA says.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "HOW BIG?",
+   "title": [
+    "THE",
+    "LIGHTEST"
+   ],
+   "mode": "orbit",
+   "a": "3.8 suns",
+   "narration": "The lightest one known is only 3.8 times the Sun's mass, according to NASA.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "THE",
+    "GIANTS"
+   ],
+   "a": "supermassive",
+   "narration": "Then there are the giants, called supermassive black holes, far heavier than any star.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "HOW",
+    "HEAVY?"
+   ],
+   "mode": "mass",
+   "b": "1 million+ suns",
+   "narration": "NASA's figure for these giants is shown here: more mass than that many suns combined.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW BIG?",
+   "title": [
+    "THE",
+    "HEAVIEST"
+   ],
+   "mode": "photon",
+   "b": "66 billion suns",
+   "narration": "The heaviest one observed is called TON 618, and NASA's figure for its mass is staggering.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "OUR",
+    "GIANT"
+   ],
+   "a": "Sagittarius A*",
+   "narration": "Our own galaxy has a giant at its center, called Sagittarius A star, NASA says.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW BIG?",
+   "title": [
+    "ITS",
+    "MASS"
+   ],
+   "mode": "mass",
+   "b": "4 million suns",
+   "narration": "NASA puts its mass at the figure shown here, yet it would fit inside a Sun-sized ball.",
+   "source": "NASA: What is a black hole? / NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "HOW BIG?",
+   "title": [
+    "SUN-SIZED",
+    "BALL"
+   ],
+   "mode": "sun",
+   "a": "as wide as the Sun",
+   "narration": "That's the surprise: all that mass would fit in a ball about as wide as the Sun.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "WHERE ARE THEY?",
+   "title": [
+    "HOW",
+    "FAR?"
+   ],
+   "mode": "distance",
+   "b": "27,000 light-years",
+   "narration": "The National Science Foundation says Sagittarius A star is about 27,000 light-years from Earth.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "WHERE ARE THEY?",
+   "title": [
+    "THE",
+    "NEAREST"
+   ],
+   "mode": "orbit",
+   "a": "1,500 light-years",
+   "narration": "The nearest known black hole, called Gaia BH1, is about 1,500 light-years away, NASA says.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "WHERE ARE THEY?",
+   "title": [
+    "NOT",
+    "ROAMING"
+   ],
+   "mode": "safe",
+   "narration": "And NASA is clear: black holes don't wander around the universe, randomly swallowing worlds.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "WHERE ARE THEY?",
+   "title": [
+    "EARTH",
+    "IS SAFE"
+   ],
+   "a": "Earth won't fall in",
+   "narration": "If a black hole with the Sun's mass replaced the Sun, NASA says Earth wouldn't fall in.",
+   "source": "NASA: What is a black hole?",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "WHERE ARE THEY?",
+   "title": [
+    "ON",
+    "PURPOSE"
+   ],
+   "narration": "So to fall into one, you'd have to travel there on purpose. That's our thought experiment.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "INVISIBLE",
+    "TO TELESCOPES"
+   ],
+   "mode": "photon",
+   "narration": "Black holes don't give off or reflect light, so they're effectively invisible to telescopes, NASA says.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "SEEN BY",
+    "EFFECTS"
+   ],
+   "mode": "orbit",
+   "narration": "NASA's Imagine site says astronomers don't see them directly. They see the effects around them.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "PULLED",
+    "IN"
+   ],
+   "mode": "horizon",
+   "a": "material pulled in",
+   "narration": "One effect is material getting pulled into the black hole, NASA's Imagine site says.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "EARTH-SIZED",
+    "TELESCOPE"
+   ],
+   "narration": "To take a picture, astronomers linked eight radio observatories into one Earth-sized telescope.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "THE FIRST",
+    "PICTURE"
+   ],
+   "mode": "shadow",
+   "narration": "In 2019, that team released the first image of a black hole, called M87 star.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "A GLOBAL",
+    "TEAM"
+   ],
+   "a": "300 researchers",
+   "narration": "More than 300 researchers from 80 institutes worked on it, the National Science Foundation says.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "OUR",
+    "BLACK HOLE"
+   ],
+   "mode": "shadow",
+   "narration": "Then came Sagittarius A star: a dark shadow surrounded by a bright ring-like structure.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "MUCH",
+    "SMALLER"
+   ],
+   "narration": "Our galaxy's black hole is far smaller and less massive than M87 star, the Foundation says.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "HOW WE SEE THEM",
+   "title": [
+    "A DONUT",
+    "ON THE MOON"
+   ],
+   "mode": "photon",
+   "a": "a donut on the Moon",
+   "narration": "From Earth, it looks about as big in the sky as a donut on the Moon.",
+   "source": "U.S. National Science Foundation",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE FALL",
+   "title": [
+    "THE FALL",
+    "BEGINS"
+   ],
+   "narration": "Now let's fall. In NASA's simulation, a camera starts far out and drops toward the black hole.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scope",
+   "chapter": "THE FALL",
+   "title": [
+    "THE",
+    "SIMULATION"
+   ],
+   "mode": "computer",
+   "narration": "Jeremy Schnittman built it on the Discover supercomputer at the NASA Center for Climate Simulation.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "THE FALL",
+   "title": [
+    "5 DAYS OF",
+    "COMPUTING"
+   ],
+   "mode": "countdown",
+   "b": "~5 days",
+   "narration": "It took about 5 days on just 0.3 percent of Discover's 129,000 processors.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE FALL",
+   "title": [
+    "THE",
+    "TARGET"
+   ],
+   "narration": "The camera's target is built to match the giant at the center of our Milky Way.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE FALL",
+   "title": [
+    "A HUGE",
+    "HORIZON"
+   ],
+   "mode": "horizon",
+   "b": "16 million miles",
+   "narration": "NASA says the event horizon of this black hole spans the enormous distance shown on screen.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "THE FALL",
+   "title": [
+    "3 HOURS",
+    "TO THE EDGE"
+   ],
+   "mode": "countdown",
+   "b": "~3 hours",
+   "narration": "From the start, NASA says the camera takes about 3 hours to fall to the event horizon.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE FALL",
+   "title": [
+    "LOOKING",
+    "AHEAD"
+   ],
+   "narration": "Looking ahead, Live Science says you'd see every object that has fallen into it before you.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE FALL",
+   "title": [
+    "YOUR",
+    "FRIEND"
+   ],
+   "mode": "photon",
+   "narration": "Through all of this, your friend stays far away and safe, watching your fall from a distance.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE FALL",
+   "title": [
+    "HOLD THAT",
+    "THOUGHT"
+   ],
+   "mode": "freeze",
+   "narration": "Hold that thought. What your friend sees turns out to be very strange, and we'll get there.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "HEAD VS",
+    "TOES"
+   ],
+   "mode": "stretch",
+   "narration": "First, the danger. Live Science says your head would feel a much stronger pull than your toes.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "TIDAL",
+    "FORCE"
+   ],
+   "narration": "That difference in pull is called a tidal force, and it depends on the black hole's size.",
+   "source": "NASA: black hole visualization / Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "OFF THE",
+    "SCALE"
+   ],
+   "a": "off the scale",
+   "narration": "Near an Earth-sized black hole, Live Science says tidal forces are magnified off the scale.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "LIKE",
+    "NOODLES"
+   ],
+   "mode": "stretch",
+   "narration": "Infalling objects stretch out like noodles, NASA says, and scientists call this spaghettification.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "WHO NAMED",
+    "IT?"
+   ],
+   "mode": "photon",
+   "narration": "Live Science credits the astronomer Sir Martin Rees with coining the term spaghettification.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_scale",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "SMALL",
+    "BUT FIERCE"
+   ],
+   "narration": "NASA says small, stellar-mass black holes have much smaller horizons and much stronger tidal forces.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "BEFORE",
+    "THE EDGE"
+   ],
+   "mode": "stretch",
+   "narration": "Those forces can rip objects apart before they even reach the horizon, NASA explains.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "BIGGER IS",
+    "GENTLER"
+   ],
+   "mode": "horizon",
+   "narration": "Bigger black holes, Live Science says, have less extreme conditions around their edge.",
+   "source": "Live Science",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "NOT",
+    "STRETCHED"
+   ],
+   "mode": "safe",
+   "narration": "Astronomy magazine says a human falling into a supermassive black hole wouldn't be spaghettified at the horizon.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "SMALL VS BIG",
+   "title": [
+    "GENTLER THAN",
+    "EARTH"
+   ],
+   "a": "smaller than on Earth",
+   "narration": "There, it says, the tidal stretch you feel would be even smaller than on Earth.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE EDGE",
+   "title": [
+    "IN ONE",
+    "PIECE"
+   ],
+   "mode": "horizon",
+   "narration": "So in our giant black hole, you'd likely reach the event horizon in one piece.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE EDGE",
+   "title": [
+    "NOTHING",
+    "TO HIT"
+   ],
+   "mode": "safe",
+   "narration": "There's no wall and no surface there, so crossing it wouldn't feel like hitting anything.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "THE EDGE",
+   "title": [
+    "A ONE-WAY",
+    "TRIP"
+   ],
+   "mode": "photon",
+   "narration": "But it's a one-way trip. NASA describes the crossing as the moment that seals the camera's fate.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_squeeze",
+   "chapter": "THE EDGE",
+   "title": [
+    "NO WAY",
+    "BACK"
+   ],
+   "mode": "escape",
+   "narration": "Past that line, escaping would take more than the speed of light, NASA's Imagine site explains.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE EDGE",
+   "title": [
+    "THE BIG",
+    "TWIST"
+   ],
+   "narration": "And now, the big twist: what your friend sees from far away is completely different.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "TWO CLOCKS",
+   "title": [
+    "TIME",
+    "SLOWS DOWN"
+   ],
+   "narration": "NASA explains that time passes more slowly near a strong gravitational source, like a black hole.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "TWO CLOCKS",
+   "title": [
+    "CLOCKS",
+    "DISAGREE"
+   ],
+   "mode": "freeze",
+   "narration": "So your clock and your friend's clock would stop agreeing as you get closer to the edge.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "TWO CLOCKS",
+   "title": [
+    "THE NEAR",
+    "MISS"
+   ],
+   "narration": "In another version of NASA's simulation, the camera orbits close to the horizon, then escapes.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "TWO CLOCKS",
+   "title": [
+    "36 MINUTES",
+    "YOUNGER"
+   ],
+   "mode": "countdown",
+   "b": "36 min younger",
+   "narration": "NASA says an astronaut flying that path would come home 36 minutes younger than their colleagues.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "TWO CLOCKS",
+   "title": [
+    "YOUR FRIEND",
+    "WATCHES"
+   ],
+   "mode": "freeze",
+   "narration": "Now picture your friend watching you fall all the way in, from very far away.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "SLOWING",
+    "DOWN"
+   ],
+   "mode": "horizon",
+   "narration": "NASA says the image of the falling camera would slow down as it nears the horizon.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "FROZEN AT",
+    "THE EDGE"
+   ],
+   "mode": "freeze",
+   "narration": "Then it would seem to freeze just short of the edge, according to NASA.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "NEVER",
+    "ARRIVES"
+   ],
+   "narration": "To anyone watching from afar, NASA says, the falling camera would never quite get there.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "TWO",
+    "STORIES"
+   ],
+   "mode": "photon",
+   "narration": "That's the strange part: you'd cross the edge, but your friend would never see it happen.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "SAME",
+    "PHYSICS"
+   ],
+   "mode": "safe",
+   "narration": "Both views come from the same physics: time runs more slowly close to strong gravity.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "A VISUAL",
+    "GUIDE"
+   ],
+   "a": "a visual guide",
+   "narration": "NASA notes that the glowing disk serves as a visual reference during the fall.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "YOUR FRIEND SEES",
+   "title": [
+    "PHOTON",
+    "RINGS"
+   ],
+   "mode": "photon",
+   "a": "light in orbit",
+   "narration": "NASA says photon rings form from light that has orbited the black hole one or more times.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "INSIDE",
+   "title": [
+    "INSIDE",
+    "THE EDGE"
+   ],
+   "narration": "Back to you. Once you're inside, NASA's simulation shows the end comes very fast.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "INSIDE",
+   "title": [
+    "DISTANCE",
+    "LEFT"
+   ],
+   "mode": "horizon",
+   "b": "79,500 miles",
+   "narration": "After crossing, NASA says the camera has only 79,500 miles left to go to the singularity.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "INSIDE",
+   "title": [
+    "12.8",
+    "SECONDS"
+   ],
+   "mode": "countdown",
+   "b": "12.8 seconds",
+   "narration": "From the moment it crosses, its destruction by spaghettification is just 12.8 seconds away, NASA says.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "INSIDE",
+   "title": [
+    "IT ENDS",
+    "INSIDE"
+   ],
+   "mode": "stretch",
+   "narration": "So even in the gentle giant, the stretching wins in the end. It just happens inside.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "INSIDE",
+   "title": [
+    "NO",
+    "MESSAGES"
+   ],
+   "mode": "horizon",
+   "narration": "And nothing from inside, not even light, can carry the story back out to your friend.",
+   "source": "NASA Science: black holes",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THE",
+    "ANSWER"
+   ],
+   "narration": "So what would happen? In a giant black hole, you'd likely cross the edge in one piece.",
+   "source": "Astronomy magazine",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "THE ANSWER",
+   "title": [
+    "YOUR FRIEND",
+    "SEES"
+   ],
+   "narration": "Your friend would see you slow down and seem to freeze, never quite crossing.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "THE ANSWER",
+   "title": [
+    "THEN",
+    "NOODLES"
+   ],
+   "mode": "countdown",
+   "b": "12.8 s",
+   "narration": "Inside, NASA's simulation gives the camera about 12.8 seconds before spaghettification takes over.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "THE ANSWER",
+   "title": [
+    "SMALL ONES",
+    "ARE WORSE"
+   ],
+   "mode": "stretch",
+   "narration": "A small black hole would stretch you apart before you even reached the horizon.",
+   "source": "NASA: black hole visualization",
+   "bg": "space"
+  },
+  {
+   "template": "outro",
+   "hero": "rocket",
+   "title": [
+    "WHICH",
+    "WOULD YOU BE?"
+   ],
+   "narration": "One for you: would you rather fall in, or be the friend watching from far away?",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "the camera takes about 3 hours to fall to the event horizon",
+   "scene": 2,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "But to anyone observing from afar, it would never quite get there.",
+   "scene": 2,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "time passes more slowly near a strong gravitational source",
+   "scene": 3,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "strong enough that nothing \u2013 not even light \u2013 can escape",
+   "scene": 4,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "used the Discover supercomputer at the NASA Center for Climate Simulation",
+   "scene": 5,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "with 4.3 million times the mass of our Sun, equivalent to the monster located at the center of our Milky Way galaxy",
+   "scene": 6,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "possess much smaller event horizons and stronger tidal forces, which can rip apart approaching objects before they get to the horizon",
+   "scene": 7,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "the black hole is about 27,000 light-years away from Earth",
+   "scene": 8,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "A black hole is a region in space where the pulling force of gravity is so strong that light is not able to escape.",
+   "scene": 9,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "These objects aren't really holes. They're huge concentrations of matter packed into very tiny spaces.",
+   "scene": 11,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "as small as a single atom but with the mass of a large mountain",
+   "scene": 13,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "If we squished the Earth's mass into a sphere with a radius of 9 mm, the escape velocity would be the speed of light.",
+   "scene": 14,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "For something the mass of our sun would need to be squeezed into a volume with a radius of about 3 km.",
+   "scene": 15,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "a rocket must accelerate to 11.2 km/s in order to escape Earth's gravity.",
+   "scene": 16,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "The event horizon is the \"point of no return\" around the black hole.",
+   "scene": 17,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "isn't a surface like Earth's or even the Sun's",
+   "scene": 18,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "It is vanishingly small, so it has essentially an infinite density.",
+   "scene": 19,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "Stellar black holes form when the center of a very massive star collapses in upon itself.",
+   "scene": 21,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "The mass of a stellar black hole can be up to 20 times greater than the mass of the sun",
+   "scene": 23,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "The lightest-known black hole is only 3.8 times the Sun's mass.",
+   "scene": 24,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "These black holes have masses greater than 1 million suns combined",
+   "scene": 25,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "The most massive black hole observed, TON 618, tips the scales at 66 billion times the Sun's mass.",
+   "scene": 27,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "Ours is called Sagittarius A* (pronounced ey-star), and it's 4 million times the Sun's mass.",
+   "scene": 28,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "It has a mass equal to about 4 million suns and would fit inside a ball with a diameter about the size of the sun.",
+   "scene": 29,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "The nearest known black hole, called Gaia BH1, is about 1,500 light-years away.",
+   "scene": 32,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "Black holes do not wander around the universe, randomly swallowing worlds.",
+   "scene": 33,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "If a black hole with the same mass as the sun were to replace the sun, Earth would not fall in.",
+   "scene": 34,
+   "url": "https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+   "source": "NASA: What is a black hole?"
+  },
+  {
+   "claim": "Black holes don't emit or reflect light, making them effectively invisible to telescopes.",
+   "scene": 36,
+   "url": "https://science.nasa.gov/universe/black-holes/",
+   "source": "NASA Science: black holes"
+  },
+  {
+   "claim": "Astronomers don't exactly see black holes directly.",
+   "scene": 37,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "The effects can include materials getting pulled into the black hole",
+   "scene": 38,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "linked together eight existing radio observatories across the planet to form a single \u201cEarth-sized\u201d virtual telescope",
+   "scene": 39,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "the EHT collaboration\u2019s 2019 release of the first image of a black hole, called M87*",
+   "scene": 40,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "more than 300 researchers from 80 institutes around the world",
+   "scene": 41,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "a dark central region (called a \u201cshadow\u201d) surrounded by a bright ring-like structure.",
+   "scene": 42,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "our galaxy\u2019s black hole is more than a thousand times smaller and less massive than M87*",
+   "scene": 43,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "appears to us to have about the same size in the sky as a donut on the Moon",
+   "scene": 44,
+   "url": "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+   "source": "U.S. National Science Foundation"
+  },
+  {
+   "claim": "Jeremy Schnittman, an astrophysicist at NASA's Goddard Space Flight Center",
+   "scene": 46,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "took about 5 days running on just 0.3% of Discover's 129,000 processors",
+   "scene": 47,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "spans about 16 million miles (25 million kilometers)",
+   "scene": 49,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "So if you're able to look forward toward the black hole, you see every object that has fallen into it in the past.",
+   "scene": 51,
+   "url": "https://livescience.com/19683-happen-fall-black-hole.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Swan-diving into one, the top of your head would feel so much more gravitational pull than the tips of your toes",
+   "scene": 54,
+   "url": "https://livescience.com/19683-happen-fall-black-hole.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Near a black hole roughly the size of Earth, tidal forces are magnified off the scale.",
+   "scene": 55,
+   "url": "https://livescience.com/19683-happen-fall-black-hole.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Infalling objects stretch out like noodles",
+   "scene": 57,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "coined the term 'spaghettification.'",
+   "scene": 58,
+   "url": "https://livescience.com/19683-happen-fall-black-hole.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "bigger black holes have less extreme surfaces.",
+   "scene": 61,
+   "url": "https://livescience.com/19683-happen-fall-black-hole.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "Even though a human falling into a supermassive black hole wouldn\u2019t be spaghettified",
+   "scene": 62,
+   "url": "https://www.astronomy.com/science/ask-astro-why-are-small-black-holes-more-dangerous-than-big-ones/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "the tidal acceleration they feel is even smaller than what we experience on Earth!",
+   "scene": 63,
+   "url": "https://www.astronomy.com/science/ask-astro-why-are-small-black-holes-more-dangerous-than-big-ones/",
+   "source": "Astronomy magazine"
+  },
+  {
+   "claim": "one where it crosses the boundary, sealing its fate",
+   "scene": 66,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "The radius at which a mass has an escape velocity equal to the speed of light is called the Schwarzschild radius.",
+   "scene": 67,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "In the alternative scenario, the camera orbits close to the event horizon but it never crosses over and escapes to safety.",
+   "scene": 71,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "she'd return 36 minutes younger than her colleagues.",
+   "scene": 72,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "the image of the camera would slow and then seem to freeze just shy of it.",
+   "scene": 74,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "serves as a visual reference during the fall",
+   "scene": 79,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "form closer to the black hole from light that has orbited it one or more times",
+   "scene": 80,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "Once the camera crosses the horizon, its destruction by spaghettification is just 12.8 seconds away.",
+   "scene": 81,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "only 79,500 miles (128,000 kilometers) to the singularity",
+   "scene": 82,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  }
+ ],
+ "autoshots": true,
+ "lean": true,
+ "music": "mystery"
+}

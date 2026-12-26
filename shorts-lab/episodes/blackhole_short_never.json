@@ -1,0 +1,170 @@
+{
+ "title": "Never Falls In",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Why You Would Never See Someone Fall Into a Black Hole #shorts",
+  "description": "Time near a black hole.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#space",
+   "#science"
+  ],
+  "tags": [
+   "black hole",
+   "spaghettification",
+   "nasa",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "hourglass_done",
+   "title": [
+    "NEVER",
+    "FALLS IN"
+   ],
+   "narration": "Watch a friend fall into a black hole, and you'd never actually see them fall in.",
+   "bg": "space"
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "EDGE",
+   "title": [
+    "THE EVENT",
+    "HORIZON"
+   ],
+   "mode": "horizon",
+   "narration": "The edge of a black hole is called the event horizon, the point of no return.",
+   "source": "NASA Imagine the Universe",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "TIME",
+   "title": [
+    "TIME",
+    "SLOWS"
+   ],
+   "narration": "NASA explains that time passes more slowly near a strong gravitational source, like a black hole.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "FREEZE",
+   "title": [
+    "FROZEN",
+    "IN PLACE"
+   ],
+   "mode": "freeze",
+   "narration": "So, NASA says, the image of a falling camera would slow, then seem to freeze.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_hole",
+   "chapter": "STUCK",
+   "title": [
+    "NEVER",
+    "ARRIVES"
+   ],
+   "mode": "photon",
+   "narration": "It would appear stuck just short of the edge, never quite getting there.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_clock",
+   "chapter": "YOUNGER",
+   "title": [
+    "36 MINUTES",
+    "YOUNGER"
+   ],
+   "mode": "countdown",
+   "b": "36 min younger",
+   "narration": "NASA adds that an astronaut on a close orbit would return 36 minutes younger than colleagues.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "bh_fall",
+   "chapter": "CROSSING",
+   "title": [
+    "THEY DO",
+    "CROSS"
+   ],
+   "narration": "Meanwhile, from the falling person's point of view, they really do cross the edge.",
+   "source": "NASA: black hole visualization",
+   "bg": "space",
+   "panscale": 0.68,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "rocket",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "So what happens to them after they cross? The full video follows them all the way in.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The event horizon is the \"point of no return\" around the black hole.",
+   "scene": 2,
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+   "source": "NASA Imagine the Universe"
+  },
+  {
+   "claim": "time passes more slowly near a strong gravitational source",
+   "scene": 3,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "the image of the camera would slow and then seem to freeze just shy of it.",
+   "scene": 4,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "But to anyone observing from afar, it would never quite get there.",
+   "scene": 5,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "she'd return 36 minutes younger than her colleagues.",
+   "scene": 6,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "In the alternative scenario, the camera orbits close to the event horizon but it never crosses over and escapes to safety.",
+   "scene": 6,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  },
+  {
+   "claim": "one where it crosses the boundary, sealing its fate",
+   "scene": 7,
+   "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+   "source": "NASA: black hole visualization"
+  }
+ ],
+ "music": "mystery"
+}

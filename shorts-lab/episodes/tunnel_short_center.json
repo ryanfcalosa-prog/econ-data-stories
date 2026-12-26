@@ -1,0 +1,163 @@
+{
+ "title": "Zero Gravity",
+ "format": "short",
+ "faces": false,
+ "youtube": {
+  "title": "Gravity Is Zero at the Center of the Earth #shorts",
+  "description": "So a fall would not stop there.\n\nFull video: {LONG_URL}",
+  "hashtags": [
+   "#shorts",
+   "#physics",
+   "#whatif"
+  ],
+  "tags": [
+   "tunnel through the earth",
+   "fall through earth",
+   "thought experiment",
+   "molipedia"
+  ]
+ },
+ "scenes": [
+  {
+   "template": "hook",
+   "hero": "globe_showing_americas",
+   "title": [
+    "ZERO",
+    "GRAVITY"
+   ],
+   "narration": "At the very center of the Earth, gravity drops all the way to zero.",
+   "bg": "space"
+  },
+  {
+   "template": "te_speed",
+   "chapter": "WHY",
+   "title": [
+    "EQUAL",
+    "PULLS"
+   ],
+   "mode": "float",
+   "narration": "Physicist Christopher Baird says that's because there's an equal amount of matter pulling in all directions.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_globe",
+   "chapter": "FALLING",
+   "title": [
+    "NO",
+    "STOPPING"
+   ],
+   "narration": "So if you fell down a tunnel through the planet, you wouldn't stop at the center.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_swing",
+   "chapter": "SWING",
+   "title": [
+    "LIKE A",
+    "SWING"
+   ],
+   "narration": "You'd overshoot it, like a child on a swing flying past the lowest point.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_swing",
+   "chapter": "YO-YO",
+   "title": [
+    "BACK AND",
+    "FORTH"
+   ],
+   "mode": "yoyo",
+   "narration": "Then you'd slow down on the far side and fall back in, again and again.",
+   "source": "West Texas A&M (Baird) / Live Science",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_swing",
+   "chapter": "AIR",
+   "title": [
+    "SLOWING",
+    "DOWN"
+   ],
+   "mode": "drag",
+   "narration": "With thick air, Baird says, you'd slowly lose momentum and stop your yo-yo motion.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "te_speed",
+   "chapter": "STUCK",
+   "title": [
+    "STUCK",
+    "FLOATING"
+   ],
+   "mode": "float",
+   "narration": "You'd end up stuck floating at the center of the Earth, where every pull cancels out.",
+   "source": "West Texas A&M (Baird)",
+   "bg": "space",
+   "panscale": 0.75,
+   "pan": 0.5
+  },
+  {
+   "template": "outro",
+   "hero": "hole",
+   "title": [
+    "FULL VIDEO",
+    "BELOW"
+   ],
+   "narration": "But how long would that first fall take? The full video below has the answer.",
+   "bg": "space"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The strength of gravity at the center of earth is zero because there are equal amounts of matter in all directions",
+   "scene": 2,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "Associate Professor of Physics at West Texas A&M University",
+   "scene": 2,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "This motion is much like a yo-yo or a child on a playground swing who is continually overshooting the lowest point.",
+   "scene": 3,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "or else they could drop in again, hurtling back and forth inside the gravity tunnel",
+   "scene": 5,
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "source": "Live Science"
+  },
+  {
+   "claim": "With such thick air, you eventually lose momentum and stop your yo-yo motion about the center of the earth.",
+   "scene": 6,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  },
+  {
+   "claim": "You end up stuck floating at the center of the earth.",
+   "scene": 7,
+   "url": "https://wtamu.edu/~cbaird/sq/2013/10/04/what-would-happen-if-you-fell-into-a-hole-that-went-through-the-center-of-the-earth/",
+   "source": "West Texas A&M (Baird)"
+  }
+ ],
+ "music": "pulse"
+}

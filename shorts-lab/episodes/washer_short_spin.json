@@ -26,7 +26,7 @@
     "WHY SPIN",
     "SO FAST?"
    ],
-   "narration": "Your washer spins so fast it rattles the floor. It's not showing off. That spin is how the water gets out of your clothes."
+   "narration": "Your washer spins so fast it rattles the floor. That spin is how the water gets out of your clothes."
   },
   {
    "template": "wm_spin",
@@ -112,7 +112,7 @@
    "source": "Explain that Stuff"
   },
   {
-   "claim": "The clothes go round in a circle, the water goes in a straight line\u2014straight through the holes.",
+   "claim": "The clothes go round in a circle, the water goes in a straight line—straight through the holes.",
    "scene": 3,
    "url": "https://explainthatstuff.com/centrifuges.html",
    "source": "Explain that Stuff"

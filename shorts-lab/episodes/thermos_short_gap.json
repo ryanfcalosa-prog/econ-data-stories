@@ -23,10 +23,10 @@
    "bg": "kitchen",
    "hero": "thermos",
    "title": [
-    "THE EMPTY",
-    "PART"
+    "VACUUM",
+    "INSIDE"
    ],
-   "narration": "The most important part of a thermos is something you can't even see. It's an empty gap between two walls, and it's empty on purpose."
+   "narration": "The most important part of a thermos is invisible: an empty gap between two walls."
   },
   {
    "template": "th_atoms",
@@ -99,7 +99,7 @@
  ],
  "claims": [
   {
-   "claim": "Convection is eliminated \u2014 there's no air to circulate and carry heat.",
+   "claim": "Convection is eliminated — there's no air to circulate and carry heat.",
    "scene": 2,
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"
@@ -111,7 +111,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "typically keep drinks cold 4\u20136x longer than an air-gap double-wall bottle.",
+   "claim": "typically keep drinks cold 4–6x longer than an air-gap double-wall bottle.",
    "scene": 4,
    "url": "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
    "source": "Thermos"

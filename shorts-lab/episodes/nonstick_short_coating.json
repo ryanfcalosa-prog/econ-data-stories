@@ -25,7 +25,7 @@
     "HOW DOES IT",
     "STAY ON?"
    ],
-   "narration": "Nothing sticks to a non-stick coating. So how does the coating stick to the pan? It's more than glue, and the real answer starts by wrecking the pan."
+   "narration": "Nothing sticks to non-stick. So how does the coating stick to the pan? First, you wreck the pan."
   },
   {
    "template": "ns_blast",
@@ -78,7 +78,7 @@
    "title": [
     "BAKE IT"
    ],
-   "temp": "700\u00b0F+",
+   "temp": "700°F+",
    "a": "locked on",
    "narration": "Finally it's baked above 700 degrees Fahrenheit for a few minutes, and the coating locks itself to the metal underneath.",
    "source": "Explain that Stuff / HowStuffWorks",
@@ -110,7 +110,7 @@
    "source": "HowStuffWorks"
   },
   {
-   "claim": "sintering ... at a temperature of around 370\u2013385\u00b0C (700\u2013725\u00b0F) for about five minutes.",
+   "claim": "sintering ... at a temperature of around 370–385°C (700–725°F) for about five minutes.",
    "scene": 5,
    "url": "https://explainthatstuff.com/nonstickpans.html",
    "source": "Explain that Stuff"

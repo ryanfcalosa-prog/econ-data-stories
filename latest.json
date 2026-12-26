@@ -1,17 +1,479 @@
 {
- "at": "2026-12-25T10:49:28Z",
+ "at": "2026-12-26T10:21:09Z",
  "channel": {
   "id": "UCn5Wew6f29YgNB_2Vt7Pxzw",
   "title": "Median World",
   "subscribers": 15,
   "subscribers_hidden": false,
-  "views": 787,
-  "videos": 44
+  "views": 878,
+  "videos": 47
  },
  "videos": [
   {
+   "id": "Wo73u-GlAEU",
+   "title": "Lab-Grown Diamonds Are Hitting Botswana Hard #shorts",
+   "published": "2026-12-26T08:21:40Z",
+   "type": "short",
+   "duration_s": 27,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "hvt3D-DCBxs",
+   "title": "Botswana Had Just 12 km of Paved Road in 1966 #shorts",
+   "published": "2026-12-26T08:21:39Z",
+   "type": "short",
+   "duration_s": 30,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "FYNvIq6mOwc",
+   "title": "Botswana Found Diamonds in 1967. Why Didn't It Go Wrong?",
+   "published": "2026-12-26T08:21:33Z",
+   "type": "long",
+   "duration_s": 262,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "cIEQezt0YOY",
+   "title": "Japan Was Supposed to Overtake America. What Happened?",
+   "published": "2026-12-26T01:30:17Z",
+   "type": "long",
+   "duration_s": 387,
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "mxNhDrUwJ3U",
+   "title": "Birth Rate Ranking: Kazakhstan Up to #42, China Down to #122 #Shorts",
+   "published": "2026-12-25T21:16:31Z",
+   "type": "short",
+   "duration_s": 22,
+   "privacy": "public",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "1P6NlLHoAfg",
+   "title": "Honduras: remittances at 30.1% of GDP #Shorts",
+   "published": "2026-12-25T20:31:53Z",
+   "type": "short",
+   "duration_s": 17,
+   "privacy": "public",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "qNxtP8L-ViU",
+   "title": "3.5 Million Koreans Gave Their Gold to Save the Country #shorts",
+   "published": "2026-12-25T15:02:04Z",
+   "type": "short",
+   "duration_s": 37,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "0PrqZH2cPwo",
+   "title": "South Korea Was Poorer Than Ghana in 1960 #shorts",
+   "published": "2026-12-25T15:02:03Z",
+   "type": "short",
+   "duration_s": 35,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "EGtS8j1MZgk",
+   "title": "South Korea Was Poorer Than Ghana. Then It Became a Donor",
+   "published": "2026-12-25T15:01:59Z",
+   "type": "long",
+   "duration_s": 270,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "PDwt2-DJfTQ",
+   "title": "Dubai's Free Zone Went From 19 to 11,000 Companies #shorts",
+   "published": "2026-12-25T14:57:13Z",
+   "type": "short",
+   "duration_s": 35,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "TjRtfh9EoPU",
+   "title": "Oil Is Less Than 1% of Dubai's Economy #shorts",
+   "published": "2026-12-25T14:57:11Z",
+   "type": "short",
+   "duration_s": 32,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "SFRRPquMCEA",
+   "title": "Dubai Has Almost No Oil. So Where Does the Money Come From?",
+   "published": "2026-12-25T14:57:07Z",
+   "type": "long",
+   "duration_s": 281,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "94MmWSwLOF4",
+   "title": "US Drug Prices Are 2.78 Times Other Rich Countries #shorts",
+   "published": "2026-12-25T14:50:42Z",
+   "type": "short",
+   "duration_s": 37,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Yh9wQNnsNRo",
+   "title": "America Spends $14,775 Per Person on Healthcare #shorts",
+   "published": "2026-12-25T14:50:40Z",
+   "type": "short",
+   "duration_s": 31,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "G3YF82vnrgU",
+   "title": "Why Americans Pay Twice as Much for Healthcare",
+   "published": "2026-12-25T14:50:36Z",
+   "type": "long",
+   "duration_s": 283,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "xo2tfbSQ0Gc",
+   "title": "Poland and Ukraine Were Equal in 1990. Not Anymore #shorts",
+   "published": "2026-12-25T14:45:28Z",
+   "type": "short",
+   "duration_s": 39,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "zqK_s18dXgQ",
+   "title": "Poland Was the Only EU Economy to Grow in 2009 #shorts",
+   "published": "2026-12-25T14:45:26Z",
+   "type": "short",
+   "duration_s": 32,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Dm2SKQFQ11w",
+   "title": "The Only EU Country That Dodged the 2009 Recession",
+   "published": "2026-12-25T14:45:22Z",
+   "type": "long",
+   "duration_s": 290,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "bWAz18uWcRE",
+   "title": "Argentina Has Defaulted on Its Debt 9 Times #shorts",
+   "published": "2026-12-25T14:27:23Z",
+   "type": "short",
+   "duration_s": 40,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "V_xskFZSEqM",
+   "title": "Argentina Was Richer Than France in 1913 #shorts",
+   "published": "2026-12-25T14:27:20Z",
+   "type": "short",
+   "duration_s": 35,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "bShjfzT-nlo",
+   "title": "Argentina Was Richer Than France. What Went Wrong?",
+   "published": "2026-12-25T14:27:15Z",
+   "type": "long",
+   "duration_s": 263,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "iLCmVcisWGU",
+   "title": "Iceland Let Its Banks Fail. Then It Jailed Bankers #shorts",
+   "published": "2026-12-25T14:19:06Z",
+   "type": "short",
+   "duration_s": 35,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "xlVOD7poksc",
+   "title": "Iceland's Banks Were 11 Times Its Economy #shorts",
+   "published": "2026-12-25T14:19:03Z",
+   "type": "short",
+   "duration_s": 41,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Qu8QEbbMR8s",
+   "title": "How Iceland's Banks Grew to 11 Times Its Economy, Then Fell in 3 Days",
+   "published": "2026-12-25T14:18:57Z",
+   "type": "long",
+   "duration_s": 309,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "arqW9ec5l_8",
+   "title": "Singapore Still Buys Water From Malaysia for 3 Sen #shorts",
+   "published": "2026-12-25T14:11:41Z",
+   "type": "short",
+   "duration_s": 42,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "D0WaBATVw3Q",
+   "title": "Singapore Went From $517 to $94,897 per Person #shorts",
+   "published": "2026-12-25T14:11:39Z",
+   "type": "short",
+   "duration_s": 37,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "H2ttBsfG0T8",
+   "title": "Singapore Has No Oil, No Land, No Water. So Why Is It So Rich?",
+   "published": "2026-12-25T14:11:34Z",
+   "type": "long",
+   "duration_s": 280,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "rLK1qjlNvcM",
+   "title": "Japan's Big Mac Used to Cost More Than America's #shorts",
+   "published": "2026-12-25T14:01:12Z",
+   "type": "short",
+   "duration_s": 41,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "HSO7CK10TUU",
+   "title": "A Big Mac Costs $9 in Switzerland and $2.38 in Indonesia #shorts",
+   "published": "2026-12-25T14:01:11Z",
+   "type": "short",
+   "duration_s": 36,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "kbtnBt-S3ME",
+   "title": "Why a Big Mac Costs $9 in Switzerland but $3 in Japan",
+   "published": "2026-12-25T14:01:06Z",
+   "type": "long",
+   "duration_s": 267,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "4JZ4naUyMuE",
+   "title": "Norway Was Poorer Than Sweden in 1970. Then It Found Oil #shorts",
+   "published": "2026-12-25T14:01:04Z",
+   "type": "short",
+   "duration_s": 44,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "S4UuwK9kimA",
+   "title": "Norway Has a $2 Trillion Savings Account #shorts",
+   "published": "2026-12-25T14:01:02Z",
+   "type": "short",
+   "duration_s": 47,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "r_H1uFN8x6k",
+   "title": "How Norway Turned Oil Into a $2 Trillion Fund",
+   "published": "2026-12-25T14:00:58Z",
+   "type": "long",
+   "duration_s": 304,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "L5qohgsZtXk",
+   "title": "Zimbabwe's Tobacco Crop Fell 82% in 10 Years #shorts",
+   "published": "2026-12-25T13:43:26Z",
+   "type": "short",
+   "duration_s": 44,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "ZTdrQLLsB0Y",
+   "title": "Zimbabwe Printed a 100 Trillion Dollar Banknote #shorts",
+   "published": "2026-12-25T13:43:24Z",
+   "type": "short",
+   "duration_s": 53,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "viLIt-rzzF4",
+   "title": "How Zimbabwe Ended Up Printing a 100 Trillion Dollar Note",
+   "published": "2026-12-25T13:43:19Z",
+   "type": "long",
+   "duration_s": 369,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "gAcRCuxacMQ",
+   "title": "This Island Lost 80% of Its Vegetation to Get Rich #shorts",
+   "published": "2026-12-25T13:35:52Z",
+   "type": "short",
+   "duration_s": 39,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "rICcyscyKEI",
+   "title": "Nauru Was Richer Than Almost Every Country in 1975 #shorts",
+   "published": "2026-12-25T13:35:50Z",
+   "type": "short",
+   "duration_s": 51,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "9YVJ4K_Ja48",
+   "title": "The Tiny Island That Was Once the 2nd Richest Country on Earth",
+   "published": "2026-12-25T13:35:46Z",
+   "type": "long",
+   "duration_s": 318,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "wfj-gBCk_rw",
+   "title": "Japan Was Richer Than America in 1995. Not Anymore #shorts",
+   "published": "2026-12-25T13:24:59Z",
+   "type": "short",
+   "duration_s": 47,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "dKqGl0jh9Yo",
+   "title": "Japan's Stock Market Took 34 Years to Recover #shorts",
+   "published": "2026-12-25T13:24:58Z",
+   "type": "short",
+   "duration_s": 53,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "BRh_w9YiS3o",
+   "title": "Ireland's Economy Grew 26% in One Year. Here's What Really Happened",
+   "published": "2026-12-25T11:32:14Z",
+   "type": "long",
+   "duration_s": 339,
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "Ku62nvaw4JE",
-   "title": "Money Sent Home: The Countries Where It Became 30% of the Economy",
+   "title": "In Honduras, Money Sent From Abroad Is 30% of the Economy",
    "published": "2026-12-25T08:31:43Z",
    "type": "long",
    "duration_s": 557,
@@ -22,7 +484,7 @@
   },
   {
    "id": "oZpdr4lRkgs",
-   "title": "The biggest remittance increases #Shorts",
+   "title": "Honduras, El Salvador, Guatemala: Where Money From Abroad Grew Most #Shorts",
    "published": "2026-12-25T08:31:19Z",
    "type": "short",
    "duration_s": 26,
@@ -32,30 +494,19 @@
    "comments": 0
   },
   {
-   "id": "1P6NlLHoAfg",
-   "title": "Honduras: remittances at 30.1% of GDP #Shorts",
-   "published": "2026-12-25T08:31:17Z",
-   "type": "short",
-   "duration_s": 17,
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "lCMXsyN5B7g",
-   "title": "Kazakhstan vs China: births per woman #Shorts",
+   "title": "China Fell to 1 Birth per Woman. Kazakhstan Rose to 3 #Shorts",
    "published": "2026-12-24T21:16:49Z",
    "type": "short",
    "duration_s": 23,
    "privacy": "public",
-   "views": 21,
+   "views": 45,
    "likes": 0,
    "comments": 0
   },
   {
    "id": "Yo_7CLLcB9k",
-   "title": "US exports vs the typical country #Shorts",
+   "title": "The US Exports Only 11% of Its Economy #Shorts",
    "published": "2026-12-24T19:42:05Z",
    "type": "short",
    "duration_s": 24,
@@ -66,7 +517,7 @@
   },
   {
    "id": "-kn8JYii_40",
-   "title": "Kazakhstan vs China: Same Start, Opposite Directions",
+   "title": "China Fell to 1 Birth per Woman. Kazakhstan Rose to 3",
    "published": "2026-12-24T09:16:40Z",
    "type": "long",
    "duration_s": 497,
@@ -76,24 +527,13 @@
    "comments": 1
   },
   {
-   "id": "mxNhDrUwJ3U",
-   "title": "How the rankings split #Shorts",
-   "published": "2026-12-24T09:16:13Z",
-   "type": "short",
-   "duration_s": 22,
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "X74ZImylvE8",
-   "title": "US GDP per person vs the median country #Shorts",
+   "title": "US GDP per Person Went From $39,200 to $67,946 #Shorts",
    "published": "2026-12-23T19:42:33Z",
    "type": "short",
    "duration_s": 28,
    "privacy": "public",
-   "views": 3,
+   "views": 7,
    "likes": 0,
    "comments": 0
   },
@@ -104,7 +544,7 @@
    "type": "long",
    "duration_s": 533,
    "privacy": "public",
-   "views": 57,
+   "views": 90,
    "likes": 1,
    "comments": 1
   },
@@ -126,7 +566,7 @@
    "type": "short",
    "duration_s": 20,
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -137,13 +577,13 @@
    "type": "short",
    "duration_s": 21,
    "privacy": "public",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
   {
    "id": "mhXb-U9DpEg",
-   "title": "Biggest CO2 Cuts While the Economy Grew #Shorts",
+   "title": "Romania Cut CO2 by 61% While Its Economy Almost Quadrupled #Shorts",
    "published": "2026-12-22T08:20:15Z",
    "type": "short",
    "duration_s": 26,
@@ -154,12 +594,12 @@
   },
   {
    "id": "vIoHM8FH6oM",
-   "title": "29 Countries Grew Their Economies and Cut CO2. Here Is the Catch",
+   "title": "The UK Economy Grew 74% While CO2 Fell by Half. Here Is the Catch",
    "published": "2026-12-22T08:11:38Z",
    "type": "long",
    "duration_s": 523,
    "privacy": "public",
-   "views": 23,
+   "views": 22,
    "likes": 0,
    "comments": 1
   },
@@ -181,13 +621,13 @@
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0
   },
   {
    "id": "SixRnnhjdCk",
-   "title": "The Richest Countries in 2022 #Shorts",
+   "title": "The US Was the Richest in 1994. By 2022 It Was 6th #Shorts",
    "published": "2026-12-22T05:44:15Z",
    "type": "short",
    "duration_s": 36,
@@ -198,12 +638,12 @@
   },
   {
    "id": "zl321bqgCGw",
-   "title": "The Richest Countries in 1950 #Shorts",
+   "title": "The Richest Country in 1950 Wasn't the US #Shorts",
    "published": "2026-12-22T05:42:36Z",
    "type": "short",
    "duration_s": 34,
    "privacy": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -242,18 +682,18 @@
   },
   {
    "id": "qMbwDJFOBk0",
-   "title": "Renewable Electricity: Who Went Green, and Who Went the Other Way?",
+   "title": "Sierra Leone Went From 11% to 95% Renewable Power. Tanzania Went Backwards",
    "published": "2026-12-22T05:06:44Z",
    "type": "long",
    "duration_s": 513,
    "privacy": "public",
-   "views": 8,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
   {
    "id": "umEHvvagKlc",
-   "title": "The countries that went the other way #Shorts",
+   "title": "Tanzania Went From 86% to 33% Renewable Power #Shorts",
    "published": "2026-12-22T05:06:38Z",
    "type": "short",
    "duration_s": 27,
@@ -297,7 +737,7 @@
   },
   {
    "id": "IqJyQ2IWL-s",
-   "title": "The biggest climbers in life expectancy since 1960 #Shorts",
+   "title": "Oman: Life Expectancy From 35 to 80 Since 1960 #Shorts",
    "published": "2026-12-21T16:29:20Z",
    "type": "short",
    "duration_s": 34,
@@ -319,7 +759,7 @@
   },
   {
    "id": "Y1zjNNZsvvo",
-   "title": "University enrollment by region #Shorts",
+   "title": "Sub-Saharan Africa: 10% Go to University. Here Is Every Region #Shorts",
    "published": "2026-12-20T11:08:12Z",
    "type": "short",
    "duration_s": 28,
@@ -341,7 +781,7 @@
   },
   {
    "id": "yXNimqvgUIY",
-   "title": "Tertiary School Enrollment: 1990 vs 2024 Across 60 Nations",
+   "title": "Greece's University Enrollment Rate Hit 165%. Here Is the World Since 1990",
    "published": "2026-12-20T11:08:09Z",
    "type": "long",
    "duration_s": 576,
@@ -385,7 +825,7 @@
   },
   {
    "id": "lHH39kRzRlI",
-   "title": "Central African Republic Electricity Access: 1995 to 2024 #Shorts",
+   "title": "Central African Republic: Only 18% Have Electricity #Shorts",
    "published": "2026-12-19T18:46:03Z",
    "type": "short",
    "duration_s": 25,
@@ -396,7 +836,7 @@
   },
   {
    "id": "IOjGTLI4n7A",
-   "title": "Urban Share vs Electricity Access: What Do the Global Numbers Show?",
+   "title": "Sri Lanka Is Only 20% Urban, Yet 100% of People Have Electricity",
    "published": "2026-12-19T18:45:59Z",
    "type": "long",
    "duration_s": 590,
@@ -407,7 +847,7 @@
   },
   {
    "id": "MFkOny4WMSc",
-   "title": "Electricity Access and Urban Share Above Trend in 2024 #Shorts",
+   "title": "Sri Lanka Is Only 20% Urban, Yet 100% Have Electricity #Shorts",
    "published": "2026-12-19T18:45:55Z",
    "type": "short",
    "duration_s": 44,
@@ -418,7 +858,7 @@
   },
   {
    "id": "Jr0sEbnDreY",
-   "title": "Electricity Access and Urban Population Shares Below Trend #Shorts",
+   "title": "South Sudan: Only 5% Have Electricity #Shorts",
    "published": "2026-12-19T18:45:51Z",
    "type": "short",
    "duration_s": 42,
@@ -429,7 +869,7 @@
   },
   {
    "id": "ZJld5cMo1uw",
-   "title": "Shift in Population Aged 65+ #Shorts",
+   "title": "10% of Venezuelans Are Over 65. In Turkmenistan, 4.8% #Shorts",
    "published": "2026-12-19T04:36:29Z",
    "type": "short",
    "duration_s": 35,
@@ -440,7 +880,7 @@
   },
   {
    "id": "XYy3R32xeuY",
-   "title": "Same Start, Different Paths: Turkmenistan vs Venezuela",
+   "title": "Venezuela Lost 60% of Its Income per Person. Turkmenistan More Than Doubled",
    "published": "2026-12-19T04:35:40Z",
    "type": "long",
    "duration_s": 620,
@@ -451,7 +891,7 @@
   },
   {
    "id": "Dr8aQgQPwNU",
-   "title": "Opposite Trends After 2007 #Shorts",
+   "title": "Venezuela Was Ahead Until 2007. Then It Collapsed #Shorts",
    "published": "2026-12-19T04:35:37Z",
    "type": "short",
    "duration_s": 43,
@@ -473,7 +913,7 @@
   },
   {
    "id": "YrSXKsSVecY",
-   "title": "A Thirty-Five Year Divergence #Shorts",
+   "title": "Venezuela $1,519 vs Turkmenistan $8,605: Same Start in 1990 #Shorts",
    "published": "2026-12-19T04:35:35Z",
    "type": "short",
    "duration_s": 39,
@@ -484,7 +924,7 @@
   },
   {
    "id": "w9Ev7SoVCZY",
-   "title": "Internet use by region, 1990 → 2024 #Shorts",
+   "title": "Europe Is 93% Online. Here Is Every Region #Shorts",
    "published": "2026-12-18T17:04:34Z",
    "type": "short",
    "duration_s": 52,
@@ -495,7 +935,7 @@
   },
   {
    "id": "goE1G1bQyPw",
-   "title": "Internet use 1990 → 2024: where it grew the least #Shorts",
+   "title": "Burundi and Uganda: Still Under 10% Online #Shorts",
    "published": "2026-12-18T17:03:18Z",
    "type": "short",
    "duration_s": 48,
@@ -506,7 +946,7 @@
   },
   {
    "id": "cN_w3R3Whxk",
-   "title": "Internet use 1990 → 2024: the countries that reached 100% #Shorts",
+   "title": "Saudi Arabia and the UAE Went From 0% to 100% Online #Shorts",
    "published": "2026-12-18T17:02:06Z",
    "type": "short",
    "duration_s": 52,
@@ -517,7 +957,7 @@
   },
   {
    "id": "Uc0_L1tZspk",
-   "title": "Internet Users: How 116 Countries Changed from 1990 to 2024",
+   "title": "In 1990, Almost Nobody Was Online. Now Saudi Arabia Is at 100%",
    "published": "2026-12-18T17:00:44Z",
    "type": "long",
    "duration_s": 707,
@@ -528,6 +968,27 @@
   }
  ],
  "runs": [
+  {
+   "workflow": "produce",
+   "started": "2026-12-26T07:22:41Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51914983567"
+  },
+  {
+   "workflow": "localize",
+   "started": "2026-12-25T15:57:23Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51810722948"
+  },
+  {
+   "workflow": "produce",
+   "started": "2026-12-25T11:46:34Z",
+   "event": "schedule",
+   "status": "success",
+   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/51780071110"
+  },
   {
    "workflow": "produce",
    "started": "2026-12-25T08:13:05Z",
@@ -674,69 +1135,6 @@
    "event": "workflow_dispatch",
    "status": "cancelled",
    "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50835608364"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-21T15:10:31Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50830622985"
-  },
-  {
-   "workflow": "candidates",
-   "started": "2026-12-21T12:02:50Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50796263393"
-  },
-  {
-   "workflow": "localize",
-   "started": "2026-12-21T08:15:40Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50758345457"
-  },
-  {
-   "workflow": "localize",
-   "started": "2026-12-20T14:42:07Z",
-   "event": "push",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50638958506"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-20T10:23:20Z",
-   "event": "schedule",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50612958701"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-20T06:16:48Z",
-   "event": "schedule",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50590233168"
-  },
-  {
-   "workflow": "produce",
-   "started": "2026-12-20T03:00:49Z",
-   "event": "workflow_dispatch",
-   "status": "failure",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50573290694"
-  },
-  {
-   "workflow": "candidates",
-   "started": "2026-12-20T01:45:44Z",
-   "event": "schedule",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50566638806"
-  },
-  {
-   "workflow": "candidates",
-   "started": "2026-12-19T19:06:05Z",
-   "event": "workflow_dispatch",
-   "status": "success",
-   "url": "https://github.com/ryanfcalosa-prog/econ-data-stories/actions/runs/50527585574"
   }
  ],
  "daily": [],

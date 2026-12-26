@@ -42,7 +42,8 @@
     const lines = []; let line = [];
     words.forEach((w, i) => {
       const len = line.reduce((a, j) => a + words[j][0].length + 1, 0);
-      if (len + w[0].length > C.chars && line.length) { lines.push(line); line = []; }
+      const wpx = textW(line.map(j => words[j][0]).concat([w[0]]).join(' '), C.size, 800) * 1.06;
+      if ((len + w[0].length > C.chars || wpx > C.w - 64) && line.length) { lines.push(line); line = []; }
       line.push(i);
     });
     if (line.length) lines.push(line);
